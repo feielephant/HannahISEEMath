@@ -3274,7 +3274,7 @@
    },
    "difficulty_vs_original": {
     "1": "Harder than the real one (which fraction is more than 0.6): two bounds, and three choices sit close to them",
-    "2": "Same as the real one (nine scores), but the numbers are close three-digit numbers (MA6 #17: she used 139 instead of 129)",
+    "2": "Harder than the real one (nine scores in a line): 12 close three-digit numbers in a two-row table, with near twins (147/149, 113/119), like MA6 #17 where she used 139 for 129",
     "3": "Same as the real one (1, 3, 9, 27, ?, ? there): times-a-number pattern, two ? marks, one asked",
     "4": "Same as the real one (12,345,679 &times; 9, 18, 27, then &times; 54): find the rule, then jump past the next lines",
     "5": "Same as the real one (Jolene's table, 3 &times; 2 tiles); includes the \"divide by the squares\" choice she picked on QR12 #14",
@@ -3311,9 +3311,9 @@
      "C": "Less than 0.6"
     },
     "2": {
-     "A": "Used the first number (128) as the smallest",
-     "B": "Used 124 as the smallest (missed 119)",
-     "C": "Used 140 as the largest (missed 142)"
+     "A": "Used 147 as the largest and 119 as the smallest (missed both 149 and 113)",
+     "B": "Used 119 as the smallest (missed 113)",
+     "C": "Used 147 as the largest (missed 149)"
     },
     "3": {
      "A": "Stopped early: this is the fourth number",
@@ -3457,7 +3457,8 @@
     }
    },
    "notes": "Plan agreed with the parent 11/28 after QR12 grading. Every topic missed since 11/1 without 3 rights in a row since is in (unit price and grid shortest path left out: no real practice-test reference). Added real-test rights that look lucky (Lower 2 QR #35 answered in 5 s; WTE QR #32, WTE QR #24, Lower 4 QR #37, Lower 2 MA #28, Lower 1 MA #28). #1-20 one idea each, ordered by real % right; #21-30 stacked builds. Near-copy check: rewrote #4 (QR10 #2 pattern), #25 (Day 1 #5 story), #27 (QR10 #29 story). Completeness audit on the rendered page: #16 was missing its \"what is known\" list, added.",
-   "published_commit": "aeb1c5fddbcdd1caab5116cfe2e9aca70eb84838"
+   "published_commit": "aeb1c5fddbcdd1caab5116cfe2e9aca70eb84838",
+   "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D."
   }
  ],
  "ma_notes": {

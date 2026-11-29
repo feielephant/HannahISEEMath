@@ -205,15 +205,16 @@ add('Multiplying and Dividing Integers', 'Lower 3 QR #36', 'last', 68.2, 'o', R(
     'Same as the real one (18 baskets, 9 boxes, 36 apples there); the ratio is 3 instead of 2', free=True)
 assert 48//4 == 3*(48//12)
 
+SC = [132, 147, 128, 141, 119, 136, 124, 149, 113, 138, 121, 146]
 add('Finding Range, given Sets of Numbers, Data Tables or Graphs', 'Lower 6 MA #25', 'last', 81.5, 'o (264 s)', R('o o o x', '1/4', '11/20 (MA6 #17)', '11/20 (MA6 #17)'),
-    'The set of numbers shows the points Maya scored in nine games.<div style="margin:6px 0;font-size:1.1em">128, 139, 131, 142, 119, 137, 124, 140, 129</div>What is the range of this set of data?',
-    ['14', '18', '21', '23'], '23',
-    {'14': 'Used the first number (128) as the smallest', '18': 'Used 124 as the smallest (missed 119)', '21': 'Used 140 as the largest (missed 142)'},
+    'The table shows the number of points a basketball team scored in each of 12 games. What is the range of this set of data?',
+    ['28', '30', '34', '36'], '36',
+    {'28': 'Used 147 as the largest and 119 as the smallest (missed both 149 and 113)', '30': 'Used 119 as the smallest (missed 113)', '34': 'Used 147 as the largest (missed 149)'},
     'the range',
-    'The largest is 142 and the smallest is 119 (look at every number: 139, 140, 142 and 119, 124 are close). Range = 142 &minus; 119 = 23.',
-    'Same as the real one (nine scores), but the numbers are close three-digit numbers (MA6 #17: she used 139 instead of 129)')
-SC = [128, 139, 131, 142, 119, 137, 124, 140, 129]
-assert max(SC) - min(SC) == 23 and 142 - 124 == 18 and 140 - 119 == 21 and 142 - 128 == 14
+    'Look at every number: the largest is 149 (not 147 or 146) and the smallest is 113 (not 119 or 121). Range = 149 &minus; 113 = 36.',
+    'Harder than the real one (nine scores in a line): 12 close three-digit numbers in a two-row table, with near twins (147/149, 113/119), like MA6 #17 where she used 139 for 129',
+    table(['Game', '1', '2', '3', '4', '5', '6'], [['Points'] + SC[:6]], 'TEAM POINTS') + '<div style="height:8px"></div>' + table(['Game', '7', '8', '9', '10', '11', '12'], [['Points'] + SC[6:]]))
+assert len(SC) == 12 and max(SC) - min(SC) == 36 and 147 - 119 == 28 and 149 - 119 == 30 and 147 - 113 == 34
 
 add('Shape Construction & Symmetry in 2-D Figures', 'Lower 5 QR #29', 'last', 70.5, 'x (23 s)', SYM,
     'The design, when completed, has one line of symmetry.<div style="margin:8px 0">DESIGN</div>Which tile, without rotating, correctly completes the design?',

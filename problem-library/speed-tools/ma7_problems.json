@@ -26,23 +26,23 @@
   "n": 2,
   "tier": "Medium",
   "topic": "Finding Range, given Sets of Numbers, Data Tables or Graphs",
-  "q": "The set of numbers shows the points Maya scored in nine games.<div style=\"margin:6px 0;font-size:1.1em\">128, 139, 131, 142, 119, 137, 124, 140, 129</div>What is the range of this set of data?",
+  "q": "The table shows the number of points a basketball team scored in each of 12 games. What is the range of this set of data?",
   "choices": {
-   "A": "14",
-   "B": "18",
-   "C": "21",
-   "D": "23"
+   "A": "28",
+   "B": "30",
+   "C": "34",
+   "D": "36"
   },
   "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the range.</i> The largest is 142 and the smallest is 119 (look at every number: 139, 140, 142 and 119, 124 are close). Range = 142 &minus; 119 = 23. <br>Wrong choices: <b>A</b>: Used the first number (128) as the smallest &middot; <b>B</b>: Used 124 as the smallest (missed 119) &middot; <b>C</b>: Used 140 as the largest (missed 142)",
-  "ref": "Topic: Finding Range, given Sets of Numbers, Data Tables or Graphs &middot; Built on: Lower 6 MA #25 (last third, 81.5% right; her result: o (264 s)) &middot; Her record: o o o x &middot; 1/4 &middot; last done 11/20 (MA6 #17) &middot; last wrong 11/20 (MA6 #17) &middot; Compared with the real one: Same as the real one (nine scores), but the numbers are close three-digit numbers (MA6 #17: she used 139 instead of 129)",
-  "diagram": null,
+  "key": "<b>Answer: D.</b> <i>The question asks for: the range.</i> Look at every number: the largest is 149 (not 147 or 146) and the smallest is 113 (not 119 or 121). Range = 149 &minus; 113 = 36. <br>Wrong choices: <b>A</b>: Used 147 as the largest and 119 as the smallest (missed both 149 and 113) &middot; <b>B</b>: Used 119 as the smallest (missed 113) &middot; <b>C</b>: Used 147 as the largest (missed 149)",
+  "ref": "Topic: Finding Range, given Sets of Numbers, Data Tables or Graphs &middot; Built on: Lower 6 MA #25 (last third, 81.5% right; her result: o (264 s)) &middot; Her record: o o o x &middot; 1/4 &middot; last done 11/20 (MA6 #17) &middot; last wrong 11/20 (MA6 #17) &middot; Compared with the real one: Harder than the real one (nine scores in a line): 12 close three-digit numbers in a two-row table, with near twins (147/149, 113/119), like MA6 #17 where she used 139 for 129",
+  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">TEAM POINTS</div><table class=\"data\"><tr><th>Game</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr><tr><td>Points</td><td>132</td><td>147</td><td>128</td><td>141</td><td>119</td><td>136</td></tr></table><div style=\"height:8px\"></div><table class=\"data\"><tr><th>Game</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>Points</td><td>124</td><td>149</td><td>113</td><td>138</td><td>121</td><td>146</td></tr></table>",
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Used the first number (128) as the smallest",
-   "B": "Used 124 as the smallest (missed 119)",
-   "C": "Used 140 as the largest (missed 142)"
+   "A": "Used 147 as the largest and 119 as the smallest (missed both 149 and 113)",
+   "B": "Used 119 as the smallest (missed 113)",
+   "C": "Used 147 as the largest (missed 149)"
   }
  },
  {
