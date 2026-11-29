@@ -3472,7 +3472,49 @@
    "change_5_before_taken_2026-11-29": "Parent asked #9 to be two-step with an LCM of 8: now \"from 48 to 100 inclusive, divisible by both 4 and 8\" = 7. Traps: 2 (used 4 x 8 = 32), 6 (her shortcut hole), 14 (divisible by 4 only). #22 lockers stays LCM 12 (4 and 6) from 1 to 100.",
    "change_6_before_taken_2026-11-29": "Parent: #9 and #22 duplicated, merge. #22 now lockers 48 to 120 divisible by both 4 and 6 = 7 (tests LCM: trap 4 from 24; shortcut hole: trap 6; first condition only: 13). Freed slot -> Comparing Volume of Cubes on Lower 4 QR #36 (48.2%, her x; last miss VAC1 #2 11/24): 2-in Cube A, B 3x as wide, fill, take 5 out, volume left = 176 (traps 22 stop early, 32 area, 211 cubic inches vs cubes). Now #15; map moved to #9. Answers DCCDDBAADBCDBBCABCDCBCCBAACABB.",
    "change_7_before_taken_2026-11-29": "Parent approved harder map (#9): 1.2 in = 10 mi, route 4.2 in, 20 mi driven, 15 mi left (traps 35 stop early, 22 ignored 1.2, 18 format-fit). Parent keeps range at #1. Answers DCCDDBDAABCDBBCABCDCBCCBAACABB.",
-   "change_8_before_taken_2026-11-29": "Trap review vs her habits: #14 A now \"less than 1\" (multiply-first 90 / (17 x 148), her Lower 6 QR #36 habit; was a weak 300-600 rounding choice); #12 A now rhombus (was square; slanted sides look 4 long, shape-name miss Official MA #18); #29 adds 20 = length + width once (MA6 #29 half-perimeter habit; dropped weak 80); #15 swaps weak 211 for 40 (volume of the 5 taken out), answer moves to D for letter balance. Answers DCCDDBDAABCDBBDABCDCBCCBAACACB."
+   "change_8_before_taken_2026-11-29": "Trap review vs her habits: #14 A now \"less than 1\" (multiply-first 90 / (17 x 148), her Lower 6 QR #36 habit; was a weak 300-600 rounding choice); #12 A now rhombus (was square; slanted sides look 4 long, shape-name miss Official MA #18); #29 adds 20 = length + width once (MA6 #29 half-perimeter habit; dropped weak 80); #15 swaps weak 211 for 40 (volume of the 5 taken out), answer moves to D for letter balance. Answers DCCDDBDAABCDBBDABCDCBCCBAACACB.",
+   "graded_2026-11-29": {
+    "score": "23/30",
+    "wrong": [
+     4,
+     14,
+     15,
+     18,
+     19,
+     21,
+     22
+    ],
+    "blank": [],
+    "total_elapsed_minutes": 28.43,
+    "first_then_changed": {
+     "wrong_to_right": [],
+     "wrong_to_wrong": [],
+     "right_to_wrong": []
+    },
+    "notes_summary": {
+     "4": "Ordering four numbers: put 2/3 last (98 s)",
+     "14": "Estimate: rounded 90 &divide; 17 up to about 7 (173 s)",
+     "15": "Stopped early: 22 cubes left, not their volume (158 s)",
+     "18": "Guidelines box: picked 9 for the ones digit (52 s)",
+     "19": "Fold: picked line r only (49 s)",
+     "21": "Answered the real test&rsquo;s question, not this one: $25 in 23 s",
+     "22": "Her counting shortcut again: left out locker 48 (87 s)"
+    },
+    "wrong_picks": {
+     "4": "C",
+     "14": "C",
+     "15": "A",
+     "18": "D",
+     "19": "B",
+     "21": "C",
+     "22": "B"
+    },
+    "timed_score": "18/25 answered in 30 min (reached #24, then #27); #25, 26, 28, 29, 30 done on paper after, 5/5",
+    "pacing": "Slow: #7 176 s, #14 173 s, #15 158 s, #8 145 s, #4 98 s, #11 98 s, #12 91 s, #22 87 s.",
+    "parent_verified": {
+     "22": "Matches the count-multiples shortcut hole the parent found 11/29"
+    }
+   }
   }
  ],
  "ma_notes": {
