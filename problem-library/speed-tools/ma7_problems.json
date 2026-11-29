@@ -258,19 +258,19 @@
   "topic": "Vertices Forming Right Angles Quadrilaterals on a Coordinate Plane",
   "q": "A coordinate grid is shown. The points A(2, 6), B(6, 6), C(7, 2), and D(3, 2) are the vertices of a quadrilateral. Which term best describes the shape of the quadrilateral?",
   "choices": {
-   "A": "square",
+   "A": "rhombus",
    "B": "rectangle",
    "C": "trapezoid",
    "D": "parallelogram"
   },
   "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the name of the shape.</i> Plot the points. AB (top) and DC (bottom) are both 4 units long and both flat, so they are parallel. AD and BC both go 1 right for every 4 down, so they are parallel too. Two pairs of parallel sides with no right angles: a parallelogram. <br>Wrong choices: <b>A</b>: Saw 4 equal-looking sides; there are no right angles &middot; <b>B</b>: Assumed square corners without plotting &middot; <b>C</b>: Saw one pair of parallel sides and stopped (there are two pairs)",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the name of the shape.</i> Plot the points. AB (top) and DC (bottom) are both 4 units long and both flat, so they are parallel. AD and BC both go 1 right for every 4 down, so they are parallel too. Two pairs of parallel sides with no right angles: a parallelogram. It is not a rhombus: a flat side is exactly 4, but a slanted side goes 1 across AND 4 down, so it is longer than 4. <br>Wrong choices: <b>A</b>: The slanted sides LOOK as long as the flat sides (4), but each goes 1 across and 4 down, so it is a little longer than 4: not 4 equal sides (shape names: her Official MA #18 miss; Lower 6 MA #27 rhombus took 171 s) &middot; <b>B</b>: Assumed square corners without plotting &middot; <b>C</b>: Saw one pair of parallel sides and stopped (there are two pairs)",
   "ref": "Topic: Vertices Forming Right Angles Quadrilaterals on a Coordinate Plane &middot; Built on: Lower 1 MA #28 (last third, 53.5% right; her result: o) &middot; Her record: x o &middot; 1/2 &middot; last done 10/21 (MA2 #26) &middot; last wrong 10/14 (QR4 #24); shape names: last wrong 11/15 (Official MA #18, real test) &middot; Compared with the real one: Same as the real one (plot four points, name the shape); this one is slanted, and the choices include the names she mixed up on Official MA #18",
   "diagram": "<svg viewBox=\"0 0 300 296\" width=\"300\" height=\"296\" role=\"img\"><line x1=\"30\" y1=\"30\" x2=\"30\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"30\" x2=\"270\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"30\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0</text><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"60\" x2=\"270\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"60\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"20\" y=\"244\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1</text><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"90\" x2=\"270\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"90\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"20\" y=\"214\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2</text><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"120\" x2=\"270\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"120\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"20\" y=\"184\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">3</text><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"150\" x2=\"270\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"150\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"20\" y=\"154\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">4</text><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"180\" x2=\"270\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"180\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"20\" y=\"124\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">5</text><line x1=\"210\" y1=\"30\" x2=\"210\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"210\" x2=\"270\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"210\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"20\" y=\"94\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">6</text><line x1=\"240\" y1=\"30\" x2=\"240\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"240\" x2=\"270\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"240\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7</text><text x=\"20\" y=\"64\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">7</text><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><line x1=\"30\" y1=\"270\" x2=\"270\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"0.7\" opacity=\"0.6\"/><text x=\"270\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8</text><text x=\"20\" y=\"34\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">8</text><line x1=\"30\" y1=\"270\" x2=\"282\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"270\" x2=\"30\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"290\" y=\"274\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">x</text><text x=\"30\" y=\"14\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">y</text></svg>",
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Saw 4 equal-looking sides; there are no right angles",
+   "A": "The slanted sides LOOK as long as the flat sides (4), but each goes 1 across and 4 down, so it is a little longer than 4: not 4 equal sides (shape names: her Official MA #18 miss; Lower 6 MA #27 rhombus took 171 s)",
    "B": "Assumed square corners without plotting",
    "C": "Saw one pair of parallel sides and stopped (there are two pairs)"
   }
@@ -304,19 +304,19 @@
   "topic": "Estimating Multiplication & Division",
   "q": "Maya did the problem 90 &divide; 17 &times; 148. Approximately what was her answer?",
   "choices": {
-   "A": "between 300 and 600",
+   "A": "less than 1",
    "B": "between 600 and 900",
    "C": "between 900 and 1,200",
    "D": "between 1,200 and 1,500"
   },
   "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: the approximate answer.</i> Round 17 to 18 so it divides 90 evenly: 90 &divide; 18 = 5. Then 5 &times; 148 &asymp; 5 &times; 150 = 750, between 600 and 900. (Exact: about 784.) <br>Wrong choices: <b>A</b>: Rounded 90 down and 17 up too far (80 &divide; 20 &times; 150 = 600) &middot; <b>C</b>: Rounded 90 &divide; 17 up to 7 &middot; <b>D</b>: Rounded 17 to 10 (her MA6 #20 habit: 9 &times; 150 = 1,350)",
-  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 6 QR #36 (last third, 50.1% right; her result: x (107 s)) &middot; Her record: o x o o o &middot; 9/38 &middot; last done 11/27 (QR12 #24) &middot; last wrong 11/20 (MA6 #20) &middot; Compared with the real one: Same as the real one (60 &divide; 13 &times; 152 there); rounding 17 to 10 lands on its own choice",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the approximate answer.</i> Round 17 to 18 so it divides 90 evenly: 90 &divide; 18 = 5. Then 5 &times; 148 &asymp; 5 &times; 150 = 750, between 600 and 900. (Exact: about 784.) <br>Wrong choices: <b>A</b>: Did the multiplication first: 90 &divide; (17 &times; 148) (her Lower 6 QR #36 habit, 60 &divide; (13 &times; 152)). Left to right: divide first, then multiply &middot; <b>C</b>: Rounded 90 &divide; 17 up to 7 &middot; <b>D</b>: Rounded 17 to 10 (her MA6 #20 habit: 9 &times; 150 = 1,350)",
+  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 6 QR #36 (last third, 50.1% right; her result: x (107 s)) &middot; Her record: o x o o o &middot; 9/38 &middot; last done 11/27 (QR12 #24) &middot; last wrong 11/20 (MA6 #20) &middot; Compared with the real one: Same as the real one (60 &divide; 13 &times; 152 there); multiplying first and rounding 17 to 10 each land on their own choice",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Rounded 90 down and 17 up too far (80 &divide; 20 &times; 150 = 600)",
+   "A": "Did the multiplication first: 90 &divide; (17 &times; 148) (her Lower 6 QR #36 habit, 60 &divide; (13 &times; 152)). Left to right: divide first, then multiply",
    "C": "Rounded 90 &divide; 17 up to 7",
    "D": "Rounded 17 to 10 (her MA6 #20 habit: 9 &times; 150 = 1,350)"
   }
@@ -329,11 +329,11 @@
   "choices": {
    "A": "22",
    "B": "32",
-   "C": "176",
-   "D": "211"
+   "C": "40",
+   "D": "176"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the volume of the cubes that are left.</i> Step 1: 3 times as wide means 3 along each edge, so 3 &times; 3 &times; 3 = 27 Cube A&rsquo;s fit. Step 2: 27 &minus; 5 = 22 are left. Step 3: each Cube A is 2 &times; 2 &times; 2 = 8 cubic inches, so 22 &times; 8 = 176. Check: Cube B is 6 &times; 6 &times; 6 = 216, and 216 &minus; (5 &times; 8) = 176. <br>Wrong choices: <b>A</b>: Stopped early: found how many Cube A&rsquo;s are left (27 &minus; 5 = 22), not their volume &middot; <b>B</b>: Used 3 &times; 3 = 9 Cube A&rsquo;s (an area, not a volume): 9 &minus; 5 = 4, 4 &times; 8 = 32 &middot; <b>D</b>: Took away 5 cubic inches instead of 5 cubes: 216 &minus; 5",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the volume of the cubes that are left.</i> Step 1: 3 times as wide means 3 along each edge, so 3 &times; 3 &times; 3 = 27 Cube A&rsquo;s fit. Step 2: 27 &minus; 5 = 22 are left. Step 3: each Cube A is 2 &times; 2 &times; 2 = 8 cubic inches, so 22 &times; 8 = 176. Check: Cube B is 6 &times; 6 &times; 6 = 216, and 216 &minus; (5 &times; 8) = 176. <br>Wrong choices: <b>A</b>: Stopped early: found how many Cube A&rsquo;s are left (27 &minus; 5 = 22), not their volume &middot; <b>B</b>: Used 3 &times; 3 = 9 Cube A&rsquo;s (an area, not a volume): 9 &minus; 5 = 4, 4 &times; 8 = 32 &middot; <b>C</b>: Found the volume of the 5 Cube A&rsquo;s she took OUT (5 &times; 8), not the ones left",
   "ref": "Topic: Comparing Volume of Cubes &middot; Built on: Lower 4 QR #36 (last third, 48.2% right; her result: x) &middot; Her record: o o o o o &middot; 6/19 &middot; last done 11/27 (QR12 #9) &middot; last wrong 11/24 (VAC1 #2) &middot; Compared with the real one: Harder than the real one (5 times as wide, how many fit): three steps (how many fit, take some out, then volume), with a stop-early choice and a cubes-vs-cubic-inches trap (her VAC1 #2 miss was a two-step volume question)",
   "diagram": null,
   "gid": null,
@@ -341,7 +341,7 @@
   "tags": {
    "A": "Stopped early: found how many Cube A&rsquo;s are left (27 &minus; 5 = 22), not their volume",
    "B": "Used 3 &times; 3 = 9 Cube A&rsquo;s (an area, not a volume): 9 &minus; 5 = 4, 4 &times; 8 = 32",
-   "D": "Took away 5 cubic inches instead of 5 cubes: 216 &minus; 5"
+   "C": "Found the volume of the 5 Cube A&rsquo;s she took OUT (5 &times; 8), not the ones left"
   }
  },
  {
@@ -650,20 +650,20 @@
   "q": "The perimeter of a square is 32 centimeters. A rectangle has the same area as the square, and its width is 4 centimeters. What is the perimeter of the rectangle?",
   "choices": {
    "A": "16 centimeters",
-   "B": "40 centimeters",
-   "C": "64 centimeters",
-   "D": "80 centimeters"
+   "B": "20 centimeters",
+   "C": "40 centimeters",
+   "D": "64 centimeters"
   },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: the perimeter of the rectangle.</i> Square side = 32 &divide; 4 = 8 cm, so its area is 8 &times; 8 = 64 sq cm. The rectangle: 64 &divide; 4 = 16 cm long. Perimeter = 16 + 4 + 16 + 4 = 40 cm. <br>Wrong choices: <b>A</b>: Stopped early: this is the length of the rectangle &middot; <b>C</b>: Gave the area (64 square centimeters) &middot; <b>D</b>: Added the length and width twice over (2 &times; 40)",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the perimeter of the rectangle.</i> Square side = 32 &divide; 4 = 8 cm, so its area is 8 &times; 8 = 64 sq cm. The rectangle: 64 &divide; 4 = 16 cm long. Perimeter = 16 + 4 + 16 + 4 = 40 cm. <br>Wrong choices: <b>A</b>: Stopped early: this is the length of the rectangle &middot; <b>B</b>: Added length + width only once (16 + 4): half the perimeter (her MA6 #29 habit, length + width = 50 &divide; 2 mix-up) &middot; <b>D</b>: Gave the area (64 square centimeters)",
   "ref": "Topic: Finding Area/Perimeter of Rectangle, given Length & Width &middot; Built on: Lower 1 MA #30 (last third, 35.9% right; her result: x) &middot; Her record: o x x o o &middot; 6/21 &middot; last done 11/27 (QR12 #32) &middot; last wrong 11/20 (MA6 #29) &middot; Compared with the real one: One step more than the real one (it asked the length, 12): asks the perimeter, so the length is now a stop-early trap",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
    "A": "Stopped early: this is the length of the rectangle",
-   "C": "Gave the area (64 square centimeters)",
-   "D": "Added the length and width twice over (2 &times; 40)"
+   "B": "Added length + width only once (16 + 4): half the perimeter (her MA6 #29 habit, length + width = 50 &divide; 2 mix-up)",
+   "D": "Gave the area (64 square centimeters)"
   }
  },
  {

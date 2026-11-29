@@ -251,12 +251,12 @@ add('Determining Fraction/Percent of Shaded Area, given Figure', 'Lower 4 QR #37
 
 add('Finding Area/Perimeter of Rectangle, given Length & Width', 'Lower 1 MA #30', 'last', 35.9, 'x', R('o x x o o', '6/21', '11/27 (QR12 #32)', '11/20 (MA6 #29)'),
     'The perimeter of a square is 32 centimeters. A rectangle has the same area as the square, and its width is 4 centimeters. What is the perimeter of the rectangle?',
-    ['16 centimeters', '40 centimeters', '64 centimeters', '80 centimeters'], '40 centimeters',
-    {'16 centimeters': 'Stopped early: this is the length of the rectangle', '64 centimeters': 'Gave the area (64 square centimeters)', '80 centimeters': 'Added the length and width twice over (2 &times; 40)'},
+    ['16 centimeters', '20 centimeters', '40 centimeters', '64 centimeters'], '40 centimeters',
+    {'16 centimeters': 'Stopped early: this is the length of the rectangle', '20 centimeters': 'Added length + width only once (16 + 4): half the perimeter (her MA6 #29 habit, length + width = 50 &divide; 2 mix-up)', '64 centimeters': 'Gave the area (64 square centimeters)'},
     'the perimeter of the rectangle',
     'Square side = 32 &divide; 4 = 8 cm, so its area is 8 &times; 8 = 64 sq cm. The rectangle: 64 &divide; 4 = 16 cm long. Perimeter = 16 + 4 + 16 + 4 = 40 cm.',
     'One step more than the real one (it asked the length, 12): asks the perimeter, so the length is now a stop-early trap')
-assert (32//4)**2 == 64 and 64//4 == 16 and 2*(16 + 4) == 40 and 2*40 == 80
+assert (32//4)**2 == 64 and 64//4 == 16 and 2*(16 + 4) == 40 and 16 + 4 == 20
 
 add('Volume of Solids', 'Lower 1 QR #36', 'last', 37.2, 'x', R('o o x o o', '2/7', '11/27 (QR12 #31)', '11/20 (MA6 #14)'),
     'The figure shown was made by joining two rectangular prisms. The side lengths are measured in inches. What is the total volume of the figure? (V = lwh)',
@@ -278,10 +278,10 @@ add('Time Zones', 'WTE MA #21', 'last', 62.9, 'x', R('o o o o o', '1/7', '11/1 (
 
 add('Vertices Forming Right Angles Quadrilaterals on a Coordinate Plane', 'Lower 1 MA #28', 'last', 53.5, 'o', R('x o', '1/2', '10/21 (MA2 #26)', '10/14 (QR4 #24)') + '; shape names: last wrong 11/15 (Official MA #18, real test)',
     'A coordinate grid is shown. The points A(2, 6), B(6, 6), C(7, 2), and D(3, 2) are the vertices of a quadrilateral. Which term best describes the shape of the quadrilateral?',
-    ['square', 'rectangle', 'trapezoid', 'parallelogram'], 'parallelogram',
-    {'square': 'Saw 4 equal-looking sides; there are no right angles', 'rectangle': 'Assumed square corners without plotting', 'trapezoid': 'Saw one pair of parallel sides and stopped (there are two pairs)'},
+    ['rhombus', 'rectangle', 'trapezoid', 'parallelogram'], 'parallelogram',
+    {'rhombus': 'The slanted sides LOOK as long as the flat sides (4), but each goes 1 across and 4 down, so it is a little longer than 4: not 4 equal sides (shape names: her Official MA #18 miss; Lower 6 MA #27 rhombus took 171 s)', 'rectangle': 'Assumed square corners without plotting', 'trapezoid': 'Saw one pair of parallel sides and stopped (there are two pairs)'},
     'the name of the shape',
-    'Plot the points. AB (top) and DC (bottom) are both 4 units long and both flat, so they are parallel. AD and BC both go 1 right for every 4 down, so they are parallel too. Two pairs of parallel sides with no right angles: a parallelogram.',
+    'Plot the points. AB (top) and DC (bottom) are both 4 units long and both flat, so they are parallel. AD and BC both go 1 right for every 4 down, so they are parallel too. Two pairs of parallel sides with no right angles: a parallelogram. It is not a rhombus: a flat side is exactly 4, but a slanted side goes 1 across AND 4 down, so it is longer than 4.',
     'Same as the real one (plot four points, name the shape); this one is slanted, and the choices include the names she mixed up on Official MA #18', 'GRID')
 A_, B_, C_, D_ = (2, 6), (6, 6), (7, 2), (3, 2)
 assert (B_[0]-A_[0], B_[1]-A_[1]) == (C_[0]-D_[0], C_[1]-D_[1]) and (D_[0]-A_[0], D_[1]-A_[1]) == (C_[0]-B_[0], C_[1]-B_[1])
@@ -289,12 +289,12 @@ assert (B_[0]-A_[0])*(D_[0]-A_[0]) + (B_[1]-A_[1])*(D_[1]-A_[1]) != 0   # no rig
 
 add('Estimating Multiplication & Division', 'Lower 6 QR #36', 'last', 50.1, 'x (107 s)', R('o x o o o', '9/38', '11/27 (QR12 #24)', '11/20 (MA6 #20)'),
     'Maya did the problem 90 &divide; 17 &times; 148. Approximately what was her answer?',
-    ['between 300 and 600', 'between 600 and 900', 'between 900 and 1,200', 'between 1,200 and 1,500'], 'between 600 and 900',
-    {'between 300 and 600': 'Rounded 90 down and 17 up too far (80 &divide; 20 &times; 150 = 600)', 'between 900 and 1,200': 'Rounded 90 &divide; 17 up to 7', 'between 1,200 and 1,500': 'Rounded 17 to 10 (her MA6 #20 habit: 9 &times; 150 = 1,350)'},
+    ['less than 1', 'between 600 and 900', 'between 900 and 1,200', 'between 1,200 and 1,500'], 'between 600 and 900',
+    {'less than 1': 'Did the multiplication first: 90 &divide; (17 &times; 148) (her Lower 6 QR #36 habit, 60 &divide; (13 &times; 152)). Left to right: divide first, then multiply', 'between 900 and 1,200': 'Rounded 90 &divide; 17 up to 7', 'between 1,200 and 1,500': 'Rounded 17 to 10 (her MA6 #20 habit: 9 &times; 150 = 1,350)'},
     'the approximate answer',
     'Round 17 to 18 so it divides 90 evenly: 90 &divide; 18 = 5. Then 5 &times; 148 &asymp; 5 &times; 150 = 750, between 600 and 900. (Exact: about 784.)',
-    'Same as the real one (60 &divide; 13 &times; 152 there); rounding 17 to 10 lands on its own choice')
-assert 600 < F(90, 17)*148 < 900 and 1200 < F(90, 10)*150 < 1500
+    'Same as the real one (60 &divide; 13 &times; 152 there); multiplying first and rounding 17 to 10 each land on their own choice')
+assert F(90, 17*148) < 1 and 600 < F(90, 17)*148 < 900 and 1200 < F(90, 10)*150 < 1500
 
 # ======================= #21-30: stacked builds (two real problems, or one real problem plus a step) =======================
 add('Percent Increase Decrease basic', 'Lower 6 MA #28', 'last', 74.6, 'x (92 s)', PCT,
@@ -317,14 +317,14 @@ assert F(100)*F(110, 100)*F(90, 100) == 99
 
 add('Comparing Volume of Cubes', 'Lower 4 QR #36', 'last', 48.2, 'x', R('o o o o o', '6/19', '11/27 (QR12 #9)', '11/24 (VAC1 #2)'),
     'Cube A has edges that are 2 inches long. Cube B is 3 times as wide as Cube A. Mia fills Cube B with as many Cube A&rsquo;s as will fit. Then she takes 5 of the Cube A&rsquo;s out. What is the total volume, in cubic inches, of the Cube A&rsquo;s left inside Cube B?',
-    ['22', '32', '176', '211'], '176',
+    ['22', '32', '40', '176'], '176',
     {'22': 'Stopped early: found how many Cube A&rsquo;s are left (27 &minus; 5 = 22), not their volume',
       '32': 'Used 3 &times; 3 = 9 Cube A&rsquo;s (an area, not a volume): 9 &minus; 5 = 4, 4 &times; 8 = 32',
-      '211': 'Took away 5 cubic inches instead of 5 cubes: 216 &minus; 5'},
+      '40': 'Found the volume of the 5 Cube A&rsquo;s she took OUT (5 &times; 8), not the ones left'},
     'the volume of the cubes that are left',
     'Step 1: 3 times as wide means 3 along each edge, so 3 &times; 3 &times; 3 = 27 Cube A&rsquo;s fit. Step 2: 27 &minus; 5 = 22 are left. Step 3: each Cube A is 2 &times; 2 &times; 2 = 8 cubic inches, so 22 &times; 8 = 176. Check: Cube B is 6 &times; 6 &times; 6 = 216, and 216 &minus; (5 &times; 8) = 176.',
     'Harder than the real one (5 times as wide, how many fit): three steps (how many fit, take some out, then volume), with a stop-early choice and a cubes-vs-cubic-inches trap (her VAC1 #2 miss was a two-step volume question)')
-assert 3**3 == 27 and (27-5)*8 == 176 == 6**3 - 5*8 and (9-5)*8 == 32 and 6**3 - 5 == 211
+assert 3**3 == 27 and (27-5)*8 == 176 == 6**3 - 5*8 and (9-5)*8 == 32 and 5*8 == 40
 
 add('Counting Multiples within a Range', 'Lower 1 QR #20 + Lower 5 MA #29', 'middle + last', 70.5, 'x / x (134 s)', CNT,
     'The lockers in a hallway are numbered 48 to 120. Every locker whose number is divisible by both 4 and 6 is painted blue. How many lockers are painted blue?',
