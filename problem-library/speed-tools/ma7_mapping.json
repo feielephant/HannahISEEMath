@@ -78,7 +78,7 @@
   "built_on": "Lower 5 MA #29 (last third, 63.7%, her x (134 s))",
   "last5": "x x x o x &middot; 7/14 &middot; last done 11/27 (QR12 #21) &middot; last wrong 11/27 (QR12 #21)",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (between 65 and 85, by 3): neither end is a multiple",
+  "vs_latest": "Same as the real one (count in a range); the first number IS a multiple, so her divide-both-and-subtract shortcut gives 6 (parent found the shortcut 11/29)",
   "asks": "how many numbers",
   "stop_early": []
  },

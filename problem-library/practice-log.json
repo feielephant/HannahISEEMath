@@ -2542,7 +2542,10 @@
      "27": "Doubled the 2 and the 7 but used 14 as the others"
     },
     "timed_score": "28/34 (reached #34 in 35 min); #35-38 done on paper after, 4/4",
-    "pacing": "Slow: #23 181 s, #1 151 s (changed B to C, caught her stop-early pick), #12 133 s, #17 129 s, #6 124 s."
+    "pacing": "Slow: #23 181 s, #1 151 s (changed B to C, caught her stop-early pick), #12 133 s, #17 129 s, #6 124 s.",
+    "parent_verified": {
+     "21": "2026-11-29: her method is floor(160/6) - floor(120/6) = 26 - 20 = 6; misses 120 because the low end is a multiple (needs +1)."
+    }
    }
   }
  ],
@@ -3207,7 +3210,7 @@
     "Finding Area/Perimeter of Rectangle, given Length & Width",
     "Area and Perimeter of Complex Polygons"
    ],
-   "answers": "DCCDAADADDBCDBBABCDCBBCBAACABB",
+   "answers": "DCCDAADACDBCDBBABCDCBBCBAACABB",
    "built_on_by_problem": {
     "1": "Lower 6 MA #25 (last third, 81.5%, her o (264 s))",
     "2": "Lower 3 MA #21 (last third, 80.0%, her x)",
@@ -3281,7 +3284,7 @@
     "6": "Same build as the real one (the bottom-left tile is missing, like the real one); a VERTICAL line this time (QR12 #4 was horizontal)",
     "7": "Same as the real one (16 &times; (13 + 19)), with subtraction inside the brackets",
     "8": "Same as the real one (18 baskets, 9 boxes, 36 apples there); the ratio is 3 instead of 2",
-    "9": "Same as the real one (between 65 and 85, by 3): neither end is a multiple",
+    "9": "Same as the real one (count in a range); the first number IS a multiple, so her divide-both-and-subtract shortcut gives 6 (parent found the shortcut 11/29)",
     "10": "Same as the real one (1.2 in = 10 mi, 25 mi there): a decimal scale and a half-step",
     "11": "Same picture-of-cards build as the real one (4 of 12 there); asks NOT, and adds the stars-to-circles trap (MA6 #21: 2/5 purple vs 3/5 not purple)",
     "12": "Same as the real one (2.2 L &minus; 1/2 L there); the numbers make the 0.34 misreading land on its own choice",
@@ -3346,9 +3349,9 @@
      "D": "Same 48 beads, so assumed the same in each jar"
     },
     "9": {
-     "A": "Started counting at 48",
-     "B": "Missed both ends (40 to 80)",
-     "C": "Missed the first (32) or the last (88)"
+     "A": "Missed both ends (56 to 88)",
+     "B": "Her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6: leaves out 48 itself (the QR12 #21 hole)",
+     "D": "Rounded 100 &divide; 8 = 12.5 up to 13"
     },
     "10": {
      "B": "Used 1 inch for 10 miles (ignored the 1.4)",
@@ -3459,7 +3462,8 @@
    "notes": "Plan agreed with the parent 11/28 after QR12 grading. Every topic missed since 11/1 without 3 rights in a row since is in (unit price and grid shortest path left out: no real practice-test reference). Added real-test rights that look lucky (Lower 2 QR #35 answered in 5 s; WTE QR #32, WTE QR #24, Lower 4 QR #37, Lower 2 MA #28, Lower 1 MA #28). #1-20 one idea each, ordered by real % right; #21-30 stacked builds. Near-copy check: rewrote #4 (QR10 #2 pattern), #25 (Day 1 #5 story), #27 (QR10 #29 story). Completeness audit on the rendered page: #16 was missing its \"what is known\" list, added.",
    "published_commit": "523f9e02cf8e597501ca66ae363c9314a3220060",
    "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D.",
-   "change_2_before_taken_2026-11-28": "Parent: old #1 (Lower 4 MA #16, which fraction is more than 0.6) too easy. Her real-test miss on it (9/27, picked 2/5) is real per the screenshot, but 90% right and middle third. Replaced with Lower 3 QR #20 (77%, her miss): order 0.7, 5/8, 2/3, 3/5 greatest to least, no fraction bars; traps: reversed direction (MA6 #12), 2/3 > 0.7, order by denominators. Now #4 after sorting by real % right."
+   "change_2_before_taken_2026-11-28": "Parent: old #1 (Lower 4 MA #16, which fraction is more than 0.6) too easy. Her real-test miss on it (9/27, picked 2/5) is real per the screenshot, but 90% right and middle third. Replaced with Lower 3 QR #20 (77%, her miss): order 0.7, 5/8, 2/3, 3/5 greatest to least, no fraction bars; traps: reversed direction (MA6 #12), 2/3 > 0.7, order by denominators. Now #4 after sorting by real % right.",
+   "change_3_before_taken_2026-11-29": "Parent found her counting method: floor(high/d) - floor(low/d). Works unless the low end is a multiple (then +1). Old #9 (30 to 90 by 8) and #22 (1 to 100) do not catch it. #9 now: from 48 to 100 inclusive by 8 = 7; her shortcut gives 6 (a choice)."
   }
  ],
  "ma_notes": {

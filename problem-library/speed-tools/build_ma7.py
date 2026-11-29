@@ -311,12 +311,12 @@ add('Percent Increase Decrease basic', 'Lower 4 QR #38', 'last', 40.6, 'x', PCT,
 assert F(100)*F(110, 100)*F(90, 100) == 99
 
 add('Counting Multiples within a Range', 'Lower 5 MA #29', 'last', 63.7, 'x (134 s)', CNT,
-    'How many numbers between 30 and 90 are divisible by 8?', ['5', '6', '7', '8'], '8',
-    {'5': 'Started counting at 48', '6': 'Missed both ends (40 to 80)', '7': 'Missed the first (32) or the last (88)'},
+    'How many numbers from 48 to 100, including 48 and 100, are divisible by 8?', ['5', '6', '7', '8'], '7',
+    {'5': 'Missed both ends (56 to 88)', '6': 'Her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6: leaves out 48 itself (the QR12 #21 hole)', '8': 'Rounded 100 &divide; 8 = 12.5 up to 13'},
     'how many numbers',
-    'The first multiple of 8 after 30 is 32; the last before 90 is 88. 32, 40, 48, 56, 64, 72, 80, 88: that is 8 numbers. (88 &minus; 32) &divide; 8 + 1 = 8.',
-    'Same as the real one (between 65 and 85, by 3): neither end is a multiple')
-assert len([k for k in range(31, 90) if k % 8 == 0]) == 8 and len(range(48, 90, 8)) == 6
+    'List them: 48, 56, 64, 72, 80, 88, 96 = 7. Shortcut check: 100 &divide; 8 &rarr; 12 multiples up to 100, and 47 &divide; 8 &rarr; 5 multiples below 48, so 12 &minus; 5 = 7. If the first number is itself a multiple, subtract the count BELOW it (or add 1).',
+    'Same as the real one (count in a range); the first number IS a multiple, so her divide-both-and-subtract shortcut gives 6 (parent found the shortcut 11/29)')
+assert len([k for k in range(48, 101) if k % 8 == 0]) == 7 and 100//8 - 48//8 == 6 and 100//8 - 47//8 == 7 and len(range(56, 89, 8)) == 5
 
 add('Counting Multiples within a Range', 'Lower 1 QR #20 + Lower 5 MA #29', 'middle + last', 70.5, 'x / x', CNT,
     'The lockers in a hallway are numbered 1 to 100. Every locker whose number is divisible by both 4 and 6 is painted blue. How many lockers are painted blue?',

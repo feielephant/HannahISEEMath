@@ -187,23 +187,23 @@
   "n": 9,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
-  "q": "How many numbers between 30 and 90 are divisible by 8?",
+  "q": "How many numbers from 48 to 100, including 48 and 100, are divisible by 8?",
   "choices": {
    "A": "5",
    "B": "6",
    "C": "7",
    "D": "8"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: how many numbers.</i> The first multiple of 8 after 30 is 32; the last before 90 is 88. 32, 40, 48, 56, 64, 72, 80, 88: that is 8 numbers. (88 &minus; 32) &divide; 8 + 1 = 8. <br>Wrong choices: <b>A</b>: Started counting at 48 &middot; <b>B</b>: Missed both ends (40 to 80) &middot; <b>C</b>: Missed the first (32) or the last (88)",
-  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: x x x o x &middot; 7/14 &middot; last done 11/27 (QR12 #21) &middot; last wrong 11/27 (QR12 #21) &middot; Compared with the real one: Same as the real one (between 65 and 85, by 3): neither end is a multiple",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: how many numbers.</i> List them: 48, 56, 64, 72, 80, 88, 96 = 7. Shortcut check: 100 &divide; 8 &rarr; 12 multiples up to 100, and 47 &divide; 8 &rarr; 5 multiples below 48, so 12 &minus; 5 = 7. If the first number is itself a multiple, subtract the count BELOW it (or add 1). <br>Wrong choices: <b>A</b>: Missed both ends (56 to 88) &middot; <b>B</b>: Her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6: leaves out 48 itself (the QR12 #21 hole) &middot; <b>D</b>: Rounded 100 &divide; 8 = 12.5 up to 13",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: x x x o x &middot; 7/14 &middot; last done 11/27 (QR12 #21) &middot; last wrong 11/27 (QR12 #21) &middot; Compared with the real one: Same as the real one (count in a range); the first number IS a multiple, so her divide-both-and-subtract shortcut gives 6 (parent found the shortcut 11/29)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Started counting at 48",
-   "B": "Missed both ends (40 to 80)",
-   "C": "Missed the first (32) or the last (88)"
+   "A": "Missed both ends (56 to 88)",
+   "B": "Her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6: leaves out 48 itself (the QR12 #21 hole)",
+   "D": "Rounded 100 &divide; 8 = 12.5 up to 13"
   }
  },
  {
