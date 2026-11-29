@@ -3460,7 +3460,7 @@
     }
    },
    "notes": "Plan agreed with the parent 11/28 after QR12 grading. Every topic missed since 11/1 without 3 rights in a row since is in (unit price and grid shortest path left out: no real practice-test reference). Added real-test rights that look lucky (Lower 2 QR #35 answered in 5 s; WTE QR #32, WTE QR #24, Lower 4 QR #37, Lower 2 MA #28, Lower 1 MA #28). #1-20 one idea each, ordered by real % right; #21-30 stacked builds. Near-copy check: rewrote #4 (QR10 #2 pattern), #25 (Day 1 #5 story), #27 (QR10 #29 story). Completeness audit on the rendered page: #16 was missing its \"what is known\" list, added.",
-   "published_commit": "523f9e02cf8e597501ca66ae363c9314a3220060",
+   "published_commit": "508f3f8886211b3f4388be16794c6f7cef2b8062",
    "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D.",
    "change_2_before_taken_2026-11-28": "Parent: old #1 (Lower 4 MA #16, which fraction is more than 0.6) too easy. Her real-test miss on it (9/27, picked 2/5) is real per the screenshot, but 90% right and middle third. Replaced with Lower 3 QR #20 (77%, her miss): order 0.7, 5/8, 2/3, 3/5 greatest to least, no fraction bars; traps: reversed direction (MA6 #12), 2/3 > 0.7, order by denominators. Now #4 after sorting by real % right.",
    "change_3_before_taken_2026-11-29": "Parent found her counting method: floor(high/d) - floor(low/d). Works unless the low end is a multiple (then +1). Old #9 (30 to 90 by 8) and #22 (1 to 100) do not catch it. #9 now: from 48 to 100 inclusive by 8 = 7; her shortcut gives 6 (a choice)."
