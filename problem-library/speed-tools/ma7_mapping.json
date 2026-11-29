@@ -75,10 +75,10 @@
  },
  "9": {
   "topic": "Counting Multiples within a Range",
-  "built_on": "Lower 5 MA #29 (last third, 63.7%, her x (134 s))",
+  "built_on": "Lower 5 MA #29 + Lower 1 QR #20 (last third, 63.7%, her x (134 s) / x)",
   "last5": "x x x o x &middot; 7/14 &middot; last done 11/27 (QR12 #21) &middot; last wrong 11/27 (QR12 #21)",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (count in a range); the first number IS a multiple, so her divide-both-and-subtract shortcut gives 6 (parent found the shortcut 11/29)",
+  "vs_latest": "Two steps instead of one: find the least common multiple first (4 and 8 &rarr; 8, with 32 as the trap), then count in a range whose first number is a multiple, so her shortcut gives 6",
   "asks": "how many numbers",
   "stop_early": []
  },

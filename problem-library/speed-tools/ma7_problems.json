@@ -187,23 +187,23 @@
   "n": 9,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
-  "q": "How many numbers from 48 to 100, including 48 and 100, are divisible by 8?",
+  "q": "How many numbers from 48 to 100, including 48 and 100, are divisible by both 4 and 8?",
   "choices": {
-   "A": "5",
+   "A": "2",
    "B": "6",
    "C": "7",
-   "D": "8"
+   "D": "14"
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: how many numbers.</i> List them: 48, 56, 64, 72, 80, 88, 96 = 7. Shortcut check: 100 &divide; 8 &rarr; 12 multiples up to 100, and 47 &divide; 8 &rarr; 5 multiples below 48, so 12 &minus; 5 = 7. If the first number is itself a multiple, subtract the count BELOW it (or add 1). <br>Wrong choices: <b>A</b>: Missed both ends (56 to 88) &middot; <b>B</b>: Her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6: leaves out 48 itself (the QR12 #21 hole) &middot; <b>D</b>: Rounded 100 &divide; 8 = 12.5 up to 13",
-  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: x x x o x &middot; 7/14 &middot; last done 11/27 (QR12 #21) &middot; last wrong 11/27 (QR12 #21) &middot; Compared with the real one: Same as the real one (count in a range); the first number IS a multiple, so her divide-both-and-subtract shortcut gives 6 (parent found the shortcut 11/29)",
+  "key": "<b>Answer: C.</b> <i>The question asks for: how many numbers.</i> Step 1: a number divisible by 8 is always divisible by 4 (8 = 4 &times; 2), so the smallest number divisible by both is 8 (the least common multiple), not 4 &times; 8 = 32. Step 2: count the multiples of 8 from 48 to 100: 48, 56, 64, 72, 80, 88, 96 = 7. Shortcut check: 100 &divide; 8 &rarr; 12 multiples up to 100, 47 &divide; 8 &rarr; 5 below 48, so 12 &minus; 5 = 7. If the first number is itself a multiple, subtract the count BELOW it (or add 1). <br>Wrong choices: <b>A</b>: Multiplied 4 &times; 8 = 32 and counted multiples of 32 (64, 96): the smallest number divisible by both is 8, not 32 &middot; <b>B</b>: Right idea (multiples of 8), but her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6 leaves out 48 itself (the QR12 #21 hole) &middot; <b>D</b>: Counted the numbers divisible by 4 only (48, 52, &hellip;, 100): stopped after the first condition",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 + Lower 1 QR #20 (last third, 63.7% right; her result: x (134 s) / x) &middot; Her record: x x x o x &middot; 7/14 &middot; last done 11/27 (QR12 #21) &middot; last wrong 11/27 (QR12 #21) &middot; Compared with the real one: Two steps instead of one: find the least common multiple first (4 and 8 &rarr; 8, with 32 as the trap), then count in a range whose first number is a multiple, so her shortcut gives 6",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Missed both ends (56 to 88)",
-   "B": "Her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6: leaves out 48 itself (the QR12 #21 hole)",
-   "D": "Rounded 100 &divide; 8 = 12.5 up to 13"
+   "A": "Multiplied 4 &times; 8 = 32 and counted multiples of 32 (64, 96): the smallest number divisible by both is 8, not 32",
+   "B": "Right idea (multiples of 8), but her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6 leaves out 48 itself (the QR12 #21 hole)",
+   "D": "Counted the numbers divisible by 4 only (48, 52, &hellip;, 100): stopped after the first condition"
   }
  },
  {
