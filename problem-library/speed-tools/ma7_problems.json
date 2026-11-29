@@ -97,21 +97,21 @@
   "topic": "Matching Stories to Equations",
   "q": "Mr. Diaz wants to cover a wall with tiles. The wall is 84 inches long and 48 inches tall. Each tile is 4 inches long and 3 inches tall. If he knows how to find the area of a rectangle, how can he find the number of tiles he needs without placing them all on the wall? (A = l &times; w)",
   "choices": {
-   "A": "(84 &divide; 4) &times; (48 &divide; 3)",
-   "B": "(84 &minus; 16) &times; (48 &minus; 9)",
-   "C": "(84 &divide; 16) &times; (48 &divide; 9)",
-   "D": "(84 &minus; 4) &times; (48 &minus; 3)"
+   "A": "(84 &minus; 16) &times; (48 &minus; 9)",
+   "B": "(84 &divide; 16) &times; (48 &divide; 9)",
+   "C": "(84 &minus; 4) &times; (48 &minus; 3)",
+   "D": "(84 &divide; 4) &times; (48 &divide; 3)"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the number of tiles (expression).</i> Tiles along the length: 84 &divide; 4 = 21. Tiles up the height: 48 &divide; 3 = 16. Total = (84 &divide; 4) &times; (48 &divide; 3) = 336. <br>Wrong choices: <b>B</b>: Subtracted the squares of the tile sides (the real one's trap) &middot; <b>C</b>: Divided by the squares of the tile sides (her QR12 #14 pick) &middot; <b>D</b>: Subtracted instead of divided",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the number of tiles (expression).</i> Tiles along the length: 84 &divide; 4 = 21. Tiles up the height: 48 &divide; 3 = 16. Total = (84 &divide; 4) &times; (48 &divide; 3) = 336. <br>Wrong choices: <b>A</b>: Subtracted the squares of the tile sides (the real one's trap) &middot; <b>B</b>: Divided by the squares of the tile sides (her QR12 #14 pick) &middot; <b>C</b>: Subtracted instead of divided",
   "ref": "Topic: Matching Stories to Equations &middot; Built on: Official QR #26 (last third, 73.2% right; her result: o (47 s)) &middot; Her record: o o o o x &middot; 6/23 &middot; last done 11/27 (QR12 #14) &middot; last wrong 11/27 (QR12 #14) &middot; Compared with the real one: Same as the real one (Jolene's table, 3 &times; 2 tiles); includes the \"divide by the squares\" choice she picked on QR12 #14",
   "diagram": "<svg viewBox=\"0 0 248.8 143.60000000000002\" width=\"248.8\" height=\"143.60000000000002\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"185\" height=\"106\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"10.0\" y=\"10.0\" width=\"8.8\" height=\"6.6\" fill=\"#9AA5A1\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"10.0\" y=\"16.6\" width=\"8.8\" height=\"6.6\" fill=\"#9AA5A1\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"18.8\" y=\"10.0\" width=\"8.8\" height=\"6.6\" fill=\"#9AA5A1\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"18.8\" y=\"16.6\" width=\"8.8\" height=\"6.6\" fill=\"#9AA5A1\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"27.6\" y=\"10.0\" width=\"8.8\" height=\"6.6\" fill=\"#9AA5A1\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"27.6\" y=\"16.6\" width=\"8.8\" height=\"6.6\" fill=\"#9AA5A1\" stroke=\"currentColor\" stroke-width=\"0.8\"/><text x=\"102.4\" y=\"135.60000000000002\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">84 in</text><text x=\"200.8\" y=\"67.80000000000001\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">48 in</text></svg>",
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Subtracted the squares of the tile sides (the real one's trap)",
-   "C": "Divided by the squares of the tile sides (her QR12 #14 pick)",
-   "D": "Subtracted instead of divided"
+   "A": "Subtracted the squares of the tile sides (the real one's trap)",
+   "B": "Divided by the squares of the tile sides (her QR12 #14 pick)",
+   "C": "Subtracted instead of divided"
   }
  },
  {
@@ -120,48 +120,25 @@
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "q": "The design, when completed, has one line of symmetry.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 136 136\" width=\"136\" height=\"136\" role=\"img\"><g transform=\"translate(0,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(44,44)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"18.6\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(0,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"30.0\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">?</text></g><g transform=\"translate(88,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g></svg></div>Which tile, without rotating, correctly completes the design?",
   "choices": {
-   "A": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
-   "B": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
-   "C": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
-   "D": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>"
+   "A": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "B": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "C": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "D": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the tile that makes it symmetric.</i> The line of symmetry is vertical (through the middle column and its black square at the top). The left column mirrors the right column. The missing bottom-left tile is the bottom-right tile flipped left to right: its diagonal goes the other way and its black square moves from the bottom-right corner to the bottom-left corner. Check the top row: top-left and top-right are mirror images too. <br>Wrong choices: <b>B</b>: Copied the bottom-right tile without flipping it (her QR12 #4 pick) &middot; <b>C</b>: Flipped it top to bottom instead of left to right &middot; <b>D</b>: Kept the diagonal and moved the square: not a mirror image",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the tile that makes it symmetric.</i> The line of symmetry is vertical (through the middle column and its black square at the top). The left column mirrors the right column. The missing bottom-left tile is the bottom-right tile flipped left to right: its diagonal goes the other way and its black square moves from the bottom-right corner to the bottom-left corner. Check the top row: top-left and top-right are mirror images too. <br>Wrong choices: <b>D</b>: Copied the bottom-right tile without flipping it (her QR12 #4 pick) &middot; <b>A</b>: Flipped it top to bottom instead of left to right &middot; <b>B</b>: Kept the diagonal and moved the square: not a mirror image",
   "ref": "Topic: Shape Construction & Symmetry in 2-D Figures &middot; Built on: Lower 5 QR #29 (last third, 70.5% right; her result: x (23 s)) &middot; Her record: o o o o x &middot; 2/12 &middot; last done 11/27 (QR12 #4) &middot; last wrong 11/27 (QR12 #4) &middot; Compared with the real one: Same build as the real one (the bottom-left tile is missing, like the real one); a VERTICAL line this time (QR12 #4 was horizontal)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
-   "C": "Flipped it top to bottom instead of left to right",
-   "D": "Kept the diagonal and moved the square: not a mirror image"
+   "D": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
+   "A": "Flipped it top to bottom instead of left to right",
+   "B": "Kept the diagonal and moved the square: not a mirror image"
   }
  },
  {
   "n": 7,
-  "tier": "Medium",
-  "topic": "Identifying Number Properties",
-  "q": "Which expression is equivalent to 14 &times; (25 &minus; 8)?",
-  "choices": {
-   "A": "(25 &times; 8) &minus; 14",
-   "B": "(14 &minus; 25) &times; (14 &minus; 8)",
-   "C": "(14 &times; 25) &minus; 8",
-   "D": "(14 &times; 25) &minus; (14 &times; 8)"
-  },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: an equal expression.</i> The 14 multiplies everything inside the brackets: 14 &times; (25 &minus; 8) = (14 &times; 25) &minus; (14 &times; 8). Check: 14 &times; 17 = 238, and 350 &minus; 112 = 238. <br>Wrong choices: <b>C</b>: Multiplied only the first number in the brackets (her MA4 #8 / MA5 #21 habit) &middot; <b>A</b>: Multiplied the two numbers inside the brackets &middot; <b>B</b>: Swapped &times; and &minus;",
-  "ref": "Topic: Identifying Number Properties &middot; Built on: Lower 2 MA #26 (last third, 69.1% right; her result: x) &middot; Her record: o o o x o &middot; 2/10 &middot; last done 11/17 (QR11 #16) &middot; last wrong 11/11 (MA5 #21) &middot; Compared with the real one: Same as the real one (16 &times; (13 + 19)), with subtraction inside the brackets",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "C": "Multiplied only the first number in the brackets (her MA4 #8 / MA5 #21 habit)",
-   "A": "Multiplied the two numbers inside the brackets",
-   "B": "Swapped &times; and &minus;"
-  }
- },
- {
-  "n": 8,
   "tier": "Medium",
   "topic": "Multiplying and Dividing Integers",
   "q": "Leo has 12 small jars and 4 large jars to fill with beads. He divides 48 beads equally among the small jars and divides another 48 beads equally among the large jars. Which statement is true about the number of beads in each jar?",
@@ -181,6 +158,29 @@
    "B": "More jars made her think more beads in each",
    "C": "Compared 4 large jars to 1, not 12 to 4",
    "D": "Same 48 beads, so assumed the same in each jar"
+  }
+ },
+ {
+  "n": 8,
+  "tier": "Medium",
+  "topic": "Identifying Number Properties",
+  "q": "Which expression is equal to 400 &minus; 14 &times; (25 &minus; 8)?",
+  "choices": {
+   "A": "400 &minus; [(25 &times; 14) &minus; (14 &times; 8)]",
+   "B": "400 &minus; (25 &times; 14) &minus; 8",
+   "C": "400 &minus; [(25 &times; 8) &minus; (14 &times; 8)]",
+   "D": "(400 &minus; 14) &times; (25 &minus; 8)"
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: an equal expression.</i> Multiply first, so leave 400 &minus; alone. The 14 multiplies BOTH numbers in the brackets: 14 &times; (25 &minus; 8) = (25 &times; 14) &minus; (14 &times; 8). The order inside each pair does not matter (25 &times; 14 = 14 &times; 25). Check: 14 &times; 17 = 238, 400 &minus; 238 = 162, and 400 &minus; (350 &minus; 112) = 400 &minus; 238 = 162. <br>Wrong choices: <b>B</b>: Multiplied only the first number in the brackets (her MA4 #8 / MA5 #21 habit) &middot; <b>C</b>: Paired the wrong numbers: multiplied 25 by the other number in the brackets (the Lower 3 MA #29 trap, 2 &times; 8 + 8 &times; 7) &middot; <b>D</b>: Subtracted before multiplying: did 400 &minus; 14 first",
+  "ref": "Topic: Identifying Number Properties &middot; Built on: Lower 3 MA #29 + Lower 2 MA #26 (last third, 65.8% right; her result: x) &middot; Her record: o o o x o &middot; 2/10 &middot; last done 11/17 (QR11 #16) &middot; last wrong 11/11 (MA5 #21) &middot; Compared with the real one: Harder than the real ones: a number in front (400 &minus;), the factor order swapped inside the pairs, and the Lower 3 MA #29 wrong-pair trap",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "B": "Multiplied only the first number in the brackets (her MA4 #8 / MA5 #21 habit)",
+   "C": "Paired the wrong numbers: multiplied 25 by the other number in the brackets (the Lower 3 MA #29 trap, 2 &times; 8 + 8 &times; 7)",
+   "D": "Subtracted before multiplying: did 400 &minus; 14 first"
   }
  },
  {

@@ -56,21 +56,21 @@
   "stop_early": []
  },
  "7": {
-  "topic": "Identifying Number Properties",
-  "built_on": "Lower 2 MA #26 (last third, 69.1%, her x)",
-  "last5": "o o o x o &middot; 2/10 &middot; last done 11/17 (QR11 #16) &middot; last wrong 11/11 (MA5 #21)",
-  "comparable_wrong": "",
-  "vs_latest": "Same as the real one (16 &times; (13 + 19)), with subtraction inside the brackets",
-  "asks": "an equal expression",
-  "stop_early": []
- },
- "8": {
   "topic": "Multiplying and Dividing Integers",
   "built_on": "Lower 3 QR #36 (last third, 68.2%, her o)",
   "last5": "o o o o x &middot; 1/20 &middot; last done 11/20 (MA6 #16) &middot; last wrong 11/20 (MA6 #16)",
   "comparable_wrong": "",
   "vs_latest": "Same as the real one (18 baskets, 9 boxes, 36 apples there); the ratio is 3 instead of 2",
   "asks": "the true comparison",
+  "stop_early": []
+ },
+ "8": {
+  "topic": "Identifying Number Properties",
+  "built_on": "Lower 3 MA #29 + Lower 2 MA #26 (last third, 65.8%, her x)",
+  "last5": "o o o x o &middot; 2/10 &middot; last done 11/17 (QR11 #16) &middot; last wrong 11/11 (MA5 #21)",
+  "comparable_wrong": "",
+  "vs_latest": "Harder than the real ones: a number in front (400 &minus;), the factor order swapped inside the pairs, and the Lower 3 MA #29 wrong-pair trap",
+  "asks": "an equal expression",
   "stop_early": []
  },
  "9": {

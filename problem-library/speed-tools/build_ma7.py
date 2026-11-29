@@ -126,14 +126,17 @@ D7 = [2, 3, 4, 6, 7, 9]
 odd = [int(''.join(map(str, p))) for p in permutations(D7, 4) if p[0] != 0 and p[3] % 2 == 1]
 assert min(odd) == 2347 and min(int(''.join(map(str, p))) for p in permutations(D7, 4)) == 2346 and max(odd) == 9763
 
-add('Identifying Number Properties', 'Lower 2 MA #26', 'last', 69.1, 'x', R('o o o x o', '2/10', '11/17 (QR11 #16)', '11/11 (MA5 #21)'),
-    'Which expression is equivalent to 14 &times; (25 &minus; 8)?',
-    ['(14 &times; 25) &minus; 8', '(14 &times; 25) &minus; (14 &times; 8)', '(25 &times; 8) &minus; 14', '(14 &minus; 25) &times; (14 &minus; 8)'], '(14 &times; 25) &minus; (14 &times; 8)',
-    {'(14 &times; 25) &minus; 8': 'Multiplied only the first number in the brackets (her MA4 #8 / MA5 #21 habit)', '(25 &times; 8) &minus; 14': 'Multiplied the two numbers inside the brackets', '(14 &minus; 25) &times; (14 &minus; 8)': 'Swapped &times; and &minus;'},
+add('Identifying Number Properties', 'Lower 3 MA #29 + Lower 2 MA #26', 'last', 65.8, 'x', R('o o o x o', '2/10', '11/17 (QR11 #16)', '11/11 (MA5 #21)'),
+    'Which expression is equal to 400 &minus; 14 &times; (25 &minus; 8)?',
+    ['400 &minus; [(25 &times; 14) &minus; (14 &times; 8)]', '400 &minus; (25 &times; 14) &minus; 8', '400 &minus; [(25 &times; 8) &minus; (14 &times; 8)]', '(400 &minus; 14) &times; (25 &minus; 8)'], '400 &minus; [(25 &times; 14) &minus; (14 &times; 8)]',
+    {'400 &minus; (25 &times; 14) &minus; 8': 'Multiplied only the first number in the brackets (her MA4 #8 / MA5 #21 habit)',
+      '400 &minus; [(25 &times; 8) &minus; (14 &times; 8)]': 'Paired the wrong numbers: multiplied 25 by the other number in the brackets (the Lower 3 MA #29 trap, 2 &times; 8 + 8 &times; 7)',
+      '(400 &minus; 14) &times; (25 &minus; 8)': 'Subtracted before multiplying: did 400 &minus; 14 first'},
     'an equal expression',
-    'The 14 multiplies everything inside the brackets: 14 &times; (25 &minus; 8) = (14 &times; 25) &minus; (14 &times; 8). Check: 14 &times; 17 = 238, and 350 &minus; 112 = 238.',
-    'Same as the real one (16 &times; (13 + 19)), with subtraction inside the brackets', free=True)
-assert 14*(25-8) == 14*25 - 14*8 == 238 and 14*25 - 8 != 238
+    'Multiply first, so leave 400 &minus; alone. The 14 multiplies BOTH numbers in the brackets: 14 &times; (25 &minus; 8) = (25 &times; 14) &minus; (14 &times; 8). The order inside each pair does not matter (25 &times; 14 = 14 &times; 25). Check: 14 &times; 17 = 238, 400 &minus; 238 = 162, and 400 &minus; (350 &minus; 112) = 400 &minus; 238 = 162.',
+    'Harder than the real ones: a number in front (400 &minus;), the factor order swapped inside the pairs, and the Lower 3 MA #29 wrong-pair trap', free=True)
+assert 400 - 14*(25-8) == 400 - (25*14 - 14*8) == 162
+assert 400 - 25*14 - 8 != 162 and 400 - (25*8 - 14*8) != 162 and (400-14)*(25-8) != 162 and 400 - 25*14 - 8 > 0
 
 add('Probability of 1 Event, given a List of Items', 'WTE MA #15', 'middle', 61.1, 'x', PRB,
     'Use the diagram to answer the question. If one of the cards is picked at random, what is the chance that it will NOT be a star card?',
