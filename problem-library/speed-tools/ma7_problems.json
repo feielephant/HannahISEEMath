@@ -143,21 +143,21 @@
   "topic": "Multiplying and Dividing Integers",
   "q": "Leo has 12 small jars and 4 large jars to fill with beads. He divides 48 beads equally among the small jars and divides another 48 beads equally among the large jars. Which statement is true about the number of beads in each jar?",
   "choices": {
-   "A": "Each large jar has 3 times as many beads as each small jar.",
-   "B": "Each small jar has 3 times as many beads as each large jar.",
-   "C": "Each large jar has 4 times as many beads as each small jar.",
-   "D": "Each jar has the same number of beads."
+   "A": "Each small jar has 3 times as many beads as each large jar.",
+   "B": "Each large jar has 4 times as many beads as each small jar.",
+   "C": "Each jar has the same number of beads.",
+   "D": "Each large jar has 3 times as many beads as each small jar."
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the true comparison.</i> Small jars: 48 &divide; 12 = 4 beads each. Large jars: 48 &divide; 4 = 12 beads each. 12 is 3 times 4, so each large jar has 3 times as many. <br>Wrong choices: <b>B</b>: More jars made her think more beads in each &middot; <b>C</b>: Compared 4 large jars to 1, not 12 to 4 &middot; <b>D</b>: Same 48 beads, so assumed the same in each jar",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the true comparison.</i> Small jars: 48 &divide; 12 = 4 beads each. Large jars: 48 &divide; 4 = 12 beads each. 12 is 3 times 4, so each large jar has 3 times as many. <br>Wrong choices: <b>A</b>: More jars made her think more beads in each &middot; <b>B</b>: Compared 4 large jars to 1, not 12 to 4 &middot; <b>C</b>: Same 48 beads, so assumed the same in each jar",
   "ref": "Topic: Multiplying and Dividing Integers &middot; Built on: Lower 3 QR #36 (last third, 68.2% right; her result: o) &middot; Her record: o o o o x &middot; 1/20 &middot; last done 11/20 (MA6 #16) &middot; last wrong 11/20 (MA6 #16) &middot; Compared with the real one: Same as the real one (18 baskets, 9 boxes, 36 apples there); the ratio is 3 instead of 2",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "More jars made her think more beads in each",
-   "C": "Compared 4 large jars to 1, not 12 to 4",
-   "D": "Same 48 beads, so assumed the same in each jar"
+   "A": "More jars made her think more beads in each",
+   "B": "Compared 4 large jars to 1, not 12 to 4",
+   "C": "Same 48 beads, so assumed the same in each jar"
   }
  },
  {
@@ -187,23 +187,23 @@
   "n": 9,
   "tier": "Medium",
   "topic": "Measurement Scaling",
-  "q": "On a trail map, 1.4 inches represents 10 miles. How many inches would represent 35 miles?",
+  "q": "On Lena&rsquo;s map, 1.2 inches represents 10 miles. Her route from home to the lake is 4.2 inches long on the map. She has already driven 20 miles. How many more miles does she have to drive?",
   "choices": {
-   "A": "2.8 inches",
-   "B": "3.5 inches",
-   "C": "4.2 inches",
-   "D": "4.9 inches"
+   "A": "15 miles",
+   "B": "18 miles",
+   "C": "22 miles",
+   "D": "35 miles"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: inches for 35 miles.</i> 35 miles = 3 &times; 10 miles + 5 miles. 3 &times; 1.4 = 4.2 inches, and 5 miles is half of 10, so 0.7 inch. 4.2 + 0.7 = 4.9 inches. <br>Wrong choices: <b>B</b>: Used 1 inch for 10 miles (ignored the 1.4) &middot; <b>C</b>: Did 3 groups of 10 miles and forgot the last 5 miles &middot; <b>A</b>: Did only 2 groups of 10 miles (20 miles)",
-  "ref": "Topic: Measurement Scaling &middot; Built on: WTE QR #26 (last third, 61.9% right; her result: o) &middot; Her record: o x o x o &middot; 2/5 &middot; last done 11/20 (MA6 #1) &middot; last wrong 11/17 (QR11 #8) &middot; Compared with the real one: Same as the real one (1.2 in = 10 mi, 25 mi there): a decimal scale and a half-step",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the miles she still has to drive.</i> Step 1: 4.2 inches is how many groups of 1.2 inches? 1.2 &times; 3 = 3.6, plus 0.6 (half of 1.2) = 4.2, so 3.5 groups. Step 2: 3.5 &times; 10 = 35 miles for the whole route. Step 3: 35 &minus; 20 = 15 miles left. Check another way: 20 miles = 2 &times; 1.2 = 2.4 inches; 4.2 &minus; 2.4 = 1.8 inches left = 1.5 groups = 15 miles. <br>Wrong choices: <b>D</b>: Stopped early: found the whole route (35 miles), not what is left &middot; <b>C</b>: Did 4.2 &times; 10 = 42 miles (ignored the 1.2), then 42 &minus; 20 &middot; <b>B</b>: Found the inches left (4.2 &minus; 2.4 = 1.8) and turned 1.8 into 18 by the shape of the number, not by the scale",
+  "ref": "Topic: Measurement Scaling &middot; Built on: WTE QR #26 (last third, 61.9% right; her result: o) &middot; Her record: o x o x o &middot; 2/5 &middot; last done 11/20 (MA6 #1) &middot; last wrong 11/17 (QR11 #8) &middot; Compared with the real one: Harder than the real one (1.2 in = 10 mi, how many inches for 25 mi): asks for miles instead of inches, adds a take-away step (stop-early choice 35), and a format-fit choice 18",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Used 1 inch for 10 miles (ignored the 1.4)",
-   "C": "Did 3 groups of 10 miles and forgot the last 5 miles",
-   "A": "Did only 2 groups of 10 miles (20 miles)"
+   "D": "Stopped early: found the whole route (35 miles), not what is left",
+   "C": "Did 4.2 &times; 10 = 42 miles (ignored the 1.2), then 42 &minus; 20",
+   "B": "Found the inches left (4.2 &minus; 2.4 = 1.8) and turned 1.8 into 18 by the shape of the number, not by the scale"
   }
  },
  {

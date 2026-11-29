@@ -193,13 +193,15 @@ add('Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.', 'Lower 3 M
 assert 16*4*4 == 256 and 64*2 == 128 and 256*4 == 1024
 
 add('Measurement Scaling', 'WTE QR #26', 'last', 61.9, 'o', R('o x o x o', '2/5', '11/20 (MA6 #1)', '11/17 (QR11 #8)'),
-    'On a trail map, 1.4 inches represents 10 miles. How many inches would represent 35 miles?',
-    ['2.8 inches', '3.5 inches', '4.2 inches', '4.9 inches'], '4.9 inches',
-    {'3.5 inches': 'Used 1 inch for 10 miles (ignored the 1.4)', '4.2 inches': 'Did 3 groups of 10 miles and forgot the last 5 miles', '2.8 inches': 'Did only 2 groups of 10 miles (20 miles)'},
-    'inches for 35 miles',
-    '35 miles = 3 &times; 10 miles + 5 miles. 3 &times; 1.4 = 4.2 inches, and 5 miles is half of 10, so 0.7 inch. 4.2 + 0.7 = 4.9 inches.',
-    'Same as the real one (1.2 in = 10 mi, 25 mi there): a decimal scale and a half-step')
-assert F('1.4')*F(35, 10) == F('4.9') and 3*F('1.4') == F('4.2') and 2*F('1.4') == F('2.8')
+    'On Lena&rsquo;s map, 1.2 inches represents 10 miles. Her route from home to the lake is 4.2 inches long on the map. She has already driven 20 miles. How many more miles does she have to drive?',
+    ['15 miles', '18 miles', '22 miles', '35 miles'], '15 miles',
+    {'35 miles': 'Stopped early: found the whole route (35 miles), not what is left',
+      '22 miles': 'Did 4.2 &times; 10 = 42 miles (ignored the 1.2), then 42 &minus; 20',
+      '18 miles': 'Found the inches left (4.2 &minus; 2.4 = 1.8) and turned 1.8 into 18 by the shape of the number, not by the scale'},
+    'the miles she still has to drive',
+    'Step 1: 4.2 inches is how many groups of 1.2 inches? 1.2 &times; 3 = 3.6, plus 0.6 (half of 1.2) = 4.2, so 3.5 groups. Step 2: 3.5 &times; 10 = 35 miles for the whole route. Step 3: 35 &minus; 20 = 15 miles left. Check another way: 20 miles = 2 &times; 1.2 = 2.4 inches; 4.2 &minus; 2.4 = 1.8 inches left = 1.5 groups = 15 miles.',
+    'Harder than the real one (1.2 in = 10 mi, how many inches for 25 mi): asks for miles instead of inches, adds a take-away step (stop-early choice 35), and a format-fit choice 18')
+assert F('4.2')/F('1.2')*10 == 35 and 35 - 20 == 15 and F('4.2')*10 - 20 == 22 and (F('4.2') - 2*F('1.2')) == F('1.8')
 
 add('Multiplying and Dividing Integers', 'Lower 3 QR #36', 'last', 68.2, 'o', R('o o o o x', '1/20', '11/20 (MA6 #16)', '11/20 (MA6 #16)'),
     'Leo has 12 small jars and 4 large jars to fill with beads. He divides 48 beads equally among the small jars and divides another 48 beads equally among the large jars. Which statement is true about the number of beads in each jar?',

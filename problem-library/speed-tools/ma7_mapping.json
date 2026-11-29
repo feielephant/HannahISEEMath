@@ -78,9 +78,11 @@
   "built_on": "WTE QR #26 (last third, 61.9%, her o)",
   "last5": "o x o x o &middot; 2/5 &middot; last done 11/20 (MA6 #1) &middot; last wrong 11/17 (QR11 #8)",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (1.2 in = 10 mi, 25 mi there): a decimal scale and a half-step",
-  "asks": "inches for 35 miles",
-  "stop_early": []
+  "vs_latest": "Harder than the real one (1.2 in = 10 mi, how many inches for 25 mi): asks for miles instead of inches, adds a take-away step (stop-early choice 35), and a format-fit choice 18",
+  "asks": "the miles she still has to drive",
+  "stop_early": [
+   "D"
+  ]
  },
  "10": {
   "topic": "Probability of 1 Event, given a List of Items",
