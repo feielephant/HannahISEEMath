@@ -313,25 +313,28 @@ add('Percent Increase Decrease basic', 'Lower 4 QR #38', 'last', 40.6, 'x', PCT,
     'Same as the real one (+20% then &minus;20% there); adds a "no change" choice for the cancel idea')
 assert F(100)*F(110, 100)*F(90, 100) == 99
 
-add('Counting Multiples within a Range', 'Lower 5 MA #29 + Lower 1 QR #20', 'last', 63.7, 'x (134 s) / x', CNT,
-    'How many numbers from 48 to 100, including 48 and 100, are divisible by both 4 and 8?', ['2', '6', '7', '14'], '7',
-    {'2': 'Multiplied 4 &times; 8 = 32 and counted multiples of 32 (64, 96): the smallest number divisible by both is 8, not 32',
-      '6': 'Right idea (multiples of 8), but her shortcut 100 &divide; 8 &rarr; 12, 48 &divide; 8 = 6, 12 &minus; 6 = 6 leaves out 48 itself (the QR12 #21 hole)',
-      '14': 'Counted the numbers divisible by 4 only (48, 52, &hellip;, 100): stopped after the first condition'},
-    'how many numbers',
-    'Step 1: a number divisible by 8 is always divisible by 4 (8 = 4 &times; 2), so the smallest number divisible by both is 8 (the least common multiple), not 4 &times; 8 = 32. Step 2: count the multiples of 8 from 48 to 100: 48, 56, 64, 72, 80, 88, 96 = 7. Shortcut check: 100 &divide; 8 &rarr; 12 multiples up to 100, 47 &divide; 8 &rarr; 5 below 48, so 12 &minus; 5 = 7. If the first number is itself a multiple, subtract the count BELOW it (or add 1).',
-    'Two steps instead of one: find the least common multiple first (4 and 8 &rarr; 8, with 32 as the trap), then count in a range whose first number is a multiple, so her shortcut gives 6')
-_both = [k for k in range(48, 101) if k % 4 == 0 and k % 8 == 0]
-assert len(_both) == 7 and 100//8 - 48//8 == 6 and len([k for k in range(48, 101) if k % 32 == 0]) == 2 and len([k for k in range(48, 101) if k % 4 == 0]) == 14
+add('Comparing Volume of Cubes', 'Lower 4 QR #36', 'last', 48.2, 'x', R('o o o o o', '6/19', '11/27 (QR12 #9)', '11/24 (VAC1 #2)'),
+    'Cube A has edges that are 2 inches long. Cube B is 3 times as wide as Cube A. Mia fills Cube B with as many Cube A&rsquo;s as will fit. Then she takes 5 of the Cube A&rsquo;s out. What is the total volume, in cubic inches, of the Cube A&rsquo;s left inside Cube B?',
+    ['22', '32', '176', '211'], '176',
+    {'22': 'Stopped early: found how many Cube A&rsquo;s are left (27 &minus; 5 = 22), not their volume',
+      '32': 'Used 3 &times; 3 = 9 Cube A&rsquo;s (an area, not a volume): 9 &minus; 5 = 4, 4 &times; 8 = 32',
+      '211': 'Took away 5 cubic inches instead of 5 cubes: 216 &minus; 5'},
+    'the volume of the cubes that are left',
+    'Step 1: 3 times as wide means 3 along each edge, so 3 &times; 3 &times; 3 = 27 Cube A&rsquo;s fit. Step 2: 27 &minus; 5 = 22 are left. Step 3: each Cube A is 2 &times; 2 &times; 2 = 8 cubic inches, so 22 &times; 8 = 176. Check: Cube B is 6 &times; 6 &times; 6 = 216, and 216 &minus; (5 &times; 8) = 176.',
+    'Harder than the real one (5 times as wide, how many fit): three steps (how many fit, take some out, then volume), with a stop-early choice and a cubes-vs-cubic-inches trap (her VAC1 #2 miss was a two-step volume question)')
+assert 3**3 == 27 and (27-5)*8 == 176 == 6**3 - 5*8 and (9-5)*8 == 32 and 6**3 - 5 == 211
 
-add('Counting Multiples within a Range', 'Lower 1 QR #20 + Lower 5 MA #29', 'middle + last', 70.5, 'x / x', CNT,
-    'The lockers in a hallway are numbered 1 to 100. Every locker whose number is divisible by both 4 and 6 is painted blue. How many lockers are painted blue?',
-    ['4', '8', '16', '25'], '8',
-    {'4': 'Used 4 &times; 6 = 24 instead of the smallest common multiple, 12', '16': 'Counted only the multiples of 6', '25': 'Counted only the multiples of 4'},
+add('Counting Multiples within a Range', 'Lower 1 QR #20 + Lower 5 MA #29', 'middle + last', 70.5, 'x / x (134 s)', CNT,
+    'The lockers in a hallway are numbered 48 to 120. Every locker whose number is divisible by both 4 and 6 is painted blue. How many lockers are painted blue?',
+    ['4', '6', '7', '13'], '7',
+    {'4': 'Used 4 &times; 6 = 24 instead of the smallest common multiple, 12 (48, 72, 96, 120)',
+      '6': 'Right idea (multiples of 12), but her shortcut 120 &divide; 12 = 10, 48 &divide; 12 = 4, 10 &minus; 4 = 6 leaves out locker 48 itself (the QR12 #21 hole)',
+      '13': 'Counted only the multiples of 6: stopped after the first condition'},
     'how many blue lockers',
-    'Divisible by both 4 and 6 means divisible by 12 (the smallest number both go into; 24 skips 12, 36, 60, 84). 12, 24, 36, 48, 60, 72, 84, 96: 8 lockers.',
-    'Lower 1 QR #20 (divisible by both 2 and 3) stacked on Lower 5 MA #29 (count in a range); the version she missed on MA6 #27 and Day 2 #6')
-assert len([k for k in range(1, 101) if k % 4 == 0 and k % 6 == 0]) == 8 and len(range(24, 101, 24)) == 4 and 100//6 == 16 and 100//4 == 25
+    'Step 1: divisible by both 4 and 6 means divisible by 12, the smallest number both go into (24 skips 60, 84 and 108). Step 2: count the multiples of 12 from 48 to 120: 48, 60, 72, 84, 96, 108, 120 = 7. Shortcut check: 120 &divide; 12 = 10 multiples up to 120, 47 &divide; 12 &rarr; 3 below 48, so 10 &minus; 3 = 7. If the first number is itself a multiple, subtract the count BELOW it (or add 1).',
+    'Lower 1 QR #20 (divisible by both) stacked on Lower 5 MA #29 (count in a range), and the range starts on a multiple so her divide-and-subtract shortcut gives 6; merges the old #9 and #22 into one problem')
+_m = [k for k in range(48, 121) if k % 4 == 0 and k % 6 == 0]
+assert len(_m) == 7 and 120//12 - 48//12 == 6 and 120//12 - 47//12 == 7 and len([k for k in range(48, 121) if k % 24 == 0]) == 4 and len([k for k in range(48, 121) if k % 6 == 0]) == 13
 
 add('No Remainder when Divided by a given Number', 'Lower 1 MA #29', 'last', 39.1, 'x', R('o o o o o', '7/22', '11/17 (QR11 #4)', '11/3 (QR9 #37)'),
     'Omar and 5 of his friends paid equal shares for a class gift, in whole dollars. Which number could be the total cost of the gift, in dollars?',
