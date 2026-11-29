@@ -3457,7 +3457,7 @@
     }
    },
    "notes": "Plan agreed with the parent 11/28 after QR12 grading. Every topic missed since 11/1 without 3 rights in a row since is in (unit price and grid shortest path left out: no real practice-test reference). Added real-test rights that look lucky (Lower 2 QR #35 answered in 5 s; WTE QR #32, WTE QR #24, Lower 4 QR #37, Lower 2 MA #28, Lower 1 MA #28). #1-20 one idea each, ordered by real % right; #21-30 stacked builds. Near-copy check: rewrote #4 (QR10 #2 pattern), #25 (Day 1 #5 story), #27 (QR10 #29 story). Completeness audit on the rendered page: #16 was missing its \"what is known\" list, added.",
-   "published_commit": "aeb1c5fddbcdd1caab5116cfe2e9aca70eb84838",
+   "published_commit": "b94b91b3514c4f744b9d0202a4ab1ee9d589e1b8",
    "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D."
   }
  ],
