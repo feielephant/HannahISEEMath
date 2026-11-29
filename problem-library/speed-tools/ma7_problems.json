@@ -2,29 +2,6 @@
  {
   "n": 1,
   "tier": "Medium",
-  "topic": "Comparing & Ordering Fractions & Decimals",
-  "q": "Which fraction is greater than 0.6 and less than 0.7?",
-  "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span>",
-   "B": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>",
-   "C": "<span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">7</span></span>",
-   "D": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>"
-  },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: a fraction between 0.6 and 0.7.</i> Change each to a decimal: 3/5 = 0.6 (equal, not greater), 2/3 &asymp; 0.67, 5/7 &asymp; 0.71, 4/7 &asymp; 0.57. Only 2/3 is between 0.6 and 0.7. <br>Wrong choices: <b>D</b>: Equal to 0.6, not greater &middot; <b>B</b>: A little more than 0.7 &middot; <b>C</b>: Less than 0.6",
-  "ref": "Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 4 MA #16 (middle third, 90.2% right; her result: x) &middot; Her record: o o o x o &middot; 13/36 &middot; last done 11/27 (QR12 #11) &middot; last wrong 11/20 (MA6 #12) &middot; Compared with the real one: Harder than the real one (which fraction is more than 0.6): two bounds, and three choices sit close to them",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "D": "Equal to 0.6, not greater",
-   "B": "A little more than 0.7",
-   "C": "Less than 0.6"
-  }
- },
- {
-  "n": 2,
-  "tier": "Medium",
   "topic": "Finding Range, given Sets of Numbers, Data Tables or Graphs",
   "q": "The table shows the number of points a basketball team scored in each of 12 games. What is the range of this set of data?",
   "choices": {
@@ -46,7 +23,7 @@
   }
  },
  {
-  "n": 3,
+  "n": 2,
   "tier": "Medium",
   "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
   "q": "Use the number pattern to answer the question.<div style=\"margin:6px 0;font-size:1.15em;letter-spacing:0.2em\">1, 4, 16, ?, ?</div>What is the fifth number in the pattern?",
@@ -69,7 +46,7 @@
   }
  },
  {
-  "n": 4,
+  "n": 3,
   "tier": "Medium",
   "topic": "Numerical Patterns",
   "q": "Use the pattern to help answer the question.<div style=\"margin:6px 0 2px;line-height:1.7\">15,873 &times; 7 = 111,111<br>15,873 &times; 14 = 222,222<br>15,873 &times; 21 = 333,333</div>What is the value of 15,873 &times; 42?",
@@ -89,6 +66,29 @@
    "A": "Took the next line of the pattern (15,873 &times; 28)",
    "B": "Took two lines on (15,873 &times; 35)",
    "D": "Used 42 &divide; 6 = 7 instead of 42 &divide; 7"
+  }
+ },
+ {
+  "n": 4,
+  "tier": "Medium",
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "q": "Which list shows the numbers 0.7, <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>, <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span>, and <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> in order from greatest to least?",
+  "choices": {
+   "A": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>, &nbsp;<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>, &nbsp;<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span>, &nbsp;0.7",
+   "B": "<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span>, &nbsp;0.7, &nbsp;<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>, &nbsp;<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>",
+   "C": "0.7, &nbsp;<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>, &nbsp;<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>, &nbsp;<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span>",
+   "D": "0.7, &nbsp;<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span>, &nbsp;<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>, &nbsp;<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: greatest to least.</i> Change each to a decimal: 0.7, 2/3 &asymp; 0.67, 5/8 = 0.625, 3/5 = 0.6. Greatest to least: 0.7, 2/3, 5/8, 3/5. <br>Wrong choices: <b>A</b>: Right order, wrong direction: least to greatest (her MA6 #12 slip) &middot; <b>B</b>: Thought 2/3 is more than 0.7 (2/3 &asymp; 0.67) &middot; <b>C</b>: Ordered the fractions by their bottom numbers (8, 5, 3)",
+  "ref": "Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 3 QR #20 (middle third, 77.0% right; her result: x) &middot; Her record: o o o x o &middot; 13/36 &middot; last done 11/27 (QR12 #11) &middot; last wrong 11/20 (MA6 #12) &middot; Compared with the real one: Harder than the real one (four fractions with fraction bars, least to greatest): no bars, one decimal, greatest to least, and every value is between 0.6 and 0.7",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "A": "Right order, wrong direction: least to greatest (her MA6 #12 slip)",
+   "B": "Thought 2/3 is more than 0.7 (2/3 &asymp; 0.67)",
+   "C": "Ordered the fractions by their bottom numbers (8, 5, 3)"
   }
  },
  {
@@ -557,21 +557,21 @@
   "topic": "Translating Math Expressions",
   "q": "A shelf had &square; books, and a cart had some books. Ms. Kim moved &#9675; books from the shelf to the cart. Now the cart has &#9651; times as many books as the shelf has. Which expression represents the number of books on the cart before Ms. Kim moved any?",
   "choices": {
-   "A": "&#9651; &times; (&square; &minus; &#9675;)",
-   "B": "&#9651; &times; &square; &minus; &#9675;",
-   "C": "&#9651; &times; (&square; &minus; &#9675;) + &#9675;",
-   "D": "&#9651; &times; (&square; &minus; &#9675;) &minus; &#9675;"
+   "A": "&#9651; &times; (&square; &minus; &#9675;) &minus; &#9675;",
+   "B": "&#9651; &times; (&square; &minus; &#9675;)",
+   "C": "&#9651; &times; &square; &minus; &#9675;",
+   "D": "&#9651; &times; (&square; &minus; &#9675;) + &#9675;"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the cart, before the move.</i> Before | move | now. The shelf now has &square; &minus; &#9675;. The cart now has &#9651; times that: &#9651; &times; (&square; &minus; &#9675;). The cart got &#9675; books in the move, so before it had &#9651; &times; (&square; &minus; &#9675;) &minus; &#9675;. <br>Wrong choices: <b>A</b>: Stopped early: this is how many books are on the cart NOW &middot; <b>B</b>: Used the shelf before the move, not after (the real one's answer shape) &middot; <b>C</b>: Went the wrong way in time: added the moved books instead of taking them back",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the cart, before the move.</i> Before | move | now. The shelf now has &square; &minus; &#9675;. The cart now has &#9651; times that: &#9651; &times; (&square; &minus; &#9675;). The cart got &#9675; books in the move, so before it had &#9651; &times; (&square; &minus; &#9675;) &minus; &#9675;. <br>Wrong choices: <b>B</b>: Stopped early: this is how many books are on the cart NOW &middot; <b>C</b>: Used the shelf before the move, not after (the real one's answer shape) &middot; <b>D</b>: Went the wrong way in time: added the moved books instead of taking them back",
   "ref": "Topic: Translating Math Expressions &middot; Built on: Lower 4 QR #35 (last third, 47.4% right; her result: x) &middot; Her record: x x x o o &middot; 7/23 &middot; last done 11/27 (QR12 #37) &middot; last wrong 11/25 (VAC2 #3) &middot; Compared with the real one: One step more than the real one: \"times as many as the shelf has NOW\", so the shelf must be found first; stop-early and wrong-direction choices",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Stopped early: this is how many books are on the cart NOW",
-   "B": "Used the shelf before the move, not after (the real one's answer shape)",
-   "C": "Went the wrong way in time: added the moved books instead of taking them back"
+   "B": "Stopped early: this is how many books are on the cart NOW",
+   "C": "Used the shelf before the move, not after (the real one's answer shape)",
+   "D": "Went the wrong way in time: added the moved books instead of taking them back"
   }
  },
  {

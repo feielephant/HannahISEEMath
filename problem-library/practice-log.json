@@ -3176,10 +3176,10 @@
    "minutes": 30,
    "planned_for": "2026-11-29",
    "topics": [
-    "Comparing & Ordering Fractions & Decimals",
     "Finding Range, given Sets of Numbers, Data Tables or Graphs",
     "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
     "Numerical Patterns",
+    "Comparing & Ordering Fractions & Decimals",
     "Matching Stories to Equations",
     "Shape Construction & Symmetry in 2-D Figures",
     "Identifying Number Properties",
@@ -3207,12 +3207,12 @@
     "Finding Area/Perimeter of Rectangle, given Length & Width",
     "Area and Perimeter of Complex Polygons"
    ],
-   "answers": "ADCCAADADDBCDBBABCDCBBCBDACABB",
+   "answers": "DCCDAADADDBCDBBABCDCBBCBAACABB",
    "built_on_by_problem": {
-    "1": "Lower 4 MA #16 (middle third, 90.2%, her x)",
-    "2": "Lower 6 MA #25 (last third, 81.5%, her o (264 s))",
-    "3": "Lower 3 MA #21 (last third, 80.0%, her x)",
-    "4": "Lower 6 QR #18 (middle third, 79%, her x (41 s))",
+    "1": "Lower 6 MA #25 (last third, 81.5%, her o (264 s))",
+    "2": "Lower 3 MA #21 (last third, 80.0%, her x)",
+    "3": "Lower 6 QR #18 (middle third, 79%, her x (41 s))",
+    "4": "Lower 3 QR #20 (middle third, 77.0%, her x)",
     "5": "Official QR #26 (last third, 73.2%, her o (47 s))",
     "6": "Lower 5 QR #29 (last third, 70.5%, her x (23 s))",
     "7": "Lower 2 MA #26 (last third, 69.1%, her x)",
@@ -3241,10 +3241,10 @@
     "30": "Lower 1 QR #38 (last third, 33.8%, her x)"
    },
    "records_by_problem": {
-    "1": "o o o x o &middot; 13/36 &middot; last done 11/27 (QR12 #11) &middot; last wrong 11/20 (MA6 #12)",
-    "2": "o o o x &middot; 1/4 &middot; last done 11/20 (MA6 #17) &middot; last wrong 11/20 (MA6 #17)",
-    "3": "x o x o o &middot; 6/18 &middot; last done 11/27 (QR12 #1) &middot; last wrong 11/17 (QR11 #23)",
-    "4": "o o x o o &middot; 8/31 &middot; last done 11/27 (QR12 #6) &middot; last wrong 11/20 (MA6 #19)",
+    "1": "o o o x &middot; 1/4 &middot; last done 11/20 (MA6 #17) &middot; last wrong 11/20 (MA6 #17)",
+    "2": "x o x o o &middot; 6/18 &middot; last done 11/27 (QR12 #1) &middot; last wrong 11/17 (QR11 #23)",
+    "3": "o o x o o &middot; 8/31 &middot; last done 11/27 (QR12 #6) &middot; last wrong 11/20 (MA6 #19)",
+    "4": "o o o x o &middot; 13/36 &middot; last done 11/27 (QR12 #11) &middot; last wrong 11/20 (MA6 #12)",
     "5": "o o o o x &middot; 6/23 &middot; last done 11/27 (QR12 #14) &middot; last wrong 11/27 (QR12 #14)",
     "6": "o o o o x &middot; 2/12 &middot; last done 11/27 (QR12 #4) &middot; last wrong 11/27 (QR12 #4)",
     "7": "o o o x o &middot; 2/10 &middot; last done 11/17 (QR11 #16) &middot; last wrong 11/11 (MA5 #21)",
@@ -3273,10 +3273,10 @@
     "30": "x o x o o &middot; 6/20 &middot; last done 11/27 (QR12 #5) &middot; last wrong 11/25 (VAC2 #4)"
    },
    "difficulty_vs_original": {
-    "1": "Harder than the real one (which fraction is more than 0.6): two bounds, and three choices sit close to them",
-    "2": "Harder than the real one (nine scores in a line): 12 close three-digit numbers in a two-row table, with near twins (147/149, 113/119), like MA6 #17 where she used 139 for 129",
-    "3": "Same as the real one (1, 3, 9, 27, ?, ? there): times-a-number pattern, two ? marks, one asked",
-    "4": "Same as the real one (12,345,679 &times; 9, 18, 27, then &times; 54): find the rule, then jump past the next lines",
+    "1": "Harder than the real one (nine scores in a line): 12 close three-digit numbers in a two-row table, with near twins (147/149, 113/119), like MA6 #17 where she used 139 for 129",
+    "2": "Same as the real one (1, 3, 9, 27, ?, ? there): times-a-number pattern, two ? marks, one asked",
+    "3": "Same as the real one (12,345,679 &times; 9, 18, 27, then &times; 54): find the rule, then jump past the next lines",
+    "4": "Harder than the real one (four fractions with fraction bars, least to greatest): no bars, one decimal, greatest to least, and every value is between 0.6 and 0.7",
     "5": "Same as the real one (Jolene's table, 3 &times; 2 tiles); includes the \"divide by the squares\" choice she picked on QR12 #14",
     "6": "Same build as the real one (the bottom-left tile is missing, like the real one); a VERTICAL line this time (QR12 #4 was horizontal)",
     "7": "Same as the real one (16 &times; (13 + 19)), with subtraction inside the brackets",
@@ -3306,24 +3306,24 @@
    },
    "choice_tags": {
     "1": {
-     "D": "Equal to 0.6, not greater",
-     "B": "A little more than 0.7",
-     "C": "Less than 0.6"
-    },
-    "2": {
      "A": "Used 147 as the largest and 119 as the smallest (missed both 149 and 113)",
      "B": "Used 119 as the smallest (missed 113)",
      "C": "Used 147 as the largest (missed 149)"
     },
-    "3": {
+    "2": {
      "A": "Stopped early: this is the fourth number",
      "B": "Doubled the fourth number instead of multiplying by 4",
      "D": "One step too far (the sixth number)"
     },
-    "4": {
+    "3": {
      "A": "Took the next line of the pattern (15,873 &times; 28)",
      "B": "Took two lines on (15,873 &times; 35)",
      "D": "Used 42 &divide; 6 = 7 instead of 42 &divide; 7"
+    },
+    "4": {
+     "A": "Right order, wrong direction: least to greatest (her MA6 #12 slip)",
+     "B": "Thought 2/3 is more than 0.7 (2/3 &asymp; 0.67)",
+     "C": "Ordered the fractions by their bottom numbers (8, 5, 3)"
     },
     "5": {
      "B": "Subtracted the squares of the tile sides (the real one's trap)",
@@ -3426,9 +3426,9 @@
      "D": "Stopped early: this is the total number of marbles"
     },
     "25": {
-     "A": "Stopped early: this is how many books are on the cart NOW",
-     "B": "Used the shelf before the move, not after (the real one's answer shape)",
-     "C": "Went the wrong way in time: added the moved books instead of taking them back"
+     "B": "Stopped early: this is how many books are on the cart NOW",
+     "C": "Used the shelf before the move, not after (the real one's answer shape)",
+     "D": "Went the wrong way in time: added the moved books instead of taking them back"
     },
     "26": {
      "B": "Used only the last change",
@@ -3458,7 +3458,8 @@
    },
    "notes": "Plan agreed with the parent 11/28 after QR12 grading. Every topic missed since 11/1 without 3 rights in a row since is in (unit price and grid shortest path left out: no real practice-test reference). Added real-test rights that look lucky (Lower 2 QR #35 answered in 5 s; WTE QR #32, WTE QR #24, Lower 4 QR #37, Lower 2 MA #28, Lower 1 MA #28). #1-20 one idea each, ordered by real % right; #21-30 stacked builds. Near-copy check: rewrote #4 (QR10 #2 pattern), #25 (Day 1 #5 story), #27 (QR10 #29 story). Completeness audit on the rendered page: #16 was missing its \"what is known\" list, added.",
    "published_commit": "b94b91b3514c4f744b9d0202a4ab1ee9d589e1b8",
-   "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D."
+   "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D.",
+   "change_2_before_taken_2026-11-28": "Parent: old #1 (Lower 4 MA #16, which fraction is more than 0.6) too easy. Her real-test miss on it (9/27, picked 2/5) is real per the screenshot, but 90% right and middle third. Replaced with Lower 3 QR #20 (77%, her miss): order 0.7, 5/8, 2/3, 3/5 greatest to least, no fraction bars; traps: reversed direction (MA6 #12), 2/3 > 0.7, order by denominators. Now #4 after sorting by real % right."
   }
  ],
  "ma_notes": {

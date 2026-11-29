@@ -102,14 +102,17 @@ add('Equivalent Fractions Decimals and Percents', 'Lower 2 MA #28', 'last', 52.2
     'Same as the real one (12.5% there), with choices that differ only in where the decimal point is (MA6 #8: she picked the choice shaped like her guess)')
 assert F('7.5')/100 == F('0.075')
 
-add('Comparing & Ordering Fractions & Decimals', 'Lower 4 MA #16', 'middle', 90.2, 'x', R('o o o x o', '13/36', '11/27 (QR12 #11)', '11/20 (MA6 #12)'),
-    'Which fraction is greater than 0.6 and less than 0.7?',
-    [frac(3, 5), frac(2, 3), frac(5, 7), frac(4, 7)], frac(2, 3),
-    {frac(3, 5): 'Equal to 0.6, not greater', frac(5, 7): 'A little more than 0.7', frac(4, 7): 'Less than 0.6'},
-    'a fraction between 0.6 and 0.7',
-    'Change each to a decimal: 3/5 = 0.6 (equal, not greater), 2/3 &asymp; 0.67, 5/7 &asymp; 0.71, 4/7 &asymp; 0.57. Only 2/3 is between 0.6 and 0.7.',
-    'Harder than the real one (which fraction is more than 0.6): two bounds, and three choices sit close to them', free=True)
-assert F(6, 10) < F(2, 3) < F(7, 10) and F(3, 5) == F(6, 10) and F(5, 7) > F(7, 10) and F(4, 7) < F(6, 10)
+LST = {'0.7': F(7, 10), '2/3': F(2, 3), '5/8': F(5, 8), '3/5': F(3, 5)}
+def fl(*k): return ', &nbsp;'.join(x if '.' in x else frac(*x.split('/')) for x in k)
+add('Comparing & Ordering Fractions & Decimals', 'Lower 3 QR #20', 'middle', 77.0, 'x', R('o o o x o', '13/36', '11/27 (QR12 #11)', '11/20 (MA6 #12)'),
+    'Which list shows the numbers 0.7, ' + frac(5, 8) + ', ' + frac(2, 3) + ', and ' + frac(3, 5) + ' in order from greatest to least?',
+    [fl('0.7', '2/3', '5/8', '3/5'), fl('3/5', '5/8', '2/3', '0.7'), fl('2/3', '0.7', '5/8', '3/5'), fl('0.7', '5/8', '3/5', '2/3')], fl('0.7', '2/3', '5/8', '3/5'),
+    {fl('3/5', '5/8', '2/3', '0.7'): 'Right order, wrong direction: least to greatest (her MA6 #12 slip)', fl('2/3', '0.7', '5/8', '3/5'): 'Thought 2/3 is more than 0.7 (2/3 &asymp; 0.67)',
+     fl('0.7', '5/8', '3/5', '2/3'): 'Ordered the fractions by their bottom numbers (8, 5, 3)'},
+    'greatest to least',
+    'Change each to a decimal: 0.7, 2/3 &asymp; 0.67, 5/8 = 0.625, 3/5 = 0.6. Greatest to least: 0.7, 2/3, 5/8, 3/5.',
+    'Harder than the real one (four fractions with fraction bars, least to greatest): no bars, one decimal, greatest to least, and every value is between 0.6 and 0.7', free=True)
+assert sorted(LST, key=lambda k: -LST[k]) == ['0.7', '2/3', '5/8', '3/5']
 
 add('Value of Digits', 'Lower 2 QR #35', 'last', 46.5, 'o (5 s: likely a guess)', R('o x o o o', '4/17', '11/27 (QR12 #16)', '11/17 (QR11 #35)'),
     'Leo wrote down a four-digit number. The guidelines for the number are given. What digit is in the ones place of Leo\'s number?',

@@ -1,14 +1,5 @@
 {
  "1": {
-  "topic": "Comparing & Ordering Fractions & Decimals",
-  "built_on": "Lower 4 MA #16 (middle third, 90.2%, her x)",
-  "last5": "o o o x o &middot; 13/36 &middot; last done 11/27 (QR12 #11) &middot; last wrong 11/20 (MA6 #12)",
-  "comparable_wrong": "",
-  "vs_latest": "Harder than the real one (which fraction is more than 0.6): two bounds, and three choices sit close to them",
-  "asks": "a fraction between 0.6 and 0.7",
-  "stop_early": []
- },
- "2": {
   "topic": "Finding Range, given Sets of Numbers, Data Tables or Graphs",
   "built_on": "Lower 6 MA #25 (last third, 81.5%, her o (264 s))",
   "last5": "o o o x &middot; 1/4 &middot; last done 11/20 (MA6 #17) &middot; last wrong 11/20 (MA6 #17)",
@@ -17,7 +8,7 @@
   "asks": "the range",
   "stop_early": []
  },
- "3": {
+ "2": {
   "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
   "built_on": "Lower 3 MA #21 (last third, 80.0%, her x)",
   "last5": "x o x o o &middot; 6/18 &middot; last done 11/27 (QR12 #1) &middot; last wrong 11/17 (QR11 #23)",
@@ -28,13 +19,22 @@
    "A"
   ]
  },
- "4": {
+ "3": {
   "topic": "Numerical Patterns",
   "built_on": "Lower 6 QR #18 (middle third, 79%, her x (41 s))",
   "last5": "o o x o o &middot; 8/31 &middot; last done 11/27 (QR12 #6) &middot; last wrong 11/20 (MA6 #19)",
   "comparable_wrong": "",
   "vs_latest": "Same as the real one (12,345,679 &times; 9, 18, 27, then &times; 54): find the rule, then jump past the next lines",
   "asks": "15,873 &times; 42",
+  "stop_early": []
+ },
+ "4": {
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "built_on": "Lower 3 QR #20 (middle third, 77.0%, her x)",
+  "last5": "o o o x o &middot; 13/36 &middot; last done 11/27 (QR12 #11) &middot; last wrong 11/20 (MA6 #12)",
+  "comparable_wrong": "",
+  "vs_latest": "Harder than the real one (four fractions with fraction bars, least to greatest): no bars, one decimal, greatest to least, and every value is between 0.6 and 0.7",
+  "asks": "greatest to least",
   "stop_early": []
  },
  "5": {
@@ -233,7 +233,7 @@
   "vs_latest": "One step more than the real one: \"times as many as the shelf has NOW\", so the shelf must be found first; stop-early and wrong-direction choices",
   "asks": "the cart, before the move",
   "stop_early": [
-   "A"
+   "B"
   ]
  },
  "26": {
