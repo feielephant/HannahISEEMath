@@ -3784,7 +3784,294 @@
     "Speed items she got right slowly: shape identities with 0 and 1, symbol story to equation, quarter-turn rotation, hidden-rule odd-one-out.",
     "Still open from practice: a \u00f7 b \u00d7 c estimate rounding (3 in a row), minus before a bracket, percent decrease ($4.62 cause pending).",
     "Owed from QR10/MA5: Venn (WTE #10), divisible by 8 (PT2 MA #24), number-line average, average of mixed numbers."
-   ]
+   ],
+   "time_graph_2026-11-29": {
+    "source": "\"How you allocated your time\" graphs (parent screenshots 11/29); per-question seconds read from the bars",
+    "note": "The per-question \"Your Time\" values include time spent going back to review, so they overstate first-pass time (e.g. QR #27: 31 s first pass + 150 s review).",
+    "qr": {
+     "first_pass_end_min": 24.6,
+     "per_q": {
+      "1": [
+       11,
+       0
+      ],
+      "2": [
+       19,
+       0
+      ],
+      "3": [
+       38,
+       0
+      ],
+      "4": [
+       62,
+       0
+      ],
+      "5": [
+       25,
+       0
+      ],
+      "6": [
+       16,
+       0
+      ],
+      "7": [
+       19,
+       0
+      ],
+      "8": [
+       20,
+       0
+      ],
+      "9": [
+       17,
+       0
+      ],
+      "10": [
+       39,
+       0
+      ],
+      "11": [
+       62,
+       0
+      ],
+      "12": [
+       50,
+       0
+      ],
+      "13": [
+       25,
+       0
+      ],
+      "14": [
+       8,
+       0
+      ],
+      "15": [
+       35,
+       0
+      ],
+      "16": [
+       28,
+       66
+      ],
+      "17": [
+       34,
+       17
+      ],
+      "18": [
+       23,
+       67
+      ],
+      "19": [
+       66,
+       16
+      ],
+      "20": [
+       46,
+       1
+      ],
+      "21": [
+       20,
+       98
+      ],
+      "22": [
+       30,
+       46
+      ],
+      "23": [
+       15,
+       43
+      ],
+      "24": [
+       35,
+       4
+      ],
+      "25": [
+       51,
+       3
+      ],
+      "26": [
+       43,
+       3
+      ],
+      "27": [
+       31,
+       150
+      ],
+      "28": [
+       24,
+       64
+      ],
+      "29": [
+       35,
+       9
+      ],
+      "30": [
+       81,
+       5
+      ],
+      "31": [
+       86,
+       0
+      ],
+      "32": [
+       89,
+       0
+      ],
+      "33": [
+       25,
+       1
+      ],
+      "34": [
+       56,
+       0
+      ],
+      "35": [
+       70,
+       0
+      ],
+      "36": [
+       24,
+       5
+      ],
+      "37": [
+       20,
+       0
+      ],
+      "38": [
+       40,
+       0
+      ]
+     }
+    },
+    "ma": {
+     "first_pass_end_min": 26.5,
+     "per_q": {
+      "1": [
+       8,
+       0
+      ],
+      "2": [
+       23,
+       0
+      ],
+      "3": [
+       12,
+       6
+      ],
+      "4": [
+       97,
+       0
+      ],
+      "5": [
+       36,
+       1
+      ],
+      "6": [
+       14,
+       0
+      ],
+      "7": [
+       6,
+       0
+      ],
+      "8": [
+       16,
+       0
+      ],
+      "9": [
+       13,
+       0
+      ],
+      "10": [
+       122,
+       1
+      ],
+      "11": [
+       37,
+       0
+      ],
+      "12": [
+       72,
+       0
+      ],
+      "13": [
+       13,
+       0
+      ],
+      "14": [
+       9,
+       0
+      ],
+      "15": [
+       16,
+       0
+      ],
+      "16": [
+       75,
+       0
+      ],
+      "17": [
+       46,
+       0
+      ],
+      "18": [
+       52,
+       0
+      ],
+      "19": [
+       68,
+       0
+      ],
+      "20": [
+       94,
+       0
+      ],
+      "21": [
+       66,
+       0
+      ],
+      "22": [
+       54,
+       0
+      ],
+      "23": [
+       153,
+       3
+      ],
+      "24": [
+       66,
+       10
+      ],
+      "25": [
+       184,
+       23
+      ],
+      "26": [
+       36,
+       85
+      ],
+      "27": [
+       20,
+       13
+      ],
+      "28": [
+       40,
+       8
+      ],
+      "29": [
+       79,
+       36
+      ],
+      "30": [
+       30,
+       0
+      ]
+     }
+    },
+    "summary": "QR first pass done at 24.6 of 35 min (10.4 min to review); MA first pass done at 26.5 of 30 min (3.5 min to review). MA slow first-pass: #25 184 s, #23 153 s, #10 122 s, #4 97 s."
+   }
   }
  ],
  "retake_sets": [
