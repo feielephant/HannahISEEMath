@@ -79,13 +79,14 @@ add('Comparing & Ordering Fractions & Decimals', 'ORDER', 'Lower 1 MA #26', 58.7
 
 # ======================= 3-4 percent =======================
 assert F(10, 40) == F(25, 100) and F(30, 40) == F(75, 100)
-add('Percent Increase Decrease basic', 'PCT', 'Lower 6 MA #28', 74.6, 'x', ['equiv', 'subzero'],
-    'The regular price of a jacket is $40. On sale, the jacket costs $30. By what percent was the price decreased?',
-    ['25%', 'about 33%', '75%', 'about 133%'], '25%',
-    {'about 133%': 'Compared the regular price with the sale price (40 &divide; 30)', 'about 33%': 'Divided $10 by the SALE price ($30) instead of the regular price', '75%': 'Gave the sale price as a percent of the regular price'},
-    'percent decrease',
-    'The price went down $40 &minus; $30 = $10. Compare it with the price BEFORE the sale: 10 out of 40 = 1/4 = 25%.',
-    'Same idea as the real one (discount, regular price, percent); this time the percent is asked (QR12 asked the regular price, MA7 the sale price)')
+assert F(24) / F(30, 100) == 80
+add('Percent Increase Decrease basic', 'PCT', 'Lower 6 MA #28', 74.6, 'x', ['equiv', 'muldiv'],
+    'Bike helmets were on sale for 30% off. Jon saved $24 by buying a helmet on sale. What was the price of the helmet before the sale?',
+    ['$8', '$56', '$72', '$80'], '$80',
+    {'$8': 'Stopped early: $8 is only 10% of the price', '$56': 'Gave the sale price ($80 &minus; $24), not the price before the sale', '$72': 'Multiplied $24 by 3 instead of finding 10% first'},
+    'price before the sale (the whole)',
+    'The $24 Jon saved is 30% of the price before the sale. 30% = $24, so 10% = $24 &divide; 3 = $8, and 100% = $8 &times; 10 = $80.',
+    'Same build and difficulty as the real one she missed (a percent off and the dollar discount given, find the regular price); 30% instead of 20%, since 20% and 30% are the percents she misses')
 
 assert F(100) * F(110, 100) * F(80, 100) == 88
 add('Percent Increase Decrease basic', 'PCT', 'Lower 4 QR #38', 40.6, 'x', ['equiv', 'muldiv'],

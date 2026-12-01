@@ -85,27 +85,27 @@
   "n": 4,
   "tier": "Hard",
   "topic": "Percent Increase Decrease basic",
-  "q": "The regular price of a jacket is $40. On sale, the jacket costs $30. By what percent was the price decreased?",
+  "q": "Bike helmets were on sale for 30% off. Jon saved $24 by buying a helmet on sale. What was the price of the helmet before the sale?",
   "choices": {
-   "A": "25%",
-   "B": "about 33%",
-   "C": "75%",
-   "D": "about 133%"
+   "A": "$8",
+   "B": "$56",
+   "C": "$72",
+   "D": "$80"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: percent decrease.</i> The price went down $40 &minus; $30 = $10. Compare it with the price BEFORE the sale: 10 out of 40 = 1/4 = 25%. <br>Wrong choices: <b>D</b>: Compared the regular price with the sale price (40 &divide; 30) &middot; <b>B</b>: Divided $10 by the SALE price ($30) instead of the regular price &middot; <b>C</b>: Gave the sale price as a percent of the regular price",
-  "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (last third, 74.6% right; her result: x) &middot; Easy skills inside: fraction = decimal = percent, subtracting with regrouping &middot; Her record: 8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29 &middot; Compared with the real one: Same idea as the real one (discount, regular price, percent); this time the percent is asked (QR12 asked the regular price, MA7 the sale price)",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: price before the sale (the whole).</i> The $24 Jon saved is 30% of the price before the sale. 30% = $24, so 10% = $24 &divide; 3 = $8, and 100% = $8 &times; 10 = $80. <br>Wrong choices: <b>A</b>: Stopped early: $8 is only 10% of the price &middot; <b>B</b>: Gave the sale price ($80 &minus; $24), not the price before the sale &middot; <b>C</b>: Multiplied $24 by 3 instead of finding 10% first",
+  "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (last third, 74.6% right; her result: x) &middot; Easy skills inside: fraction = decimal = percent, multiply / divide story &middot; Her record: 8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29 &middot; Compared with the real one: Same build and difficulty as the real one she missed (a percent off and the dollar discount given, find the regular price); 30% instead of 20%, since 20% and 30% are the percents she misses",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "easy": [
    "equiv",
-   "subzero"
+   "muldiv"
   ],
   "tags": {
-   "D": "Compared the regular price with the sale price (40 &divide; 30)",
-   "B": "Divided $10 by the SALE price ($30) instead of the regular price",
-   "C": "Gave the sale price as a percent of the regular price"
+   "A": "Stopped early: $8 is only 10% of the price",
+   "B": "Gave the sale price ($80 &minus; $24), not the price before the sale",
+   "C": "Multiplied $24 by 3 instead of finding 10% first"
   }
  },
  {
@@ -820,13 +820,13 @@
   "topic": "Comparing Areas",
   "q": "The floor of Room A is a square with an area of 81 square feet. The floor of Room B is a rectangle that is 6 feet wide and 12 feet long. Which statement correctly compares the floors of the two rooms?",
   "choices": {
-   "A": "The area of Room A is less than the area of Room B.",
-   "B": "The perimeter of Room A is less than the perimeter of Room B.",
-   "C": "The perimeter of Room A is equal to the perimeter of Room B.",
-   "D": "The area of Room A is the same as the area of Room B."
+   "A": "The perimeter of Room A is equal to the perimeter of Room B.",
+   "B": "The area of Room A is the same as the area of Room B.",
+   "C": "The area of Room A is less than the area of Room B.",
+   "D": "The perimeter of Room A is less than the perimeter of Room B."
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the true statement.</i> Room A: side 9 (9 &times; 9 = 81), area 81, perimeter 4 &times; 9 = 36. Room B: area 6 &times; 12 = 72, perimeter 6 + 12 + 6 + 12 = 36. The perimeters are equal. <br>Wrong choices: <b>D</b>: Areas are 81 and 72: not the same &middot; <b>A</b>: Backward: 81 is more than 72 &middot; <b>B</b>: Guessed that the longer room has the longer perimeter",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the true statement.</i> Room A: side 9 (9 &times; 9 = 81), area 81, perimeter 4 &times; 9 = 36. Room B: area 6 &times; 12 = 72, perimeter 6 + 12 + 6 + 12 = 36. The perimeters are equal. <br>Wrong choices: <b>B</b>: Areas are 81 and 72: not the same &middot; <b>C</b>: Backward: 81 is more than 72 &middot; <b>D</b>: Guessed that the longer room has the longer perimeter",
   "ref": "Topic: Comparing Areas &middot; Built on: Lower 2 QR #38 (last third, 41.1% right; her result: x) &middot; Easy skills inside: area of a rectangle, perimeter and a missing side &middot; Her record: 4/11 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #30 11-03 &middot; Compared with the real one: Same build as the real one (square from its area vs a rectangle; areas differ, perimeters equal); new numbers",
   "diagram": null,
   "gid": null,
@@ -836,9 +836,9 @@
    "perim"
   ],
   "tags": {
-   "D": "Areas are 81 and 72: not the same",
-   "A": "Backward: 81 is more than 72",
-   "B": "Guessed that the longer room has the longer perimeter"
+   "B": "Areas are 81 and 72: not the same",
+   "C": "Backward: 81 is more than 72",
+   "D": "Guessed that the longer room has the longer perimeter"
   }
  },
  {
@@ -847,13 +847,13 @@
   "topic": "Percent Increase Decrease basic",
   "q": "The price of a bike was increased by 10%. Then the new price was decreased by 20%. What is the percent increase or percent decrease from the original price?",
   "choices": {
-   "A": "percent decrease by 12%",
-   "B": "percent increase by 12%",
-   "C": "percent decrease by 20%",
-   "D": "percent decrease by 10%"
+   "A": "percent decrease by 20%",
+   "B": "percent decrease by 10%",
+   "C": "percent decrease by 12%",
+   "D": "percent increase by 12%"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>D</b>: Added the percents (+10 &minus; 20) &middot; <b>B</b>: Right size, wrong direction (her pick on the real one) &middot; <b>C</b>: Used only the last change",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>B</b>: Added the percents (+10 &minus; 20) &middot; <b>D</b>: Right size, wrong direction (her pick on the real one) &middot; <b>A</b>: Used only the last change",
   "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 4 QR #38 (last third, 40.6% right; her result: x) &middot; Easy skills inside: fraction = decimal = percent, multiply / divide story &middot; Her record: 8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29 &middot; Compared with the real one: Same: two changes in a row, answer is a percent change; the two percents are different this time",
   "diagram": null,
   "gid": null,
@@ -863,9 +863,9 @@
    "muldiv"
   ],
   "tags": {
-   "D": "Added the percents (+10 &minus; 20)",
-   "B": "Right size, wrong direction (her pick on the real one)",
-   "C": "Used only the last change"
+   "B": "Added the percents (+10 &minus; 20)",
+   "D": "Right size, wrong direction (her pick on the real one)",
+   "A": "Used only the last change"
   }
  },
  {

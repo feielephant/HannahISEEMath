@@ -48,13 +48,15 @@
   "built_on": "Lower 6 MA #28 (74.6%, her x)",
   "last5": "8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same idea as the real one (discount, regular price, percent); this time the percent is asked (QR12 asked the regular price, MA7 the sale price) &middot; Easy skills: fraction = decimal = percent, subtracting with regrouping",
-  "asks": "percent decrease",
+  "vs_latest": "Same build and difficulty as the real one she missed (a percent off and the dollar discount given, find the regular price); 30% instead of 20%, since 20% and 30% are the percents she misses &middot; Easy skills: fraction = decimal = percent, multiply / divide story",
+  "asks": "price before the sale (the whole)",
   "easy": [
    "equiv",
-   "subzero"
+   "muldiv"
   ],
-  "stop_early": []
+  "stop_early": [
+   "A"
+  ]
  },
  "5": {
   "topic": "Shape Construction & Symmetry in 2-D Figures",
