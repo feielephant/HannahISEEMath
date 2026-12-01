@@ -3064,7 +3064,8 @@
      "C": "Used the 12 as a count: 12 is the whole, not the part",
      "A": "Used the 5 in 5/12 as a count"
     }
-   }
+   },
+   "published_commit": "6f287ac51b25da079ecd7d0f173ab5e9e64d0a9b"
   }
  ],
  "rotation_notes": {
