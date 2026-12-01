@@ -1,25 +1,10 @@
 {
  "1": {
-  "topic": "Interpreting Pictographs",
-  "built_on": "Lower 4 MA #24 (84.9%, her o)",
-  "last5": "8/31 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #5 11-03",
-  "comparable_wrong": "",
-  "vs_latest": "Same as the real one (median from a graph); a pictograph with a key, so each count must be multiplied first &middot; Easy skills: pictograph with a key, median",
-  "asks": "median number of BOOKS",
-  "easy": [
-   "picto",
-   "median"
-  ],
-  "stop_early": [
-   "A"
-  ]
- },
- "2": {
   "topic": "Probability of 1 Event, given a List of Items",
   "built_on": "Lower 5 QR #28 (76.2%, her o)",
   "last5": "4/33 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #27 11-27",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (seats, the rest, percent); 80 seats, so the count is not the percent &middot; Easy skills: probability from a list, the rest of a total, fraction = decimal = percent",
+  "vs_latest": "Same as the real one (seats, the rest, percent); 80 seats, so the count is not the percent",
   "asks": "probability of a middle seat (percent)",
   "easy": [
    "prob",
@@ -28,27 +13,12 @@
   ],
   "stop_early": []
  },
- "3": {
-  "topic": "Patterns in Data Tables and Lists",
-  "built_on": "Lower 5 MA #24 (75.0%, her o)",
-  "last5": "4/16 wrong &middot; last 5: 1/5 wrong &middot; last miss QR10 #5 11-10",
-  "comparable_wrong": "",
-  "vs_latest": "Same as the real one (tank table, shrinking drops); asks two steps past the table &middot; Easy skills: rule from a table / input-output, subtracting with regrouping",
-  "asks": "liters after 30 minutes",
-  "easy": [
-   "table",
-   "subzero"
-  ],
-  "stop_early": [
-   "D"
-  ]
- },
- "4": {
+ "2": {
   "topic": "Percent Increase Decrease basic",
   "built_on": "Lower 6 MA #28 (74.6%, her x)",
   "last5": "8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same build and difficulty as the real one she missed (a percent off and the dollar discount given, find the regular price); 30% instead of 20%, since 20% and 30% are the percents she misses &middot; Easy skills: fraction = decimal = percent, multiply / divide story",
+  "vs_latest": "Same build and difficulty as the real one she missed (a percent off and the dollar discount given, find the regular price); 30% instead of 20%, since 20% and 30% are the percents she misses",
   "asks": "price before the sale (the whole)",
   "easy": [
    "equiv",
@@ -58,24 +28,37 @@
    "A"
   ]
  },
- "5": {
+ "3": {
+  "topic": "Translating Math Expressions",
+  "built_on": "Lower 2 QR #28 (72.4%, her o)",
+  "last5": "7/24 wrong &middot; last 5: 2/5 wrong &middot; last miss VAC2 #3 11-25",
+  "comparable_wrong": "",
+  "vs_latest": "Same build as the real one (expression to words), with brackets plus a step outside them; wordy choices",
+  "asks": "the matching phrase",
+  "easy": [
+   "story",
+   "oo"
+  ],
+  "stop_early": []
+ },
+ "4": {
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "built_on": "Lower 5 QR #29 (70.5%, her x (23 s))",
   "last5": "3/24 wrong &middot; last 5: 0/5 wrong &middot; last miss Official MA #18 11-15",
   "comparable_wrong": "",
-  "vs_latest": "Same build as the real one (X of five tiles, one missing); the line of symmetry is vertical this time (QR12 #4 was horizontal) &middot; Easy skills: symmetry",
+  "vs_latest": "Same build as the real one (X of five tiles, one missing); the line of symmetry is vertical this time (QR12 #4 was horizontal)",
   "asks": "the tile that makes it symmetric",
   "easy": [
    "symm"
   ],
   "stop_early": []
  },
- "6": {
+ "5": {
   "topic": "Area and Perimeter of Complex Polygons",
   "built_on": "Lower 6 QR #30 (69.5%, her x)",
   "last5": "8/44 wrong &middot; last 5: 1/5 wrong &middot; last miss VAC2 #4 11-25",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (right-angle figure with sides to find before adding); new numbers &middot; Easy skills: perimeter and a missing side, subtracting with regrouping",
+  "vs_latest": "Same as the real one (right-angle figure with sides to find before adding); new numbers",
   "asks": "perimeter (all 6 sides)",
   "easy": [
    "perim",
@@ -83,24 +66,24 @@
   ],
   "stop_early": []
  },
- "7": {
+ "6": {
   "topic": "Numerical Patterns",
   "built_on": "Lower 1 MA #21 (67.1%, her x)",
   "last5": "8/32 wrong &middot; last 5: 1/5 wrong &middot; last miss MA6 #19 11-20",
   "comparable_wrong": "",
-  "vs_latest": "Same: the jumps double; a different start and rule look &middot; Easy skills: number pattern terms",
+  "vs_latest": "Same: the jumps double; a different start and rule look",
   "asks": "the next number",
   "easy": [
    "pat"
   ],
   "stop_early": []
  },
- "8": {
+ "7": {
   "topic": "Area and Perimeter of Complex Polygons",
   "built_on": "Lower 4 QR #31 (65.6%, her o)",
   "last5": "8/44 wrong &middot; last 5: 1/5 wrong &middot; last miss VAC2 #4 11-25",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (rectangle + triangle, triangle formula given); the triangle's base must be found first &middot; Easy skills: area of a rectangle, area of a triangle, subtracting with regrouping",
+  "vs_latest": "Same as the real one (rectangle + triangle, triangle formula given); the triangle's base must be found first",
   "asks": "area of the whole figure",
   "easy": [
    "area",
@@ -111,12 +94,12 @@
    "B"
   ]
  },
- "9": {
+ "8": {
   "topic": "Remaining Amount after Reducing by Fractions",
   "built_on": "Lower 1 MA #25 (64.9%, her x)",
   "last5": "5/18 wrong &middot; last 5: 0/5 wrong &middot; last miss MA4 #24 11-06",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (two fractions of two amounts, total left); 2/5 needs two steps &middot; Easy skills: multiply / divide story, subtracting with regrouping",
+  "vs_latest": "Same as the real one (two fractions of two amounts, total left); 2/5 needs two steps",
   "asks": "stickers + cards LEFT",
   "easy": [
    "muldiv",
@@ -127,16 +110,29 @@
    "B"
   ]
  },
- "10": {
+ "9": {
   "topic": "Comparing & Ordering Fractions & Decimals",
   "built_on": "Lower 6 QR #31 (64.4%, her o)",
   "last5": "14/37 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #4 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same build (order fractions with different denominators); 4 numbers, all below 1/2 and within 0.07 of each other, greatest to least &middot; Easy skills: comparing fractions, fraction = decimal = percent",
+  "vs_latest": "Same build (order fractions with different denominators); 4 numbers, all below 1/2 and within 0.07 of each other, greatest to least",
   "asks": "greatest to least",
   "easy": [
    "cmpfrac",
    "equiv"
+  ],
+  "stop_early": []
+ },
+ "10": {
+  "topic": "Counting Multiples within a Range",
+  "built_on": "Lower 5 MA #29 (63.7%, her x (134 s))",
+  "last5": "8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29",
+  "comparable_wrong": "",
+  "vs_latest": "Same as the real one (count multiples in a range) as a story; both ends are multiples, so her shortcut gives a choice",
+  "asks": "how many pages",
+  "easy": [
+   "div",
+   "muldiv"
   ],
   "stop_early": []
  },
@@ -145,8 +141,8 @@
   "built_on": "Lower 5 MA #29 (63.7%, her x (134 s))",
   "last5": "8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (count multiples in a range) as a story; both ends are multiples, so her shortcut gives a choice &middot; Easy skills: divisibility rules, multiply / divide story",
-  "asks": "how many pages",
+  "vs_latest": "Same as the real one (count multiples in a range); both ends are multiples but NOT included, so her shortcut now counts one too many",
+  "asks": "how many multiples",
   "easy": [
    "div",
    "muldiv"
@@ -158,7 +154,7 @@
   "built_on": "Official MA #29 (63.2%, her o)",
   "last5": "8/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA6 #18 11-20",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (a rate per unit, a length in a different unit) &middot; Easy skills: unit conversion, multiply / divide story",
+  "vs_latest": "Same as the real one (a rate per unit, a length in a different unit)",
   "asks": "how many bricks",
   "easy": [
    "unit",
@@ -169,11 +165,54 @@
   ]
  },
  "13": {
+  "topic": "Finding Unit Price",
+  "built_on": "WTE QR #26 (61.9%, her o)",
+  "last5": "3/5 wrong &middot; last 5: 3/5 wrong &middot; last miss QR11 #24 11-17",
+  "comparable_wrong": "",
+  "vs_latest": "Same idea as the real one (a rate for one amount, find another amount); the rate must be found first, with money decimals",
+  "asks": "cost of 14 boxes",
+  "easy": [
+   "muldiv",
+   "decimal"
+  ],
+  "stop_early": [
+   "C"
+  ]
+ },
+ "14": {
+  "topic": "English Unit Conversions",
+  "built_on": "Official MA #29 (63.2%, her o)",
+  "last5": "4/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #23 11-11",
+  "comparable_wrong": "",
+  "vs_latest": "Same build as the real one (a rate per unit, a length in a different unit), with one more step (10 strips first)",
+  "asks": "cost in dollars",
+  "easy": [
+   "unit",
+   "muldiv"
+  ],
+  "stop_early": [
+   "A"
+  ]
+ },
+ "15": {
+  "topic": "Value of Digits",
+  "built_on": "Lower 3 QR #31 (61.6%, her x)",
+  "last5": "5/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #18 11-29",
+  "comparable_wrong": "",
+  "vs_latest": "Same build as the real one she missed (rules box, asks one place); odd and largest this time, and the 0 lands in the asked place",
+  "asks": "the TENS digit",
+  "easy": [
+   "place",
+   "classify"
+  ],
+  "stop_early": []
+ },
+ "16": {
   "topic": "Equivalent Fractions Decimals and Percents",
   "built_on": "Lower 4 MA #30 (60.9%, her o)",
   "last5": "5/35 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #14 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (part of a group as a decimal); the count is not given, and the total is 25, not 10 &middot; Easy skills: the rest of a total, fraction = decimal = percent, subtracting with regrouping",
+  "vs_latest": "Same as the real one (part of a group as a decimal); the count is not given, and the total is 25, not 10",
   "asks": "the part that are herbs (as a decimal)",
   "easy": [
    "rest",
@@ -184,12 +223,12 @@
    "D"
   ]
  },
- "14": {
+ "17": {
   "topic": "Matching Stories to Equations",
   "built_on": "Lower 2 QR #32 (59.4%, her x)",
   "last5": "6/25 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #14 11-27",
   "comparable_wrong": "",
-  "vs_latest": "Same tiles-in-a-rectangle build as the real one (and QR12 #14); asks for the number, not the expression &middot; Easy skills: area of a rectangle, multiply / divide story",
+  "vs_latest": "Same tiles-in-a-rectangle build as the real one (and QR12 #14); asks for the number, not the expression",
   "asks": "how many tiles in all",
   "easy": [
    "area",
@@ -199,12 +238,12 @@
    "A"
   ]
  },
- "15": {
+ "18": {
   "topic": "Comparing & Ordering Fractions & Decimals",
   "built_on": "Lower 1 MA #26 (58.7%, her o)",
   "last5": "14/37 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #4 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (pick a fraction less than / more than a given one), now with two limits, all above 1/2 &middot; Easy skills: comparing fractions, fraction = decimal = percent",
+  "vs_latest": "Same as the real one (pick a fraction less than / more than a given one), now with two limits, all above 1/2",
   "asks": "a thickness between 4/7 and 0.6",
   "easy": [
    "cmpfrac",
@@ -212,12 +251,12 @@
   ],
   "stop_early": []
  },
- "16": {
+ "19": {
   "topic": "Identifying Shapes",
   "built_on": "Lower 5 MA #28 (62.0%, her x)",
   "last5": "3/24 wrong &middot; last 5: 0/5 wrong &middot; last miss Official MA #18 11-15",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real ones (name a quadrilateral, Lower 1 MA #28 on a grid, Lower 5 MA #28 rhombus); a tilted rhombus, not MA7 #12's parallelogram &middot; Easy skills: naming quadrilaterals, points on a coordinate grid",
+  "vs_latest": "Same as the real ones (name a quadrilateral, Lower 1 MA #28 on a grid, Lower 5 MA #28 rhombus); a tilted rhombus, not MA7 #12's parallelogram",
   "asks": "best name for ABCD",
   "easy": [
    "shapes",
@@ -225,26 +264,25 @@
   ],
   "stop_early": []
  },
- "17": {
-  "topic": "Finding MMMR given Bar Graph Data Table",
-  "built_on": "WTE QR #29 (57.4%, her o)",
-  "last5": "2/23 wrong &middot; last 5: 1/5 wrong &middot; last miss Lower 5 MA #17 11-01",
+ "20": {
+  "topic": "Value of Digits",
+  "built_on": "Official QR #36 (57.0%, her x)",
+  "last5": "5/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #18 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same build as the real one (four values, true conclusion about mean / range / comparisons) &middot; Easy skills: mean / range, median, reading a graph or data table",
-  "asks": "the true statement",
+  "vs_latest": "Same build as the real one (rules box, one even digit, asks one place); smallest instead of largest, asks the hundreds place (MA7 asked the ones)",
+  "asks": "the hundreds digit",
   "easy": [
-   "mean",
-   "median",
-   "graph"
+   "place",
+   "classify"
   ],
   "stop_early": []
  },
- "18": {
+ "21": {
   "topic": "Probability of 1 Event, given a List of Items",
   "built_on": "Official QR #34 (57.6%, her x)",
   "last5": "4/33 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #27 11-27",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (unknown count from a probability); 3/7 instead of 1/3 or 1/4, so it takes the \"others\" step &middot; Easy skills: probability from a list, fraction of a group &rarr; possible totals, one-step equations",
+  "vs_latest": "Same as the real one (unknown count from a probability); 3/7 instead of 1/3 or 1/4, so it takes the \"others\" step",
   "asks": "how many purple",
   "easy": [
    "prob",
@@ -255,25 +293,12 @@
    "D"
   ]
  },
- "19": {
-  "topic": "Value of Digits",
-  "built_on": "Official QR #36 (57.0%, her x)",
-  "last5": "5/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #18 11-29",
-  "comparable_wrong": "",
-  "vs_latest": "Same build as the real one (rules box, one even digit, asks one place); smallest instead of largest, asks the hundreds place (MA7 asked the ones) &middot; Easy skills: place value / digit names, odd / even / prime / composite",
-  "asks": "the hundreds digit",
-  "easy": [
-   "place",
-   "classify"
-  ],
-  "stop_early": []
- },
- "20": {
+ "22": {
   "topic": "Adding and Subtracting Decimals",
   "built_on": "Lower 1 QR #29 (56.9%, her x)",
   "last5": "5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step &middot; Easy skills: adding / subtracting decimals, fraction = decimal = percent, multiply / divide story",
+  "vs_latest": "Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step",
   "asks": "how much is left (which range)",
   "easy": [
    "decimal",
@@ -282,44 +307,16 @@
   ],
   "stop_early": []
  },
- "21": {
-  "topic": "Solving for Subsets in a Venn Diagram",
-  "built_on": "Lower 2 MA #23 (85.9%, her o)",
-  "last5": "1/4 wrong &middot; last 5: 1/4 wrong &middot; last miss WTE QR #10 09-05",
-  "comparable_wrong": "",
-  "vs_latest": "Same idea as the real one (overlap from two counts); adds a \"neither\" group &middot; Easy skills: Venn diagram, subtracting with regrouping",
-  "asks": "how many play both",
-  "easy": [
-   "venn",
-   "subzero"
-  ],
-  "stop_early": [
-   "D"
-  ]
- },
- "22": {
+ "23": {
   "topic": "Counting Multiples within a Range",
   "built_on": "Lower 5 MA #29 (63.7%, her x (134 s))",
   "last5": "8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same build as MA7 #22 (both divisors &rarr; LCM, then count in a range), new numbers; the low end is again a multiple &middot; Easy skills: least common multiple, divisibility rules",
+  "vs_latest": "Same build as MA7 #22 (both divisors &rarr; LCM, then count in a range), new numbers; the low end is again a multiple",
   "asks": "how many numbers",
   "easy": [
    "lcm",
    "div"
-  ],
-  "stop_early": []
- },
- "23": {
-  "topic": "Interpreting Linear Equations from Word Problems",
-  "built_on": "Lower 1 QR #33 (54.4%, her x)",
-  "last5": "6/25 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #14 11-27",
-  "comparable_wrong": "",
-  "vs_latest": "Same as the real one (shapes stand for amounts, pick the expression); two operations instead of one &middot; Easy skills: story &harr; equation, multiply / divide story",
-  "asks": "balls for each team",
-  "easy": [
-   "story",
-   "muldiv"
   ],
   "stop_early": []
  },
@@ -328,7 +325,7 @@
   "built_on": "WTE QR #30 (54.1%, her o)",
   "last5": "7/24 wrong &middot; last 5: 2/5 wrong &middot; last miss VAC2 #3 11-25",
   "comparable_wrong": "",
-  "vs_latest": "Same build as the real one (two phrases joined by \"is equal to\"); new numbers, adds \"half\" &middot; Easy skills: story &harr; equation, one-step equations",
+  "vs_latest": "Same build as the real one (two phrases joined by \"is equal to\"); new numbers, adds \"half\"",
   "asks": "the matching equation",
   "easy": [
    "story",
@@ -337,24 +334,26 @@
   "stop_early": []
  },
  "25": {
-  "topic": "Determining Fraction/Percent of Shaded Area, given Figure",
-  "built_on": "Lower 6 QR #37 (51.6%, her o)",
-  "last5": "5/35 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #14 11-29",
+  "topic": "Converting to a Decimal",
+  "built_on": "Lower 2 MA #28 (52.2%, her o)",
+  "last5": "5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (equivalent fraction for the unshaded part) &middot; Easy skills: shaded part of a figure, fraction = decimal = percent",
-  "asks": "the part NOT shaded",
+  "vs_latest": "Same as the real one (a fraction or percent written as a decimal) plus the \"part left\" step; 3/8 needs 3 decimal places",
+  "asks": "part LEFT, as a decimal",
   "easy": [
-   "shade",
-   "equiv"
+   "equiv",
+   "rest"
   ],
-  "stop_early": []
+  "stop_early": [
+   "D"
+  ]
  },
  "26": {
   "topic": "Determining Total Cost",
   "built_on": "Lower 6 MA #30 (50.2%, her x)",
   "last5": "2/15 wrong &middot; last 5: 1/5 wrong &middot; last miss Lower 6 MA #30 11-08",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (a match per dollar on a table of amounts); a half match instead of a full match &middot; Easy skills: total cost from a table, adding / subtracting decimals, reading a graph or data table",
+  "vs_latest": "Same as the real one (a match per dollar on a table of amounts); a half match instead of a full match",
   "asks": "total savings, both people",
   "easy": [
    "cost",
@@ -367,27 +366,27 @@
  },
  "27": {
   "topic": "Estimating Multiplication & Division",
-  "built_on": "WTE QR #33 (49.0%, her x)",
+  "built_on": "Lower 6 QR #36 (50.1%, her x (107 s))",
   "last5": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same: (a &times; b) &divide; c with four ranges; new numbers &middot; Easy skills: rounding to estimate, multiply / divide story",
+  "vs_latest": "Same: a &divide; b &times; c with the same kind of ranges; new numbers",
   "asks": "about how much",
   "easy": [
    "round",
-   "muldiv"
+   "oo"
   ],
   "stop_early": []
  },
  "28": {
   "topic": "Estimating Multiplication & Division",
-  "built_on": "Lower 6 QR #36 (50.1%, her x (107 s))",
+  "built_on": "WTE QR #33 (49.0%, her x)",
   "last5": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same: a &divide; b &times; c with the same kind of ranges; new numbers &middot; Easy skills: rounding to estimate, order of operations (left to right)",
+  "vs_latest": "Same: (a &times; b) &divide; c with four ranges; new numbers",
   "asks": "about how much",
   "easy": [
    "round",
-   "oo"
+   "muldiv"
   ],
   "stop_early": []
  },
@@ -396,7 +395,7 @@
   "built_on": "Lower 1 QR #37 (48.6%, her o)",
   "last5": "4/24 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #9 11-03",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (one shape is 1 or 0 from a \"stays the same\" equation, then compare); the first equation is a plain number one &middot; Easy skills: symbol equations (&square; + &square; = 10, &#9675; &times; &square; = 15), one-step equations",
+  "vs_latest": "Same as the real one (one shape is 1 or 0 from a \"stays the same\" equation, then compare); the first equation is a plain number one",
   "asks": "the greatest value",
   "easy": [
    "sym",
@@ -409,7 +408,7 @@
   "built_on": "Lower 4 QR #36 (48.2%, her x)",
   "last5": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
   "comparable_wrong": "",
-  "vs_latest": "Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward &middot; Easy skills: multiply / divide story, unit conversion",
+  "vs_latest": "Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward",
   "asks": "side length of Cube A",
   "easy": [
    "muldiv",
@@ -420,11 +419,24 @@
   ]
  },
  "31": {
+  "topic": "Estimating Multiplication & Division",
+  "built_on": "Lower 1 QR #32 (43.7%, her o)",
+  "last5": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
+  "comparable_wrong": "",
+  "vs_latest": "Same build as the real one (two decimals, \"about how many times greater\"); wordy choices",
+  "asks": "about how many times greater",
+  "easy": [
+   "round",
+   "place"
+  ],
+  "stop_early": []
+ },
+ "32": {
   "topic": "Comparing Areas",
   "built_on": "Lower 2 QR #38 (41.1%, her x)",
   "last5": "4/11 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #30 11-03",
   "comparable_wrong": "",
-  "vs_latest": "Same build as the real one (square from its area vs a rectangle; areas differ, perimeters equal); new numbers &middot; Easy skills: area of a rectangle, perimeter and a missing side",
+  "vs_latest": "Same build as the real one (square from its area vs a rectangle; areas differ, perimeters equal); new numbers",
   "asks": "the true statement",
   "easy": [
    "area",
@@ -432,12 +444,12 @@
   ],
   "stop_early": []
  },
- "32": {
+ "33": {
   "topic": "Percent Increase Decrease basic",
   "built_on": "Lower 4 QR #38 (40.6%, her x)",
   "last5": "8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29",
   "comparable_wrong": "",
-  "vs_latest": "Same: two changes in a row, answer is a percent change; the two percents are different this time &middot; Easy skills: fraction = decimal = percent, multiply / divide story",
+  "vs_latest": "Same: two changes in a row, answer is a percent change; the two percents are different this time",
   "asks": "percent change from the original",
   "easy": [
    "equiv",
@@ -445,12 +457,12 @@
   ],
   "stop_early": []
  },
- "33": {
+ "34": {
   "topic": "No Remainder when Divided by a given Number",
   "built_on": "Lower 1 MA #29 (39.1%, her x)",
   "last5": "7/25 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #37 11-03",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (person + friends &rarr; divisor, then a divisibility test); 6 people instead of 8 &middot; Easy skills: divisibility rules, multiply / divide story",
+  "vs_latest": "Same as the real one (person + friends &rarr; divisor, then a divisibility test); 6 people instead of 8",
   "asks": "a total that 6 people can share",
   "easy": [
    "div",
@@ -458,12 +470,12 @@
   ],
   "stop_early": []
  },
- "34": {
+ "35": {
   "topic": "Volume of Solids",
   "built_on": "Lower 1 QR #36 (37.2%, her x)",
   "last5": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
   "comparable_wrong": "",
-  "vs_latest": "Same two joined prisms as the real one; one height must be found first, and the answer is a number &middot; Easy skills: perimeter and a missing side, subtracting with regrouping, multiply / divide story",
+  "vs_latest": "Same two joined prisms as the real one; one height must be found first, and the answer is a number",
   "asks": "total volume",
   "easy": [
    "perim",
@@ -474,38 +486,28 @@
    "A"
   ]
  },
- "35": {
-  "topic": "Determining Averages between Points on Number Lines",
-  "built_on": "WTE QR #35 (35.3%, her o)",
-  "last5": "1/9 wrong &middot; last 5: 1/5 wrong &middot; last miss QR4 #26 10-14",
+ "36": {
+  "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
+  "built_on": "Lower 1 MA #30 (35.9%, her x)",
+  "last5": "6/22 wrong &middot; last 5: 2/5 wrong &middot; last miss MA6 #29 11-20",
   "comparable_wrong": "",
-  "vs_latest": "Same as the real one (only the two ends labeled; the answer is off the drawn line) &middot; Easy skills: reading a number line",
-  "asks": "the other number, R",
+  "vs_latest": "Same steps as the real one she missed, run backward (rectangle to square, then perimeter); 196 needs a square number she has to find",
+  "asks": "perimeter of the SQUARE",
   "easy": [
-   "nline"
+   "area",
+   "perim"
   ],
   "stop_early": [
-   "A"
+   "A",
+   "D"
   ]
- },
- "36": {
-  "topic": "Classification of Numbers, given a Set",
-  "built_on": "Lower 2 MA #29 (34.4%, her x)",
-  "last5": "2/11 wrong &middot; last 5: 1/5 wrong &middot; last miss MA5 #21 11-11",
-  "comparable_wrong": "",
-  "vs_latest": "Same build as the real one (two kinds of numbers, what ALWAYS describes the result); sum instead of product &middot; Easy skills: odd / even / prime / composite",
-  "asks": "what the sum always is",
-  "easy": [
-   "classify"
-  ],
-  "stop_early": []
  },
  "37": {
   "topic": "Area and Perimeter of Complex Polygons",
   "built_on": "Lower 1 QR #38 (33.8%, her x)",
   "last5": "8/44 wrong &middot; last 5: 1/5 wrong &middot; last miss VAC2 #4 11-25",
   "comparable_wrong": "",
-  "vs_latest": "Same build as the real one and QR10 #7 (whole perimeter and square perimeter given, triangle asked); new numbers &middot; Easy skills: perimeter and a missing side, subtracting with regrouping",
+  "vs_latest": "Same build as the real one and QR10 #7 (whole perimeter and square perimeter given, triangle asked); new numbers",
   "asks": "perimeter of the triangle",
   "easy": [
    "perim",
@@ -521,7 +523,7 @@
   "built_on": "WTE QR #32 (25.4%, her o)",
   "last5": "4/33 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #27 11-27",
   "comparable_wrong": "",
-  "vs_latest": "Same idea as the real one (\"out of\" means out of the whole); asks for the other group &middot; Easy skills: fraction of a group &rarr; possible totals, multiply / divide story",
+  "vs_latest": "Same idea as the real one (\"out of\" means out of the whole); asks for the other group",
   "asks": "how many are NOT stars",
   "easy": [
    "fracset",

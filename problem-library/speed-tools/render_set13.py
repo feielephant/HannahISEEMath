@@ -240,7 +240,7 @@ for p in P:
 key = head("QR Set 13 Answer Key") + '<body><div class="wrap">'
 key += f'<h1>Quantitative Reasoning Practice — Set 13 · Answer Key</h1><p class="lede">For parent use. Tier, topic, and reference show how each problem connects to Hannah\'s gaps and past practice.</p>'
 M = json.load(open(os.path.join(HERE, 'set13_mapping.json')))
-key += '<div class="card"><div style="font-weight:600;margin-bottom:6px">Plan summary: all 38 problems are built on real last-third problems, on topics she still misses. Each one also carries skills from the real tests\' EASY first third as steps (listed per problem as Easy skills). Her record = misses / tries on the topic, misses in the last 5 tries, last miss</div><div class="logwrap" style="max-height:none;overflow-x:auto"><table class="data"><tr><th>#</th><th>Skill</th><th>Built on</th><th>Her record</th><th>Asks for</th><th>vs. the real one</th></tr>'
+key += '<div class="card"><div style="font-weight:600;margin-bottom:6px">Plan summary: all 38 problems are built on real last-third problems, on topics she has not secured yet (a miss in her last 5 tries or a high miss rate). Topics she has clearly secured were left out (revised 12/1). Her record = misses / tries on the topic, misses in the last 5 tries, last miss</div><div class="logwrap" style="max-height:none;overflow-x:auto"><table class="data"><tr><th>#</th><th>Skill</th><th>Built on</th><th>Her record</th><th>Asks for</th><th>vs. the real one</th></tr>'
 for n in range(1, N + 1):
     m = M[str(n)]
     key += f"<tr><td>{n}</td><td>{m['topic']}</td><td>{m['built_on']}</td><td>{m['last5']}</td><td>{m['asks']}</td><td>{m['vs_latest']}</td></tr>"

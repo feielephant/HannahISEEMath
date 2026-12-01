@@ -218,29 +218,6 @@ add('Translating Math Expressions', 'TRANS', 'WTE QR #30', 54.1, 'o', ['story', 
     '"4 times a number" = 4 &times; n; "3 less than" that = (4 &times; n) &minus; 3. "Half the number" = n &divide; 2; "8 more than" that = (n &divide; 2) + 8.',
     'Same build as the real one (two phrases joined by "is equal to"); new numbers, adds "half"', free=True)
 
-# ======================= 16-17 patterns =======================
-s16 = [2, 5, 11, 23, 47]
-assert [b - a for a, b in zip(s16, s16[1:])] == [3, 6, 12, 24] and s16[-1] + 48 == 95 == 2 * 47 + 1
-add('Numerical Patterns', 'PAT', 'Lower 1 MA #21', 67.1, 'x', ['pat'],
-    'Use the number pattern to answer the question.<div style="margin:8px 0;font-size:1.15em;letter-spacing:0.15em">2&nbsp; 5&nbsp; 11&nbsp; 23&nbsp; 47&nbsp; __</div>What is the next number in the pattern?',
-    ['71', '83', '94', '95'], '95',
-    {'71': 'Added the last jump (24) again (like her pick on the real one)', '94': 'Doubled the last number but forgot the +1', '83': 'Made each jump 12 more than the last (24 + 12 = 36)'},
-    'the next number',
-    'Jumps: +3, +6, +12, +24. Each jump doubles, so the next jump is +48: 47 + 48 = 95. (Same as "double, then add 1".)',
-    'Same: the jumps double; a different start and rule look')
-
-w17 = [150, 136, 123, 111, 100]
-d = [a - b for a, b in zip(w17, w17[1:])]
-assert d == [14, 13, 12, 11] and 100 - 10 - 9 == 81 and 100 - 11 - 11 == 78
-add('Patterns in Data Tables and Lists', 'IO', 'Lower 5 MA #24', 75.0, 'o', ['table', 'subzero'],
-    'Water is drained from a tank. The table shows how many liters of water are left in the tank every 5 minutes. If the pattern continues, how many liters will be left after 30 minutes?',
-    ['78 liters', '81 liters', '89 liters', '90 liters'], '81 liters',
-    {'78 liters': 'Kept taking away 11 each time (missed that the drop shrinks)', '89 liters': 'Took away 11 once more and stopped at 25 minutes', '90 liters': 'Stopped early: this is 25 minutes'},
-    'liters after 30 minutes',
-    'Drops: 14, 13, 12, 11, so the next drops are 10 and 9. 25 minutes: 100 &minus; 10 = 90. 30 minutes: 90 &minus; 9 = 81.',
-    'Same as the real one (tank table, shrinking drops); asks two steps past the table',
-    table(['Time (minutes)'] + [str(t) for t in range(0, 25, 5)], [['Water left (liters)'] + [str(x) for x in w17]], 'WATER IN THE TANK'))
-
 # ======================= 18-19 volume =======================
 assert 5 ** 3 == 125 and 10 // 5 == 2 and 1000 // 125 == 8
 add('Comparing Volume of Cubes', 'CUBE', 'Lower 4 QR #36', 48.2, 'x', ['muldiv', 'unit'],
@@ -376,74 +353,6 @@ add('Identifying Shapes', 'SHAPES', 'Lower 5 MA #28', 62.0, 'x', ['shapes', 'coo
     'Each side goes 3 across and 2 up or down, so all 4 sides are the same length and opposite sides are parallel. The shape is 6 wide and 4 tall, so the corners are not right angles: not a square. A quadrilateral with 4 equal sides is a rhombus.',
     'Same as the real ones (name a quadrilateral, Lower 1 MA #28 on a grid, Lower 5 MA #28 rhombus); a tilted rhombus, not MA7 #12\'s parallelogram', qgrid(), order_pct=58.0)
 
-# ======================= 25-27 number sense =======================
-primes = [p for p in range(3, 60) if all(p % k for k in range(2, p))]
-sums = {p + e for p in primes for e in range(4, 40, 2)}
-assert all(s_ % 2 == 1 for s_ in sums) and 3 + 4 == 7 and 5 + 4 == 9
-add('Classification of Numbers, given a Set', 'NUMPROP', 'Lower 2 MA #29', 34.4, 'x', ['classify'],
-    'Two numbers are greater than 2. One is a prime number and the other is an even number. What will always describe the SUM of the two numbers?',
-    ['odd number', 'even number', 'prime number', 'composite number'], 'odd number',
-    {'even number': 'Thought "prime + even" stays even', 'prime number': 'Tried one example (3 + 4 = 7) and stopped; 5 + 4 = 9 is not prime',
-     'composite number': 'Used the real one\'s answer (it was a product); 3 + 4 = 7 is not composite'},
-    'what the sum always is',
-    'Every prime greater than 2 is odd. Odd + even = odd, every time. "Prime" and "composite" each fail for some pair (3 + 4 = 7, 5 + 4 = 9).',
-    'Same build as the real one (two kinds of numbers, what ALWAYS describes the result); sum instead of product', free=True)
-
-ok26 = [n for n in (1004, 2013, 3126, 4015) if n % 6 == 0]
-assert ok26 == [3126] and 4015 % 5 == 0 and 1004 % 4 == 0 and 2013 % 3 == 0
-add('No Remainder when Divided by a given Number', 'DIV', 'Lower 1 MA #29', 39.1, 'x', ['div', 'muldiv'],
-    'Rosa and 5 of her friends shared a box of stickers equally. No stickers were left over. Which number could be the total number of stickers in the box?',
-    ['1,004', '2,013', '3,126', '4,015'], '3,126',
-    {'1,004': 'Divisible by 4, not by 6 (digits add to 5)', '2,013': 'Divisible by 3 but odd, so not by 6', '4,015': 'Shared among 5 instead of 6 (Rosa + 5 friends = 6 people)'},
-    'a total that 6 people can share',
-    'Rosa and 5 friends = 6 people, so the total must be divisible by 6: even AND digits add to a multiple of 3. 3,126 is even and 3 + 1 + 2 + 6 = 12. (3,126 &divide; 6 = 521.)',
-    'Same as the real one (person + friends &rarr; divisor, then a divisibility test); 6 people instead of 8')
-
-assert (15 + 17) - (28 - 4) == 8
-add('Solving for Subsets in a Venn Diagram', 'VENN', 'Lower 2 MA #23', 85.9, 'o', ['venn', 'subzero'],
-    'There are 28 students in a class. 15 students play soccer, 17 students play basketball, and 4 students play neither sport. How many students play both soccer and basketball?',
-    ['4', '8', '12', '24'], '8',
-    {'4': 'Forgot the 4 who play neither (15 + 17 &minus; 28)', '12': 'Used 32 &minus; 28 + 8 or guessed a middle value', '24': 'Stopped early: students who play at least one sport'},
-    'how many play both',
-    'Students who play at least one sport: 28 &minus; 4 = 24. Soccer + basketball counts 15 + 17 = 32, which counts the "both" students twice: 32 &minus; 24 = 8.',
-    'Same idea as the real one (overlap from two counts); adds a "neither" group', order_pct=56.5)
-
-# ======================= 28 data statements =======================
-pm = {'Ana': 24, 'Ben': 15, 'Cara': 31, 'Dev': 20}
-vals = sorted(pm.values()); mean = F(sum(vals), 4); med = F(vals[1] + vals[2], 2); rng = vals[-1] - vals[0]
-assert mean == F(45, 2) and 22 < mean < 23 and not (rng < pm['Ben']) and pm['Cara'] != 2 * pm['Ben'] and not (med > mean)
-add('Finding MMMR given Bar Graph Data Table', 'MMMR', 'WTE QR #29', 57.4, 'o', ['mean', 'median', 'graph'],
-    'Four students recorded how many minutes they practiced piano one evening. Based on the table, which conclusion is true?',
-    ['The mean is between 22 and 23 minutes.', 'The range is less than the number of minutes Ben practiced.', 'Cara practiced twice as long as Ben.', 'The median is greater than the mean.'],
-    'The mean is between 22 and 23 minutes.',
-    {'The range is less than the number of minutes Ben practiced.': 'Range 31 &minus; 15 = 16, which is more than 15', 'Cara practiced twice as long as Ben.': 'Close but not equal: 2 &times; 15 = 30, Cara 31',
-     'The median is greater than the mean.': 'Median (20 + 24) &divide; 2 = 22 is LESS than 22.5'},
-    'the true statement',
-    'Total 24 + 15 + 31 + 20 = 90, mean 90 &divide; 4 = 22.5 (between 22 and 23). Range 31 &minus; 15 = 16. Median: 15, 20, 24, 31 &rarr; (20 + 24) &divide; 2 = 22.',
-    'Same build as the real one (four values, true conclusion about mean / range / comparisons)',
-    table(['Student', 'Minutes'], [[k, v] for k, v in pm.items()], 'PIANO PRACTICE'), free=True)
-
-# ======================= 29 number line =======================
-def nline():
-    x0, step, y = 30, 34, 40
-    g = f'<line x1="{x0-20}" y1="{y}" x2="{x0+8*step+20}" y2="{y}" stroke="currentColor" stroke-width="1.8"/>'
-    g += f'<polygon points="{x0-24},{y} {x0-14},{y-5} {x0-14},{y+5}" fill="currentColor"/><polygon points="{x0+8*step+24},{y} {x0+8*step+14},{y-5} {x0+8*step+14},{y+5}" fill="currentColor"/>'
-    for i in range(9):
-        g += f'<line x1="{x0+i*step}" y1="{y-7}" x2="{x0+i*step}" y2="{y+7}" stroke="currentColor" stroke-width="1.5"/>'
-    g += txt(x0, y + 26, '8') + txt(x0 + 8 * step, y + 26, '40')
-    g += f'<circle cx="{x0+1*step}" cy="{y}" r="4.5" fill="currentColor"/>' + txt(x0 + 1 * step, y - 14, 'Q', 15)
-    g += f'<circle cx="{x0+6*step}" cy="{y}" r="4.5" fill="currentColor"/>' + txt(x0 + 6 * step, y - 14, 'P', 15)
-    return svg(x0 + 8 * step + 40, 80, g)
-tick = F(40 - 8, 8); Q_ = 8 + tick; P_ = 8 + 6 * tick
-assert (tick, Q_, P_) == (4, 12, 32) and 2 * P_ - Q_ == 52
-add('Determining Averages between Points on Number Lines', 'NUMLINE', 'WTE QR #35', 35.3, 'o', ['nline'],
-    'The tick marks on the number line are evenly spaced. P is the average of Q and another number, R. What is the value of R?',
-    ['20', '22', '44', '52'], '52',
-    {'20': 'Stopped early: the distance from Q to P', '22': 'Found the average of Q and P instead', '44': 'Added Q and P'},
-    'the other number, R',
-    'From 8 to 40 is 32 in 8 jumps, so each jump is 4. Q = 12 and P = 32. P is halfway between Q and R, so R is as far past P as Q is before it: 32 + 20 = 52 (past the end of the line).',
-    'Same as the real one (only the two ends labeled; the answer is off the drawn line)', nline())
-
 # ======================= 30-32 units, money, decimals =======================
 assert 54 // 3 * 4 == 72 and 54 * 4 == 216 and 54 * 3 == 162
 add('Multi-step unit conversion (off-by-10, multi-step)', 'MSUNIT', 'Official MA #29', 63.2, 'o', ['unit', 'muldiv'],
@@ -477,47 +386,6 @@ add('Adding and Subtracting Decimals', 'DEC', 'Lower 1 QR #29', 56.9, 'x', ['dec
     '3 glasses &times; 1/4 liter = 3/4 liter = 0.75 liter. 2.6 &minus; 0.75 = 1.85 liters, which is between 1 1/2 and 2.',
     'Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step')
 
-# ======================= 33 story expression =======================
-add('Interpreting Linear Equations from Word Problems', 'STORY', 'Lower 1 QR #33', 54.4, 'x', ['story', 'muldiv'],
-    'A coach buys &square; bags of balls. Each bag holds &#9675; balls. She shares all the balls equally among &#9651; teams. Which expression represents the number of balls each team gets?',
-    ['(&square; &times; &#9675;) &divide; &#9651;', '(&square; + &#9675;) &divide; &#9651;', '&square; &times; &#9675; &times; &#9651;', '&#9651; &divide; (&square; &times; &#9675;)'],
-    '(&square; &times; &#9675;) &divide; &#9651;',
-    {'(&square; + &#9675;) &divide; &#9651;': 'Added bags and balls (like her real-test slip: adding the two counts)', '&square; &times; &#9675; &times; &#9651;': 'Multiplied by the teams instead of sharing',
-     '&#9651; &divide; (&square; &times; &#9675;)': 'Divided the wrong way'},
-    'balls for each team',
-    'All the balls: &square; bags &times; &#9675; balls = &square; &times; &#9675;. Shared among &#9651; teams: (&square; &times; &#9675;) &divide; &#9651;.',
-    'Same as the real one (shapes stand for amounts, pick the expression); two operations instead of one', free=True)
-
-# ======================= 34 pictograph =======================
-icons = {'A': 4, 'B': 6, 'C': 3, 'D': 5, 'E': 7}
-books = sorted(v * 6 for v in icons.values())
-assert books[2] == 30 and sorted(icons.values())[2] == 5 and icons['C'] * 6 == 18 and sum(icons.values()) * 6 == 150
-def picto():
-    book = '&#128216;'
-    rows = ''.join(f'<div class="pictorow"><span class="piclabel">Class {k}</span><span class="picicons">{book * v}</span></div>' for k, v in icons.items())
-    return f'<div class="pictograph"><div style="font-weight:600;margin-bottom:4px">BOOKS READ IN MAY</div>{rows}<div class="pictokey">Key: {book} = 6 books</div></div>'
-add('Interpreting Pictographs', 'PICTO', 'Lower 4 MA #24', 84.9, 'o', ['picto', 'median'],
-    'The pictograph shows how many books five classes read in May. What is the median number of books read by the classes?',
-    ['5', '6', '18', '30'], '30',
-    {'5': 'Stopped early: the median number of pictures, not books', '18': 'Took the middle class in the list (Class C) without putting them in order', '6': 'Gave the key (6 books for each picture)'},
-    'median number of BOOKS',
-    'Books: A 24, B 36, C 18, D 30, E 42. In order: 18, 24, 30, 36, 42. The middle one is 30.',
-    'Same as the real one (median from a graph); a pictograph with a key, so each count must be multiplied first', picto())
-
-# ======================= 35 unshaded part =======================
-def shgrid():
-    c = 26; R, C = 4, 6; sh = {(0, 1), (0, 4), (1, 0), (1, 3), (2, 2), (2, 5), (3, 1), (3, 4)}
-    assert len(sh) == 8
-    g = ''.join(f'<rect x="{1+k*c}" y="{1+r*c}" width="{c}" height="{c}" fill="{"currentColor" if (r, k) in sh else "none"}" fill-opacity="0.45" stroke="currentColor" stroke-width="1.2"/>' for r in range(R) for k in range(C))
-    return svg(C * c + 2, R * c + 2, g)
-assert F(24 - 8, 24) == F(2, 3)
-add('Determining Fraction/Percent of Shaded Area, given Figure', 'EQUIV', 'Lower 6 QR #37', 51.6, 'o', ['shade', 'equiv'],
-    'The rectangle shown is divided into equal parts. Which fraction is equivalent to the part of the rectangle that is NOT shaded?',
-    [frac(1, 3), frac(1, 2), frac(2, 3), frac(3, 4)], frac(2, 3),
-    {frac(1, 3): 'The SHADED part (8 of 24)', frac(1, 2): 'Compared shaded to unshaded (8 to 16) instead of to the whole', frac(3, 4): 'Picked a familiar fraction close to the look (format-fit guess)'},
-    'the part NOT shaded',
-    '24 equal squares, 8 shaded, so 16 are not shaded. 16 out of 24 = 2/3.', 'Same as the real one (equivalent fraction for the unshaded part)', shgrid())
-
 # ======================= 36 symbols =======================
 sq = 18 // 3; tr = 1; ci = 2 * sq
 vals36 = {'A': sq * tr, 'B': F(ci, sq), 'C': ci - tr, 'D': sq + tr}
@@ -540,11 +408,117 @@ add('Remaining Amount after Reducing by Fractions', 'REMFRAC', 'Lower 1 MA #25',
     'Stickers: 1/3 of 18 = 6 given away, 12 left. Cards: 1/5 of 25 = 5, so 2/5 = 10 given away, 15 left. In all: 12 + 15 = 27.',
     'Same as the real one (two fractions of two amounts, total left); 2/5 needs two steps')
 
+# ======================= kept: pattern + no remainder =======================
+s16 = [2, 5, 11, 23, 47]
+assert [b - a for a, b in zip(s16, s16[1:])] == [3, 6, 12, 24] and s16[-1] + 48 == 95 == 2 * 47 + 1
+add('Numerical Patterns', 'PAT', 'Lower 1 MA #21', 67.1, 'x', ['pat'],
+    'Use the number pattern to answer the question.<div style="margin:8px 0;font-size:1.15em;letter-spacing:0.15em">2&nbsp; 5&nbsp; 11&nbsp; 23&nbsp; 47&nbsp; __</div>What is the next number in the pattern?',
+    ['71', '83', '94', '95'], '95',
+    {'71': 'Added the last jump (24) again (like her pick on the real one)', '94': 'Doubled the last number but forgot the +1', '83': 'Made each jump 12 more than the last (24 + 12 = 36)'},
+    'the next number',
+    'Jumps: +3, +6, +12, +24. Each jump doubles, so the next jump is +48: 47 + 48 = 95. (Same as "double, then add 1".)',
+    'Same: the jumps double; a different start and rule look')
+
+
+ok26 = [n for n in (1004, 2013, 3126, 4015) if n % 6 == 0]
+assert ok26 == [3126] and 4015 % 5 == 0 and 1004 % 4 == 0 and 2013 % 3 == 0
+add('No Remainder when Divided by a given Number', 'DIV', 'Lower 1 MA #29', 39.1, 'x', ['div', 'muldiv'],
+    'Rosa and 5 of her friends shared a box of stickers equally. No stickers were left over. Which number could be the total number of stickers in the box?',
+    ['1,004', '2,013', '3,126', '4,015'], '3,126',
+    {'1,004': 'Divisible by 4, not by 6 (digits add to 5)', '2,013': 'Divisible by 3 but odd, so not by 6', '4,015': 'Shared among 5 instead of 6 (Rosa + 5 friends = 6 people)'},
+    'a total that 6 people can share',
+    'Rosa and 5 friends = 6 people, so the total must be divisible by 6: even AND digits add to a multiple of 3. 3,126 is even and 3 + 1 + 2 + 6 = 12. (3,126 &divide; 6 = 521.)',
+    'Same as the real one (person + friends &rarr; divisor, then a divisibility test); 6 people instead of 8')
+
+
+# ======================= swap 12/1: unit price =======================
+assert F(560, 8) == 70 and 14 * F(70, 100) == F(98, 10) and F(56, 10) + F(7, 10) == F(63, 10)
+add('Finding Unit Price', 'UNITPRICE', 'WTE QR #26', 61.9, 'o', ['muldiv', 'decimal'],
+    'A store sells 8 juice boxes for $5.60. At the same price for each box, how much do 14 juice boxes cost?',
+    ['$0.70', '$6.30', '$9.80', '$11.60'], '$9.80',
+    {'$0.70': 'Stopped early: the price of ONE box', '$6.30': 'Added the price of just one more box', '$11.60': 'Added $1 for each of the 6 extra boxes'},
+    'cost of 14 boxes',
+    'One box: $5.60 &divide; 8 = $0.70. Then 14 boxes: 14 &times; $0.70 = $9.80.',
+    'Same idea as the real one (a rate for one amount, find another amount); the rate must be found first, with money decimals', free=True)
+
+# ======================= swap 12/1: English units + cost =======================
+assert 10 * 18 == 180 and 180 // 36 == 5 and 5 * 3 == 15 and 18 * 3 == 54
+add('English Unit Conversions', 'UNIT', 'Official MA #29', 63.2, 'o', ['unit', 'muldiv'],
+    'Fabric costs $3 for each yard. Ana needs 10 strips of fabric, and each strip is 18 inches long. How much will the fabric cost? (1 yard = 36 inches)',
+    ['$5', '$15', '$30', '$54'], '$15',
+    {'$5': 'Stopped early: 5 is the number of YARDS', '$30': 'Paid $3 for each strip as if a strip were a yard', '$54': 'Multiplied 18 inches by $3 without changing to yards'},
+    'cost in dollars',
+    '10 strips &times; 18 inches = 180 inches. 180 &divide; 36 = 5 yards. 5 &times; $3 = $15.',
+    'Same build as the real one (a rate per unit, a length in a different unit), with one more step (10 strips first)')
+
+# ======================= swap 12/1: converting to a decimal =======================
+assert 1 - F(5, 8) == F(375, 1000)
+add('Converting to a Decimal', 'DEC', 'Lower 2 MA #28', 52.2, 'o', ['equiv', 'rest'],
+    'Leo has run ' + frac(5, 8) + ' of a race. Which decimal shows the part of the race he still has LEFT to run?',
+    ['0.3', '0.375', '0.38', '0.625'], '0.375',
+    {'0.625': 'Stopped early: the part he already RAN (5/8)', '0.38': 'Wrote 3/8 as 0.38 by copying the digits (format-fit)', '0.3': 'Wrote 3/8 as 0.3 (just the top number)'},
+    'part LEFT, as a decimal',
+    'Left: 1 &minus; 5/8 = 3/8. 3/8 = 3 &divide; 8 = 0.375 (1/8 = 0.125, so 3/8 = 3 &times; 0.125).',
+    'Same as the real one (a fraction or percent written as a decimal) plus the "part left" step; 3/8 needs 3 decimal places')
+
+# ======================= swap 12/1: digits rules box =======================
+from itertools import permutations
+nums = [int(''.join(p)) for p in permutations('03689') if p[0] != '0']
+big_odd = max(n for n in nums if n % 2); big_any = max(nums); small_odd = min(n for n in nums if n % 2)
+assert (big_odd, big_any, small_odd) == (98603, 98630, 30689) and str(big_odd)[3] == '0' and str(big_any)[3] == '3' and str(small_odd)[3] == '8' and str(big_odd)[2] == '6'
+add('Value of Digits', 'DIGIT', 'Lower 3 QR #31', 61.6, 'x', ['place', 'classify'],
+    'Ana wrote a new number using all the guidelines below and the digits 0, 3, 6, 8, and 9.' +
+    rules_box('The number must have 5 digits.', 'Each digit is used one time only.', 'The number must be odd.', 'The number must be the largest possible number.') +
+    'What digit is in the tens place of Ana\'s number?',
+    ['0', '3', '6', '8'], '0',
+    {'3': 'Forgot "odd": 98,630 is the largest, but it is even', '8': 'Made the SMALLEST odd number (30,689)', '6': 'Gave the hundreds place, not the tens'},
+    'the TENS digit',
+    'Largest means big digits first, but the number must be odd, so it must end in 3 or 9. Keep 9 for the front and end with 3: 98,603. The tens digit is 0.',
+    'Same build as the real one she missed (rules box, asks one place); odd and largest this time, and the 0 lands in the asked place')
+
+# ======================= swap 12/1: expression -> phrase =======================
+add('Translating Math Expressions', 'TRANS', 'Lower 2 QR #28', 72.4, 'o', ['story', 'oo'],
+    'Which phrase is represented by the expression 6 &times; (35 &minus; 17) + 4?',
+    ['4 more than 6 times the difference of 35 and 17', '6 times 4 more than the difference of 35 and 17', '4 more than the difference of 6 times 35 and 17', '4 more than 6 times the sum of 35 and 17'],
+    '4 more than 6 times the difference of 35 and 17',
+    {'6 times 4 more than the difference of 35 and 17': 'Multiplied after adding 4: that is 6 &times; (35 &minus; 17 + 4)', '4 more than the difference of 6 times 35 and 17': 'Dropped the brackets: 6 &times; 35 &minus; 17 + 4', '4 more than 6 times the sum of 35 and 17': '"Difference" means subtract, not add'},
+    'the matching phrase',
+    'Inside the brackets first: the difference of 35 and 17. Then 6 times it. Then 4 more.',
+    'Same build as the real one (expression to words), with brackets plus a step outside them; wordy choices', free=True)
+
+# ======================= swap 12/1: rectangle -> square =======================
+assert 28 * 7 == 196 == 14 * 14 and 4 * 14 == 56 and 2 * (28 + 7) == 70
+add('Finding Area/Perimeter of Rectangle, given Length & Width', 'RECT', 'Lower 1 MA #30', 35.9, 'x', ['area', 'perim'],
+    'A rectangle is 28 centimeters long and 7 centimeters wide. A square has the same area as the rectangle. What is the perimeter of the square in centimeters?',
+    ['14', '56', '70', '196'], '56',
+    {'14': 'Stopped early: the side of the square', '70': 'Gave the perimeter of the RECTANGLE', '196': 'Stopped early: the area'},
+    'perimeter of the SQUARE',
+    'Area of the rectangle: 28 &times; 7 = 196. The square\'s side: 14 &times; 14 = 196, so the side is 14. Perimeter: 4 &times; 14 = 56.',
+    'Same steps as the real one she missed, run backward (rectangle to square, then perimeter); 196 needs a square number she has to find')
+
+# ======================= swap 12/1: multiples, "greater than / less than" =======================
+m7 = [k for k in range(49, 100) if k % 4 == 0]
+assert len(m7) == 12 and m7[0] == 52 and m7[-1] == 96 and 100 // 4 - 48 // 4 == 13 and (96 - 52) // 4 == 11
+add('Counting Multiples within a Range', 'MULT', 'Lower 5 MA #29', 63.7, 'x (134 s)', ['div', 'muldiv'],
+    'How many whole numbers are greater than 48 and less than 100 and are multiples of 4?',
+    ['11', '12', '13', '14'], '12',
+    {'13': 'Shortcut 100 &divide; 4 &minus; 48 &divide; 4 = 13 counts 100, but 100 is not LESS than 100', '14': 'Counted both 48 and 100', '11': '(96 &minus; 52) &divide; 4 = 11 forgets to count the first one'},
+    'how many multiples',
+    'The multiples of 4 between them start at 52 and end at 96 (48 and 100 are not included). 52 = 4 &times; 13 and 96 = 4 &times; 24, so 24 &minus; 13 + 1 = 12.',
+    'Same as the real one (count multiples in a range); both ends are multiples but NOT included, so her shortcut now counts one too many')
+
+# ======================= swap 12/1: how many times greater =======================
+assert 400 * 19.8 < 8214.5 < 450 * 19.8
+add('Estimating Multiplication & Division', 'EST', 'Lower 1 QR #32', 43.7, 'o', ['round', 'place'],
+    'A teacher writes two numbers on the board. First number: 19.8. Second number: 8,214.5. Which statement about the two numbers is true?',
+    ['The second number is about 40 times greater than the first number.', 'The second number is about 400 times greater than the first number.', 'The second number is about 800 times greater than the first number.', 'The second number is about 4,000 times greater than the first number.'],
+    'The second number is about 400 times greater than the first number.',
+    {'The second number is about 40 times greater than the first number.': 'Lost a zero: 8,000 &divide; 20 is 400, not 40', 'The second number is about 800 times greater than the first number.': 'Rounded 19.8 to 10 instead of 20', 'The second number is about 4,000 times greater than the first number.': 'Added a zero (counted the decimal digits as whole digits)'},
+    'about how many times greater',
+    'Round: 19.8 is about 20 and 8,214.5 is about 8,000. 8,000 &divide; 20 = 400.',
+    'Same build as the real one (two decimals, "about how many times greater"); wordy choices', free=True)
+
 assert len(P) == 38, len(P)
-# ---- coverage of the EASY skill list ----
-cov = Counter(e for p in P for e in p['easy'])
-missing = [k for k in EASY if k not in cov]
-assert not missing, missing
 # ---- no topic group more than 3 times ----
 assert max(Counter(p['topic'] for p in P).values()) <= 3
 
@@ -584,11 +558,11 @@ for n, p in enumerate(P, 1):
     easy = ', '.join(EASY[e] for e in p['easy'])
     out.append({'n': n, 'tier': 'Hard', 'topic': p['topic'], 'q': p['q'], 'choices': dict(zip('ABCD', p['ch'])), 'correct': p['correct'],
                 'key': f'<b>Answer: {p["correct"]}.</b> <i>The question asks for: {p["asks"]}.</i> {p["key"]} <br>Wrong choices: {tagline}',
-                'ref': f'Topic: {p["topic"]} &middot; Built on: {p["ref"]} (last third, {p["pct"]}% right; her result: {p["her"]}) &middot; Easy skills inside: {easy} &middot; Her record: {p["record"]} &middot; Compared with the real one: {p["vs"]}',
+                'ref': f'Topic: {p["topic"]} &middot; Built on: {p["ref"]} (last third, {p["pct"]}% right; her result: {p["her"]}) &middot; Her record: {p["record"]} &middot; Compared with the real one: {p["vs"]}',
                 'diagram': p['diagram'], 'gid': None, 'ma_idx': None, 'easy': p['easy'], 'tags': {"ABCD"[p['ch'].index(c)]: v for c, v in p['tags'].items()}})
 json.dump(out, open(os.path.join(HERE, 'set13_problems.json'), 'w'), indent=1)
 json.dump({str(o['n']): dict(topic=o['topic'], built_on=f"{P[o['n']-1]['ref']} ({P[o['n']-1]['pct']}%, her {P[o['n']-1]['her']})", last5=P[o['n']-1]['record'],
-           comparable_wrong='', vs_latest=P[o['n']-1]['vs'] + ' &middot; Easy skills: ' + ', '.join(EASY[e] for e in P[o['n']-1]['easy']), asks=P[o['n']-1]['asks'],
+           comparable_wrong='', vs_latest=P[o['n']-1]['vs'], asks=P[o['n']-1]['asks'],
            easy=P[o['n']-1]['easy'], stop_early=[L for L, v in o['tags'].items() if v.startswith('Stopped early')]) for o in out},
           open(os.path.join(HERE, 'set13_mapping.json'), 'w'), indent=1)
-print('easy coverage:', dict(cov))
+print('topics:', Counter(p['topic'] for p in P).most_common(6))
