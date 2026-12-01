@@ -2547,6 +2547,524 @@
      "21": "2026-11-29: her method is floor(160/6) - floor(120/6) = 26 - 20 = 6; misses 120 because the low end is a multiple (needs +1)."
     }
    }
+  },
+  {
+   "set_no": 13,
+   "date_built": "2026-12-01",
+   "builder": "speed-tools/build_set13.py",
+   "minutes": 35,
+   "topics": [
+    "Interpreting Pictographs",
+    "Probability of 1 Event, given a List of Items",
+    "Patterns in Data Tables and Lists",
+    "Percent Increase Decrease basic",
+    "Shape Construction & Symmetry in 2-D Figures",
+    "Area and Perimeter of Complex Polygons",
+    "Numerical Patterns",
+    "Area and Perimeter of Complex Polygons",
+    "Remaining Amount after Reducing by Fractions",
+    "Comparing & Ordering Fractions & Decimals",
+    "Counting Multiples within a Range",
+    "Multi-step unit conversion (off-by-10, multi-step)",
+    "Equivalent Fractions Decimals and Percents",
+    "Matching Stories to Equations",
+    "Comparing & Ordering Fractions & Decimals",
+    "Identifying Shapes",
+    "Finding MMMR given Bar Graph Data Table",
+    "Probability of 1 Event, given a List of Items",
+    "Value of Digits",
+    "Adding and Subtracting Decimals",
+    "Solving for Subsets in a Venn Diagram",
+    "Counting Multiples within a Range",
+    "Interpreting Linear Equations from Word Problems",
+    "Translating Math Expressions",
+    "Determining Fraction/Percent of Shaded Area, given Figure",
+    "Determining Total Cost",
+    "Estimating Multiplication & Division",
+    "Estimating Multiplication & Division",
+    "Algebra with Geometric Shapes",
+    "Comparing Volume of Cubes",
+    "Comparing Areas",
+    "Percent Increase Decrease basic",
+    "No Remainder when Divided by a given Number",
+    "Volume of Solids",
+    "Determining Averages between Points on Number Lines",
+    "Classification of Numbers, given a Set",
+    "Area and Perimeter of Complex Polygons",
+    "Finding Ratios given Probability"
+   ],
+   "answers": "DDBAADDCDACBBDBBABDCBBAACCACCACACBDADD",
+   "built_with": "Parent 12/1 (9 days before the Dec 10 retest): ALL hard, every problem built on a REAL last-third problem; because hard problems are multi-step, their steps must also cover the skill points of the real tests' EASY first third (QR #1-12 / MA #1-10). 34 easy skill points listed in build_set13.py EASY; every one is carried by at least one problem (asserted). Topics from her 12/1 metrics (recent misses: ordering, percent, count multiples, estimates, digits, probability, stories, perimeter, symmetry, quadrilateral names). Near-copy check run against all earlier sets; fixed 3 (MA7 #12 parallelogram -> rhombus, QR10 #7 house numbers, QR10 #9 / MA4 redo #6 fraction-left numbers).",
+   "built_on_by_problem": {
+    "1": "Lower 4 MA #24 (84.9%, her o)",
+    "2": "Lower 5 QR #28 (76.2%, her o)",
+    "3": "Lower 5 MA #24 (75.0%, her o)",
+    "4": "Lower 6 MA #28 (74.6%, her x)",
+    "5": "Lower 5 QR #29 (70.5%, her x (23 s))",
+    "6": "Lower 6 QR #30 (69.5%, her x)",
+    "7": "Lower 1 MA #21 (67.1%, her x)",
+    "8": "Lower 4 QR #31 (65.6%, her o)",
+    "9": "Lower 1 MA #25 (64.9%, her x)",
+    "10": "Lower 6 QR #31 (64.4%, her o)",
+    "11": "Lower 5 MA #29 (63.7%, her x (134 s))",
+    "12": "Official MA #29 (63.2%, her o)",
+    "13": "Lower 4 MA #30 (60.9%, her o)",
+    "14": "Lower 2 QR #32 (59.4%, her x)",
+    "15": "Lower 1 MA #26 (58.7%, her o)",
+    "16": "Lower 5 MA #28 (62.0%, her x)",
+    "17": "WTE QR #29 (57.4%, her o)",
+    "18": "Official QR #34 (57.6%, her x)",
+    "19": "Official QR #36 (57.0%, her x)",
+    "20": "Lower 1 QR #29 (56.9%, her x)",
+    "21": "Lower 2 MA #23 (85.9%, her o)",
+    "22": "Lower 5 MA #29 (63.7%, her x (134 s))",
+    "23": "Lower 1 QR #33 (54.4%, her x)",
+    "24": "WTE QR #30 (54.1%, her o)",
+    "25": "Lower 6 QR #37 (51.6%, her o)",
+    "26": "Lower 6 MA #30 (50.2%, her x)",
+    "27": "WTE QR #33 (49.0%, her x)",
+    "28": "Lower 6 QR #36 (50.1%, her x (107 s))",
+    "29": "Lower 1 QR #37 (48.6%, her o)",
+    "30": "Lower 4 QR #36 (48.2%, her x)",
+    "31": "Lower 2 QR #38 (41.1%, her x)",
+    "32": "Lower 4 QR #38 (40.6%, her x)",
+    "33": "Lower 1 MA #29 (39.1%, her x)",
+    "34": "Lower 1 QR #36 (37.2%, her x)",
+    "35": "WTE QR #35 (35.3%, her o)",
+    "36": "Lower 2 MA #29 (34.4%, her x)",
+    "37": "Lower 1 QR #38 (33.8%, her x)",
+    "38": "WTE QR #32 (25.4%, her o)"
+   },
+   "records_by_problem": {
+    "1": "8/31 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #5 11-03",
+    "2": "4/33 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #27 11-27",
+    "3": "4/16 wrong &middot; last 5: 1/5 wrong &middot; last miss QR10 #5 11-10",
+    "4": "8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29",
+    "5": "3/24 wrong &middot; last 5: 0/5 wrong &middot; last miss Official MA #18 11-15",
+    "6": "8/44 wrong &middot; last 5: 1/5 wrong &middot; last miss VAC2 #4 11-25",
+    "7": "8/32 wrong &middot; last 5: 1/5 wrong &middot; last miss MA6 #19 11-20",
+    "8": "8/44 wrong &middot; last 5: 1/5 wrong &middot; last miss VAC2 #4 11-25",
+    "9": "5/18 wrong &middot; last 5: 0/5 wrong &middot; last miss MA4 #24 11-06",
+    "10": "14/37 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #4 11-29",
+    "11": "8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29",
+    "12": "8/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA6 #18 11-20",
+    "13": "5/35 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #14 11-29",
+    "14": "6/25 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #14 11-27",
+    "15": "14/37 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #4 11-29",
+    "16": "3/24 wrong &middot; last 5: 0/5 wrong &middot; last miss Official MA #18 11-15",
+    "17": "2/23 wrong &middot; last 5: 1/5 wrong &middot; last miss Lower 5 MA #17 11-01",
+    "18": "4/33 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #27 11-27",
+    "19": "5/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #18 11-29",
+    "20": "5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11",
+    "21": "1/4 wrong &middot; last 5: 1/4 wrong &middot; last miss WTE QR #10 09-05",
+    "22": "8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29",
+    "23": "6/25 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #14 11-27",
+    "24": "7/24 wrong &middot; last 5: 2/5 wrong &middot; last miss VAC2 #3 11-25",
+    "25": "5/35 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #14 11-29",
+    "26": "2/15 wrong &middot; last 5: 1/5 wrong &middot; last miss Lower 6 MA #30 11-08",
+    "27": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
+    "28": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
+    "29": "4/24 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #9 11-03",
+    "30": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
+    "31": "4/11 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #30 11-03",
+    "32": "8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29",
+    "33": "7/25 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #37 11-03",
+    "34": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
+    "35": "1/9 wrong &middot; last 5: 1/5 wrong &middot; last miss QR4 #26 10-14",
+    "36": "2/11 wrong &middot; last 5: 1/5 wrong &middot; last miss MA5 #21 11-11",
+    "37": "8/44 wrong &middot; last 5: 1/5 wrong &middot; last miss VAC2 #4 11-25",
+    "38": "4/33 wrong &middot; last 5: 1/5 wrong &middot; last miss QR12 #27 11-27"
+   },
+   "easy_skills_by_problem": {
+    "1": [
+     "picto",
+     "median"
+    ],
+    "2": [
+     "prob",
+     "rest",
+     "equiv"
+    ],
+    "3": [
+     "table",
+     "subzero"
+    ],
+    "4": [
+     "equiv",
+     "subzero"
+    ],
+    "5": [
+     "symm"
+    ],
+    "6": [
+     "perim",
+     "subzero"
+    ],
+    "7": [
+     "pat"
+    ],
+    "8": [
+     "area",
+     "tri",
+     "subzero"
+    ],
+    "9": [
+     "muldiv",
+     "subzero"
+    ],
+    "10": [
+     "cmpfrac",
+     "equiv"
+    ],
+    "11": [
+     "div",
+     "muldiv"
+    ],
+    "12": [
+     "unit",
+     "muldiv"
+    ],
+    "13": [
+     "rest",
+     "equiv",
+     "subzero"
+    ],
+    "14": [
+     "area",
+     "muldiv"
+    ],
+    "15": [
+     "cmpfrac",
+     "equiv"
+    ],
+    "16": [
+     "shapes",
+     "coord"
+    ],
+    "17": [
+     "mean",
+     "median",
+     "graph"
+    ],
+    "18": [
+     "prob",
+     "fracset",
+     "eq1"
+    ],
+    "19": [
+     "place",
+     "classify"
+    ],
+    "20": [
+     "decimal",
+     "equiv",
+     "muldiv"
+    ],
+    "21": [
+     "venn",
+     "subzero"
+    ],
+    "22": [
+     "lcm",
+     "div"
+    ],
+    "23": [
+     "story",
+     "muldiv"
+    ],
+    "24": [
+     "story",
+     "eq1"
+    ],
+    "25": [
+     "shade",
+     "equiv"
+    ],
+    "26": [
+     "cost",
+     "decimal",
+     "graph"
+    ],
+    "27": [
+     "round",
+     "muldiv"
+    ],
+    "28": [
+     "round",
+     "oo"
+    ],
+    "29": [
+     "sym",
+     "eq1"
+    ],
+    "30": [
+     "muldiv",
+     "unit"
+    ],
+    "31": [
+     "area",
+     "perim"
+    ],
+    "32": [
+     "equiv",
+     "muldiv"
+    ],
+    "33": [
+     "div",
+     "muldiv"
+    ],
+    "34": [
+     "perim",
+     "subzero",
+     "muldiv"
+    ],
+    "35": [
+     "nline"
+    ],
+    "36": [
+     "classify"
+    ],
+    "37": [
+     "perim",
+     "subzero"
+    ],
+    "38": [
+     "fracset",
+     "muldiv"
+    ]
+   },
+   "difficulty_vs_original": {
+    "1": "Same as the real one (median from a graph); a pictograph with a key, so each count must be multiplied first &middot; Easy skills: pictograph with a key, median",
+    "2": "Same as the real one (seats, the rest, percent); 80 seats, so the count is not the percent &middot; Easy skills: probability from a list, the rest of a total, fraction = decimal = percent",
+    "3": "Same as the real one (tank table, shrinking drops); asks two steps past the table &middot; Easy skills: rule from a table / input-output, subtracting with regrouping",
+    "4": "Same idea as the real one (discount, regular price, percent); this time the percent is asked (QR12 asked the regular price, MA7 the sale price) &middot; Easy skills: fraction = decimal = percent, subtracting with regrouping",
+    "5": "Same build as the real one (X of five tiles, one missing); the line of symmetry is vertical this time (QR12 #4 was horizontal) &middot; Easy skills: symmetry",
+    "6": "Same as the real one (right-angle figure with sides to find before adding); new numbers &middot; Easy skills: perimeter and a missing side, subtracting with regrouping",
+    "7": "Same: the jumps double; a different start and rule look &middot; Easy skills: number pattern terms",
+    "8": "Same as the real one (rectangle + triangle, triangle formula given); the triangle's base must be found first &middot; Easy skills: area of a rectangle, area of a triangle, subtracting with regrouping",
+    "9": "Same as the real one (two fractions of two amounts, total left); 2/5 needs two steps &middot; Easy skills: multiply / divide story, subtracting with regrouping",
+    "10": "Same build (order fractions with different denominators); 4 numbers, all below 1/2 and within 0.07 of each other, greatest to least &middot; Easy skills: comparing fractions, fraction = decimal = percent",
+    "11": "Same as the real one (count multiples in a range) as a story; both ends are multiples, so her shortcut gives a choice &middot; Easy skills: divisibility rules, multiply / divide story",
+    "12": "Same as the real one (a rate per unit, a length in a different unit) &middot; Easy skills: unit conversion, multiply / divide story",
+    "13": "Same as the real one (part of a group as a decimal); the count is not given, and the total is 25, not 10 &middot; Easy skills: the rest of a total, fraction = decimal = percent, subtracting with regrouping",
+    "14": "Same tiles-in-a-rectangle build as the real one (and QR12 #14); asks for the number, not the expression &middot; Easy skills: area of a rectangle, multiply / divide story",
+    "15": "Same as the real one (pick a fraction less than / more than a given one), now with two limits, all above 1/2 &middot; Easy skills: comparing fractions, fraction = decimal = percent",
+    "16": "Same as the real ones (name a quadrilateral, Lower 1 MA #28 on a grid, Lower 5 MA #28 rhombus); a tilted rhombus, not MA7 #12's parallelogram &middot; Easy skills: naming quadrilaterals, points on a coordinate grid",
+    "17": "Same build as the real one (four values, true conclusion about mean / range / comparisons) &middot; Easy skills: mean / range, median, reading a graph or data table",
+    "18": "Same as the real one (unknown count from a probability); 3/7 instead of 1/3 or 1/4, so it takes the \"others\" step &middot; Easy skills: probability from a list, fraction of a group &rarr; possible totals, one-step equations",
+    "19": "Same build as the real one (rules box, one even digit, asks one place); smallest instead of largest, asks the hundreds place (MA7 asked the ones) &middot; Easy skills: place value / digit names, odd / even / prime / composite",
+    "20": "Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step &middot; Easy skills: adding / subtracting decimals, fraction = decimal = percent, multiply / divide story",
+    "21": "Same idea as the real one (overlap from two counts); adds a \"neither\" group &middot; Easy skills: Venn diagram, subtracting with regrouping",
+    "22": "Same build as MA7 #22 (both divisors &rarr; LCM, then count in a range), new numbers; the low end is again a multiple &middot; Easy skills: least common multiple, divisibility rules",
+    "23": "Same as the real one (shapes stand for amounts, pick the expression); two operations instead of one &middot; Easy skills: story &harr; equation, multiply / divide story",
+    "24": "Same build as the real one (two phrases joined by \"is equal to\"); new numbers, adds \"half\" &middot; Easy skills: story &harr; equation, one-step equations",
+    "25": "Same as the real one (equivalent fraction for the unshaded part) &middot; Easy skills: shaded part of a figure, fraction = decimal = percent",
+    "26": "Same as the real one (a match per dollar on a table of amounts); a half match instead of a full match &middot; Easy skills: total cost from a table, adding / subtracting decimals, reading a graph or data table",
+    "27": "Same: (a &times; b) &divide; c with four ranges; new numbers &middot; Easy skills: rounding to estimate, multiply / divide story",
+    "28": "Same: a &divide; b &times; c with the same kind of ranges; new numbers &middot; Easy skills: rounding to estimate, order of operations (left to right)",
+    "29": "Same as the real one (one shape is 1 or 0 from a \"stays the same\" equation, then compare); the first equation is a plain number one &middot; Easy skills: symbol equations (&square; + &square; = 10, &#9675; &times; &square; = 15), one-step equations",
+    "30": "Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward &middot; Easy skills: multiply / divide story, unit conversion",
+    "31": "Same build as the real one (square from its area vs a rectangle; areas differ, perimeters equal); new numbers &middot; Easy skills: area of a rectangle, perimeter and a missing side",
+    "32": "Same: two changes in a row, answer is a percent change; the two percents are different this time &middot; Easy skills: fraction = decimal = percent, multiply / divide story",
+    "33": "Same as the real one (person + friends &rarr; divisor, then a divisibility test); 6 people instead of 8 &middot; Easy skills: divisibility rules, multiply / divide story",
+    "34": "Same two joined prisms as the real one; one height must be found first, and the answer is a number &middot; Easy skills: perimeter and a missing side, subtracting with regrouping, multiply / divide story",
+    "35": "Same as the real one (only the two ends labeled; the answer is off the drawn line) &middot; Easy skills: reading a number line",
+    "36": "Same build as the real one (two kinds of numbers, what ALWAYS describes the result); sum instead of product &middot; Easy skills: odd / even / prime / composite",
+    "37": "Same build as the real one and QR10 #7 (whole perimeter and square perimeter given, triangle asked); new numbers &middot; Easy skills: perimeter and a missing side, subtracting with regrouping",
+    "38": "Same idea as the real one (\"out of\" means out of the whole); asks for the other group &middot; Easy skills: fraction of a group &rarr; possible totals, multiply / divide story"
+   },
+   "choice_tags": {
+    "1": {
+     "A": "Stopped early: the median number of pictures, not books",
+     "C": "Took the middle class in the list (Class C) without putting them in order",
+     "B": "Gave the key (6 books for each picture)"
+    },
+    "2": {
+     "A": "Used the aisle count as a percent",
+     "B": "Probability of an AISLE seat",
+     "C": "Used the middle-seat count as a percent (52 out of 80 is not 52%)"
+    },
+    "3": {
+     "A": "Kept taking away 11 each time (missed that the drop shrinks)",
+     "C": "Took away 11 once more and stopped at 25 minutes",
+     "D": "Stopped early: this is 25 minutes"
+    },
+    "4": {
+     "D": "Compared the regular price with the sale price (40 &divide; 30)",
+     "B": "Divided $10 by the SALE price ($30) instead of the regular price",
+     "C": "Gave the sale price as a percent of the regular price"
+    },
+    "5": {
+     "B": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
+     "C": "Flipped it top to bottom instead of left to right",
+     "D": "Copied the top-right tile"
+    },
+    "6": {
+     "A": "Added only the labeled sides",
+     "B": "Left out the unlabeled 7-mile side",
+     "C": "Left out the unlabeled 5-mile side"
+    },
+    "7": {
+     "A": "Added the last jump (24) again (like her pick on the real one)",
+     "C": "Doubled the last number but forgot the +1",
+     "B": "Made each jump 12 more than the last (24 + 12 = 36)"
+    },
+    "8": {
+     "A": "Treated the whole figure as one triangle (10 &times; 5 &divide; 2)",
+     "B": "Stopped early: only the rectangle",
+     "D": "Forgot to divide the triangle by 2"
+    },
+    "9": {
+     "A": "Stopped early: only the stickers left",
+     "B": "Stopped early: only the cards left",
+     "C": "Gave the number given AWAY (6 + 10)"
+    },
+    "10": {
+     "B": "Right order, wrong direction (least to greatest)",
+     "C": "Swapped 2/5 and 3/8 (her MA7 #4-type slip: close numbers on the same side of 1/2)",
+     "D": "Swapped 5/12 and 2/5 (0.42 and 0.40)"
+    },
+    "11": {
+     "A": "Missed both ends (84 and 140)",
+     "B": "Her shortcut 140 &divide; 7 &minus; 84 &divide; 7 = 20 &minus; 12: leaves out page 84",
+     "D": "Counted one too many (77 or 147)"
+    },
+    "12": {
+     "A": "Stopped early: the path in yards",
+     "C": "Multiplied by 3 instead of dividing",
+     "D": "Skipped the change to yards (54 &times; 4)"
+    },
+    "13": {
+     "A": "Wrote the count 5 as hundredths (format-fit: 5 &rarr; 0.05)",
+     "C": "Wrote the count 5 as tenths",
+     "D": "Stopped early: the number of herbs, not the part"
+    },
+    "14": {
+     "A": "Stopped early: tiles in one row (or one column)",
+     "B": "Added the row and the column (12 + 12)",
+     "C": "Multiplied the 12 tiles across by the tile height 5 instead of by the 12 tiles up"
+    },
+    "15": {
+     "A": "Thinner than Edan's (0.556 &lt; 0.571): close numbers above 1/2 swapped",
+     "C": "3/5 = 0.6 exactly, not thinner than 0.6",
+     "D": "Thicker than 0.6 (0.625)"
+    },
+    "16": {
+     "A": "All 4 sides are equal, but the corners are not right angles (the shape is wider than it is tall)",
+     "D": "True, but not the BEST name: all 4 sides are equal, so rhombus is more exact (her real-test mix-up of quadrilateral names)",
+     "C": "Saw one pair of parallel sides; both pairs are parallel"
+    },
+    "17": {
+     "B": "Range 31 &minus; 15 = 16, which is more than 15",
+     "C": "Close but not equal: 2 &times; 15 = 30, Cara 31",
+     "D": "Median (20 + 24) &divide; 2 = 22 is LESS than 22.5"
+    },
+    "18": {
+     "A": "Used the 7 in 3/7 as the count",
+     "C": "Gave the number of OTHER markers",
+     "D": "Stopped early: this is the total"
+    },
+    "19": {
+     "B": "Gave the ones digit",
+     "C": "Left out \"even\": 14,579 has 5 in the hundreds place",
+     "A": "Gave the first (ten-thousands) digit"
+    },
+    "20": {
+     "A": "Took away 1 1/2 or more",
+     "B": "Took away 3 &times; 0.4 (read 1/4 as 0.4)",
+     "D": "Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)"
+    },
+    "21": {
+     "A": "Forgot the 4 who play neither (15 + 17 &minus; 28)",
+     "C": "Used 32 &minus; 28 + 8 or guessed a middle value",
+     "D": "Stopped early: students who play at least one sport"
+    },
+    "22": {
+     "A": "Her shortcut 90 &divide; 15 &minus; 30 &divide; 15 = 6 &minus; 2: leaves out 30",
+     "C": "Counted 15 too (it is below 30)",
+     "D": "Counted the numbers divisible by 3 only"
+    },
+    "23": {
+     "B": "Added bags and balls (like her real-test slip: adding the two counts)",
+     "C": "Multiplied by the teams instead of sharing",
+     "D": "Divided the wrong way"
+    },
+    "24": {
+     "B": "\"3 less than\" written in the order heard (the real one's trap)",
+     "C": "Half written as 2 times",
+     "D": "Took 3 away before multiplying"
+    },
+    "25": {
+     "A": "The SHADED part (8 of 24)",
+     "B": "Compared shaded to unshaded (8 to 16) instead of to the whole",
+     "D": "Picked a familiar fraction close to the look (format-fit guess)"
+    },
+    "26": {
+     "A": "Only the grandmother's money",
+     "B": "Stopped early: only Sam's money",
+     "D": "Matched dollar for dollar (doubled) instead of 50 cents per dollar"
+    },
+    "27": {
+     "D": "Rounded 30 down to 15",
+     "B": "Rounded 30 down to 20 (like her pick on the real one)",
+     "C": "Rounded 62 up to 70 and 30 down to 20"
+    },
+    "28": {
+     "A": "Rounded 75 &divide; 19 down to 2",
+     "B": "Rounded 75 &divide; 19 down to 3 (her MA7 #14-type slip: 90 &divide; 17 to 7)",
+     "D": "Rounded 75 &divide; 19 up to 5"
+    },
+    "29": {
+     "A": "= 6 (&#9651; = 1, so &square; stays the same)",
+     "B": "= 2",
+     "D": "= 7: the biggest if &#9675; is taken as 6 instead of 12"
+    },
+    "30": {
+     "B": "Stopped early: 5 Cube A's fit along one side",
+     "C": "Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side",
+     "D": "Divided 125 by 10"
+    },
+    "31": {
+     "D": "Areas are 81 and 72: not the same",
+     "A": "Backward: 81 is more than 72",
+     "B": "Guessed that the longer room has the longer perimeter"
+    },
+    "32": {
+     "D": "Added the percents (+10 &minus; 20)",
+     "B": "Right size, wrong direction (her pick on the real one)",
+     "C": "Used only the last change"
+    },
+    "33": {
+     "A": "Divisible by 4, not by 6 (digits add to 5)",
+     "B": "Divisible by 3 but odd, so not by 6",
+     "D": "Shared among 5 instead of 6 (Rosa + 5 friends = 6 people)"
+    },
+    "34": {
+     "A": "Stopped early: only the bottom prism",
+     "C": "Used the full height 6 for the top prism",
+     "D": "Treated it as one box (8 &times; 3 &times; 6)"
+    },
+    "35": {
+     "A": "Stopped early: the distance from Q to P",
+     "B": "Found the average of Q and P instead",
+     "C": "Added Q and P"
+    },
+    "36": {
+     "B": "Thought \"prime + even\" stays even",
+     "C": "Tried one example (3 + 4 = 7) and stopped; 5 + 4 = 9 is not prime",
+     "D": "Used the real one's answer (it was a product); 3 + 4 = 7 is not composite"
+    },
+    "37": {
+     "A": "Subtracted the two perimeters (38 &minus; 28)",
+     "B": "Stopped early: only the two slanted sides",
+     "C": "Stopped early: the three outside square sides (3 &times; 7)"
+    },
+    "38": {
+     "B": "Stars, not \"not stars\" (10 of 24)",
+     "C": "Used the 12 as a count: 12 is the whole, not the part",
+     "A": "Used the 5 in 5/12 as a count"
+    }
+   }
   }
  ],
  "rotation_notes": {
