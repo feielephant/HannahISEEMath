@@ -229,6 +229,16 @@
   "since1025": "3/8",
   "total": "6/14"
  },
+ "EVALPCT": {
+  "real_mid": 0,
+  "real_last": 0,
+  "real_wrong": "0/0",
+  "last_done": "MA5 #8 11-11",
+  "last_wrong": "MA5 #8 11-11",
+  "last5": "2/2",
+  "since1025": "2/2",
+  "total": "2/2"
+ },
  "DEC": {
   "real_mid": 0,
   "real_last": 0,

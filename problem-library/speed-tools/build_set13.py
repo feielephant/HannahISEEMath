@@ -222,14 +222,14 @@ add('Translating Math Expressions', 'TRANS', 'WTE QR #30', 54.1, 'o', ['story', 
     'Same build as the real one (two phrases joined by "is equal to"); new numbers, adds "half"', free=True)
 
 # ======================= 18-19 volume =======================
-assert 5 ** 3 == 125 and 10 // 5 == 2 and 1000 // 125 == 8
-add('Comparing Volume of Cubes', 'CUBE', 'Lower 4 QR #36', 48.2, 'x', ['muldiv', 'unit'],
-    'Cube B has sides that are 10 centimeters long. Exactly 125 of the smaller Cube A fit inside Cube B with no gaps. How long is each side of Cube A?',
-    ['2 centimeters', '5 centimeters', '8 centimeters', '12.5 centimeters'], '2 centimeters',
-    {'5 centimeters': 'Stopped early: 5 Cube A\'s fit along one side', '8 centimeters': 'Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side', '12.5 centimeters': 'Divided 125 by 10'},
-    'side length of Cube A',
-    '125 = 5 &times; 5 &times; 5, so 5 Cube A\'s fit along each side of Cube B. 10 &divide; 5 = 2 centimeters.',
-    'Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward')
+assert (2 ** 3) == 8 and 8 - 3 == 5 and 3 ** 3 == 27 and 5 * 27 == 135 and 6 ** 3 - 3 * 27 == 135
+add('Comparing Volume of Cubes', 'CUBE', 'Lower 4 QR #36', 48.2, 'x', ['muldiv', 'subzero'],
+    'Cube A has edges that are 3 inches long. Cube B is 2 times as wide as Cube A. Leo fills Cube B with as many Cube A\'s as will fit. Then he takes 3 of the Cube A\'s out. What is the total volume, in cubic inches, of the Cube A\'s that are still inside Cube B?',
+    ['5', '81', '135', '216'], '135',
+    {'5': 'Stopped early: 5 is how many Cube A\'s are left, not their volume', '81': 'Gave the volume of the 3 cubes taken OUT', '216': 'Gave the volume of all of Cube B'},
+    'VOLUME of the cubes left',
+    'Step 1: 2 times as wide means 2 along each edge, so 2 &times; 2 &times; 2 = 8 Cube A\'s fit. Step 2: 8 &minus; 3 = 5 are left. Step 3: each Cube A is 3 &times; 3 &times; 3 = 27 cubic inches, so 5 &times; 27 = 135. Check: Cube B is 6 &times; 6 &times; 6 = 216, and 216 &minus; 3 &times; 27 = 135.',
+    'Same multi-step build as MA7 #15, which she missed on 11/29 (stopped at the count); scale idea from the real one she missed', free=True)
 
 pr = joined_prisms_svg(3, 4, 8, 2, 3, sc=17).replace('font-size="11"', 'font-size="14"')
 pr_hidden = re.sub(r'<text [^>]*text-anchor="end"[^>]*>4</text>', '', pr, count=1)
@@ -244,16 +244,16 @@ add('Volume of Solids', 'CUBE', 'Lower 1 QR #36', 37.2, 'x', ['perim', 'subzero'
     'Same two joined prisms as the real one; one height must be found first, and the answer is a number', pr_hidden)
 
 # ======================= 20-22, 38 area and perimeter =======================
-assert 9 * 9 == 81 and 6 * 12 == 72 and 4 * 9 == 2 * (6 + 12) == 36
+assert 60 // 4 == 15 and 15 * 15 == 225 and 24 * 9 == 216 and 225 - 216 == 9 and 2 * (24 + 9) == 66 and 216 - 60 == 156
 add('Comparing Areas', 'AREAS', 'Lower 2 QR #38', 41.1, 'x', ['area', 'perim'],
-    'The floor of Room A is a square with an area of 81 square feet. The floor of Room B is a rectangle that is 6 feet wide and 12 feet long. Which statement correctly compares the floors of the two rooms?',
-    ['The area of Room A is the same as the area of Room B.', 'The area of Room A is less than the area of Room B.', 'The perimeter of Room A is less than the perimeter of Room B.', 'The perimeter of Room A is equal to the perimeter of Room B.'],
-    'The perimeter of Room A is equal to the perimeter of Room B.',
-    {'The area of Room A is the same as the area of Room B.': 'Areas are 81 and 72: not the same', 'The area of Room A is less than the area of Room B.': 'Backward: 81 is more than 72',
-     'The perimeter of Room A is less than the perimeter of Room B.': 'Guessed that the longer room has the longer perimeter'},
-    'the true statement',
-    'Room A: side 9 (9 &times; 9 = 81), area 81, perimeter 4 &times; 9 = 36. Room B: area 6 &times; 12 = 72, perimeter 6 + 12 + 6 + 12 = 36. The perimeters are equal.',
-    'Same build as the real one (square from its area vs a rectangle; areas differ, perimeters equal); new numbers', free=True)
+    'Playground A is a square with a perimeter of 60 feet. Playground B is a rectangle that is 24 feet long and 9 feet wide. Which statement correctly compares the two playgrounds?',
+    ['The area of Playground A is 9 square feet greater than the area of Playground B.', 'The area of Playground B is 156 square feet greater than the area of Playground A.', 'The two playgrounds have the same perimeter.', 'The perimeter of Playground A is 6 feet greater than the perimeter of Playground B.'],
+    'The area of Playground A is 9 square feet greater than the area of Playground B.',
+    {'The area of Playground B is 156 square feet greater than the area of Playground A.': 'Used the PERIMETER 60 as Playground A\'s area (216 &minus; 60)', 'The two playgrounds have the same perimeter.': 'Playground B\'s perimeter is 2 &times; (24 + 9) = 66, not 60',
+     'The perimeter of Playground A is 6 feet greater than the perimeter of Playground B.': 'Right difference, wrong direction: Playground B\'s is 6 feet greater'},
+    'the true comparison',
+    'Playground A: side 60 &divide; 4 = 15, area 15 &times; 15 = 225. Playground B: area 24 &times; 9 = 216, perimeter 2 &times; (24 + 9) = 66. 225 &minus; 216 = 9, so Playground A has 9 square feet more.',
+    'Same build as the real one and as QR9 #30, which she missed (the square starts from its PERIMETER, not its area); wordy choices', free=True)
 
 def house():
     s = 13; x0, y0 = 30, 130; side = 7 * s
@@ -331,30 +331,19 @@ add('Shape Construction & Symmetry in 2-D Figures', 'SHAPES', 'Lower 5 QR #29', 
     'Same build as the real one (X of five tiles, one missing); the line of symmetry is vertical this time (QR12 #4 was horizontal)', free=True)
 
 # ======================= 24 quadrilateral on a grid =======================
-def qgrid():
-    s = 30; W, H = 8, 6; x0, y0 = 30, 15
-    g = ''.join(f'<line x1="{x0+i*s}" y1="{y0}" x2="{x0+i*s}" y2="{y0+H*s}" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>' for i in range(W + 1))
-    g += ''.join(f'<line x1="{x0}" y1="{y0+j*s}" x2="{x0+W*s}" y2="{y0+j*s}" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>' for j in range(H + 1))
-    g += f'<line x1="{x0}" y1="{y0+H*s}" x2="{x0+W*s}" y2="{y0+H*s}" stroke="currentColor" stroke-width="1.8"/><line x1="{x0}" y1="{y0}" x2="{x0}" y2="{y0+H*s}" stroke="currentColor" stroke-width="1.8"/>'
-    g += ''.join(txt(x0 + i * s, y0 + H * s + 16, str(i), 12) for i in range(W + 1)) + ''.join(txt(x0 - 10, y0 + (H - j) * s + 4, str(j), 12) for j in range(1, H + 1))
-    for name, (x, y), dx, dy in (('A', (1, 3), -14, 5), ('B', (4, 5), 0, -12), ('C', (7, 3), 14, 5), ('D', (4, 1), 0, 20)):
-        g += f'<circle cx="{x0+x*s}" cy="{y0+(H-y)*s}" r="4" fill="currentColor"/>' + txt(x0 + x * s + dx, y0 + (H - y) * s + dy, name, 14)
-    return svg(x0 + W * s + 20, y0 + H * s + 26, g)
-A_, B_, C_, D_ = (1, 3), (4, 5), (7, 3), (4, 1)
-vec = lambda p, q: (q[0] - p[0], q[1] - p[1])
-assert vec(A_, B_) == vec(D_, C_) and vec(A_, D_) == vec(B_, C_)                      # two pairs of parallel sides
-sq_len = lambda v: v[0] ** 2 + v[1] ** 2
-assert len({sq_len(vec(A_, B_)), sq_len(vec(B_, C_)), sq_len(vec(C_, D_)), sq_len(vec(D_, A_))}) == 1   # all 4 sides equal (13 = 2x2 + 3x3)
-assert vec(A_, B_)[0] * vec(A_, D_)[0] + vec(A_, B_)[1] * vec(A_, D_)[1] != 0           # no right angle: not a square
-assert sq_len(vec(A_, C_)) != sq_len(vec(B_, D_))                                     # diagonals 6 and 4
-add('Identifying Shapes', 'SHAPES', 'Lower 5 MA #28', 62.0, 'x', ['shapes', 'coord'],
-    'The points A(1, 3), B(4, 5), C(7, 3), and D(4, 1) are the vertices of a quadrilateral, as shown on the grid. Which term best describes the quadrilateral ABCD?',
-    ['square', 'rhombus', 'trapezoid', 'parallelogram'], 'rhombus',
-    {'square': 'All 4 sides are equal, but the corners are not right angles (the shape is wider than it is tall)', 'parallelogram': 'True, but not the BEST name: all 4 sides are equal, so rhombus is more exact (her real-test mix-up of quadrilateral names)',
-     'trapezoid': 'Saw one pair of parallel sides; both pairs are parallel'},
-    'best name for ABCD',
-    'Each side goes 3 across and 2 up or down, so all 4 sides are the same length and opposite sides are parallel. The shape is 6 wide and 4 tall, so the corners are not right angles: not a square. A quadrilateral with 4 equal sides is a rhombus.',
-    'Same as the real ones (name a quadrilateral, Lower 1 MA #28 on a grid, Lower 5 MA #28 rhombus); a tilted rhombus, not MA7 #12\'s parallelogram', qgrid(), order_pct=58.0)
+pm = {'Ana': 24, 'Ben': 15, 'Cara': 31, 'Dev': 20}
+vals = sorted(pm.values()); mean = F(sum(vals), 4); med = F(vals[1] + vals[2], 2); rng = vals[-1] - vals[0]
+assert mean == F(45, 2) and 22 < mean < 23 and not (rng < pm['Ben']) and pm['Cara'] != 2 * pm['Ben'] and not (med > mean)
+add('Finding MMMR given Bar Graph Data Table', 'MMMR', 'WTE QR #29', 57.4, 'o', ['mean', 'median', 'graph'],
+    'Four students recorded how many minutes they practiced piano one evening. Based on the table, which conclusion is true?',
+    ['The mean is between 22 and 23 minutes.', 'The range is less than the number of minutes Ben practiced.', 'Cara practiced twice as long as Ben.', 'The median is greater than the mean.'],
+    'The mean is between 22 and 23 minutes.',
+    {'The range is less than the number of minutes Ben practiced.': 'Range 31 &minus; 15 = 16, which is more than 15', 'Cara practiced twice as long as Ben.': 'Close but not equal: 2 &times; 15 = 30, Cara 31',
+     'The median is greater than the mean.': 'Median (20 + 24) &divide; 2 = 22 is LESS than 22.5'},
+    'the true statement',
+    'Total 24 + 15 + 31 + 20 = 90, mean 90 &divide; 4 = 22.5 (between 22 and 23). Range 31 &minus; 15 = 16. Median: 15, 20, 24, 31 &rarr; (20 + 24) &divide; 2 = 22.',
+    'Same build as the real one (four values, true conclusion about mean / range / comparisons)',
+    table(['Student', 'Minutes'], [[k, v] for k, v in pm.items()], 'PIANO PRACTICE'), free=True)
 
 # ======================= 30-32 units, money, decimals =======================
 assert 54 // 3 * 4 == 72 and 54 * 4 == 216 and 54 * 3 == 162
@@ -390,26 +379,26 @@ add('Adding and Subtracting Decimals', 'DEC', 'Lower 1 QR #29', 56.9, 'x', ['dec
     'Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step')
 
 # ======================= 36 symbols =======================
-sq = 18 // 3; tr = 1; ci = 2 * sq
-vals36 = {'A': sq * tr, 'B': F(ci, sq), 'C': ci - tr, 'D': sq + tr}
-assert tr * sq == sq and ci - sq == sq and max(vals36, key=vals36.get) == 'C' and vals36 == {'A': 6, 'B': 3 - 1, 'C': 11, 'D': 7}
+sq28 = 12 // 2; tr28 = 1; ci28 = 0
+v28 = {'A': sq28 * ci28, 'B': sq28 - tr28, 'C': tr28 + ci28, 'D': F(sq28, tr28)}
+assert tr28 * sq28 == sq28 and F(ci28, sq28) == 0 and min(v28, key=v28.get) == 'A' and v28 == {'A': 0, 'B': 5, 'C': 1, 'D': 6}
 add('Algebra with Geometric Shapes', 'SYM', 'Lower 1 QR #37', 48.6, 'o', ['sym', 'eq1'],
-    'If &square; + &square; + &square; = 18, &#9651; &times; &square; = &square;, and &#9675; &minus; &square; = &square;, then which value is greatest?',
-    ['&square; &times; &#9651;', '&#9675; &divide; &square;', '&#9675; &minus; &#9651;', '&square; + &#9651;'], '&#9675; &minus; &#9651;',
-    {'&square; &times; &#9651;': '= 6 (&#9651; = 1, so &square; stays the same)', '&#9675; &divide; &square;': '= 2', '&square; + &#9651;': '= 7: the biggest if &#9675; is taken as 6 instead of 12'},
-    'the greatest value',
-    '&square; = 18 &divide; 3 = 6. &#9651; &times; 6 = 6, so &#9651; = 1. &#9675; &minus; 6 = 6, so &#9675; = 12. Values: 6, 2, 11, 7. Greatest: &#9675; &minus; &#9651; = 11.',
-    'Same as the real one (one shape is 1 or 0 from a "stays the same" equation, then compare); the first equation is a plain number one')
+    'Use the equations to answer the question.<div style="margin:8px 0;line-height:1.9">&square; + &square; = 12<br>&#9651; &times; &square; = &square;<br>&#9675; &divide; &square; = 0</div>Which value is the LOWEST?',
+    ['&square; &times; &#9675;', '&square; &minus; &#9651;', '&#9651; + &#9675;', '&square; &divide; &#9651;'], '&square; &times; &#9675;',
+    {'&#9651; + &#9675;': 'Took &#9675; &divide; &square; = 0 to mean &#9675; = 1: then &square; &times; &#9675; = 6 and this one (2) looks lowest', '&square; &minus; &#9651;': '= 5', '&square; &divide; &#9651;': '= 6: dividing does not always make a number smaller'},
+    'the LOWEST value',
+    '&square; + &square; = 12, so &square; = 6. &#9651; &times; 6 = 6, so &#9651; = 1. &#9675; &divide; 6 = 0, so &#9675; = 0 (zero divided by anything is zero). Then &square; &times; &#9675; = 6 &times; 0 = 0, the lowest. The others: 6 &minus; 1 = 5, 1 + 0 = 1, 6 &divide; 1 = 6.',
+    'Same as the real one (one shape is 1, one shape is 0, find the LOWEST); the zero comes from &divide;, the trap from the real one; equations on separate lines')
 
 # ======================= 37 remaining after fractions =======================
-assert 18 - 18 // 3 == 12 and 25 - 25 * 2 // 5 == 15 and 12 + 15 == 27 and 6 + 10 == 16
-add('Remaining Amount after Reducing by Fractions', 'REMFRAC', 'Lower 1 MA #25', 64.9, 'x', ['muldiv', 'subzero'],
-    'Tyler had 18 stickers and 25 cards. He gave away ' + frac(1, 3) + ' of his stickers and ' + frac(2, 5) + ' of his cards. How many stickers and cards does he have left in all?',
-    ['12', '15', '16', '27'], '27',
-    {'12': 'Stopped early: only the stickers left', '15': 'Stopped early: only the cards left', '16': 'Gave the number given AWAY (6 + 10)'},
-    'stickers + cards LEFT',
-    'Stickers: 1/3 of 18 = 6 given away, 12 left. Cards: 1/5 of 25 = 5, so 2/5 = 10 given away, 15 left. In all: 12 + 15 = 27.',
-    'Same as the real one (two fractions of two amounts, total left); 2/5 needs two steps')
+assert 2 * 60 + 15 == 135 and 60 + 20 == 80 and 135 - 80 - 25 == 30 and 135 - 80 == 55 and 135 - 90 - 25 == 20 and 135 - 25 == 110
+add('Multi-step unit conversion (off-by-10, multi-step)', 'MSUNIT', 'Official MA #29', 63.2, 'o', ['unit', 'subzero'],
+    'Maya spent 2 ' + frac(1, 4) + ' hours at the library. She spent 1 ' + frac(1, 3) + ' hours reading and 25 minutes on a computer. She spent the rest of the time doing homework. How many minutes did Maya spend doing homework? (1 hour = 60 minutes)',
+    ['20', '30', '55', '110'], '30',
+    {'55': 'Stopped early: forgot to take away the 25 computer minutes', '20': 'Took 1/3 hour as 30 minutes (it is 20)', '110': 'Left out the reading time'},
+    'minutes of HOMEWORK',
+    '2 1/4 hours = 120 + 15 = 135 minutes. 1 1/3 hours = 60 + 20 = 80 minutes. 135 &minus; 80 &minus; 25 = 30 minutes.',
+    'Same build as MA6 #18, which she missed (mixed-number hours to minutes, then "the rest"); the real one is a rate in a different unit')
 
 # ======================= kept: pattern + no remainder =======================
 s16 = [2, 5, 11, 23, 47]
@@ -423,15 +412,14 @@ add('Numerical Patterns', 'PAT', 'Lower 1 MA #21', 67.1, 'x', ['pat'],
     'Same: the jumps double; a different start and rule look')
 
 
-ok26 = [n for n in (1004, 2013, 3126, 4015) if n % 6 == 0]
-assert ok26 == [3126] and 4015 % 5 == 0 and 1004 % 4 == 0 and 2013 % 3 == 0
-add('No Remainder when Divided by a given Number', 'DIV', 'Lower 1 MA #29', 39.1, 'x', ['div', 'muldiv'],
-    'Rosa and 5 of her friends shared a box of stickers equally. No stickers were left over. Which number could be the total number of stickers in the box?',
-    ['1,004', '2,013', '3,126', '4,015'], '3,126',
-    {'1,004': 'Divisible by 4, not by 6 (digits add to 5)', '2,013': 'Divisible by 3 but odd, so not by 6', '4,015': 'Shared among 5 instead of 6 (Rosa + 5 friends = 6 people)'},
-    'a total that 6 people can share',
-    'Rosa and 5 friends = 6 people, so the total must be divisible by 6: even AND digits add to a multiple of 3. 3,126 is even and 3 + 1 + 2 + 6 = 12. (3,126 &divide; 6 = 521.)',
-    'Same as the real one (person + friends &rarr; divisor, then a divisibility test); 6 people instead of 8')
+assert 260 * 15 % 100 == 0 and 260 * 15 // 100 == 39 and 260 - 39 == 221 and 260 - 15 == 245
+add('Evaluating Percents of Numbers', 'EVALPCT', 'Lower 6 MA #28', 74.6, 'x', ['equiv', 'subzero'],
+    'A pond had 260 fish. Over the summer, the number of fish decreased by 15%. How many fish were in the pond at the end of the summer?',
+    ['39', '221', '245', '259.85'], '221',
+    {'39': 'Stopped early: 39 is how many fish were LOST (15% of 260)', '245': 'Took away 15 fish, not 15% of the fish', '259.85': 'Took away 0.15 (decrease by 15% means take away 15% OF 260)'},
+    'fish at the END',
+    '15% of 260: 10% is 26 and 5% is 13, so 15% is 39. 260 &minus; 39 = 221.',
+    'Same idea as the real one she missed (a percent of an amount); asks the amount after a "decreased by 15%" change, her MA5 #8 miss; 15% is not a 10% or 25% step', free=True)
 
 
 # ======================= swap 12/1: unit price =======================

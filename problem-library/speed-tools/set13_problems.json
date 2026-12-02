@@ -57,6 +57,33 @@
  {
   "n": 3,
   "tier": "Hard",
+  "topic": "Evaluating Percents of Numbers",
+  "q": "A pond had 260 fish. Over the summer, the number of fish decreased by 15%. How many fish were in the pond at the end of the summer?",
+  "choices": {
+   "A": "259.85",
+   "B": "39",
+   "C": "221",
+   "D": "245"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: fish at the END.</i> 15% of 260: 10% is 26 and 5% is 13, so 15% is 39. 260 &minus; 39 = 221. <br>Wrong choices: <b>B</b>: Stopped early: 39 is how many fish were LOST (15% of 260) &middot; <b>D</b>: Took away 15 fish, not 15% of the fish &middot; <b>A</b>: Took away 0.15 (decrease by 15% means take away 15% OF 260)",
+  "ref": "Topic: Evaluating Percents of Numbers &middot; Built on: Lower 6 MA #28 (last third, 74.6% right; her result: x) &middot; Her record: 2/2 wrong &middot; last 5: 2/2 wrong &middot; last miss MA5 #8 11-11 &middot; Compared with the real one: Same idea as the real one she missed (a percent of an amount); asks the amount after a \"decreased by 15%\" change, her MA5 #8 miss; 15% is not a 10% or 25% step",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "easy": [
+   "equiv",
+   "subzero"
+  ],
+  "tags": {
+   "B": "Stopped early: 39 is how many fish were LOST (15% of 260)",
+   "D": "Took away 15 fish, not 15% of the fish",
+   "A": "Took away 0.15 (decrease by 15% means take away 15% OF 260)"
+  }
+ },
+ {
+  "n": 4,
+  "tier": "Hard",
   "topic": "Translating Math Expressions",
   "q": "Which phrase is represented by the expression 6 &times; (35 &minus; 17) + 4?",
   "choices": {
@@ -82,7 +109,7 @@
   }
  },
  {
-  "n": 4,
+  "n": 5,
   "tier": "Hard",
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "q": "The design, when completed, has one line of symmetry.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 136 136\" width=\"136\" height=\"136\" role=\"img\"><g transform=\"translate(0,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(44,44)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"18.6\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(0,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"30.0\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">?</text></g><g transform=\"translate(88,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g></svg></div>Which tile, without rotating, correctly completes the design?",
@@ -108,7 +135,7 @@
   }
  },
  {
-  "n": 5,
+  "n": 6,
   "tier": "Hard",
   "topic": "Area and Perimeter of Complex Polygons",
   "q": "The figure shows the shape of a park. All the corners are right angles. What is the perimeter of the park?",
@@ -135,7 +162,7 @@
   }
  },
  {
-  "n": 6,
+  "n": 7,
   "tier": "Hard",
   "topic": "Numerical Patterns",
   "q": "Use the number pattern to answer the question.<div style=\"margin:8px 0;font-size:1.15em;letter-spacing:0.15em\">2&nbsp; 5&nbsp; 11&nbsp; 23&nbsp; 47&nbsp; __</div>What is the next number in the pattern?",
@@ -161,7 +188,7 @@
   }
  },
  {
-  "n": 7,
+  "n": 8,
   "tier": "Hard",
   "topic": "Area and Perimeter of Complex Polygons",
   "q": "The figure is made of a rectangle and a right triangle. It is not drawn to scale. What is the area of the figure in square centimeters? (Area of a triangle = (base &times; height) &divide; 2)",
@@ -186,33 +213,6 @@
    "A": "Treated the whole figure as one triangle (10 &times; 5 &divide; 2)",
    "B": "Stopped early: only the rectangle",
    "D": "Forgot to divide the triangle by 2"
-  }
- },
- {
-  "n": 8,
-  "tier": "Hard",
-  "topic": "Remaining Amount after Reducing by Fractions",
-  "q": "Tyler had 18 stickers and 25 cards. He gave away <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span> of his stickers and <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">5</span></span> of his cards. How many stickers and cards does he have left in all?",
-  "choices": {
-   "A": "12",
-   "B": "15",
-   "C": "16",
-   "D": "27"
-  },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: stickers + cards LEFT.</i> Stickers: 1/3 of 18 = 6 given away, 12 left. Cards: 1/5 of 25 = 5, so 2/5 = 10 given away, 15 left. In all: 12 + 15 = 27. <br>Wrong choices: <b>A</b>: Stopped early: only the stickers left &middot; <b>B</b>: Stopped early: only the cards left &middot; <b>C</b>: Gave the number given AWAY (6 + 10)",
-  "ref": "Topic: Remaining Amount after Reducing by Fractions &middot; Built on: Lower 1 MA #25 (last third, 64.9% right; her result: x) &middot; Her record: 5/18 wrong &middot; last 5: 0/5 wrong &middot; last miss MA4 #24 11-06 &middot; Compared with the real one: Same as the real one (two fractions of two amounts, total left); 2/5 needs two steps",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "easy": [
-   "muldiv",
-   "subzero"
-  ],
-  "tags": {
-   "A": "Stopped early: only the stickers left",
-   "B": "Stopped early: only the cards left",
-   "C": "Gave the number given AWAY (6 + 10)"
   }
  },
  {
@@ -255,7 +255,7 @@
   },
   "correct": "C",
   "key": "<b>Answer: C.</b> <i>The question asks for: how many pages.</i> 84 = 7 &times; 12 and 140 = 7 &times; 20, and both pages are in the chapter. Count 12, 13, ..., 20: that is 20 &minus; 12 + 1 = 9. (Or list: 84, 91, 98, 105, 112, 119, 126, 133, 140.) The shortcut 20 &minus; 12 = 8 forgets the first page. <br>Wrong choices: <b>A</b>: Missed both ends (84 and 140) &middot; <b>B</b>: Her shortcut 140 &divide; 7 &minus; 84 &divide; 7 = 20 &minus; 12: leaves out page 84 &middot; <b>D</b>: Counted one too many (77 or 147)",
-  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: 8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29 &middot; Compared with the real one: Same as the real one (count multiples in a range) as a story; both ends are multiples, so her shortcut gives a choice",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: 8/15 wrong &middot; last 5: 4/5 wrong &middot; last miss MA7 #22 11-29 &middot; Compared with the real one: Same as the real one (count multiples in a range) as a story; both ends are multiples, so her shortcut gives a choice",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -282,7 +282,7 @@
   },
   "correct": "B",
   "key": "<b>Answer: B.</b> <i>The question asks for: how many multiples.</i> The multiples of 4 between them start at 52 and end at 96 (48 and 100 are not included). 52 = 4 &times; 13 and 96 = 4 &times; 24, so 24 &minus; 13 + 1 = 12. <br>Wrong choices: <b>C</b>: Shortcut 100 &divide; 4 &minus; 48 &divide; 4 = 13 counts 100, but 100 is not LESS than 100 &middot; <b>D</b>: Counted both 48 and 100 &middot; <b>A</b>: (96 &minus; 52) &divide; 4 = 11 forgets to count the first one",
-  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: 8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29 &middot; Compared with the real one: Same as the real one (count multiples in a range); both ends are multiples but NOT included, so her shortcut now counts one too many",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: 8/15 wrong &middot; last 5: 4/5 wrong &middot; last miss MA7 #22 11-29 &middot; Compared with the real one: Same as the real one (count multiples in a range); both ends are multiples but NOT included, so her shortcut now counts one too many",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -380,6 +380,33 @@
  {
   "n": 15,
   "tier": "Hard",
+  "topic": "Multi-step unit conversion (off-by-10, multi-step)",
+  "q": "Maya spent 2 <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> hours at the library. She spent 1 <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span> hours reading and 25 minutes on a computer. She spent the rest of the time doing homework. How many minutes did Maya spend doing homework? (1 hour = 60 minutes)",
+  "choices": {
+   "A": "20",
+   "B": "30",
+   "C": "55",
+   "D": "110"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: minutes of HOMEWORK.</i> 2 1/4 hours = 120 + 15 = 135 minutes. 1 1/3 hours = 60 + 20 = 80 minutes. 135 &minus; 80 &minus; 25 = 30 minutes. <br>Wrong choices: <b>C</b>: Stopped early: forgot to take away the 25 computer minutes &middot; <b>A</b>: Took 1/3 hour as 30 minutes (it is 20) &middot; <b>D</b>: Left out the reading time",
+  "ref": "Topic: Multi-step unit conversion (off-by-10, multi-step) &middot; Built on: Official MA #29 (last third, 63.2% right; her result: o) &middot; Her record: 8/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA6 #18 11-20 &middot; Compared with the real one: Same build as MA6 #18, which she missed (mixed-number hours to minutes, then \"the rest\"); the real one is a rate in a different unit",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "easy": [
+   "unit",
+   "subzero"
+  ],
+  "tags": {
+   "C": "Stopped early: forgot to take away the 25 computer minutes",
+   "A": "Took 1/3 hour as 30 minutes (it is 20)",
+   "D": "Left out the reading time"
+  }
+ },
+ {
+  "n": 16,
+  "tier": "Hard",
   "topic": "Value of Digits",
   "q": "Ana wrote a new number using all the guidelines below and the digits 0, 3, 6, 8, and 9.<div style=\"border:1.5px solid currentColor;border-radius:6px;padding:8px 12px;max-width:380px;margin:8px 0\"><div style=\"font-weight:700;margin-bottom:4px\">GUIDELINES FOR THE NUMBER</div><div>1. The number must have 5 digits.</div><div>2. Each digit is used one time only.</div><div>3. The number must be odd.</div><div>4. The number must be the largest possible number.</div></div>What digit is in the tens place of Ana's number?",
   "choices": {
@@ -405,7 +432,7 @@
   }
  },
  {
-  "n": 16,
+  "n": 17,
   "tier": "Hard",
   "topic": "Equivalent Fractions Decimals and Percents",
   "q": "Ms. Lee has 25 plants in her garden. 9 are tomato plants, 11 are pepper plants, and the rest are herbs. Which number represents the part of Ms. Lee's plants that are herbs?",
@@ -417,7 +444,7 @@
   },
   "correct": "B",
   "key": "<b>Answer: B.</b> <i>The question asks for: the part that are herbs (as a decimal).</i> Herbs: 25 &minus; 9 &minus; 11 = 5. The part is 5 out of 25 = 1/5 = 2/10 = 0.2. <br>Wrong choices: <b>A</b>: Wrote the count 5 as hundredths (format-fit: 5 &rarr; 0.05) &middot; <b>C</b>: Wrote the count 5 as tenths &middot; <b>D</b>: Stopped early: the number of herbs, not the part",
-  "ref": "Topic: Equivalent Fractions Decimals and Percents &middot; Built on: Lower 4 MA #30 (last third, 60.9% right; her result: o) &middot; Her record: 5/35 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #14 11-29 &middot; Compared with the real one: Same as the real one (part of a group as a decimal); the count is not given, and the total is 25, not 10",
+  "ref": "Topic: Equivalent Fractions Decimals and Percents &middot; Built on: Lower 4 MA #30 (last third, 60.9% right; her result: o) &middot; Her record: 4/35 wrong &middot; last 5: 1/5 wrong &middot; last miss MA6 #8 11-20 &middot; Compared with the real one: Same as the real one (part of a group as a decimal); the count is not given, and the total is 25, not 10",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -433,7 +460,7 @@
   }
  },
  {
-  "n": 17,
+  "n": 18,
   "tier": "Hard",
   "topic": "Matching Stories to Equations",
   "q": "Mr. Park covers a wall that is 96 inches wide and 60 inches tall with tiles. Each tile is 8 inches wide and 5 inches tall. The tiles do not overlap and leave no gaps. How many tiles does he use?",
@@ -460,7 +487,7 @@
   }
  },
  {
-  "n": 18,
+  "n": 19,
   "tier": "Hard",
   "topic": "Comparing & Ordering Fractions & Decimals",
   "q": "The thickness of Edan's tablet is <span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">7</span></span> inch. Lynn's tablet is thicker than Edan's but thinner than 0.6 inch. Which measurement could be the thickness of Lynn's tablet?",
@@ -487,62 +514,7 @@
   }
  },
  {
-  "n": 19,
-  "tier": "Hard",
-  "topic": "Identifying Shapes",
-  "q": "The points A(1, 3), B(4, 5), C(7, 3), and D(4, 1) are the vertices of a quadrilateral, as shown on the grid. Which term best describes the quadrilateral ABCD?",
-  "choices": {
-   "A": "square",
-   "B": "rhombus",
-   "C": "trapezoid",
-   "D": "parallelogram"
-  },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: best name for ABCD.</i> Each side goes 3 across and 2 up or down, so all 4 sides are the same length and opposite sides are parallel. The shape is 6 wide and 4 tall, so the corners are not right angles: not a square. A quadrilateral with 4 equal sides is a rhombus. <br>Wrong choices: <b>A</b>: All 4 sides are equal, but the corners are not right angles (the shape is wider than it is tall) &middot; <b>D</b>: True, but not the BEST name: all 4 sides are equal, so rhombus is more exact (her real-test mix-up of quadrilateral names) &middot; <b>C</b>: Saw one pair of parallel sides; both pairs are parallel",
-  "ref": "Topic: Identifying Shapes &middot; Built on: Lower 5 MA #28 (last third, 62.0% right; her result: x) &middot; Her record: 3/24 wrong &middot; last 5: 0/5 wrong &middot; last miss Official MA #18 11-15 &middot; Compared with the real one: Same as the real ones (name a quadrilateral, Lower 1 MA #28 on a grid, Lower 5 MA #28 rhombus); a tilted rhombus, not MA7 #12's parallelogram",
-  "diagram": "<svg viewBox=\"0 0 290 221\" width=\"290\" height=\"221\" role=\"img\"><line x1=\"30\" y1=\"15\" x2=\"30\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"60\" y1=\"15\" x2=\"60\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"90\" y1=\"15\" x2=\"90\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"120\" y1=\"15\" x2=\"120\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"150\" y1=\"15\" x2=\"150\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"180\" y1=\"15\" x2=\"180\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"210\" y1=\"15\" x2=\"210\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"240\" y1=\"15\" x2=\"240\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"270\" y1=\"15\" x2=\"270\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"15\" x2=\"270\" y2=\"15\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"45\" x2=\"270\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"75\" x2=\"270\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"105\" x2=\"270\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"135\" x2=\"270\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"165\" x2=\"270\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"195\" x2=\"270\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.5\"/><line x1=\"30\" y1=\"195\" x2=\"270\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"15\" x2=\"30\" y2=\"195\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"30\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0</text><text x=\"60\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"90\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"120\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"150\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"180\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"210\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"240\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">7</text><text x=\"270\" y=\"211\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">8</text><text x=\"20\" y=\"169\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"20\" y=\"139\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"20\" y=\"109\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"20\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"20\" y=\"49\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"20\" y=\"19\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">6</text><circle cx=\"60\" cy=\"105\" r=\"4\" fill=\"currentColor\"/><text x=\"46\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A</text><circle cx=\"150\" cy=\"45\" r=\"4\" fill=\"currentColor\"/><text x=\"150\" y=\"33\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">B</text><circle cx=\"240\" cy=\"105\" r=\"4\" fill=\"currentColor\"/><text x=\"254\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">C</text><circle cx=\"150\" cy=\"165\" r=\"4\" fill=\"currentColor\"/><text x=\"150\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">D</text></svg>",
-  "gid": null,
-  "ma_idx": null,
-  "easy": [
-   "shapes",
-   "coord"
-  ],
-  "tags": {
-   "A": "All 4 sides are equal, but the corners are not right angles (the shape is wider than it is tall)",
-   "D": "True, but not the BEST name: all 4 sides are equal, so rhombus is more exact (her real-test mix-up of quadrilateral names)",
-   "C": "Saw one pair of parallel sides; both pairs are parallel"
-  }
- },
- {
   "n": 20,
-  "tier": "Hard",
-  "topic": "Adding and Subtracting Decimals",
-  "q": "A jug holds 2.6 liters of juice. Mia pours 3 glasses with <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> liter of juice in each glass. How much juice is left in the jug?",
-  "choices": {
-   "A": "less than 1 liter",
-   "B": "more than 1 liter and less than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters",
-   "C": "more than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters and less than 2 liters",
-   "D": "more than 2 liters"
-  },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: how much is left (which range).</i> 3 glasses &times; 1/4 liter = 3/4 liter = 0.75 liter. 2.6 &minus; 0.75 = 1.85 liters, which is between 1 1/2 and 2. <br>Wrong choices: <b>A</b>: Took away 1 1/2 or more &middot; <b>B</b>: Took away 3 &times; 0.4 (read 1/4 as 0.4) &middot; <b>D</b>: Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)",
-  "ref": "Topic: Adding and Subtracting Decimals &middot; Built on: Lower 1 QR #29 (last third, 56.9% right; her result: x) &middot; Her record: 5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11 &middot; Compared with the real one: Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "easy": [
-   "decimal",
-   "equiv",
-   "muldiv"
-  ],
-  "tags": {
-   "A": "Took away 1 1/2 or more",
-   "B": "Took away 3 &times; 0.4 (read 1/4 as 0.4)",
-   "D": "Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)"
-  }
- },
- {
-  "n": 21,
   "tier": "Hard",
   "topic": "Probability of 1 Event, given a List of Items",
   "q": "The table shows the number of each color of marker in a box. The number of purple markers is not shown. If the probability of randomly taking a purple marker out of the box on the first try is <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">7</span></span>, how many purple markers are in the box?",
@@ -570,7 +542,63 @@
   }
  },
  {
+  "n": 21,
+  "tier": "Hard",
+  "topic": "Finding MMMR given Bar Graph Data Table",
+  "q": "Four students recorded how many minutes they practiced piano one evening. Based on the table, which conclusion is true?",
+  "choices": {
+   "A": "The mean is between 22 and 23 minutes.",
+   "B": "The range is less than the number of minutes Ben practiced.",
+   "C": "Cara practiced twice as long as Ben.",
+   "D": "The median is greater than the mean."
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the true statement.</i> Total 24 + 15 + 31 + 20 = 90, mean 90 &divide; 4 = 22.5 (between 22 and 23). Range 31 &minus; 15 = 16. Median: 15, 20, 24, 31 &rarr; (20 + 24) &divide; 2 = 22. <br>Wrong choices: <b>B</b>: Range 31 &minus; 15 = 16, which is more than 15 &middot; <b>C</b>: Close but not equal: 2 &times; 15 = 30, Cara 31 &middot; <b>D</b>: Median (20 + 24) &divide; 2 = 22 is LESS than 22.5",
+  "ref": "Topic: Finding MMMR given Bar Graph Data Table &middot; Built on: WTE QR #29 (last third, 57.4% right; her result: o) &middot; Her record: 2/23 wrong &middot; last 5: 1/5 wrong &middot; last miss Lower 5 MA #17 11-01 &middot; Compared with the real one: Same build as the real one (four values, true conclusion about mean / range / comparisons)",
+  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">PIANO PRACTICE</div><table class=\"data\"><tr><th>Student</th><th>Minutes</th></tr><tr><td>Ana</td><td>24</td></tr><tr><td>Ben</td><td>15</td></tr><tr><td>Cara</td><td>31</td></tr><tr><td>Dev</td><td>20</td></tr></table>",
+  "gid": null,
+  "ma_idx": null,
+  "easy": [
+   "mean",
+   "median",
+   "graph"
+  ],
+  "tags": {
+   "B": "Range 31 &minus; 15 = 16, which is more than 15",
+   "C": "Close but not equal: 2 &times; 15 = 30, Cara 31",
+   "D": "Median (20 + 24) &divide; 2 = 22 is LESS than 22.5"
+  }
+ },
+ {
   "n": 22,
+  "tier": "Hard",
+  "topic": "Adding and Subtracting Decimals",
+  "q": "A jug holds 2.6 liters of juice. Mia pours 3 glasses with <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> liter of juice in each glass. How much juice is left in the jug?",
+  "choices": {
+   "A": "less than 1 liter",
+   "B": "more than 1 liter and less than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters",
+   "C": "more than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters and less than 2 liters",
+   "D": "more than 2 liters"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: how much is left (which range).</i> 3 glasses &times; 1/4 liter = 3/4 liter = 0.75 liter. 2.6 &minus; 0.75 = 1.85 liters, which is between 1 1/2 and 2. <br>Wrong choices: <b>A</b>: Took away 1 1/2 or more &middot; <b>B</b>: Took away 3 &times; 0.4 (read 1/4 as 0.4) &middot; <b>D</b>: Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)",
+  "ref": "Topic: Adding and Subtracting Decimals &middot; Built on: Lower 1 QR #29 (last third, 56.9% right; her result: x) &middot; Her record: 5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11 &middot; Compared with the real one: Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "easy": [
+   "decimal",
+   "equiv",
+   "muldiv"
+  ],
+  "tags": {
+   "A": "Took away 1 1/2 or more",
+   "B": "Took away 3 &times; 0.4 (read 1/4 as 0.4)",
+   "D": "Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)"
+  }
+ },
+ {
+  "n": 23,
   "tier": "Hard",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers from 30 to 90 can be divided by both 3 and 5 with no remainder?",
@@ -582,7 +610,7 @@
   },
   "correct": "B",
   "key": "<b>Answer: B.</b> <i>The question asks for: how many numbers.</i> Divisible by both 3 and 5 means divisible by 15 (the least common multiple). From 30 to 90: 30, 45, 60, 75, 90 = 5 numbers. 30 counts, because the range starts at 30. <br>Wrong choices: <b>A</b>: Her shortcut 90 &divide; 15 &minus; 30 &divide; 15 = 6 &minus; 2: leaves out 30 &middot; <b>C</b>: Counted 15 too (it is below 30) &middot; <b>D</b>: Counted the numbers divisible by 3 only",
-  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: 8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29 &middot; Compared with the real one: Same build as MA7 #22 (both divisors &rarr; LCM, then count in a range), new numbers; the low end is again a multiple",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x (134 s)) &middot; Her record: 8/15 wrong &middot; last 5: 4/5 wrong &middot; last miss MA7 #22 11-29 &middot; Compared with the real one: Same build as MA7 #22 (both divisors &rarr; LCM, then count in a range), new numbers; the low end is again a multiple",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -597,18 +625,18 @@
   }
  },
  {
-  "n": 23,
+  "n": 24,
   "tier": "Hard",
   "topic": "Translating Math Expressions",
   "q": "Which equation can be read as \"3 less than 4 times a number is equal to 8 more than half the number\"? Let <i>n</i> represent the unknown number.",
   "choices": {
-   "A": "(4 &times; <i>n</i>) &minus; 3 = (<i>n</i> &divide; 2) + 8",
-   "B": "3 &minus; (4 &times; <i>n</i>) = (<i>n</i> &divide; 2) + 8",
-   "C": "(4 &times; <i>n</i>) &minus; 3 = (2 &times; <i>n</i>) + 8",
-   "D": "4 &times; (<i>n</i> &minus; 3) = (<i>n</i> &divide; 2) + 8"
+   "A": "(4 &times; <i>n</i>) &minus; 3 = (2 &times; <i>n</i>) + 8",
+   "B": "4 &times; (<i>n</i> &minus; 3) = (<i>n</i> &divide; 2) + 8",
+   "C": "(4 &times; <i>n</i>) &minus; 3 = (<i>n</i> &divide; 2) + 8",
+   "D": "3 &minus; (4 &times; <i>n</i>) = (<i>n</i> &divide; 2) + 8"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the matching equation.</i> \"4 times a number\" = 4 &times; n; \"3 less than\" that = (4 &times; n) &minus; 3. \"Half the number\" = n &divide; 2; \"8 more than\" that = (n &divide; 2) + 8. <br>Wrong choices: <b>B</b>: \"3 less than\" written in the order heard (the real one's trap) &middot; <b>C</b>: Half written as 2 times &middot; <b>D</b>: Took 3 away before multiplying",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the matching equation.</i> \"4 times a number\" = 4 &times; n; \"3 less than\" that = (4 &times; n) &minus; 3. \"Half the number\" = n &divide; 2; \"8 more than\" that = (n &divide; 2) + 8. <br>Wrong choices: <b>D</b>: \"3 less than\" written in the order heard (the real one's trap) &middot; <b>A</b>: Half written as 2 times &middot; <b>B</b>: Took 3 away before multiplying",
   "ref": "Topic: Translating Math Expressions &middot; Built on: WTE QR #30 (last third, 54.1% right; her result: o) &middot; Her record: 7/24 wrong &middot; last 5: 2/5 wrong &middot; last miss VAC2 #3 11-25 &middot; Compared with the real one: Same build as the real one (two phrases joined by \"is equal to\"); new numbers, adds \"half\"",
   "diagram": null,
   "gid": null,
@@ -618,13 +646,13 @@
    "eq1"
   ],
   "tags": {
-   "B": "\"3 less than\" written in the order heard (the real one's trap)",
-   "C": "Half written as 2 times",
-   "D": "Took 3 away before multiplying"
+   "D": "\"3 less than\" written in the order heard (the real one's trap)",
+   "A": "Half written as 2 times",
+   "B": "Took 3 away before multiplying"
   }
  },
  {
-  "n": 24,
+  "n": 25,
   "tier": "Hard",
   "topic": "Converting to a Decimal",
   "q": "Leo has run <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> of a race. Which decimal shows the part of the race he still has LEFT to run?",
@@ -651,7 +679,7 @@
   }
  },
  {
-  "n": 25,
+  "n": 26,
   "tier": "Hard",
   "topic": "Determining Total Cost",
   "q": "For every dollar Sam saves, his grandmother adds 50 cents to his savings. The table shows how much Sam saved each week. How much money went into his savings in all, counting his grandmother's money?",
@@ -679,7 +707,7 @@
   }
  },
  {
-  "n": 26,
+  "n": 27,
   "tier": "Hard",
   "topic": "Estimating Multiplication & Division",
   "q": "Maya did the problem 75 &divide; 19 &times; 248. Approximately what was her answer?",
@@ -691,7 +719,7 @@
   },
   "correct": "C",
   "key": "<b>Answer: C.</b> <i>The question asks for: about how much.</i> Left to right. 75 &divide; 19 is close to 80 &divide; 20 = 4. Then 4 &times; 250 = 1,000. (Exactly about 979.) <br>Wrong choices: <b>A</b>: Rounded 75 &divide; 19 down to 2 &middot; <b>B</b>: Rounded 75 &divide; 19 down to 3 (her MA7 #14-type slip: 90 &divide; 17 to 7) &middot; <b>D</b>: Rounded 75 &divide; 19 up to 5",
-  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 6 QR #36 (last third, 50.1% right; her result: x (107 s)) &middot; Her record: 10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29 &middot; Compared with the real one: Same: a &divide; b &times; c with the same kind of ranges; new numbers",
+  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 6 QR #36 (last third, 50.1% right; her result: x (107 s)) &middot; Her record: 10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #14 11-29 &middot; Compared with the real one: Same: a &divide; b &times; c with the same kind of ranges; new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -706,46 +734,19 @@
   }
  },
  {
-  "n": 27,
-  "tier": "Hard",
-  "topic": "Comparing Volume of Cubes",
-  "q": "Cube B has sides that are 10 centimeters long. Exactly 125 of the smaller Cube A fit inside Cube B with no gaps. How long is each side of Cube A?",
-  "choices": {
-   "A": "2 centimeters",
-   "B": "5 centimeters",
-   "C": "8 centimeters",
-   "D": "12.5 centimeters"
-  },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: side length of Cube A.</i> 125 = 5 &times; 5 &times; 5, so 5 Cube A's fit along each side of Cube B. 10 &divide; 5 = 2 centimeters. <br>Wrong choices: <b>B</b>: Stopped early: 5 Cube A's fit along one side &middot; <b>C</b>: Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side &middot; <b>D</b>: Divided 125 by 10",
-  "ref": "Topic: Comparing Volume of Cubes &middot; Built on: Lower 4 QR #36 (last third, 48.2% right; her result: x) &middot; Her record: 6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24 &middot; Compared with the real one: Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "easy": [
-   "muldiv",
-   "unit"
-  ],
-  "tags": {
-   "B": "Stopped early: 5 Cube A's fit along one side",
-   "C": "Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side",
-   "D": "Divided 125 by 10"
-  }
- },
- {
   "n": 28,
   "tier": "Hard",
   "topic": "Algebra with Geometric Shapes",
-  "q": "If &square; + &square; + &square; = 18, &#9651; &times; &square; = &square;, and &#9675; &minus; &square; = &square;, then which value is greatest?",
+  "q": "Use the equations to answer the question.<div style=\"margin:8px 0;line-height:1.9\">&square; + &square; = 12<br>&#9651; &times; &square; = &square;<br>&#9675; &divide; &square; = 0</div>Which value is the LOWEST?",
   "choices": {
-   "A": "&square; &times; &#9651;",
-   "B": "&#9675; &divide; &square;",
-   "C": "&#9675; &minus; &#9651;",
-   "D": "&square; + &#9651;"
+   "A": "&square; &times; &#9675;",
+   "B": "&square; &minus; &#9651;",
+   "C": "&#9651; + &#9675;",
+   "D": "&square; &divide; &#9651;"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the greatest value.</i> &square; = 18 &divide; 3 = 6. &#9651; &times; 6 = 6, so &#9651; = 1. &#9675; &minus; 6 = 6, so &#9675; = 12. Values: 6, 2, 11, 7. Greatest: &#9675; &minus; &#9651; = 11. <br>Wrong choices: <b>A</b>: = 6 (&#9651; = 1, so &square; stays the same) &middot; <b>B</b>: = 2 &middot; <b>D</b>: = 7: the biggest if &#9675; is taken as 6 instead of 12",
-  "ref": "Topic: Algebra with Geometric Shapes &middot; Built on: Lower 1 QR #37 (last third, 48.6% right; her result: o) &middot; Her record: 4/24 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #9 11-03 &middot; Compared with the real one: Same as the real one (one shape is 1 or 0 from a \"stays the same\" equation, then compare); the first equation is a plain number one",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the LOWEST value.</i> &square; + &square; = 12, so &square; = 6. &#9651; &times; 6 = 6, so &#9651; = 1. &#9675; &divide; 6 = 0, so &#9675; = 0 (zero divided by anything is zero). Then &square; &times; &#9675; = 6 &times; 0 = 0, the lowest. The others: 6 &minus; 1 = 5, 1 + 0 = 1, 6 &divide; 1 = 6. <br>Wrong choices: <b>C</b>: Took &#9675; &divide; &square; = 0 to mean &#9675; = 1: then &square; &times; &#9675; = 6 and this one (2) looks lowest &middot; <b>B</b>: = 5 &middot; <b>D</b>: = 6: dividing does not always make a number smaller",
+  "ref": "Topic: Algebra with Geometric Shapes &middot; Built on: Lower 1 QR #37 (last third, 48.6% right; her result: o) &middot; Her record: 4/24 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #9 11-03 &middot; Compared with the real one: Same as the real one (one shape is 1, one shape is 0, find the LOWEST); the zero comes from &divide;, the trap from the real one; equations on separate lines",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -754,13 +755,40 @@
    "eq1"
   ],
   "tags": {
-   "A": "= 6 (&#9651; = 1, so &square; stays the same)",
-   "B": "= 2",
-   "D": "= 7: the biggest if &#9675; is taken as 6 instead of 12"
+   "C": "Took &#9675; &divide; &square; = 0 to mean &#9675; = 1: then &square; &times; &#9675; = 6 and this one (2) looks lowest",
+   "B": "= 5",
+   "D": "= 6: dividing does not always make a number smaller"
   }
  },
  {
   "n": 29,
+  "tier": "Hard",
+  "topic": "Comparing Volume of Cubes",
+  "q": "Cube A has edges that are 3 inches long. Cube B is 2 times as wide as Cube A. Leo fills Cube B with as many Cube A's as will fit. Then he takes 3 of the Cube A's out. What is the total volume, in cubic inches, of the Cube A's that are still inside Cube B?",
+  "choices": {
+   "A": "5",
+   "B": "81",
+   "C": "135",
+   "D": "216"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: VOLUME of the cubes left.</i> Step 1: 2 times as wide means 2 along each edge, so 2 &times; 2 &times; 2 = 8 Cube A's fit. Step 2: 8 &minus; 3 = 5 are left. Step 3: each Cube A is 3 &times; 3 &times; 3 = 27 cubic inches, so 5 &times; 27 = 135. Check: Cube B is 6 &times; 6 &times; 6 = 216, and 216 &minus; 3 &times; 27 = 135. <br>Wrong choices: <b>A</b>: Stopped early: 5 is how many Cube A's are left, not their volume &middot; <b>B</b>: Gave the volume of the 3 cubes taken OUT &middot; <b>D</b>: Gave the volume of all of Cube B",
+  "ref": "Topic: Comparing Volume of Cubes &middot; Built on: Lower 4 QR #36 (last third, 48.2% right; her result: x) &middot; Her record: 7/20 wrong &middot; last 5: 1/5 wrong &middot; last miss MA7 #15 11-29 &middot; Compared with the real one: Same multi-step build as MA7 #15, which she missed on 11/29 (stopped at the count); scale idea from the real one she missed",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "easy": [
+   "muldiv",
+   "subzero"
+  ],
+  "tags": {
+   "A": "Stopped early: 5 is how many Cube A's are left, not their volume",
+   "B": "Gave the volume of the 3 cubes taken OUT",
+   "D": "Gave the volume of all of Cube B"
+  }
+ },
+ {
+  "n": 30,
   "tier": "Hard",
   "topic": "Percent Word Problems",
   "q": "A book cart in the library holds 320 books. 45% of the books are fiction. Of the books that are NOT fiction, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> are science books. How many science books are on the cart?",
@@ -788,19 +816,19 @@
   }
  },
  {
-  "n": 30,
+  "n": 31,
   "tier": "Hard",
   "topic": "Estimating Multiplication & Division",
   "q": "A teacher writes two numbers on the board. First number: 19.8. Second number: 8,214.5. Which statement about the two numbers is true?",
   "choices": {
-   "A": "The second number is about 4,000 times greater than the first number.",
-   "B": "The second number is about 40 times greater than the first number.",
-   "C": "The second number is about 400 times greater than the first number.",
-   "D": "The second number is about 800 times greater than the first number."
+   "A": "The second number is about 800 times greater than the first number.",
+   "B": "The second number is about 4,000 times greater than the first number.",
+   "C": "The second number is about 40 times greater than the first number.",
+   "D": "The second number is about 400 times greater than the first number."
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: about how many times greater.</i> Round: 19.8 is about 20 and 8,214.5 is about 8,000. 8,000 &divide; 20 = 400. <br>Wrong choices: <b>B</b>: Lost a zero: 8,000 &divide; 20 is 400, not 40 &middot; <b>D</b>: Rounded 19.8 to 10 instead of 20 &middot; <b>A</b>: Added a zero (counted the decimal digits as whole digits)",
-  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 1 QR #32 (last third, 43.7% right; her result: o) &middot; Her record: 10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29 &middot; Compared with the real one: Same build as the real one (two decimals, \"about how many times greater\"); wordy choices",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: about how many times greater.</i> Round: 19.8 is about 20 and 8,214.5 is about 8,000. 8,000 &divide; 20 = 400. <br>Wrong choices: <b>C</b>: Lost a zero: 8,000 &divide; 20 is 400, not 40 &middot; <b>A</b>: Rounded 19.8 to 10 instead of 20 &middot; <b>B</b>: Added a zero (counted the decimal digits as whole digits)",
+  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 1 QR #32 (last third, 43.7% right; her result: o) &middot; Her record: 10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #14 11-29 &middot; Compared with the real one: Same build as the real one (two decimals, \"about how many times greater\"); wordy choices",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -809,25 +837,25 @@
    "place"
   ],
   "tags": {
-   "B": "Lost a zero: 8,000 &divide; 20 is 400, not 40",
-   "D": "Rounded 19.8 to 10 instead of 20",
-   "A": "Added a zero (counted the decimal digits as whole digits)"
+   "C": "Lost a zero: 8,000 &divide; 20 is 400, not 40",
+   "A": "Rounded 19.8 to 10 instead of 20",
+   "B": "Added a zero (counted the decimal digits as whole digits)"
   }
  },
  {
-  "n": 31,
+  "n": 32,
   "tier": "Hard",
   "topic": "Comparing Areas",
-  "q": "The floor of Room A is a square with an area of 81 square feet. The floor of Room B is a rectangle that is 6 feet wide and 12 feet long. Which statement correctly compares the floors of the two rooms?",
+  "q": "Playground A is a square with a perimeter of 60 feet. Playground B is a rectangle that is 24 feet long and 9 feet wide. Which statement correctly compares the two playgrounds?",
   "choices": {
-   "A": "The area of Room A is the same as the area of Room B.",
-   "B": "The area of Room A is less than the area of Room B.",
-   "C": "The perimeter of Room A is less than the perimeter of Room B.",
-   "D": "The perimeter of Room A is equal to the perimeter of Room B."
+   "A": "The area of Playground A is 9 square feet greater than the area of Playground B.",
+   "B": "The area of Playground B is 156 square feet greater than the area of Playground A.",
+   "C": "The two playgrounds have the same perimeter.",
+   "D": "The perimeter of Playground A is 6 feet greater than the perimeter of Playground B."
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the true statement.</i> Room A: side 9 (9 &times; 9 = 81), area 81, perimeter 4 &times; 9 = 36. Room B: area 6 &times; 12 = 72, perimeter 6 + 12 + 6 + 12 = 36. The perimeters are equal. <br>Wrong choices: <b>A</b>: Areas are 81 and 72: not the same &middot; <b>B</b>: Backward: 81 is more than 72 &middot; <b>C</b>: Guessed that the longer room has the longer perimeter",
-  "ref": "Topic: Comparing Areas &middot; Built on: Lower 2 QR #38 (last third, 41.1% right; her result: x) &middot; Her record: 4/11 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #30 11-03 &middot; Compared with the real one: Same build as the real one (square from its area vs a rectangle; areas differ, perimeters equal); new numbers",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the true comparison.</i> Playground A: side 60 &divide; 4 = 15, area 15 &times; 15 = 225. Playground B: area 24 &times; 9 = 216, perimeter 2 &times; (24 + 9) = 66. 225 &minus; 216 = 9, so Playground A has 9 square feet more. <br>Wrong choices: <b>B</b>: Used the PERIMETER 60 as Playground A's area (216 &minus; 60) &middot; <b>C</b>: Playground B's perimeter is 2 &times; (24 + 9) = 66, not 60 &middot; <b>D</b>: Right difference, wrong direction: Playground B's is 6 feet greater",
+  "ref": "Topic: Comparing Areas &middot; Built on: Lower 2 QR #38 (last third, 41.1% right; her result: x) &middot; Her record: 4/11 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #30 11-03 &middot; Compared with the real one: Same build as the real one and as QR9 #30, which she missed (the square starts from its PERIMETER, not its area); wordy choices",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -836,24 +864,24 @@
    "perim"
   ],
   "tags": {
-   "A": "Areas are 81 and 72: not the same",
-   "B": "Backward: 81 is more than 72",
-   "C": "Guessed that the longer room has the longer perimeter"
+   "B": "Used the PERIMETER 60 as Playground A's area (216 &minus; 60)",
+   "C": "Playground B's perimeter is 2 &times; (24 + 9) = 66, not 60",
+   "D": "Right difference, wrong direction: Playground B's is 6 feet greater"
   }
  },
  {
-  "n": 32,
+  "n": 33,
   "tier": "Hard",
   "topic": "Percent Increase Decrease basic",
   "q": "The price of a bike was increased by 10%. Then the new price was decreased by 20%. What is the percent increase or percent decrease from the original price?",
   "choices": {
-   "A": "percent decrease by 12%",
-   "B": "percent increase by 12%",
-   "C": "percent decrease by 20%",
-   "D": "percent decrease by 10%"
+   "A": "percent increase by 12%",
+   "B": "percent decrease by 20%",
+   "C": "percent decrease by 10%",
+   "D": "percent decrease by 12%"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>D</b>: Added the percents (+10 &minus; 20) &middot; <b>B</b>: Right size, wrong direction (her pick on the real one) &middot; <b>C</b>: Used only the last change",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>C</b>: Added the percents (+10 &minus; 20) &middot; <b>A</b>: Right size, wrong direction (her pick on the real one) &middot; <b>B</b>: Used only the last change",
   "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 4 QR #38 (last third, 40.6% right; her result: x) &middot; Her record: 8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29 &middot; Compared with the real one: Same: two changes in a row, answer is a percent change; the two percents are different this time",
   "diagram": null,
   "gid": null,
@@ -863,36 +891,9 @@
    "muldiv"
   ],
   "tags": {
-   "D": "Added the percents (+10 &minus; 20)",
-   "B": "Right size, wrong direction (her pick on the real one)",
-   "C": "Used only the last change"
-  }
- },
- {
-  "n": 33,
-  "tier": "Hard",
-  "topic": "No Remainder when Divided by a given Number",
-  "q": "Rosa and 5 of her friends shared a box of stickers equally. No stickers were left over. Which number could be the total number of stickers in the box?",
-  "choices": {
-   "A": "1,004",
-   "B": "2,013",
-   "C": "3,126",
-   "D": "4,015"
-  },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: a total that 6 people can share.</i> Rosa and 5 friends = 6 people, so the total must be divisible by 6: even AND digits add to a multiple of 3. 3,126 is even and 3 + 1 + 2 + 6 = 12. (3,126 &divide; 6 = 521.) <br>Wrong choices: <b>A</b>: Divisible by 4, not by 6 (digits add to 5) &middot; <b>B</b>: Divisible by 3 but odd, so not by 6 &middot; <b>D</b>: Shared among 5 instead of 6 (Rosa + 5 friends = 6 people)",
-  "ref": "Topic: No Remainder when Divided by a given Number &middot; Built on: Lower 1 MA #29 (last third, 39.1% right; her result: x) &middot; Her record: 7/25 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #37 11-03 &middot; Compared with the real one: Same as the real one (person + friends &rarr; divisor, then a divisibility test); 6 people instead of 8",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "easy": [
-   "div",
-   "muldiv"
-  ],
-  "tags": {
-   "A": "Divisible by 4, not by 6 (digits add to 5)",
-   "B": "Divisible by 3 but odd, so not by 6",
-   "D": "Shared among 5 instead of 6 (Rosa + 5 friends = 6 people)"
+   "C": "Added the percents (+10 &minus; 20)",
+   "A": "Right size, wrong direction (her pick on the real one)",
+   "B": "Used only the last change"
   }
  },
  {
@@ -908,7 +909,7 @@
   },
   "correct": "B",
   "key": "<b>Answer: B.</b> <i>The question asks for: total volume.</i> Top prism height is not labeled: 6 &minus; 2 = 4. Top: 3 &times; 3 &times; 4 = 36. Bottom: 8 &times; 3 &times; 2 = 48. Total 36 + 48 = 84 cubic feet. <br>Wrong choices: <b>A</b>: Stopped early: only the bottom prism &middot; <b>C</b>: Used the full height 6 for the top prism &middot; <b>D</b>: Treated it as one box (8 &times; 3 &times; 6)",
-  "ref": "Topic: Volume of Solids &middot; Built on: Lower 1 QR #36 (last third, 37.2% right; her result: x) &middot; Her record: 6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24 &middot; Compared with the real one: Same two joined prisms as the real one; one height must be found first, and the answer is a number",
+  "ref": "Topic: Volume of Solids &middot; Built on: Lower 1 QR #36 (last third, 37.2% right; her result: x) &middot; Her record: 7/20 wrong &middot; last 5: 1/5 wrong &middot; last miss MA7 #15 11-29 &middot; Compared with the real one: Same two joined prisms as the real one; one height must be found first, and the answer is a number",
   "diagram": "<svg viewBox=\"-10.0 -12.0 189.0 150.0\" width=\"189\" height=\"150\" role=\"img\"><polygon points=\"20.0,16.0 71.0,16.0 84.0,6.0 33.0,6.0\" fill=\"var(--surface-alt)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polygon points=\"71.0,84.0 156.0,84.0 169.0,74.0 84.0,74.0\" fill=\"var(--surface-alt)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polygon points=\"71.0,16.0 71.0,84.0 84.0,74.0 84.0,6.0\" fill=\"var(--surface)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polygon points=\"156.0,84.0 156.0,118.0 169.0,108.0 169.0,74.0\" fill=\"var(--surface)\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polygon points=\"20.0,16.0 71.0,16.0 71.0,84.0 156.0,84.0 156.0,118.0 20.0,118.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"53.5\" y=\"-2.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">3</text><text x=\"18.0\" y=\"9.0\" text-anchor=\"end\" font-size=\"14\" fill=\"currentColor\">3</text><text x=\"172.0\" y=\"101.0\" text-anchor=\"start\" font-size=\"14\" fill=\"currentColor\">2</text><text x=\"12.0\" y=\"67.0\" text-anchor=\"end\" font-size=\"14\" fill=\"currentColor\">6</text><text x=\"88.0\" y=\"132.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"currentColor\">8</text></svg>",
   "gid": null,
   "ma_idx": null,
