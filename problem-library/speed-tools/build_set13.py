@@ -142,19 +142,16 @@ add('Estimating Multiplication & Division', 'EST', 'WTE QR #33', 49.0, 'x', ['ro
     'Round to friendly numbers: 60 &times; 500 = 30,000, and 30,000 &divide; 30 = 1,000. (Exactly 1,008.5.)',
     'Same: (a &times; b) &divide; c with four ranges; new numbers')
 
-# ======================= 9 digits with rules =======================
-d9 = sorted(int(''.join(p)) for p in permutations('14579', 5) if int(''.join(p)) % 2 == 0)[0]
-d9_no_even = sorted(int(''.join(p)) for p in permutations('14579', 5))[0]
-assert d9 == 15794 and str(d9)[2] == '7' and d9_no_even == 14579 and str(d9_no_even)[2] == '5'
-add('Value of Digits', 'DIGIT', 'Official QR #36', 57.0, 'x', ['place', 'classify'],
-    'Kim wrote a new number using all the guidelines below and the digits 1, 4, 5, 7, and 9.' +
-    rules_box('The number must have 5 digits.', 'Each digit is used one time only.', 'The number must be even.', 'The number must be the smallest possible number.') +
-    'What digit is in the hundreds place of Kim\'s number?',
-    ['1', '4', '5', '7'], '7',
-    {'4': 'Gave the ones digit', '5': 'Left out "even": 14,579 has 5 in the hundreds place', '1': 'Gave the first (ten-thousands) digit'},
-    'the hundreds digit',
-    'Even means the ones digit is 4 (the only even digit). The other digits go smallest first: 1, 5, 7, 9. The number is 15,794, and the hundreds digit is 7.',
-    'Same build as the real one (rules box, one even digit, asks one place); smallest instead of largest, asks the hundreds place (MA7 asked the ones)')
+# ======================= 12/1 swap 2: percent of a group, then a fraction of the rest =======================
+nf = 320 - 320 * 45 // 100
+assert 320 * 45 % 100 == 0 and nf == 176 and nf * 3 % 8 == 0 and nf * 3 // 8 == 66 and 144 * 3 // 8 == 54 and 320 * 3 // 8 == 120
+add('Percent Word Problems', 'PCTWORD', 'Lower 4 QR #37', 47.3, 'o', ['equiv', 'rest', 'muldiv'],
+    'A book cart in the library holds 320 books. 45% of the books are fiction. Of the books that are NOT fiction, ' + frac(3, 8) + ' are science books. How many science books are on the cart?',
+    ['54', '66', '120', '176'], '66',
+    {'176': 'Stopped early: 176 is the number of books that are NOT fiction', '54': 'Took 3/8 of the FICTION books (144) instead of the others', '120': 'Took 3/8 of all 320 books and skipped the percent step'},
+    'number of SCIENCE books',
+    'Not fiction: 100% &minus; 45% = 55%. 10% of 320 is 32, so 50% is 160 and 5% is 16: 55% = 176 books. Science: 176 &divide; 8 = 22, and 22 &times; 3 = 66.',
+    'Same idea as the real one (percent of a whole); built like QR8 #31, which she missed (percent of a group, then a fraction of the rest); 45% is not a 10% or 25% step', free=True)
 
 # ======================= 10-11 part of a total =======================
 assert F(25 - 9 - 11, 25) == F(2, 10)

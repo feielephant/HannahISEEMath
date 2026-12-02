@@ -265,15 +265,16 @@
   "stop_early": []
  },
  "20": {
-  "topic": "Value of Digits",
-  "built_on": "Official QR #36 (57.0%, her x)",
-  "last5": "5/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #18 11-29",
+  "topic": "Adding and Subtracting Decimals",
+  "built_on": "Lower 1 QR #29 (56.9%, her x)",
+  "last5": "5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11",
   "comparable_wrong": "",
-  "vs_latest": "Same build as the real one (rules box, one even digit, asks one place); smallest instead of largest, asks the hundreds place (MA7 asked the ones)",
-  "asks": "the hundreds digit",
+  "vs_latest": "Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step",
+  "asks": "how much is left (which range)",
   "easy": [
-   "place",
-   "classify"
+   "decimal",
+   "equiv",
+   "muldiv"
   ],
   "stop_early": []
  },
@@ -294,20 +295,6 @@
   ]
  },
  "22": {
-  "topic": "Adding and Subtracting Decimals",
-  "built_on": "Lower 1 QR #29 (56.9%, her x)",
-  "last5": "5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11",
-  "comparable_wrong": "",
-  "vs_latest": "Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step",
-  "asks": "how much is left (which range)",
-  "easy": [
-   "decimal",
-   "equiv",
-   "muldiv"
-  ],
-  "stop_early": []
- },
- "23": {
   "topic": "Counting Multiples within a Range",
   "built_on": "Lower 5 MA #29 (63.7%, her x (134 s))",
   "last5": "8/16 wrong &middot; last 5: 3/5 wrong &middot; last miss MA7 #22 11-29",
@@ -320,7 +307,7 @@
   ],
   "stop_early": []
  },
- "24": {
+ "23": {
   "topic": "Translating Math Expressions",
   "built_on": "WTE QR #30 (54.1%, her o)",
   "last5": "7/24 wrong &middot; last 5: 2/5 wrong &middot; last miss VAC2 #3 11-25",
@@ -333,7 +320,7 @@
   ],
   "stop_early": []
  },
- "25": {
+ "24": {
   "topic": "Converting to a Decimal",
   "built_on": "Lower 2 MA #28 (52.2%, her o)",
   "last5": "5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11",
@@ -348,7 +335,7 @@
    "D"
   ]
  },
- "26": {
+ "25": {
   "topic": "Determining Total Cost",
   "built_on": "Lower 6 MA #30 (50.2%, her x)",
   "last5": "2/15 wrong &middot; last 5: 1/5 wrong &middot; last miss Lower 6 MA #30 11-08",
@@ -364,7 +351,7 @@
    "B"
   ]
  },
- "27": {
+ "26": {
   "topic": "Estimating Multiplication & Division",
   "built_on": "Lower 6 QR #36 (50.1%, her x (107 s))",
   "last5": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
@@ -377,7 +364,7 @@
   ],
   "stop_early": []
  },
- "28": {
+ "27": {
   "topic": "Estimating Multiplication & Division",
   "built_on": "WTE QR #33 (49.0%, her x)",
   "last5": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
@@ -390,7 +377,7 @@
   ],
   "stop_early": []
  },
- "29": {
+ "28": {
   "topic": "Algebra with Geometric Shapes",
   "built_on": "Lower 1 QR #37 (48.6%, her o)",
   "last5": "4/24 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #9 11-03",
@@ -403,7 +390,7 @@
   ],
   "stop_early": []
  },
- "30": {
+ "29": {
   "topic": "Comparing Volume of Cubes",
   "built_on": "Lower 4 QR #36 (48.2%, her x)",
   "last5": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
@@ -416,6 +403,22 @@
   ],
   "stop_early": [
    "B"
+  ]
+ },
+ "30": {
+  "topic": "Percent Word Problems",
+  "built_on": "Lower 4 QR #37 (47.3%, her o)",
+  "last5": "6/14 wrong &middot; last 5: 2/5 wrong &middot; last miss QR11 #15 11-17",
+  "comparable_wrong": "",
+  "vs_latest": "Same idea as the real one (percent of a whole); built like QR8 #31, which she missed (percent of a group, then a fraction of the rest); 45% is not a 10% or 25% step",
+  "asks": "number of SCIENCE books",
+  "easy": [
+   "equiv",
+   "rest",
+   "muldiv"
+  ],
+  "stop_early": [
+   "A"
   ]
  },
  "31": {

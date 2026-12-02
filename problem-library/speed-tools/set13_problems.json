@@ -516,28 +516,29 @@
  {
   "n": 20,
   "tier": "Hard",
-  "topic": "Value of Digits",
-  "q": "Kim wrote a new number using all the guidelines below and the digits 1, 4, 5, 7, and 9.<div style=\"border:1.5px solid currentColor;border-radius:6px;padding:8px 12px;max-width:380px;margin:8px 0\"><div style=\"font-weight:700;margin-bottom:4px\">GUIDELINES FOR THE NUMBER</div><div>1. The number must have 5 digits.</div><div>2. Each digit is used one time only.</div><div>3. The number must be even.</div><div>4. The number must be the smallest possible number.</div></div>What digit is in the hundreds place of Kim's number?",
+  "topic": "Adding and Subtracting Decimals",
+  "q": "A jug holds 2.6 liters of juice. Mia pours 3 glasses with <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> liter of juice in each glass. How much juice is left in the jug?",
   "choices": {
-   "A": "1",
-   "B": "4",
-   "C": "5",
-   "D": "7"
+   "A": "less than 1 liter",
+   "B": "more than 1 liter and less than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters",
+   "C": "more than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters and less than 2 liters",
+   "D": "more than 2 liters"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the hundreds digit.</i> Even means the ones digit is 4 (the only even digit). The other digits go smallest first: 1, 5, 7, 9. The number is 15,794, and the hundreds digit is 7. <br>Wrong choices: <b>B</b>: Gave the ones digit &middot; <b>C</b>: Left out \"even\": 14,579 has 5 in the hundreds place &middot; <b>A</b>: Gave the first (ten-thousands) digit",
-  "ref": "Topic: Value of Digits &middot; Built on: Official QR #36 (last third, 57.0% right; her result: x) &middot; Her record: 5/18 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #18 11-29 &middot; Compared with the real one: Same build as the real one (rules box, one even digit, asks one place); smallest instead of largest, asks the hundreds place (MA7 asked the ones)",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: how much is left (which range).</i> 3 glasses &times; 1/4 liter = 3/4 liter = 0.75 liter. 2.6 &minus; 0.75 = 1.85 liters, which is between 1 1/2 and 2. <br>Wrong choices: <b>A</b>: Took away 1 1/2 or more &middot; <b>B</b>: Took away 3 &times; 0.4 (read 1/4 as 0.4) &middot; <b>D</b>: Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)",
+  "ref": "Topic: Adding and Subtracting Decimals &middot; Built on: Lower 1 QR #29 (last third, 56.9% right; her result: x) &middot; Her record: 5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11 &middot; Compared with the real one: Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "easy": [
-   "place",
-   "classify"
+   "decimal",
+   "equiv",
+   "muldiv"
   ],
   "tags": {
-   "B": "Gave the ones digit",
-   "C": "Left out \"even\": 14,579 has 5 in the hundreds place",
-   "A": "Gave the first (ten-thousands) digit"
+   "A": "Took away 1 1/2 or more",
+   "B": "Took away 3 &times; 0.4 (read 1/4 as 0.4)",
+   "D": "Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)"
   }
  },
  {
@@ -571,34 +572,6 @@
  {
   "n": 22,
   "tier": "Hard",
-  "topic": "Adding and Subtracting Decimals",
-  "q": "A jug holds 2.6 liters of juice. Mia pours 3 glasses with <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> liter of juice in each glass. How much juice is left in the jug?",
-  "choices": {
-   "A": "less than 1 liter",
-   "B": "more than 1 liter and less than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters",
-   "C": "more than 1<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> liters and less than 2 liters",
-   "D": "more than 2 liters"
-  },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: how much is left (which range).</i> 3 glasses &times; 1/4 liter = 3/4 liter = 0.75 liter. 2.6 &minus; 0.75 = 1.85 liters, which is between 1 1/2 and 2. <br>Wrong choices: <b>A</b>: Took away 1 1/2 or more &middot; <b>B</b>: Took away 3 &times; 0.4 (read 1/4 as 0.4) &middot; <b>D</b>: Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)",
-  "ref": "Topic: Adding and Subtracting Decimals &middot; Built on: Lower 1 QR #29 (last third, 56.9% right; her result: x) &middot; Her record: 5/11 wrong &middot; last 5: 2/5 wrong &middot; last miss MA5 #16 11-11 &middot; Compared with the real one: Same as the real one (decimal amount minus a fraction amount, answer as a range); adds the 3-glasses step",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "easy": [
-   "decimal",
-   "equiv",
-   "muldiv"
-  ],
-  "tags": {
-   "A": "Took away 1 1/2 or more",
-   "B": "Took away 3 &times; 0.4 (read 1/4 as 0.4)",
-   "D": "Took away only one glass, or read 3/4 as 0.34 (her QR12 #17 slip)"
-  }
- },
- {
-  "n": 23,
-  "tier": "Hard",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers from 30 to 90 can be divided by both 3 and 5 with no remainder?",
   "choices": {
@@ -624,7 +597,7 @@
   }
  },
  {
-  "n": 24,
+  "n": 23,
   "tier": "Hard",
   "topic": "Translating Math Expressions",
   "q": "Which equation can be read as \"3 less than 4 times a number is equal to 8 more than half the number\"? Let <i>n</i> represent the unknown number.",
@@ -651,7 +624,7 @@
   }
  },
  {
-  "n": 25,
+  "n": 24,
   "tier": "Hard",
   "topic": "Converting to a Decimal",
   "q": "Leo has run <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> of a race. Which decimal shows the part of the race he still has LEFT to run?",
@@ -678,7 +651,7 @@
   }
  },
  {
-  "n": 26,
+  "n": 25,
   "tier": "Hard",
   "topic": "Determining Total Cost",
   "q": "For every dollar Sam saves, his grandmother adds 50 cents to his savings. The table shows how much Sam saved each week. How much money went into his savings in all, counting his grandmother's money?",
@@ -706,7 +679,7 @@
   }
  },
  {
-  "n": 27,
+  "n": 26,
   "tier": "Hard",
   "topic": "Estimating Multiplication & Division",
   "q": "Maya did the problem 75 &divide; 19 &times; 248. Approximately what was her answer?",
@@ -733,7 +706,7 @@
   }
  },
  {
-  "n": 28,
+  "n": 27,
   "tier": "Hard",
   "topic": "Estimating Multiplication & Division",
   "q": "Ben did the problem shown with his calculator. What is a reasonable estimation for his answer?<div style=\"margin:8px 0;font-size:1.2em\"><span class=\"frac\"><span class=\"n\">62 &times; 488</span><span class=\"d\">30</span></span></div>",
@@ -760,7 +733,7 @@
   }
  },
  {
-  "n": 29,
+  "n": 28,
   "tier": "Hard",
   "topic": "Algebra with Geometric Shapes",
   "q": "If &square; + &square; + &square; = 18, &#9651; &times; &square; = &square;, and &#9675; &minus; &square; = &square;, then which value is greatest?",
@@ -787,7 +760,7 @@
   }
  },
  {
-  "n": 30,
+  "n": 29,
   "tier": "Hard",
   "topic": "Comparing Volume of Cubes",
   "q": "Cube B has sides that are 10 centimeters long. Exactly 125 of the smaller Cube A fit inside Cube B with no gaps. How long is each side of Cube A?",
@@ -814,18 +787,46 @@
   }
  },
  {
+  "n": 30,
+  "tier": "Hard",
+  "topic": "Percent Word Problems",
+  "q": "A book cart in the library holds 320 books. 45% of the books are fiction. Of the books that are NOT fiction, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> are science books. How many science books are on the cart?",
+  "choices": {
+   "A": "176",
+   "B": "54",
+   "C": "66",
+   "D": "120"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: number of SCIENCE books.</i> Not fiction: 100% &minus; 45% = 55%. 10% of 320 is 32, so 50% is 160 and 5% is 16: 55% = 176 books. Science: 176 &divide; 8 = 22, and 22 &times; 3 = 66. <br>Wrong choices: <b>A</b>: Stopped early: 176 is the number of books that are NOT fiction &middot; <b>B</b>: Took 3/8 of the FICTION books (144) instead of the others &middot; <b>D</b>: Took 3/8 of all 320 books and skipped the percent step",
+  "ref": "Topic: Percent Word Problems &middot; Built on: Lower 4 QR #37 (last third, 47.3% right; her result: o) &middot; Her record: 6/14 wrong &middot; last 5: 2/5 wrong &middot; last miss QR11 #15 11-17 &middot; Compared with the real one: Same idea as the real one (percent of a whole); built like QR8 #31, which she missed (percent of a group, then a fraction of the rest); 45% is not a 10% or 25% step",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "easy": [
+   "equiv",
+   "rest",
+   "muldiv"
+  ],
+  "tags": {
+   "A": "Stopped early: 176 is the number of books that are NOT fiction",
+   "B": "Took 3/8 of the FICTION books (144) instead of the others",
+   "D": "Took 3/8 of all 320 books and skipped the percent step"
+  }
+ },
+ {
   "n": 31,
   "tier": "Hard",
   "topic": "Estimating Multiplication & Division",
   "q": "A teacher writes two numbers on the board. First number: 19.8. Second number: 8,214.5. Which statement about the two numbers is true?",
   "choices": {
-   "A": "The second number is about 4,000 times greater than the first number.",
-   "B": "The second number is about 40 times greater than the first number.",
-   "C": "The second number is about 400 times greater than the first number.",
-   "D": "The second number is about 800 times greater than the first number."
+   "A": "The second number is about 400 times greater than the first number.",
+   "B": "The second number is about 800 times greater than the first number.",
+   "C": "The second number is about 4,000 times greater than the first number.",
+   "D": "The second number is about 40 times greater than the first number."
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: about how many times greater.</i> Round: 19.8 is about 20 and 8,214.5 is about 8,000. 8,000 &divide; 20 = 400. <br>Wrong choices: <b>B</b>: Lost a zero: 8,000 &divide; 20 is 400, not 40 &middot; <b>D</b>: Rounded 19.8 to 10 instead of 20 &middot; <b>A</b>: Added a zero (counted the decimal digits as whole digits)",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: about how many times greater.</i> Round: 19.8 is about 20 and 8,214.5 is about 8,000. 8,000 &divide; 20 = 400. <br>Wrong choices: <b>D</b>: Lost a zero: 8,000 &divide; 20 is 400, not 40 &middot; <b>B</b>: Rounded 19.8 to 10 instead of 20 &middot; <b>C</b>: Added a zero (counted the decimal digits as whole digits)",
   "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 1 QR #32 (last third, 43.7% right; her result: o) &middot; Her record: 10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29 &middot; Compared with the real one: Same build as the real one (two decimals, \"about how many times greater\"); wordy choices",
   "diagram": null,
   "gid": null,
@@ -835,9 +836,9 @@
    "place"
   ],
   "tags": {
-   "B": "Lost a zero: 8,000 &divide; 20 is 400, not 40",
-   "D": "Rounded 19.8 to 10 instead of 20",
-   "A": "Added a zero (counted the decimal digits as whole digits)"
+   "D": "Lost a zero: 8,000 &divide; 20 is 400, not 40",
+   "B": "Rounded 19.8 to 10 instead of 20",
+   "C": "Added a zero (counted the decimal digits as whole digits)"
   }
  },
  {
@@ -846,13 +847,13 @@
   "topic": "Comparing Areas",
   "q": "The floor of Room A is a square with an area of 81 square feet. The floor of Room B is a rectangle that is 6 feet wide and 12 feet long. Which statement correctly compares the floors of the two rooms?",
   "choices": {
-   "A": "The area of Room A is less than the area of Room B.",
-   "B": "The perimeter of Room A is less than the perimeter of Room B.",
-   "C": "The perimeter of Room A is equal to the perimeter of Room B.",
-   "D": "The area of Room A is the same as the area of Room B."
+   "A": "The area of Room A is the same as the area of Room B.",
+   "B": "The area of Room A is less than the area of Room B.",
+   "C": "The perimeter of Room A is less than the perimeter of Room B.",
+   "D": "The perimeter of Room A is equal to the perimeter of Room B."
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the true statement.</i> Room A: side 9 (9 &times; 9 = 81), area 81, perimeter 4 &times; 9 = 36. Room B: area 6 &times; 12 = 72, perimeter 6 + 12 + 6 + 12 = 36. The perimeters are equal. <br>Wrong choices: <b>D</b>: Areas are 81 and 72: not the same &middot; <b>A</b>: Backward: 81 is more than 72 &middot; <b>B</b>: Guessed that the longer room has the longer perimeter",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the true statement.</i> Room A: side 9 (9 &times; 9 = 81), area 81, perimeter 4 &times; 9 = 36. Room B: area 6 &times; 12 = 72, perimeter 6 + 12 + 6 + 12 = 36. The perimeters are equal. <br>Wrong choices: <b>A</b>: Areas are 81 and 72: not the same &middot; <b>B</b>: Backward: 81 is more than 72 &middot; <b>C</b>: Guessed that the longer room has the longer perimeter",
   "ref": "Topic: Comparing Areas &middot; Built on: Lower 2 QR #38 (last third, 41.1% right; her result: x) &middot; Her record: 4/11 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #30 11-03 &middot; Compared with the real one: Same build as the real one (square from its area vs a rectangle; areas differ, perimeters equal); new numbers",
   "diagram": null,
   "gid": null,
@@ -862,9 +863,9 @@
    "perim"
   ],
   "tags": {
-   "D": "Areas are 81 and 72: not the same",
-   "A": "Backward: 81 is more than 72",
-   "B": "Guessed that the longer room has the longer perimeter"
+   "A": "Areas are 81 and 72: not the same",
+   "B": "Backward: 81 is more than 72",
+   "C": "Guessed that the longer room has the longer perimeter"
   }
  },
  {
@@ -873,13 +874,13 @@
   "topic": "Percent Increase Decrease basic",
   "q": "The price of a bike was increased by 10%. Then the new price was decreased by 20%. What is the percent increase or percent decrease from the original price?",
   "choices": {
-   "A": "percent decrease by 12%",
-   "B": "percent increase by 12%",
-   "C": "percent decrease by 20%",
-   "D": "percent decrease by 10%"
+   "A": "percent decrease by 20%",
+   "B": "percent decrease by 10%",
+   "C": "percent decrease by 12%",
+   "D": "percent increase by 12%"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>D</b>: Added the percents (+10 &minus; 20) &middot; <b>B</b>: Right size, wrong direction (her pick on the real one) &middot; <b>C</b>: Used only the last change",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>B</b>: Added the percents (+10 &minus; 20) &middot; <b>D</b>: Right size, wrong direction (her pick on the real one) &middot; <b>A</b>: Used only the last change",
   "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 4 QR #38 (last third, 40.6% right; her result: x) &middot; Her record: 8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29 &middot; Compared with the real one: Same: two changes in a row, answer is a percent change; the two percents are different this time",
   "diagram": null,
   "gid": null,
@@ -889,9 +890,9 @@
    "muldiv"
   ],
   "tags": {
-   "D": "Added the percents (+10 &minus; 20)",
-   "B": "Right size, wrong direction (her pick on the real one)",
-   "C": "Used only the last change"
+   "B": "Added the percents (+10 &minus; 20)",
+   "D": "Right size, wrong direction (her pick on the real one)",
+   "A": "Used only the last change"
   }
  },
  {
