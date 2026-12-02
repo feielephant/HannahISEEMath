@@ -131,16 +131,22 @@ add('Estimating Multiplication & Division', 'EST', 'Lower 6 QR #36', 50.1, 'x (1
     'Left to right. 75 &divide; 19 is close to 80 &divide; 20 = 4. Then 4 &times; 250 = 1,000. (Exactly about 979.)',
     'Same: a &divide; b &times; c with the same kind of ranges; new numbers')
 
-e8 = F(62 * 488, 30)
-assert 800 < e8 < 1200 and F(60 * 500, 20) == 1500
-add('Estimating Multiplication & Division', 'EST', 'WTE QR #33', 49.0, 'x', ['round', 'muldiv'],
-    'Ben did the problem shown with his calculator. What is a reasonable estimation for his answer?<div style="margin:8px 0;font-size:1.2em">' + frac('62 &times; 488', '30') + '</div>',
-    ['between 800 and 1,200', 'between 1,200 and 1,600', 'between 1,600 and 2,000', 'between 2,000 and 2,400'], 'between 800 and 1,200',
-    {'between 2,000 and 2,400': 'Rounded 30 down to 15', 'between 1,200 and 1,600': 'Rounded 30 down to 20 (like her pick on the real one)',
-     'between 1,600 and 2,000': 'Rounded 62 up to 70 and 30 down to 20'},
-    'about how much',
-    'Round to friendly numbers: 60 &times; 500 = 30,000, and 30,000 &divide; 30 = 1,000. (Exactly 1,008.5.)',
-    'Same: (a &times; b) &divide; c with four ranges; new numbers')
+# ---- 12/1 swap 3: (a x b) / c estimate replaced (too close to the a / b x c one); shape construction from one vertex ----
+oct_pts = [(60, 12), (130, 8), (178, 46), (186, 108), (150, 160), (82, 168), (30, 132), (16, 66)]
+def _cross(o, a_, b_): return (a_[0] - o[0]) * (b_[1] - o[1]) - (a_[1] - o[1]) * (b_[0] - o[0])
+assert all(_cross(oct_pts[i], oct_pts[(i + 1) % 8], oct_pts[(i + 2) % 8]) > 0 for i in range(8))   # convex
+assert len(oct_pts) - 2 == 6 and len(oct_pts) - 3 == 5
+def octagon():
+    pts = ' '.join(f'{x + 20},{y + 14}' for x, y in oct_pts)
+    px, py = oct_pts[0]
+    return svg(230, 200, f'<polygon points="{pts}" {SW}/>' + f'<circle cx="{px + 20}" cy="{py + 14}" r="3" fill="currentColor"/>' + txt(px + 14, py + 8, 'P', 15))
+add('Shape Construction & Symmetry in 2-D Figures', 'SHAPES', 'WTE QR #31', 32.5, 'o', ['shapes'],
+    'Use the figure shown to answer the question. The figure has 8 sides. How many triangular regions can be made inside the figure by only drawing line segments from vertex P to each of the other vertices?',
+    ['5', '6', '7', '8'], '6',
+    {'5': 'Counted the line segments drawn (5), not the triangles', '7': 'Counted a segment to every other vertex (7), but 2 of those vertices are already joined to P by sides', '8': 'Counted the sides'},
+    'number of TRIANGLES',
+    'P is already joined to its 2 neighbors by sides, so new segments go to the other 8 &minus; 3 = 5 vertices. 5 segments cut the figure into 6 triangles. (Any figure with n sides gives n &minus; 2 triangles from one vertex.)',
+    'Same build as the real one (triangles from one vertex); 8 sides instead of 7', diagram=octagon(), free=True)
 
 # ======================= 12/1 swap 2: percent of a group, then a fraction of the rest =======================
 nf = 320 - 320 * 45 // 100

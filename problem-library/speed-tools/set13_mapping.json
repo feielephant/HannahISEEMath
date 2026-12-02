@@ -365,17 +365,19 @@
   "stop_early": []
  },
  "27": {
-  "topic": "Estimating Multiplication & Division",
-  "built_on": "WTE QR #33 (49.0%, her x)",
-  "last5": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
+  "topic": "Comparing Volume of Cubes",
+  "built_on": "Lower 4 QR #36 (48.2%, her x)",
+  "last5": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
   "comparable_wrong": "",
-  "vs_latest": "Same: (a &times; b) &divide; c with four ranges; new numbers",
-  "asks": "about how much",
+  "vs_latest": "Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward",
+  "asks": "side length of Cube A",
   "easy": [
-   "round",
-   "muldiv"
+   "muldiv",
+   "unit"
   ],
-  "stop_early": []
+  "stop_early": [
+   "B"
+  ]
  },
  "28": {
   "topic": "Algebra with Geometric Shapes",
@@ -391,21 +393,6 @@
   "stop_early": []
  },
  "29": {
-  "topic": "Comparing Volume of Cubes",
-  "built_on": "Lower 4 QR #36 (48.2%, her x)",
-  "last5": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
-  "comparable_wrong": "",
-  "vs_latest": "Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward",
-  "asks": "side length of Cube A",
-  "easy": [
-   "muldiv",
-   "unit"
-  ],
-  "stop_early": [
-   "B"
-  ]
- },
- "30": {
   "topic": "Percent Word Problems",
   "built_on": "Lower 4 QR #37 (47.3%, her o)",
   "last5": "6/14 wrong &middot; last 5: 2/5 wrong &middot; last miss QR11 #15 11-17",
@@ -418,10 +405,10 @@
    "muldiv"
   ],
   "stop_early": [
-   "A"
+   "C"
   ]
  },
- "31": {
+ "30": {
   "topic": "Estimating Multiplication & Division",
   "built_on": "Lower 1 QR #32 (43.7%, her o)",
   "last5": "10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29",
@@ -434,7 +421,7 @@
   ],
   "stop_early": []
  },
- "32": {
+ "31": {
   "topic": "Comparing Areas",
   "built_on": "Lower 2 QR #38 (41.1%, her x)",
   "last5": "4/11 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #30 11-03",
@@ -447,7 +434,7 @@
   ],
   "stop_early": []
  },
- "33": {
+ "32": {
   "topic": "Percent Increase Decrease basic",
   "built_on": "Lower 4 QR #38 (40.6%, her x)",
   "last5": "8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29",
@@ -460,7 +447,7 @@
   ],
   "stop_early": []
  },
- "34": {
+ "33": {
   "topic": "No Remainder when Divided by a given Number",
   "built_on": "Lower 1 MA #29 (39.1%, her x)",
   "last5": "7/25 wrong &middot; last 5: 0/5 wrong &middot; last miss QR9 #37 11-03",
@@ -473,7 +460,7 @@
   ],
   "stop_early": []
  },
- "35": {
+ "34": {
   "topic": "Volume of Solids",
   "built_on": "Lower 1 QR #36 (37.2%, her x)",
   "last5": "6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24",
@@ -489,7 +476,7 @@
    "A"
   ]
  },
- "36": {
+ "35": {
   "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
   "built_on": "Lower 1 MA #30 (35.9%, her x)",
   "last5": "6/22 wrong &middot; last 5: 2/5 wrong &middot; last miss MA6 #29 11-20",
@@ -505,7 +492,7 @@
    "D"
   ]
  },
- "37": {
+ "36": {
   "topic": "Area and Perimeter of Complex Polygons",
   "built_on": "Lower 1 QR #38 (33.8%, her x)",
   "last5": "8/44 wrong &middot; last 5: 1/5 wrong &middot; last miss VAC2 #4 11-25",
@@ -520,6 +507,18 @@
    "B",
    "C"
   ]
+ },
+ "37": {
+  "topic": "Shape Construction & Symmetry in 2-D Figures",
+  "built_on": "WTE QR #31 (32.5%, her o)",
+  "last5": "3/24 wrong &middot; last 5: 0/5 wrong &middot; last miss Official MA #18 11-15",
+  "comparable_wrong": "",
+  "vs_latest": "Same build as the real one (triangles from one vertex); 8 sides instead of 7",
+  "asks": "number of TRIANGLES",
+  "easy": [
+   "shapes"
+  ],
+  "stop_early": []
  },
  "38": {
   "topic": "Finding Ratios given Probability",

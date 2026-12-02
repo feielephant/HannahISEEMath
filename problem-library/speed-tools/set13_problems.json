@@ -708,28 +708,28 @@
  {
   "n": 27,
   "tier": "Hard",
-  "topic": "Estimating Multiplication & Division",
-  "q": "Ben did the problem shown with his calculator. What is a reasonable estimation for his answer?<div style=\"margin:8px 0;font-size:1.2em\"><span class=\"frac\"><span class=\"n\">62 &times; 488</span><span class=\"d\">30</span></span></div>",
+  "topic": "Comparing Volume of Cubes",
+  "q": "Cube B has sides that are 10 centimeters long. Exactly 125 of the smaller Cube A fit inside Cube B with no gaps. How long is each side of Cube A?",
   "choices": {
-   "A": "between 800 and 1,200",
-   "B": "between 1,200 and 1,600",
-   "C": "between 1,600 and 2,000",
-   "D": "between 2,000 and 2,400"
+   "A": "2 centimeters",
+   "B": "5 centimeters",
+   "C": "8 centimeters",
+   "D": "12.5 centimeters"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: about how much.</i> Round to friendly numbers: 60 &times; 500 = 30,000, and 30,000 &divide; 30 = 1,000. (Exactly 1,008.5.) <br>Wrong choices: <b>D</b>: Rounded 30 down to 15 &middot; <b>B</b>: Rounded 30 down to 20 (like her pick on the real one) &middot; <b>C</b>: Rounded 62 up to 70 and 30 down to 20",
-  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: WTE QR #33 (last third, 49.0% right; her result: x) &middot; Her record: 10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29 &middot; Compared with the real one: Same: (a &times; b) &divide; c with four ranges; new numbers",
+  "key": "<b>Answer: A.</b> <i>The question asks for: side length of Cube A.</i> 125 = 5 &times; 5 &times; 5, so 5 Cube A's fit along each side of Cube B. 10 &divide; 5 = 2 centimeters. <br>Wrong choices: <b>B</b>: Stopped early: 5 Cube A's fit along one side &middot; <b>C</b>: Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side &middot; <b>D</b>: Divided 125 by 10",
+  "ref": "Topic: Comparing Volume of Cubes &middot; Built on: Lower 4 QR #36 (last third, 48.2% right; her result: x) &middot; Her record: 6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24 &middot; Compared with the real one: Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "easy": [
-   "round",
-   "muldiv"
+   "muldiv",
+   "unit"
   ],
   "tags": {
-   "D": "Rounded 30 down to 15",
-   "B": "Rounded 30 down to 20 (like her pick on the real one)",
-   "C": "Rounded 62 up to 70 and 30 down to 20"
+   "B": "Stopped early: 5 Cube A's fit along one side",
+   "C": "Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side",
+   "D": "Divided 125 by 10"
   }
  },
  {
@@ -762,43 +762,16 @@
  {
   "n": 29,
   "tier": "Hard",
-  "topic": "Comparing Volume of Cubes",
-  "q": "Cube B has sides that are 10 centimeters long. Exactly 125 of the smaller Cube A fit inside Cube B with no gaps. How long is each side of Cube A?",
-  "choices": {
-   "A": "2 centimeters",
-   "B": "5 centimeters",
-   "C": "8 centimeters",
-   "D": "12.5 centimeters"
-  },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: side length of Cube A.</i> 125 = 5 &times; 5 &times; 5, so 5 Cube A's fit along each side of Cube B. 10 &divide; 5 = 2 centimeters. <br>Wrong choices: <b>B</b>: Stopped early: 5 Cube A's fit along one side &middot; <b>C</b>: Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side &middot; <b>D</b>: Divided 125 by 10",
-  "ref": "Topic: Comparing Volume of Cubes &middot; Built on: Lower 4 QR #36 (last third, 48.2% right; her result: x) &middot; Her record: 6/19 wrong &middot; last 5: 0/5 wrong &middot; last miss VAC1 #2 11-24 &middot; Compared with the real one: Same idea as the real one (how many small cubes fit = scale &times; scale &times; scale), asked backward",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "easy": [
-   "muldiv",
-   "unit"
-  ],
-  "tags": {
-   "B": "Stopped early: 5 Cube A's fit along one side",
-   "C": "Found the VOLUME of Cube A (1,000 &divide; 125 = 8 cubic cm), not its side",
-   "D": "Divided 125 by 10"
-  }
- },
- {
-  "n": 30,
-  "tier": "Hard",
   "topic": "Percent Word Problems",
   "q": "A book cart in the library holds 320 books. 45% of the books are fiction. Of the books that are NOT fiction, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> are science books. How many science books are on the cart?",
   "choices": {
-   "A": "176",
-   "B": "54",
-   "C": "66",
-   "D": "120"
+   "A": "66",
+   "B": "120",
+   "C": "176",
+   "D": "54"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: number of SCIENCE books.</i> Not fiction: 100% &minus; 45% = 55%. 10% of 320 is 32, so 50% is 160 and 5% is 16: 55% = 176 books. Science: 176 &divide; 8 = 22, and 22 &times; 3 = 66. <br>Wrong choices: <b>A</b>: Stopped early: 176 is the number of books that are NOT fiction &middot; <b>B</b>: Took 3/8 of the FICTION books (144) instead of the others &middot; <b>D</b>: Took 3/8 of all 320 books and skipped the percent step",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: number of SCIENCE books.</i> Not fiction: 100% &minus; 45% = 55%. 10% of 320 is 32, so 50% is 160 and 5% is 16: 55% = 176 books. Science: 176 &divide; 8 = 22, and 22 &times; 3 = 66. <br>Wrong choices: <b>C</b>: Stopped early: 176 is the number of books that are NOT fiction &middot; <b>D</b>: Took 3/8 of the FICTION books (144) instead of the others &middot; <b>B</b>: Took 3/8 of all 320 books and skipped the percent step",
   "ref": "Topic: Percent Word Problems &middot; Built on: Lower 4 QR #37 (last third, 47.3% right; her result: o) &middot; Her record: 6/14 wrong &middot; last 5: 2/5 wrong &middot; last miss QR11 #15 11-17 &middot; Compared with the real one: Same idea as the real one (percent of a whole); built like QR8 #31, which she missed (percent of a group, then a fraction of the rest); 45% is not a 10% or 25% step",
   "diagram": null,
   "gid": null,
@@ -809,24 +782,24 @@
    "muldiv"
   ],
   "tags": {
-   "A": "Stopped early: 176 is the number of books that are NOT fiction",
-   "B": "Took 3/8 of the FICTION books (144) instead of the others",
-   "D": "Took 3/8 of all 320 books and skipped the percent step"
+   "C": "Stopped early: 176 is the number of books that are NOT fiction",
+   "D": "Took 3/8 of the FICTION books (144) instead of the others",
+   "B": "Took 3/8 of all 320 books and skipped the percent step"
   }
  },
  {
-  "n": 31,
+  "n": 30,
   "tier": "Hard",
   "topic": "Estimating Multiplication & Division",
   "q": "A teacher writes two numbers on the board. First number: 19.8. Second number: 8,214.5. Which statement about the two numbers is true?",
   "choices": {
-   "A": "The second number is about 400 times greater than the first number.",
-   "B": "The second number is about 800 times greater than the first number.",
-   "C": "The second number is about 4,000 times greater than the first number.",
-   "D": "The second number is about 40 times greater than the first number."
+   "A": "The second number is about 4,000 times greater than the first number.",
+   "B": "The second number is about 40 times greater than the first number.",
+   "C": "The second number is about 400 times greater than the first number.",
+   "D": "The second number is about 800 times greater than the first number."
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: about how many times greater.</i> Round: 19.8 is about 20 and 8,214.5 is about 8,000. 8,000 &divide; 20 = 400. <br>Wrong choices: <b>D</b>: Lost a zero: 8,000 &divide; 20 is 400, not 40 &middot; <b>B</b>: Rounded 19.8 to 10 instead of 20 &middot; <b>C</b>: Added a zero (counted the decimal digits as whole digits)",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: about how many times greater.</i> Round: 19.8 is about 20 and 8,214.5 is about 8,000. 8,000 &divide; 20 = 400. <br>Wrong choices: <b>B</b>: Lost a zero: 8,000 &divide; 20 is 400, not 40 &middot; <b>D</b>: Rounded 19.8 to 10 instead of 20 &middot; <b>A</b>: Added a zero (counted the decimal digits as whole digits)",
   "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 1 QR #32 (last third, 43.7% right; her result: o) &middot; Her record: 10/39 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #15 11-29 &middot; Compared with the real one: Same build as the real one (two decimals, \"about how many times greater\"); wordy choices",
   "diagram": null,
   "gid": null,
@@ -836,13 +809,13 @@
    "place"
   ],
   "tags": {
-   "D": "Lost a zero: 8,000 &divide; 20 is 400, not 40",
-   "B": "Rounded 19.8 to 10 instead of 20",
-   "C": "Added a zero (counted the decimal digits as whole digits)"
+   "B": "Lost a zero: 8,000 &divide; 20 is 400, not 40",
+   "D": "Rounded 19.8 to 10 instead of 20",
+   "A": "Added a zero (counted the decimal digits as whole digits)"
   }
  },
  {
-  "n": 32,
+  "n": 31,
   "tier": "Hard",
   "topic": "Comparing Areas",
   "q": "The floor of Room A is a square with an area of 81 square feet. The floor of Room B is a rectangle that is 6 feet wide and 12 feet long. Which statement correctly compares the floors of the two rooms?",
@@ -869,18 +842,18 @@
   }
  },
  {
-  "n": 33,
+  "n": 32,
   "tier": "Hard",
   "topic": "Percent Increase Decrease basic",
   "q": "The price of a bike was increased by 10%. Then the new price was decreased by 20%. What is the percent increase or percent decrease from the original price?",
   "choices": {
-   "A": "percent decrease by 20%",
-   "B": "percent decrease by 10%",
-   "C": "percent decrease by 12%",
-   "D": "percent increase by 12%"
+   "A": "percent decrease by 12%",
+   "B": "percent increase by 12%",
+   "C": "percent decrease by 20%",
+   "D": "percent decrease by 10%"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>B</b>: Added the percents (+10 &minus; 20) &middot; <b>D</b>: Right size, wrong direction (her pick on the real one) &middot; <b>A</b>: Used only the last change",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: percent change from the original.</i> Start with $100. Up 10%: $110. Down 20% of $110 = $22: $88. $88 is $12 less than $100, a 12% decrease. <br>Wrong choices: <b>D</b>: Added the percents (+10 &minus; 20) &middot; <b>B</b>: Right size, wrong direction (her pick on the real one) &middot; <b>C</b>: Used only the last change",
   "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 4 QR #38 (last third, 40.6% right; her result: x) &middot; Her record: 8/15 wrong &middot; last 5: 2/5 wrong &middot; last miss MA7 #21 11-29 &middot; Compared with the real one: Same: two changes in a row, answer is a percent change; the two percents are different this time",
   "diagram": null,
   "gid": null,
@@ -890,13 +863,13 @@
    "muldiv"
   ],
   "tags": {
-   "B": "Added the percents (+10 &minus; 20)",
-   "D": "Right size, wrong direction (her pick on the real one)",
-   "A": "Used only the last change"
+   "D": "Added the percents (+10 &minus; 20)",
+   "B": "Right size, wrong direction (her pick on the real one)",
+   "C": "Used only the last change"
   }
  },
  {
-  "n": 34,
+  "n": 33,
   "tier": "Hard",
   "topic": "No Remainder when Divided by a given Number",
   "q": "Rosa and 5 of her friends shared a box of stickers equally. No stickers were left over. Which number could be the total number of stickers in the box?",
@@ -923,7 +896,7 @@
   }
  },
  {
-  "n": 35,
+  "n": 34,
   "tier": "Hard",
   "topic": "Volume of Solids",
   "q": "The figure shown was made by joining two rectangular prisms. The side lengths are measured in feet. What is the total volume of the figure? (V = lwh)",
@@ -951,7 +924,7 @@
   }
  },
  {
-  "n": 36,
+  "n": 35,
   "tier": "Hard",
   "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
   "q": "A rectangle is 28 centimeters long and 7 centimeters wide. A square has the same area as the rectangle. What is the perimeter of the square in centimeters?",
@@ -978,7 +951,7 @@
   }
  },
  {
-  "n": 37,
+  "n": 36,
   "tier": "Hard",
   "topic": "Area and Perimeter of Complex Polygons",
   "q": "The figure shown is made of a square and a triangle. The perimeter of the whole figure is 38 centimeters. The perimeter of the square is 28 centimeters. What is the perimeter of the triangle?",
@@ -1002,6 +975,32 @@
    "A": "Subtracted the two perimeters (38 &minus; 28)",
    "B": "Stopped early: only the two slanted sides",
    "C": "Stopped early: the three outside square sides (3 &times; 7)"
+  }
+ },
+ {
+  "n": 37,
+  "tier": "Hard",
+  "topic": "Shape Construction & Symmetry in 2-D Figures",
+  "q": "Use the figure shown to answer the question. The figure has 8 sides. How many triangular regions can be made inside the figure by only drawing line segments from vertex P to each of the other vertices?",
+  "choices": {
+   "A": "8",
+   "B": "5",
+   "C": "6",
+   "D": "7"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: number of TRIANGLES.</i> P is already joined to its 2 neighbors by sides, so new segments go to the other 8 &minus; 3 = 5 vertices. 5 segments cut the figure into 6 triangles. (Any figure with n sides gives n &minus; 2 triangles from one vertex.) <br>Wrong choices: <b>B</b>: Counted the line segments drawn (5), not the triangles &middot; <b>D</b>: Counted a segment to every other vertex (7), but 2 of those vertices are already joined to P by sides &middot; <b>A</b>: Counted the sides",
+  "ref": "Topic: Shape Construction & Symmetry in 2-D Figures &middot; Built on: WTE QR #31 (last third, 32.5% right; her result: o) &middot; Her record: 3/24 wrong &middot; last 5: 0/5 wrong &middot; last miss Official MA #18 11-15 &middot; Compared with the real one: Same build as the real one (triangles from one vertex); 8 sides instead of 7",
+  "diagram": "<svg viewBox=\"0 0 230 200\" width=\"230\" height=\"200\" role=\"img\"><polygon points=\"80,26 150,22 198,60 206,122 170,174 102,182 50,146 36,80\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"80\" cy=\"26\" r=\"3\" fill=\"currentColor\"/><text x=\"74\" y=\"20\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">P</text></svg>",
+  "gid": null,
+  "ma_idx": null,
+  "easy": [
+   "shapes"
+  ],
+  "tags": {
+   "B": "Counted the line segments drawn (5), not the triangles",
+   "D": "Counted a segment to every other vertex (7), but 2 of those vertices are already joined to P by sides",
+   "A": "Counted the sides"
   }
  },
  {
