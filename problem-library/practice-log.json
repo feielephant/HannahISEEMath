@@ -2908,7 +2908,58 @@
     }
    },
    "published_commit": "c9a9b200cfb7552f2de7419292bba3b66454d9f2",
-   "revised_2026-12-01": "#4 swapped to a backward percent (30% saved $24, find the price before the sale) to match the difficulty of Lower 6 MA #28, which she missed; #30/#31 choice order re-rotated"
+   "revised_2026-12-01": "#4 swapped to a backward percent (30% saved $24, find the price before the sale) to match the difficulty of Lower 6 MA #28, which she missed; #30/#31 choice order re-rotated",
+   "graded_2026-12-02": {
+    "score": "27/38",
+    "wrong": [
+     4,
+     11,
+     12,
+     17,
+     18,
+     19,
+     21,
+     23,
+     30,
+     34,
+     35
+    ],
+    "blank": [],
+    "total_elapsed_minutes": 34.27,
+    "first_then_changed": {
+     "wrong_to_right": [],
+     "wrong_to_wrong": [],
+     "right_to_wrong": []
+    },
+    "notes_summary": {
+     "4": "Picked \"the SUM of 35 and 17\" (32 s)",
+     "11": "Counted 48 and 100 even though the problem says greater than 48 and less than 100 (84 s)",
+     "12": "Stopped early at 18 yards (144 s)",
+     "17": "Stopped early at 5 herbs (22 s)",
+     "18": "Tiles: 12 across &times; 5 (the tile height) = 60 (30 s)",
+     "19": "Picked 5/9, which is just below 4/7 (49 s)",
+     "21": "Range statement: thought range 16 is less than Ben's 15 (97 s)",
+     "23": "Left out 30 (her shortcut 90/15 &minus; 30/15)",
+     "30": "Stopped early at 176 (not-fiction books)",
+     "34": "Used the full height 6 for the top box (25 s, last minute)",
+     "35": "Stopped at the area 196"
+    },
+    "wrong_causes": {
+     "4": "\"Difference\" means subtract, not add",
+     "11": "Counted both 48 and 100",
+     "12": "Stopped early: the path in yards",
+     "17": "Stopped early: the number of herbs, not the part",
+     "18": "Multiplied the 12 tiles across by the tile height 5 instead of by the 12 tiles up",
+     "19": "Thinner than Edan's (0.556 &lt; 0.571): close numbers above 1/2 swapped",
+     "21": "Range 31 &minus; 15 = 16, which is more than 15",
+     "23": "Her shortcut 90 &divide; 15 &minus; 30 &divide; 15 = 6 &minus; 2: leaves out 30",
+     "30": "Stopped early: 176 is the number of books that are NOT fiction",
+     "34": "Used the full height 6 for the top prism",
+     "35": "Stopped early: the area"
+    },
+    "timed_score": "20/28 answered in 35 min (#1-22 in order, then 24, 25, 31, 33, 38, 34); 10 left (#23, 26-30, 32, 35-37) done on paper after, 7/10",
+    "pacing": "#1-22 took 29.4 min (avg 80 s). Slow: #15 232 s, #9 171 s, #12 144 s, #22 124 s, #7 114 s, #2 106 s. Then skipped ahead: #24 25 s, #25 25 s, #31 44 s, #33 102 s, #38 37 s, #34 28 s; stopped at 33.8 min."
+   }
   }
  ],
  "rotation_notes": {

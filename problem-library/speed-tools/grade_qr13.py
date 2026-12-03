@@ -1,0 +1,35 @@
+import sys, json
+import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from grade_set import *
+S = '/private/tmp/claude-501/-Users-kxieztt-Documents-HannahISEEMath/4cdabf33-528f-4998-b65d-6d7eb5d5c731/scratchpad/'
+pr = load_published_problems('qr', 13)
+g = grade(pr, S + 'speed-set-13-times-graded.csv')
+ch = changes_from_click_log(S + 'speed-set-13-click-log.csv', pr)
+C = ' <i>My read from her answer only; please check with her.</i>'
+P = ' Done on paper after the timer (no time recorded).'
+notes = {
+ 4: dict(kind='uncertain', title='Picked "the SUM of 35 and 17" (32 s)', body='She picked D: everything right except "sum" instead of "difference". 35 &minus; 17 is a difference. 32 seconds for four wordy choices that differ by one word: likely she matched the shape of the phrase and did not check each word. Wordy choices are a known weak format for her.' + C),
+ 11: dict(kind='gap', title='Counted 48 and 100 even though the problem says greater than 48 and less than 100 (84 s)', body='She picked 14 (52 to 96 is 12, plus both ends). "Greater than 48" and "less than 100" leave out 48 and 100. Together with #23 (where she left OUT 30 when the problem said "from 30") this shows the real problem is the end numbers: she does not check whether each end is included. Count-multiples has now been missed on 6 of her last 7 tries.' + C),
+ 12: dict(kind='gap', title='Stopped early at 18 yards (144 s)', body='She picked 18: 54 feet &divide; 3 = 18 yards is right, but the question asks for bricks: 18 &times; 4 = 72. Stop-early again, and it took 144 seconds.' + C),
+ 17: dict(kind='gap', title='Stopped early at 5 herbs (22 s)', body='She picked 5, the number of herbs. The question asks for the PART that are herbs: 5 out of 25 = 0.2. Only 22 seconds, so she did not reread the question.' + C),
+ 18: dict(kind='gap', title='Tiles: 12 across &times; 5 (the tile height) = 60 (30 s)', body='She picked 60: she found 12 tiles across and then multiplied by the tile height 5 instead of the 12 tiles up (60 &divide; 5 = 12). Third miss on tile-count problems (real Lower 2 QR #32, QR12 #14, now). Only 30 seconds.' + C),
+ 19: dict(kind='gap', title='Picked 5/9, which is just below 4/7 (49 s)', body='She picked 5/9 (0.556). Edan is 4/7 (0.571), so 5/9 is thinner, not thicker. The right one is 7/12 (0.583). Comparing fractions that are all just above 1/2 needs decimals or cross-multiplying; she probably judged by eye.' + C),
+ 21: dict(kind='gap', title='Range statement: thought range 16 is less than Ben\'s 15 (97 s)', body='She picked B. Range = 31 &minus; 15 = 16, and 16 is MORE than Ben\'s 15, so B is false. The true one is A: mean 90 &divide; 4 = 22.5. Mean/median/mode/range statement problems remain her weakest data type.' + C),
+ 23: dict(kind='gap', title='Left out 30 (her shortcut 90/15 &minus; 30/15)', body='She picked 4: 90 &divide; 15 &minus; 30 &divide; 15 = 6 &minus; 2, the shortcut that drops the first number. "From 30 to 90" includes 30: 30, 45, 60, 75, 90 = 5. Same type as #11, opposite end mistake.' + P + C),
+ 30: dict(kind='gap', title='Stopped early at 176 (not-fiction books)', body='Her paper shows 160 + 16 = 176, which is right for the books that are NOT fiction. She stopped there; the question asks for science books: 3/8 of 176 = 66.' + P + C),
+ 34: dict(kind='uncertain', title='Used the full height 6 for the top box (25 s, last minute)', body='She picked 102: 3 &times; 3 &times; 6 + 48. The top box is only 6 &minus; 2 = 4 tall. She answered this in the last minute at 25 seconds, so it may be a rushed pick more than a gap.' + C),
+ 35: dict(kind='gap', title='Stopped at the area 196', body='Her paper shows 28 &times; 7 = 196, then 196 &divide; 4 = 49. She picked 196, the area. The square\'s side is 14 (14 &times; 14 = 196), so the perimeter is 4 &times; 14 = 56. Dividing the area by 4 suggests she mixed up area and perimeter of the square.' + P + C),
+}
+flagged = {n: 'Done on paper right after the timer ran out (no time recorded).' for n in (23, 26, 27, 28, 29, 30, 32, 35, 36, 37)}
+build_review_html(pr, g, notes, title='QR Set 13', out_path=S + 'speed-set-13-review-2026-12-02.html', flagged=flagged, changes=ch)
+update_tracker_and_log('qr', 13, pr, g, notes, '2026-12-02')
+L = json.load(open(LOG_PATH))
+e = [x for x in L['sets'] if x['set_no'] == 13][0]
+gk = e['graded_2026-12-02']
+picks = {n: g['rows'][n]['final_answer'] for n in g['wrong']}
+gk['wrong_causes'] = {str(n): e['choice_tags'][str(n)][picks[n]] for n in g['wrong']}
+gk['timed_score'] = '20/28 answered in 35 min (#1-22 in order, then 24, 25, 31, 33, 38, 34); 10 left (#23, 26-30, 32, 35-37) done on paper after, 7/10'
+gk['pacing'] = '#1-22 took 29.4 min (avg 80 s). Slow: #15 232 s, #9 171 s, #12 144 s, #22 124 s, #7 114 s, #2 106 s. Then skipped ahead: #24 25 s, #25 25 s, #31 44 s, #33 102 s, #38 37 s, #34 28 s; stopped at 33.8 min.'
+gk['notes_summary'] = {str(n): notes[n]['title'] for n in g['wrong']}
+json.dump(L, open(LOG_PATH, 'w'), indent=1, ensure_ascii=True)
+print(g['n_correct'], g['wrong'], gk.get('score'))
