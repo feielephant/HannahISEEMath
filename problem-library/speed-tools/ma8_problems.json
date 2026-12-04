@@ -311,7 +311,7 @@
   },
   "correct": "A",
   "key": "<b>Answer: A.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 54 and 18. Then divide by 3: one-third of it. Then + 7: 7 more. Check each choice word by word: only the first says difference, one-third of ALL of it, then 7 more. <br>Wrong choices: <b>B</b>: Divided only the 18 by 3 (54 &minus; 18 &divide; 3 + 7) &middot; <b>C</b>: Added 7 before dividing ((54 &minus; 18 + 7) &divide; 3) &middot; <b>D</b>: \"Sum\" means add, not subtract (her QR13 #4 pick)",
-  "ref": "Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (last third, 72.4% right; her result: x (QR13 #4)) &middot; Her record: o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4) &middot; Compared with the real one: Harder than the real one ((46 &minus; 22) &divide; 2): three steps, and every choice differs from the right one by a single word or the order",
+  "ref": "Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (last third, 72.4% right; her result: o (missed our QR13 #4 version)) &middot; Her record: o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4) &middot; Compared with the real one: Harder than the real one ((46 &minus; 22) &divide; 2): three steps, and every choice differs from the right one by a single word or the order",
   "diagram": null,
   "gid": null,
   "ma_idx": null,

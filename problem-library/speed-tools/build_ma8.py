@@ -247,7 +247,7 @@ add('Evaluating Percents of Numbers', 'Lower 6 MA #28', 'last', 74.6, 'x', REC['
     'Percent idea from the real one, with the "decreased by" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)', free=True)
 assert 480 * 15 // 100 == 72 and 480 - 72 == 408
 
-add('Translating Math Expressions', 'Lower 2 QR #28', 'last', 72.4, 'x (QR13 #4)', REC['TRANS'],
+add('Translating Math Expressions', 'Lower 2 QR #28', 'last', 72.4, 'o (missed our QR13 #4 version)', REC['TRANS'],
     'Which phrase is represented by the expression (54 &minus; 18) &divide; 3 + 7?',
     ['7 more than one-third of the difference of 54 and 18', '7 more than the difference of 54 and one-third of 18', 'one-third of 7 more than the difference of 54 and 18', '7 more than one-third of the sum of 54 and 18'],
     '7 more than one-third of the difference of 54 and 18',
