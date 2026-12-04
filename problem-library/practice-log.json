@@ -3794,6 +3794,247 @@
      "C": "Ordered the fractions by their bottom numbers (8, 5, 3)"
     },
     "5": {
+     "A": "Subtracted the squares of the tile sides (the real one's trap)",
+     "B": "Divided by the squares of the tile sides (her QR12 #14 pick)",
+     "C": "Subtracted instead of divided"
+    },
+    "6": {
+     "C": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
+     "D": "Flipped it top to bottom instead of left to right",
+     "A": "Kept the diagonal and moved the square: not a mirror image"
+    },
+    "7": {
+     "A": "More jars made her think more beads in each",
+     "B": "Compared 4 large jars to 1, not 12 to 4",
+     "C": "Same 48 beads, so assumed the same in each jar"
+    },
+    "8": {
+     "B": "Multiplied only the first number in the brackets (her MA4 #8 / MA5 #21 habit)",
+     "C": "Paired the wrong numbers: multiplied 25 by the other number in the brackets (the Lower 3 MA #29 trap, 2 &times; 8 + 8 &times; 7)",
+     "D": "Subtracted before multiplying: did 400 &minus; 14 first"
+    },
+    "9": {
+     "D": "Stopped early: found the whole route (35 miles), not what is left",
+     "C": "Did 4.2 &times; 10 = 42 miles (ignored the 1.2), then 42 &minus; 20",
+     "B": "Found the inches left (4.2 &minus; 2.4 = 1.8) and turned 1.8 into 18 by the shape of the number, not by the scale"
+    },
+    "10": {
+     "A": "The chance of a star card (6 out of 15): answered the opposite",
+     "C": "Compared stars to circles (6 to 9), not circles to ALL the cards",
+     "D": "Counted wrong or guessed"
+    },
+    "11": {
+     "A": "Took the 3/4 as what is left",
+     "B": "Took away 1 1/4 or more",
+     "D": "Read 3/4 as 0.34 (her QR12 #17 pick: 2.6 &minus; 0.34 = 2.26)"
+    },
+    "12": {
+     "A": "The slanted sides LOOK as long as the flat sides (4), but each goes 1 across and 4 down, so it is a little longer than 4: not 4 equal sides (shape names: her Official MA #18 miss; Lower 6 MA #27 rhombus took 171 s)",
+     "B": "Assumed square corners without plotting",
+     "C": "Saw one pair of parallel sides and stopped (there are two pairs)"
+    },
+    "13": {
+     "A": "Moved the decimal point 3 places",
+     "C": "Moved the decimal point only 1 place (the choice that \"looks like\" 7.5)",
+     "D": "Dropped the % sign without changing the number"
+    },
+    "14": {
+     "A": "Did the multiplication first: 90 &divide; (17 &times; 148) (her Lower 6 QR #36 habit, 60 &divide; (13 &times; 152)). Left to right: divide first, then multiply",
+     "C": "Rounded 90 &divide; 17 up to 7",
+     "D": "Rounded 17 to 10 (her MA6 #20 habit: 9 &times; 150 = 1,350)"
+    },
+    "15": {
+     "A": "Stopped early: found how many Cube A&rsquo;s are left (27 &minus; 5 = 22), not their volume",
+     "B": "Used 3 &times; 3 = 9 Cube A&rsquo;s (an area, not a volume): 9 &minus; 5 = 4, 4 &times; 8 = 32",
+     "C": "Found the volume of the 5 Cube A&rsquo;s she took OUT (5 &times; 8), not the ones left"
+    },
+    "16": {
+     "D": "Divided because the story says \"shares equally\" (the real one's answer shape, but this asks the TOTAL)",
+     "B": "Added the two amounts",
+     "C": "Divided the people by the cost"
+    },
+    "17": {
+     "A": "Stopped early: counted the shaded squares but did not change to a percent",
+     "C": "Gave the total number of squares",
+     "D": "Gave the percent with NO carpet"
+    },
+    "18": {
+     "A": "Used a digit twice (2,223), or made the LARGEST odd number (9,763)",
+     "B": "Skipped \"the number is odd\" (2,346)",
+     "D": "Put the largest odd digit in the ones place"
+    },
+    "19": {
+     "A": "One fold over p puts both half circles on the wrong side",
+     "B": "One fold over r swaps left and right but flips which side each opens",
+     "C": "A slanted fold moves the half circles off the line"
+    },
+    "20": {
+     "A": "Used 8 as the OTHER socks, not the total (the real trap)",
+     "B": "Doubled the 3 and the 8 but used 16 as the others (her QR12 #27 pick)",
+     "D": "Turned the ratio around"
+    },
+    "21": {
+     "A": "Doubled the $5 (her pick type on the real one and on QR12 #2)",
+     "C": "Stopped early: this is the regular price",
+     "D": "Added the $5 to the regular price"
+    },
+    "22": {
+     "A": "Used 4 &times; 6 = 24 instead of the smallest common multiple, 12 (48, 72, 96, 120)",
+     "B": "Right idea (multiples of 12), but her shortcut 120 &divide; 12 = 10, 48 &divide; 12 = 4, 10 &minus; 4 = 6 leaves out locker 48 itself (the QR12 #21 hole)",
+     "D": "Counted only the multiples of 6: stopped after the first condition"
+    },
+    "23": {
+     "A": "Moved the clock the wrong way (Chicago is 1 hour AHEAD of Denver)",
+     "B": "Stopped early: this is the time in Denver",
+     "D": "Took 1/4 hour as 25 minutes (her off-by-10 habit, MA6 #18)"
+    },
+    "24": {
+     "A": "Took 1/4 of the 12 other marbles",
+     "C": "Gave the number of marbles that are NOT white",
+     "D": "Stopped early: this is the total number of marbles"
+    },
+    "25": {
+     "B": "Stopped early: this is how many books are on the cart NOW",
+     "C": "Used the shelf before the move, not after (the real one's answer shape)",
+     "D": "Went the wrong way in time: added the moved books instead of taking them back"
+    },
+    "26": {
+     "B": "Used only the last change",
+     "C": "Right size, wrong direction (her pick type on the real one)",
+     "D": "Thought +10% and &minus;10% cancel"
+    },
+    "27": {
+     "B": "Divisible by 5: forgot to count Omar (5 friends + Omar = 6)",
+     "A": "Even, but 1 + 4 + 2 + 6 = 13 is not divisible by 3",
+     "D": "Divisible by 3, but odd, so not divisible by 6"
+    },
+    "28": {
+     "B": "Used the full height 7 for the top prism",
+     "C": "Mixed up which width goes with which height",
+     "D": "Treated it as one box, 7 &times; 4 &times; 7"
+    },
+    "29": {
+     "A": "Stopped early: this is the length of the rectangle",
+     "B": "Added length + width only once (16 + 4): half the perimeter (her MA6 #29 habit, length + width = 50 &divide; 2 mix-up)",
+     "D": "Gave the area (64 square centimeters)"
+    },
+    "30": {
+     "D": "Gave the perimeter of the whole figure",
+     "A": "Stopped early: only the two outside sides of the triangle (her Day 2 #4 pick)",
+     "C": "Assumed the same as the square"
+    }
+   },
+   "notes": "Plan agreed with the parent 11/28 after QR12 grading. Every topic missed since 11/1 without 3 rights in a row since is in (unit price and grid shortest path left out: no real practice-test reference). Added real-test rights that look lucky (Lower 2 QR #35 answered in 5 s; WTE QR #32, WTE QR #24, Lower 4 QR #37, Lower 2 MA #28, Lower 1 MA #28). #1-20 one idea each, ordered by real % right; #21-30 stacked builds. Near-copy check: rewrote #4 (QR10 #2 pattern), #25 (Day 1 #5 story), #27 (QR10 #29 story). Completeness audit on the rendered page: #16 was missing its \"what is known\" list, added.",
+   "published_commit": "5e305653aefbc31e2bb20b3e69ee75a9e0cfe36c",
+   "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D.",
+   "change_2_before_taken_2026-11-28": "Parent: old #1 (Lower 4 MA #16, which fraction is more than 0.6) too easy. Her real-test miss on it (9/27, picked 2/5) is real per the screenshot, but 90% right and middle third. Replaced with Lower 3 QR #20 (77%, her miss): order 0.7, 5/8, 2/3, 3/5 greatest to least, no fraction bars; traps: reversed direction (MA6 #12), 2/3 > 0.7, order by denominators. Now #4 after sorting by real % right.",
+   "change_3_before_taken_2026-11-29": "Parent found her counting method: floor(high/d) - floor(low/d). Works unless the low end is a multiple (then +1). Old #9 (30 to 90 by 8) and #22 (1 to 100) do not catch it. #9 now: from 48 to 100 inclusive by 8 = 7; her shortcut gives 6 (a choice).",
+   "change_4_before_taken_2026-11-29": {
+    "what": "Distributive problem made harder at parent request: 400 - 14 x (25 - 8), choices use swapped factor order (25 x 14), Lower 3 MA #29 wrong-pair trap added; now #8 (was #7, sorted by real %: 65.8). Jars moved to #7. Letters rebalanced by builder.",
+    "answers": "DCCDDCAACDBCDBBABCDCBBCBAACABB",
+    "why_400_not_300": "300 - 14 x 25 - 8 is negative, which would let her rule out the habit choice by size instead of by method"
+   },
+   "change_5_before_taken_2026-11-29": "Parent asked #9 to be two-step with an LCM of 8: now \"from 48 to 100 inclusive, divisible by both 4 and 8\" = 7. Traps: 2 (used 4 x 8 = 32), 6 (her shortcut hole), 14 (divisible by 4 only). #22 lockers stays LCM 12 (4 and 6) from 1 to 100.",
+   "change_6_before_taken_2026-11-29": "Parent: #9 and #22 duplicated, merge. #22 now lockers 48 to 120 divisible by both 4 and 6 = 7 (tests LCM: trap 4 from 24; shortcut hole: trap 6; first condition only: 13). Freed slot -> Comparing Volume of Cubes on Lower 4 QR #36 (48.2%, her x; last miss VAC1 #2 11/24): 2-in Cube A, B 3x as wide, fill, take 5 out, volume left = 176 (traps 22 stop early, 32 area, 211 cubic inches vs cubes). Now #15; map moved to #9. Answers DCCDDBAADBCDBBCABCDCBCCBAACABB.",
+   "change_7_before_taken_2026-11-29": "Parent approved harder map (#9): 1.2 in = 10 mi, route 4.2 in, 20 mi driven, 15 mi left (traps 35 stop early, 22 ignored 1.2, 18 format-fit). Parent keeps range at #1. Answers DCCDDBDAABCDBBCABCDCBCCBAACABB.",
+   "change_8_before_taken_2026-11-29": "Trap review vs her habits: #14 A now \"less than 1\" (multiply-first 90 / (17 x 148), her Lower 6 QR #36 habit; was a weak 300-600 rounding choice); #12 A now rhombus (was square; slanted sides look 4 long, shape-name miss Official MA #18); #29 adds 20 = length + width once (MA6 #29 half-perimeter habit; dropped weak 80); #15 swaps weak 211 for 40 (volume of the 5 taken out), answer moves to D for letter balance. Answers DCCDDBDAABCDBBDABCDCBCCBAACACB.",
+   "graded_2026-11-29": {
+    "score": "23/30",
+    "wrong": [
+     4,
+     14,
+     15,
+     18,
+     19,
+     21,
+     22
+    ],
+    "blank": [],
+    "total_elapsed_minutes": 28.43,
+    "first_then_changed": {
+     "wrong_to_right": [],
+     "wrong_to_wrong": [],
+     "right_to_wrong": []
+    },
+    "notes_summary": {
+     "4": "Ordering four numbers: put 2/3 last (98 s)",
+     "14": "Estimate: rounded 90 &divide; 17 up to about 7 (173 s)",
+     "15": "Stopped early: 22 cubes left, not their volume (158 s)",
+     "18": "Guidelines box: picked 9 for the ones digit (52 s)",
+     "19": "Fold: picked line r only (49 s)",
+     "21": "Answered the real test&rsquo;s question, not this one: $25 in 23 s",
+     "22": "Her counting shortcut again: left out locker 48 (87 s)"
+    },
+    "wrong_picks": {
+     "4": "C",
+     "14": "C",
+     "15": "A",
+     "18": "D",
+     "19": "B",
+     "21": "C",
+     "22": "B"
+    },
+    "timed_score": "18/25 answered in 30 min (reached #24, then #27); #25, 26, 28, 29, 30 done on paper after, 5/5",
+    "pacing": "Slow: #7 176 s, #14 173 s, #15 158 s, #8 145 s, #4 98 s, #11 98 s, #12 91 s, #22 87 s.",
+    "parent_verified": {
+     "22": "Matches the count-multiples shortcut hole the parent found 11/29"
+    }
+   },
+   "topics_before_fix_2026-12-01": [
+    "Finding Range, given Sets of Numbers, Data Tables or Graphs",
+    "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
+    "Numerical Patterns",
+    "Comparing & Ordering Fractions & Decimals",
+    "Matching Stories to Equations",
+    "Shape Construction & Symmetry in 2-D Figures",
+    "Identifying Number Properties",
+    "Multiplying and Dividing Integers",
+    "Counting Multiples within a Range",
+    "Measurement Scaling",
+    "Probability of 1 Event, given a List of Items",
+    "Adding and Subtracting Decimals",
+    "Vertices Forming Right Angles Quadrilaterals on a Coordinate Plane",
+    "Equivalent Fractions Decimals and Percents",
+    "Estimating Multiplication & Division",
+    "Matching Stories to Equations",
+    "Determining Fraction/Percent of Shaded Area, given Figure",
+    "Value of Digits",
+    "Shape Construction & Symmetry in 2-D Figures",
+    "Finding Ratios given Probability",
+    "Percent Increase Decrease basic",
+    "Counting Multiples within a Range",
+    "Time Zones",
+    "Probability of 1 Event, given a List of Items",
+    "Translating Math Expressions",
+    "Percent Increase Decrease basic",
+    "No Remainder when Divided by a given Number",
+    "Volume of Solids",
+    "Finding Area/Perimeter of Rectangle, given Length & Width",
+    "Area and Perimeter of Complex Polygons"
+   ],
+   "integrity_fix_2026-12-01": "topics list realigned to the published problem file (log list was shifted, so results were filed under the wrong topics)",
+   "choice_tags_before_fix_2026-12-04": {
+    "1": {
+     "A": "Used 147 as the largest and 119 as the smallest (missed both 149 and 113)",
+     "B": "Used 119 as the smallest (missed 113)",
+     "C": "Used 147 as the largest (missed 149)"
+    },
+    "2": {
+     "A": "Stopped early: this is the fourth number",
+     "B": "Doubled the fourth number instead of multiplying by 4",
+     "D": "One step too far (the sixth number)"
+    },
+    "3": {
+     "A": "Took the next line of the pattern (15,873 &times; 28)",
+     "B": "Took two lines on (15,873 &times; 35)",
+     "D": "Used 42 &divide; 6 = 7 instead of 42 &divide; 7"
+    },
+    "4": {
+     "A": "Right order, wrong direction: least to greatest (her MA6 #12 slip)",
+     "B": "Thought 2/3 is more than 0.7 (2/3 &asymp; 0.67)",
+     "C": "Ordered the fractions by their bottom numbers (8, 5, 3)"
+    },
+    "5": {
      "B": "Subtracted the squares of the tile sides (the real one's trap)",
      "C": "Divided by the squares of the tile sides (her QR12 #14 pick)",
      "D": "Subtracted instead of divided"
@@ -3924,95 +4165,7 @@
      "C": "Assumed the same as the square"
     }
    },
-   "notes": "Plan agreed with the parent 11/28 after QR12 grading. Every topic missed since 11/1 without 3 rights in a row since is in (unit price and grid shortest path left out: no real practice-test reference). Added real-test rights that look lucky (Lower 2 QR #35 answered in 5 s; WTE QR #32, WTE QR #24, Lower 4 QR #37, Lower 2 MA #28, Lower 1 MA #28). #1-20 one idea each, ordered by real % right; #21-30 stacked builds. Near-copy check: rewrote #4 (QR10 #2 pattern), #25 (Day 1 #5 story), #27 (QR10 #29 story). Completeness audit on the rendered page: #16 was missing its \"what is known\" list, added.",
-   "published_commit": "5e305653aefbc31e2bb20b3e69ee75a9e0cfe36c",
-   "change_before_taken_2026-11-28": "Parent: #2 (range) had too few numbers (9 in a line); MA6 #17, which she missed, was a 10-value table. Now a 12-game two-row table with near twins 147/149 and 113/119; each wrong choice is one misread. Answer still D.",
-   "change_2_before_taken_2026-11-28": "Parent: old #1 (Lower 4 MA #16, which fraction is more than 0.6) too easy. Her real-test miss on it (9/27, picked 2/5) is real per the screenshot, but 90% right and middle third. Replaced with Lower 3 QR #20 (77%, her miss): order 0.7, 5/8, 2/3, 3/5 greatest to least, no fraction bars; traps: reversed direction (MA6 #12), 2/3 > 0.7, order by denominators. Now #4 after sorting by real % right.",
-   "change_3_before_taken_2026-11-29": "Parent found her counting method: floor(high/d) - floor(low/d). Works unless the low end is a multiple (then +1). Old #9 (30 to 90 by 8) and #22 (1 to 100) do not catch it. #9 now: from 48 to 100 inclusive by 8 = 7; her shortcut gives 6 (a choice).",
-   "change_4_before_taken_2026-11-29": {
-    "what": "Distributive problem made harder at parent request: 400 - 14 x (25 - 8), choices use swapped factor order (25 x 14), Lower 3 MA #29 wrong-pair trap added; now #8 (was #7, sorted by real %: 65.8). Jars moved to #7. Letters rebalanced by builder.",
-    "answers": "DCCDDCAACDBCDBBABCDCBBCBAACABB",
-    "why_400_not_300": "300 - 14 x 25 - 8 is negative, which would let her rule out the habit choice by size instead of by method"
-   },
-   "change_5_before_taken_2026-11-29": "Parent asked #9 to be two-step with an LCM of 8: now \"from 48 to 100 inclusive, divisible by both 4 and 8\" = 7. Traps: 2 (used 4 x 8 = 32), 6 (her shortcut hole), 14 (divisible by 4 only). #22 lockers stays LCM 12 (4 and 6) from 1 to 100.",
-   "change_6_before_taken_2026-11-29": "Parent: #9 and #22 duplicated, merge. #22 now lockers 48 to 120 divisible by both 4 and 6 = 7 (tests LCM: trap 4 from 24; shortcut hole: trap 6; first condition only: 13). Freed slot -> Comparing Volume of Cubes on Lower 4 QR #36 (48.2%, her x; last miss VAC1 #2 11/24): 2-in Cube A, B 3x as wide, fill, take 5 out, volume left = 176 (traps 22 stop early, 32 area, 211 cubic inches vs cubes). Now #15; map moved to #9. Answers DCCDDBAADBCDBBCABCDCBCCBAACABB.",
-   "change_7_before_taken_2026-11-29": "Parent approved harder map (#9): 1.2 in = 10 mi, route 4.2 in, 20 mi driven, 15 mi left (traps 35 stop early, 22 ignored 1.2, 18 format-fit). Parent keeps range at #1. Answers DCCDDBDAABCDBBCABCDCBCCBAACABB.",
-   "change_8_before_taken_2026-11-29": "Trap review vs her habits: #14 A now \"less than 1\" (multiply-first 90 / (17 x 148), her Lower 6 QR #36 habit; was a weak 300-600 rounding choice); #12 A now rhombus (was square; slanted sides look 4 long, shape-name miss Official MA #18); #29 adds 20 = length + width once (MA6 #29 half-perimeter habit; dropped weak 80); #15 swaps weak 211 for 40 (volume of the 5 taken out), answer moves to D for letter balance. Answers DCCDDBDAABCDBBDABCDCBCCBAACACB.",
-   "graded_2026-11-29": {
-    "score": "23/30",
-    "wrong": [
-     4,
-     14,
-     15,
-     18,
-     19,
-     21,
-     22
-    ],
-    "blank": [],
-    "total_elapsed_minutes": 28.43,
-    "first_then_changed": {
-     "wrong_to_right": [],
-     "wrong_to_wrong": [],
-     "right_to_wrong": []
-    },
-    "notes_summary": {
-     "4": "Ordering four numbers: put 2/3 last (98 s)",
-     "14": "Estimate: rounded 90 &divide; 17 up to about 7 (173 s)",
-     "15": "Stopped early: 22 cubes left, not their volume (158 s)",
-     "18": "Guidelines box: picked 9 for the ones digit (52 s)",
-     "19": "Fold: picked line r only (49 s)",
-     "21": "Answered the real test&rsquo;s question, not this one: $25 in 23 s",
-     "22": "Her counting shortcut again: left out locker 48 (87 s)"
-    },
-    "wrong_picks": {
-     "4": "C",
-     "14": "C",
-     "15": "A",
-     "18": "D",
-     "19": "B",
-     "21": "C",
-     "22": "B"
-    },
-    "timed_score": "18/25 answered in 30 min (reached #24, then #27); #25, 26, 28, 29, 30 done on paper after, 5/5",
-    "pacing": "Slow: #7 176 s, #14 173 s, #15 158 s, #8 145 s, #4 98 s, #11 98 s, #12 91 s, #22 87 s.",
-    "parent_verified": {
-     "22": "Matches the count-multiples shortcut hole the parent found 11/29"
-    }
-   },
-   "topics_before_fix_2026-12-01": [
-    "Finding Range, given Sets of Numbers, Data Tables or Graphs",
-    "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
-    "Numerical Patterns",
-    "Comparing & Ordering Fractions & Decimals",
-    "Matching Stories to Equations",
-    "Shape Construction & Symmetry in 2-D Figures",
-    "Identifying Number Properties",
-    "Multiplying and Dividing Integers",
-    "Counting Multiples within a Range",
-    "Measurement Scaling",
-    "Probability of 1 Event, given a List of Items",
-    "Adding and Subtracting Decimals",
-    "Vertices Forming Right Angles Quadrilaterals on a Coordinate Plane",
-    "Equivalent Fractions Decimals and Percents",
-    "Estimating Multiplication & Division",
-    "Matching Stories to Equations",
-    "Determining Fraction/Percent of Shaded Area, given Figure",
-    "Value of Digits",
-    "Shape Construction & Symmetry in 2-D Figures",
-    "Finding Ratios given Probability",
-    "Percent Increase Decrease basic",
-    "Counting Multiples within a Range",
-    "Time Zones",
-    "Probability of 1 Event, given a List of Items",
-    "Translating Math Expressions",
-    "Percent Increase Decrease basic",
-    "No Remainder when Divided by a given Number",
-    "Volume of Solids",
-    "Finding Area/Perimeter of Rectangle, given Length & Width",
-    "Area and Perimeter of Complex Polygons"
-   ],
-   "integrity_fix_2026-12-01": "topics list realigned to the published problem file (log list was shifted, so results were filed under the wrong topics)"
+   "integrity_fix_2_2026-12-04": "choice_tags realigned to the published problem file (13 of 30 were shifted, same cause as the 12/1 topics fix)"
   },
   {
    "set_no": 8,
