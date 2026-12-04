@@ -2,29 +2,6 @@
  {
   "n": 1,
   "tier": "Medium",
-  "topic": "Estimating Division with Money",
-  "q": "Nora spent $35.76 on notebooks. Each notebook cost $3.89. Which expression would best estimate how many notebooks Nora bought?",
-  "choices": {
-   "A": "$36 &divide; $4",
-   "B": "$35 &divide; $3",
-   "C": "$36 &times; $4",
-   "D": "$4 &divide; $36"
-  },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: an expression to estimate how many notebooks.</i> Round each amount to the nearest dollar: $35.76 &asymp; $36 and $3.89 &asymp; $4. Total &divide; price per notebook: $36 &divide; $4 = 9 notebooks. (Check: 9 &times; $3.89 = $35.01, close.) <br>Wrong choices: <b>B</b>: Cut off the cents instead of rounding ($35.76 is closer to $36, $3.89 is closer to $4) &middot; <b>C</b>: Multiplied instead of dividing &middot; <b>D</b>: Divided the wrong way (price &divide; total)",
-  "ref": "Topic: Estimating Division with Money &middot; Built on: Lower 4 MA #25 (last third, 90.6% right; her result: o) &middot; Her record: o o o o o &middot; 0/7 &middot; last done 10/21 (MA2 #11) &middot; last wrong never &middot; Compared with the real one: Same build as the real one; both amounts round UP, so cutting off the cents gives a wrong choice",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "B": "Cut off the cents instead of rounding ($35.76 is closer to $36, $3.89 is closer to $4)",
-   "C": "Multiplied instead of dividing",
-   "D": "Divided the wrong way (price &divide; total)"
-  }
- },
- {
-  "n": 2,
-  "tier": "Medium",
   "topic": "Solving for Subsets in a Venn Diagram",
   "q": "The 24 students in a club were asked whether they play soccer or basketball. The list shows the results.<div style=\"margin:8px 0 0 4px\">&bull; 8 students play only soccer.<br>&bull; 5 students play both soccer and basketball.<br>&bull; 6 students play only basketball.<br>&bull; The rest of the students play neither sport.</div>How many students do NOT play basketball?",
   "choices": {
@@ -46,7 +23,7 @@
   }
  },
  {
-  "n": 3,
+  "n": 2,
   "tier": "Medium",
   "topic": "Value of Digits",
   "q": "In the decimal 3.81652, the digit 5 is equivalent to which value?",
@@ -69,7 +46,7 @@
   }
  },
  {
-  "n": 4,
+  "n": 3,
   "tier": "Medium",
   "topic": "Finding MMMR given Bar Graph Data Table",
   "q": "The graph shows how many minutes Jada read each day for six days. What is the median number of minutes in this set of data?",
@@ -92,30 +69,30 @@
   }
  },
  {
-  "n": 5,
+  "n": 4,
   "tier": "Medium",
   "topic": "Finding Range, given Sets of Numbers, Data Tables or Graphs",
   "q": "The list shows the high temperature, in &deg;F, each day for one week.<div style=\"margin:6px 0 0 4px\">58, 71, 49, 66, 83, 74, 52</div>What is the range of the temperatures?",
   "choices": {
-   "A": "66",
-   "B": "83",
-   "C": "25",
-   "D": "34"
+   "A": "34",
+   "B": "66",
+   "C": "83",
+   "D": "25"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the RANGE.</i> Range = highest &minus; lowest = 83 &minus; 49 = 34. <br>Wrong choices: <b>C</b>: Used the first number (58) instead of the smallest (49) &middot; <b>A</b>: Gave the median &middot; <b>B</b>: Gave the highest temperature",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the RANGE.</i> Range = highest &minus; lowest = 83 &minus; 49 = 34. <br>Wrong choices: <b>D</b>: Used the first number (58) instead of the smallest (49) &middot; <b>B</b>: Gave the median &middot; <b>C</b>: Gave the highest temperature",
   "ref": "Topic: Finding Range, given Sets of Numbers, Data Tables or Graphs &middot; Built on: Lower 6 MA #25 (last third, 81.5% right; her result: o) &middot; Her record: o o o x o &middot; 1/5 &middot; last done 11/29 (MA7 #1) &middot; last wrong 11/20 (MA6 #17) &middot; Compared with the real one: Same as the real one; the smallest number is in the middle of the list",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "C": "Used the first number (58) instead of the smallest (49)",
-   "A": "Gave the median",
-   "B": "Gave the highest temperature"
+   "D": "Used the first number (58) instead of the smallest (49)",
+   "B": "Gave the median",
+   "C": "Gave the highest temperature"
   }
  },
  {
-  "n": 6,
+  "n": 5,
   "tier": "Medium",
   "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
   "q": "Use the number pattern to answer the question.<div style=\"margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em\">1, &nbsp;4, &nbsp;16, &nbsp;64, &nbsp;?, &nbsp;?</div>What is the sixth number in the pattern?",
@@ -138,30 +115,7 @@
   }
  },
  {
-  "n": 7,
-  "tier": "Medium",
-  "topic": "Area of Square Perimeter",
-  "q": "The perimeter of a square garden is 36 meters. What is the area of the garden?",
-  "choices": {
-   "A": "81 square meters",
-   "B": "1,296 square meters",
-   "C": "9 square meters",
-   "D": "36 square meters"
-  },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the AREA.</i> A square has 4 equal sides: 36 &divide; 4 = 9 meters. Area = 9 &times; 9 = 81 square meters. <br>Wrong choices: <b>C</b>: Stopped early: 9 meters is the length of one side &middot; <b>D</b>: Used the perimeter as the area &middot; <b>B</b>: Multiplied the perimeter by itself (36 &times; 36)",
-  "ref": "Topic: Area of Square Perimeter &middot; Built on: Lower 5 MA #21 (last third, 78.6% right; her result: o) &middot; Her record: o o o o o &middot; 0/5 &middot; last done 11/1 (Lower 5 MA #21) &middot; last wrong never &middot; Compared with the real one: The real one goes from area to perimeter (49 &rarr; 28); this goes the other way with a stop-early choice, the same two steps as Lower 1 MA #30",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "C": "Stopped early: 9 meters is the length of one side",
-   "D": "Used the perimeter as the area",
-   "B": "Multiplied the perimeter by itself (36 &times; 36)"
-  }
- },
- {
-  "n": 8,
+  "n": 6,
   "tier": "Medium",
   "topic": "Identifying Multiples",
   "q": "Mia and her 7 friends each have the same number of stickers. Which number could be the total number of stickers Mia and her friends have?",
@@ -184,7 +138,7 @@
   }
  },
  {
-  "n": 9,
+  "n": 7,
   "tier": "Medium",
   "topic": "Probability (simple, equally likely outcomes)",
   "q": "An eight-sided number cube has the numbers 1 &minus; 8 on it. Dev rolls the number cube four times. What is the probability that the first roll was a number greater than 5?",
@@ -207,99 +161,76 @@
   }
  },
  {
-  "n": 10,
-  "tier": "Medium",
-  "topic": "Multiplying and Dividing Whole Numbers",
-  "q": "A school orders 125 boxes of paper. Each box holds 40 packs of paper. How many packs of paper does the school order?",
-  "choices": {
-   "A": "50,000",
-   "B": "165",
-   "C": "500",
-   "D": "5,000"
-  },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: how many packs.</i> 125 &times; 40 = 125 &times; 4 &times; 10 = 500 &times; 10 = 5,000 packs. <br>Wrong choices: <b>B</b>: Added instead of multiplying (125 + 40) &middot; <b>C</b>: Dropped a zero (125 &times; 4) &middot; <b>A</b>: Added an extra zero",
-  "ref": "Topic: Multiplying and Dividing Whole Numbers &middot; Built on: Lower 3 MA #27 (last third, 74.7% right; her result: o) &middot; Her record: o o o o o &middot; 1/13 &middot; last done 11/20 (MA6 #13) &middot; last wrong 9/13 (Lower 2 MA #15) &middot; Compared with the real one: Same as the real one (150 bags &times; 50 pounds); choices differ by one zero, like the real one",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "B": "Added instead of multiplying (125 + 40)",
-   "C": "Dropped a zero (125 &times; 4)",
-   "A": "Added an extra zero"
-  }
- },
- {
-  "n": 11,
+  "n": 8,
   "tier": "Medium",
   "topic": "Percent Increase Decrease basic",
   "q": "A bike shop offered a 15% discount off the regular price of a helmet. The amount of the discount is $6. What is the regular price of the helmet?",
   "choices": {
-   "A": "$40",
-   "B": "$46",
-   "C": "$90",
-   "D": "$12"
+   "A": "$46",
+   "B": "$90",
+   "C": "$12",
+   "D": "$40"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the REGULAR price.</i> 15% is $6, so 5% is $2 and 100% is 20 &times; $2 = $40. (Check: 10% of $40 = $4, 5% = $2, 15% = $6.) <br>Wrong choices: <b>D</b>: Doubled the discount (her answer on the real one and QR12 #2) &middot; <b>B</b>: Added the $6 discount to $40 &middot; <b>C</b>: Multiplied 6 by 15",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the REGULAR price.</i> 15% is $6, so 5% is $2 and 100% is 20 &times; $2 = $40. (Check: 10% of $40 = $4, 5% = $2, 15% = $6.) <br>Wrong choices: <b>C</b>: Doubled the discount (her answer on the real one and QR12 #2) &middot; <b>A</b>: Added the $6 discount to $40 &middot; <b>B</b>: Multiplied 6 by 15",
   "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (last third, 74.6% right; her result: x) &middot; Her record: o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21) &middot; Compared with the real one: Same as the real one she missed (20% = $3); 15% is a harder percent to scale up",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "D": "Doubled the discount (her answer on the real one and QR12 #2)",
-   "B": "Added the $6 discount to $40",
-   "C": "Multiplied 6 by 15"
+   "C": "Doubled the discount (her answer on the real one and QR12 #2)",
+   "A": "Added the $6 discount to $40",
+   "B": "Multiplied 6 by 15"
   }
  },
  {
-  "n": 12,
+  "n": 9,
   "tier": "Medium",
   "topic": "Evaluating Percents of Numbers",
   "q": "A store had 480 board games. During a sale, the number of board games decreased by 15%. How many board games does the store have now?",
   "choices": {
-   "A": "465",
-   "B": "479.85",
-   "C": "72",
-   "D": "408"
+   "A": "408",
+   "B": "465",
+   "C": "479.85",
+   "D": "72"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: how many games NOW.</i> 10% of 480 = 48 and 5% = 24, so 15% = 72. The number went down by 72: 480 &minus; 72 = 408. <br>Wrong choices: <b>C</b>: Stopped early: 72 is how many games were sold (the decrease) &middot; <b>A</b>: Took away 15 games instead of 15% &middot; <b>B</b>: Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: how many games NOW.</i> 10% of 480 = 48 and 5% = 24, so 15% = 72. The number went down by 72: 480 &minus; 72 = 408. <br>Wrong choices: <b>D</b>: Stopped early: 72 is how many games were sold (the decrease) &middot; <b>B</b>: Took away 15 games instead of 15% &middot; <b>C</b>: Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)",
   "ref": "Topic: Evaluating Percents of Numbers &middot; Built on: Lower 6 MA #28 (last third, 74.6% right; her result: x) &middot; Her record: x x o &middot; 2/3 &middot; last done 12/2 (QR13 #3) &middot; last wrong 11/11 (MA5 #8) &middot; Compared with the real one: Percent idea from the real one, with the \"decreased by\" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "C": "Stopped early: 72 is how many games were sold (the decrease)",
-   "A": "Took away 15 games instead of 15%",
-   "B": "Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)"
+   "D": "Stopped early: 72 is how many games were sold (the decrease)",
+   "B": "Took away 15 games instead of 15%",
+   "C": "Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)"
   }
  },
  {
-  "n": 13,
+  "n": 10,
   "tier": "Medium",
   "topic": "Translating Math Expressions",
   "q": "Which phrase is represented by the expression (54 &minus; 18) &divide; 3?",
   "choices": {
-   "A": "one-third of the difference of 54 and 18",
-   "B": "18 less than one-third of 54",
-   "C": "one-third of the sum of 54 and 18",
-   "D": "three times the difference of 54 and 18"
+   "A": "18 less than one-third of 54",
+   "B": "one-third of the sum of 54 and 18",
+   "C": "three times the difference of 54 and 18",
+   "D": "one-third of the difference of 54 and 18"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 54 and 18. Then &divide; 3: one-third of that difference. Check each choice word by word: only the first says difference AND divides all of it by 3. <br>Wrong choices: <b>B</b>: Divided only the 54 by 3 (54 &divide; 3 &minus; 18) &middot; <b>C</b>: \"Sum\" means add, not subtract (her QR13 #4 pick) &middot; <b>D</b>: Multiplied by 3 instead of dividing",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 54 and 18. Then &divide; 3: one-third of that difference. Check each choice word by word: only the first says difference AND divides all of it by 3. <br>Wrong choices: <b>A</b>: Divided only the 54 by 3 (54 &divide; 3 &minus; 18) &middot; <b>B</b>: \"Sum\" means add, not subtract (her QR13 #4 pick) &middot; <b>C</b>: Multiplied by 3 instead of dividing",
   "ref": "Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (last third, 72.4% right; her result: o (missed our QR13 #4 version)) &middot; Her record: o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4) &middot; Compared with the real one: Same as the real one ((46 &minus; 22) &divide; 2, \"half the difference\"); dividing by 3 instead of 2, and every wrong choice differs by one word or the order",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Divided only the 54 by 3 (54 &divide; 3 &minus; 18)",
-   "C": "\"Sum\" means add, not subtract (her QR13 #4 pick)",
-   "D": "Multiplied by 3 instead of dividing"
+   "A": "Divided only the 54 by 3 (54 &divide; 3 &minus; 18)",
+   "B": "\"Sum\" means add, not subtract (her QR13 #4 pick)",
+   "C": "Multiplied by 3 instead of dividing"
   }
  },
  {
-  "n": 14,
+  "n": 11,
   "tier": "Medium",
   "topic": "Identifying Points on a Coordinate Plane",
   "q": "Use the coordinate grid to answer the question. Point Q is 6 units to the right of point P. What are the coordinates of point Q?",
@@ -322,7 +253,30 @@
   }
  },
  {
-  "n": 15,
+  "n": 12,
+  "tier": "Medium",
+  "topic": "Shape Construction & Symmetry in 2-D Figures",
+  "q": "The design, when completed, has one line of symmetry.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 136 136\" width=\"136\" height=\"136\" role=\"img\"><g transform=\"translate(0,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"30.0\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">?</text></g><g transform=\"translate(44,44)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"18.6\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(0,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g></svg></div>Which tile, without rotating, correctly completes the design?",
+  "choices": {
+   "A": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "B": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "C": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "D": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>"
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the tile that makes it symmetric.</i> The middle tile's black square is at the LEFT middle, so the line of symmetry goes straight across (left to right). The top row mirrors the bottom row. The missing top-right tile is the bottom-right tile flipped top to bottom: its diagonal goes the other way and its black square moves from the bottom corner to the top corner. <br>Wrong choices: <b>B</b>: Copied the bottom-right tile without flipping it (her QR12 #4 pick) &middot; <b>C</b>: Flipped it left to right instead of top to bottom &middot; <b>D</b>: Copied the top-left tile",
+  "ref": "Topic: Shape Construction & Symmetry in 2-D Figures &middot; Built on: Lower 5 QR #29 (last third, 70.5% right; her result: x) &middot; Her record: x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19) &middot; Compared with the real one: Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "B": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
+   "C": "Flipped it left to right instead of top to bottom",
+   "D": "Copied the top-left tile"
+  }
+ },
+ {
+  "n": 13,
   "tier": "Medium",
   "topic": "Estimating Multiplication & Division",
   "q": "There are 41 students in the band. About <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> of the students play a brass instrument. Approximately how many students play a brass instrument?",
@@ -345,7 +299,7 @@
   }
  },
  {
-  "n": 16,
+  "n": 14,
   "tier": "Medium",
   "topic": "Finding Missing Side Length",
   "q": "Which equation can be used to find the length, <i>l</i>, of a rectangle that has a perimeter of 86 centimeters and a width of 17 centimeters?",
@@ -368,30 +322,30 @@
   }
  },
  {
-  "n": 17,
+  "n": 15,
   "tier": "Medium",
   "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
   "q": "A rectangle has a length of 9 inches and a perimeter of 26 inches. What is the area of the rectangle? (A = <i>l</i> &times; <i>w</i>)",
   "choices": {
-   "A": "4 square inches",
-   "B": "8 square inches",
-   "C": "36 square inches",
-   "D": "234 square inches"
+   "A": "36 square inches",
+   "B": "234 square inches",
+   "C": "4 square inches",
+   "D": "8 square inches"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the AREA.</i> Two lengths: 2 &times; 9 = 18. Two widths: 26 &minus; 18 = 8, so one width is 4. Area = 9 &times; 4 = 36 square inches. <br>Wrong choices: <b>A</b>: Stopped early: 4 inches is the width &middot; <b>B</b>: Stopped early: 26 &minus; 18 = 8 is both widths together &middot; <b>D</b>: Multiplied the length by the perimeter",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the AREA.</i> Two lengths: 2 &times; 9 = 18. Two widths: 26 &minus; 18 = 8, so one width is 4. Area = 9 &times; 4 = 36 square inches. <br>Wrong choices: <b>C</b>: Stopped early: 4 inches is the width &middot; <b>D</b>: Stopped early: 26 &minus; 18 = 8 is both widths together &middot; <b>B</b>: Multiplied the length by the perimeter",
   "ref": "Topic: Finding Area/Perimeter of Rectangle, given Length & Width &middot; Built on: Lower 6 MA #29 (last third, 67.6% right; her result: o) &middot; Her record: o o o &middot; 0/3 &middot; last done 11/8 (Lower 6 MA #29) &middot; last wrong never &middot; Compared with the real one: Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Stopped early: 4 inches is the width",
-   "B": "Stopped early: 26 &minus; 18 = 8 is both widths together",
-   "D": "Multiplied the length by the perimeter"
+   "C": "Stopped early: 4 inches is the width",
+   "D": "Stopped early: 26 &minus; 18 = 8 is both widths together",
+   "B": "Multiplied the length by the perimeter"
   }
  },
  {
-  "n": 18,
+  "n": 16,
   "tier": "Medium",
   "topic": "Estimating Multiplication & Division",
   "q": "Lake Wren has an area of 8,941.2 km<sup>2</sup>. Which lake has an area approximately <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> that of Lake Wren?",
@@ -414,7 +368,30 @@
   }
  },
  {
-  "n": 19,
+  "n": 17,
+  "tier": "Medium",
+  "topic": "Equilateral Triangles",
+  "q": "Three towns are connected by straight roads that form the triangle shown. Each road is 14 miles long. What is the measure of angle A?",
+  "choices": {
+   "A": "180&deg;",
+   "B": "14&deg;",
+   "C": "45&deg;",
+   "D": "60&deg;"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the measure of ONE angle.</i> All three sides are equal, so the triangle is equilateral and all three angles are equal. The angles of a triangle add up to 180&deg;: 180 &divide; 3 = 60&deg;. <br>Wrong choices: <b>B</b>: Copied the side length (27% picked this trap on the real one) &middot; <b>C</b>: Used the angle of a right isosceles triangle &middot; <b>A</b>: Gave the total of all three angles",
+  "ref": "Topic: Equilateral Triangles &middot; Built on: Official MA #30 (last third, 66.1% right; her result: o) &middot; Her record: o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never &middot; Compared with the real one: Same as the real one (three 25 ft sides, all three angles); asks one angle",
+  "diagram": "<svg viewBox=\"0 0 240 200\" width=\"240\" height=\"200\" role=\"img\"><polygon points=\"40,170 200,170 120,31.4\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"120\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">14 mi</text><text x=\"66\" y=\"96\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">14 mi</text><text x=\"174\" y=\"96\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">14 mi</text><text x=\"120\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"28\" y=\"182\" font-size=\"15\" text-anchor=\"end\" fill=\"currentColor\">B</text><text x=\"212\" y=\"182\" font-size=\"15\" text-anchor=\"start\" fill=\"currentColor\">C</text></svg>",
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "B": "Copied the side length (27% picked this trap on the real one)",
+   "C": "Used the angle of a right isosceles triangle",
+   "A": "Gave the total of all three angles"
+  }
+ },
+ {
+  "n": 18,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers between 43 and 97 are divisible by 6?",
@@ -437,7 +414,7 @@
   }
  },
  {
-  "n": 20,
+  "n": 19,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers between 38 and 72 are divisible by 6?",
@@ -460,8 +437,8 @@
   }
  },
  {
-  "n": 21,
-  "tier": "Hard",
+  "n": 20,
+  "tier": "Medium",
   "topic": "Multi-step unit conversion (off-by-10, multi-step)",
   "q": "Tamika is building a ramp. For each meter of length, the ramp's height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp? (1 meter = 100 centimeters)",
   "choices": {
@@ -483,7 +460,7 @@
   }
  },
  {
-  "n": 22,
+  "n": 21,
   "tier": "Hard",
   "topic": "Adding and Subtracting Fractions",
   "q": "Rosa had 12<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">6</span></span> yards of ribbon. She used 5<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> yards to wrap gifts. How many yards of ribbon does she have left?",
@@ -506,7 +483,7 @@
   }
  },
  {
-  "n": 23,
+  "n": 22,
   "tier": "Hard",
   "topic": "Equivalent Fractions Decimals and Percents",
   "q": "Coach Diaz has 20 balls in the gym. 9 are soccer balls, 6 are basketballs, and the rest are volleyballs. Which number represents the part of the balls that are volleyballs?",
@@ -529,7 +506,7 @@
   }
  },
  {
-  "n": 24,
+  "n": 23,
   "tier": "Hard",
   "topic": "Matching Stories to Equations",
   "q": "Ms. Ortiz covers a bulletin board that is 72 inches wide and 54 inches tall with paper pieces. Each paper piece is 9 inches wide and 6 inches tall. The pieces do not overlap and leave no gaps. How many paper pieces does she use?",
@@ -552,7 +529,7 @@
   }
  },
  {
-  "n": 25,
+  "n": 24,
   "tier": "Hard",
   "topic": "Comparing & Ordering Fractions & Decimals",
   "q": "Nina's ribbon is <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> yard long. Tom's ribbon is longer than Nina's. Which measurement could be the length of Tom's ribbon?",
@@ -572,6 +549,29 @@
    "A": "Bigger bottom number does not make it longer: 5/9 &asymp; 0.56",
    "B": "Shorter: 4/7 &asymp; 0.57",
    "C": "Close, but shorter: 3/5 = 0.6 and 5/8 = 0.625"
+  }
+ },
+ {
+  "n": 25,
+  "tier": "Hard",
+  "topic": "Predicting the Next Shapes given Progressive Pattern",
+  "q": "Use the figure to answer the question. If the same pattern continues, how many squares would the sixth object have?",
+  "choices": {
+   "A": "16",
+   "B": "18",
+   "C": "19",
+   "D": "22"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: squares in the SIXTH object.</i> Each object adds 3 squares: 4, 7, 10, 13 (4th), 16 (5th), 19 (6th). (Each object k has a top row of 2k + 1 and a stem of k: 3k + 1 = 19 for k = 6.) <br>Wrong choices: <b>A</b>: Stopped early: 16 is the fifth object &middot; <b>B</b>: Multiplied 6 by the 3 added each time (her real-test pick 20 = 5 &times; 4) &middot; <b>D</b>: Went one too far: the seventh object",
+  "ref": "Topic: Predicting the Next Shapes given Progressive Pattern &middot; Built on: Lower 1 MA #27 (last third, 50.9% right; her result: x (picked 20)) &middot; Her record: o o o o o &middot; 1/13 &middot; last done 11/15 (Official QR #38) &middot; last wrong 8/30 (Lower 1 MA #27) &middot; Compared with the real one: Same build as the real one she missed (5, 9, 13, fifth object, +4); adds 3 each time and asks the sixth",
+  "diagram": "<svg viewBox=\"0 0 348 96\" width=\"348\" height=\"96\" role=\"img\"><rect x=\"6\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"22\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"22\" y=\"22\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"30.0\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1st object</text><rect x=\"88\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"104\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"120\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"136\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"152\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"120\" y=\"22\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"120\" y=\"38\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"128.0\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">2nd object</text><rect x=\"202\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"218\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"234\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"250\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"266\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"282\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"298\" y=\"6\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"250\" y=\"22\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"250\" y=\"38\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"250\" y=\"54\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"258.0\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3rd object</text></svg>",
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "A": "Stopped early: 16 is the fifth object",
+   "B": "Multiplied 6 by the 3 added each time (her real-test pick 20 = 5 &times; 4)",
+   "D": "Went one too far: the seventh object"
   }
  },
  {

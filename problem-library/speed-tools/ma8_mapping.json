@@ -1,13 +1,5 @@
 {
  "1": {
-  "topic": "Estimating Division with Money",
-  "built_on": "Lower 4 MA #25 (last third, 90.6%, her o)",
-  "last5": "o o o o o &middot; 0/7 &middot; last done 10/21 (MA2 #11) &middot; last wrong never",
-  "vs_latest": "Same build as the real one; both amounts round UP, so cutting off the cents gives a wrong choice",
-  "asks": "an expression to estimate how many notebooks",
-  "stop_early": []
- },
- "2": {
   "topic": "Solving for Subsets in a Venn Diagram",
   "built_on": "Lower 2 MA #23 (last third, 85.9%, her o)",
   "last5": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
@@ -17,7 +9,7 @@
    "A"
   ]
  },
- "3": {
+ "2": {
   "topic": "Value of Digits",
   "built_on": "Lower 5 MA #22 (last third, 85.5%, her o)",
   "last5": "o o o x o &middot; 5/19 &middot; last done 12/2 (QR13 #16) &middot; last wrong 11/29 (MA7 #18)",
@@ -25,7 +17,7 @@
   "asks": "the value of the 5",
   "stop_early": []
  },
- "4": {
+ "3": {
   "topic": "Finding MMMR given Bar Graph Data Table",
   "built_on": "Lower 4 MA #24 (last third, 84.9%, her o)",
   "last5": "o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21)",
@@ -33,7 +25,7 @@
   "asks": "the MEDIAN",
   "stop_early": []
  },
- "5": {
+ "4": {
   "topic": "Finding Range, given Sets of Numbers, Data Tables or Graphs",
   "built_on": "Lower 6 MA #25 (last third, 81.5%, her o)",
   "last5": "o o o x o &middot; 1/5 &middot; last done 11/29 (MA7 #1) &middot; last wrong 11/20 (MA6 #17)",
@@ -41,7 +33,7 @@
   "asks": "the RANGE",
   "stop_early": []
  },
- "6": {
+ "5": {
   "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
   "built_on": "Lower 3 MA #21 (last third, 80.0%, her x)",
   "last5": "o x o o o &middot; 6/20 &middot; last done 11/29 (MA7 #2) &middot; last wrong 11/17 (QR11 #23)",
@@ -51,17 +43,7 @@
    "B"
   ]
  },
- "7": {
-  "topic": "Area of Square Perimeter",
-  "built_on": "Lower 5 MA #21 (last third, 78.6%, her o)",
-  "last5": "o o o o o &middot; 0/5 &middot; last done 11/1 (Lower 5 MA #21) &middot; last wrong never",
-  "vs_latest": "The real one goes from area to perimeter (49 &rarr; 28); this goes the other way with a stop-early choice, the same two steps as Lower 1 MA #30",
-  "asks": "the AREA",
-  "stop_early": [
-   "C"
-  ]
- },
- "8": {
+ "6": {
   "topic": "Identifying Multiples",
   "built_on": "Official MA #22 (last third, 76.7%, her o)",
   "last5": "o o o &middot; 0/3 &middot; last done 11/15 (Official MA #22) &middot; last wrong never",
@@ -69,7 +51,7 @@
   "asks": "a total that 8 people can share equally",
   "stop_early": []
  },
- "9": {
+ "7": {
   "topic": "Probability (simple, equally likely outcomes)",
   "built_on": "Lower 6 MA #26 (last third, 75.1%, her o)",
   "last5": "o o o o &middot; 0/4 &middot; last done 11/8 (Lower 6 MA #26) &middot; last wrong never",
@@ -77,15 +59,7 @@
   "asks": "probability for the FIRST roll",
   "stop_early": []
  },
- "10": {
-  "topic": "Multiplying and Dividing Whole Numbers",
-  "built_on": "Lower 3 MA #27 (last third, 74.7%, her o)",
-  "last5": "o o o o o &middot; 1/13 &middot; last done 11/20 (MA6 #13) &middot; last wrong 9/13 (Lower 2 MA #15)",
-  "vs_latest": "Same as the real one (150 bags &times; 50 pounds); choices differ by one zero, like the real one",
-  "asks": "how many packs",
-  "stop_early": []
- },
- "11": {
+ "8": {
   "topic": "Percent Increase Decrease basic",
   "built_on": "Lower 6 MA #28 (last third, 74.6%, her x)",
   "last5": "o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21)",
@@ -93,17 +67,17 @@
   "asks": "the REGULAR price",
   "stop_early": []
  },
- "12": {
+ "9": {
   "topic": "Evaluating Percents of Numbers",
   "built_on": "Lower 6 MA #28 (last third, 74.6%, her x)",
   "last5": "x x o &middot; 2/3 &middot; last done 12/2 (QR13 #3) &middot; last wrong 11/11 (MA5 #8)",
   "vs_latest": "Percent idea from the real one, with the \"decreased by\" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)",
   "asks": "how many games NOW",
   "stop_early": [
-   "C"
+   "D"
   ]
  },
- "13": {
+ "10": {
   "topic": "Translating Math Expressions",
   "built_on": "Lower 2 QR #28 (last third, 72.4%, her o (missed our QR13 #4 version))",
   "last5": "o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4)",
@@ -111,7 +85,7 @@
   "asks": "the matching phrase",
   "stop_early": []
  },
- "14": {
+ "11": {
   "topic": "Identifying Points on a Coordinate Plane",
   "built_on": "Lower 2 MA #22 (last third, 71.4%, her o)",
   "last5": "o o o o &middot; 0/4 &middot; last done 11/1 (Lower 5 MA #12) &middot; last wrong never",
@@ -119,7 +93,15 @@
   "asks": "coordinates of Q",
   "stop_early": []
  },
- "15": {
+ "12": {
+  "topic": "Shape Construction & Symmetry in 2-D Figures",
+  "built_on": "Lower 5 QR #29 (last third, 70.5%, her x)",
+  "last5": "x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19)",
+  "vs_latest": "Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)",
+  "asks": "the tile that makes it symmetric",
+  "stop_early": []
+ },
+ "13": {
   "topic": "Estimating Multiplication & Division",
   "built_on": "Official MA #28 (last third, 70.3%, her o)",
   "last5": "o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
@@ -129,7 +111,7 @@
    "C"
   ]
  },
- "16": {
+ "14": {
   "topic": "Finding Missing Side Length",
   "built_on": "Lower 4 MA #29 (last third, 67.8%, her o)",
   "last5": "o o o o &middot; 0/4 &middot; last done 10/25 (QR7 #22) &middot; last wrong never",
@@ -137,18 +119,18 @@
   "asks": "an equation for the LENGTH",
   "stop_early": []
  },
- "17": {
+ "15": {
   "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
   "built_on": "Lower 6 MA #29 (last third, 67.6%, her o)",
   "last5": "o o o &middot; 0/3 &middot; last done 11/8 (Lower 6 MA #29) &middot; last wrong never",
   "vs_latest": "Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices",
   "asks": "the AREA",
   "stop_early": [
-   "A",
-   "B"
+   "C",
+   "D"
   ]
  },
- "18": {
+ "16": {
   "topic": "Estimating Multiplication & Division",
   "built_on": "Lower 1 MA #22 (last third, 67.4%, her o)",
   "last5": "o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
@@ -156,7 +138,15 @@
   "asks": "about 1/4 of the area",
   "stop_early": []
  },
- "19": {
+ "17": {
+  "topic": "Equilateral Triangles",
+  "built_on": "Official MA #30 (last third, 66.1%, her o)",
+  "last5": "o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never",
+  "vs_latest": "Same as the real one (three 25 ft sides, all three angles); asks one angle",
+  "asks": "the measure of ONE angle",
+  "stop_early": []
+ },
+ "18": {
   "topic": "Counting Multiples within a Range",
   "built_on": "Lower 5 MA #29 (last third, 63.7%, her x)",
   "last5": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
@@ -164,7 +154,7 @@
   "asks": "how many numbers",
   "stop_early": []
  },
- "20": {
+ "19": {
   "topic": "Counting Multiples within a Range",
   "built_on": "Lower 5 MA #29 (last third, 63.7%, her x)",
   "last5": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
@@ -172,7 +162,7 @@
   "asks": "how many numbers",
   "stop_early": []
  },
- "21": {
+ "20": {
   "topic": "Multi-step unit conversion (off-by-10, multi-step)",
   "built_on": "Official MA #29 (last third, 63.2%, her o)",
   "last5": "o x x x o &middot; 9/20 &middot; last done 12/2 (QR13 #15) &middot; last wrong 12/2 (QR13 #12)",
@@ -182,7 +172,7 @@
    "A"
   ]
  },
- "22": {
+ "21": {
   "topic": "Adding and Subtracting Fractions",
   "built_on": "WTE MA #25 (last third, 62.0%, her o)",
   "last5": "o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36)",
@@ -190,7 +180,7 @@
   "asks": "yards LEFT",
   "stop_early": []
  },
- "23": {
+ "22": {
   "topic": "Equivalent Fractions Decimals and Percents",
   "built_on": "Lower 4 MA #30 (last third, 60.9%, her o)",
   "last5": "o o x o x &middot; 5/26 &middot; last done 12/2 (QR13 #17) &middot; last wrong 12/2 (QR13 #17)",
@@ -200,7 +190,7 @@
    "D"
   ]
  },
- "24": {
+ "23": {
   "topic": "Matching Stories to Equations",
   "built_on": "Lower 2 QR #32 (last third, 59.4%, her x)",
   "last5": "o x o o x &middot; 7/26 &middot; last done 12/2 (QR13 #18) &middot; last wrong 12/2 (QR13 #18)",
@@ -210,13 +200,23 @@
    "A"
   ]
  },
- "25": {
+ "24": {
   "topic": "Comparing & Ordering Fractions & Decimals",
   "built_on": "Lower 1 MA #26 (last third, 58.7%, her o)",
   "last5": "x o x x o &middot; 15/39 &middot; last done 12/2 (QR13 #9) &middot; last wrong 12/2 (QR13 #19)",
   "vs_latest": "The real format (one limit: less than 3/8); every choice is just above 1/2, so it needs decimals, not a guess by eye",
   "asks": "a length LONGER than 5/8",
   "stop_early": []
+ },
+ "25": {
+  "topic": "Predicting the Next Shapes given Progressive Pattern",
+  "built_on": "Lower 1 MA #27 (last third, 50.9%, her x (picked 20))",
+  "last5": "o o o o o &middot; 1/13 &middot; last done 11/15 (Official QR #38) &middot; last wrong 8/30 (Lower 1 MA #27)",
+  "vs_latest": "Same build as the real one she missed (5, 9, 13, fifth object, +4); adds 3 each time and asks the sixth",
+  "asks": "squares in the SIXTH object",
+  "stop_early": [
+   "A"
+  ]
  },
  "26": {
   "topic": "Comparing Volume of Cubes",

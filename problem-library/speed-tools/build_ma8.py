@@ -89,14 +89,6 @@ REC = json.load(open(os.path.join(HERE, 'ma8_records.json')))
 from fractions import Fraction as F
 
 # ======================= refresh: real last-third topics she did well on but has not practiced for weeks =======================
-add('Estimating Division with Money', 'Lower 4 MA #25', 'last', 90.6, 'o', REC['MONEY'],
-    'Nora spent $35.76 on notebooks. Each notebook cost $3.89. Which expression would best estimate how many notebooks Nora bought?',
-    ['$36 &divide; $4', '$35 &divide; $3', '$36 &times; $4', '$4 &divide; $36'], '$36 &divide; $4',
-    {'$35 &divide; $3': 'Cut off the cents instead of rounding ($35.76 is closer to $36, $3.89 is closer to $4)', '$36 &times; $4': 'Multiplied instead of dividing', '$4 &divide; $36': 'Divided the wrong way (price &divide; total)'},
-    'an expression to estimate how many notebooks',
-    'Round each amount to the nearest dollar: $35.76 &asymp; $36 and $3.89 &asymp; $4. Total &divide; price per notebook: $36 &divide; $4 = 9 notebooks. (Check: 9 &times; $3.89 = $35.01, close.)',
-    'Same build as the real one; both amounts round UP, so cutting off the cents gives a wrong choice', free=True)
-assert round(35.76) == 36 and round(3.89) == 4 and 36 // 4 == 9
 
 add('Adding and Subtracting Fractions', 'WTE MA #25', 'last', 62.0, 'o', REC['MIXED'],
     'Rosa had 12' + frac(1, 6) + ' yards of ribbon. She used 5' + frac(2, 3) + ' yards to wrap gifts. How many yards of ribbon does she have left?',
@@ -116,14 +108,6 @@ add('Solving for Subsets in a Venn Diagram', 'Lower 2 MA #23', 'last', 85.9, 'o'
     'Same build as the real one, but "the rest" is not given, so the neither group has to be found first')
 assert 24 - 8 - 5 - 6 == 5 and 8 + 5 == 13 and 6 + 5 == 11
 
-add('Area of Square Perimeter', 'Lower 5 MA #21', 'last', 78.6, 'o', REC['SQ'],
-    'The perimeter of a square garden is 36 meters. What is the area of the garden?',
-    ['9 square meters', '36 square meters', '81 square meters', '1,296 square meters'], '81 square meters',
-    {'9 square meters': 'Stopped early: 9 meters is the length of one side', '36 square meters': 'Used the perimeter as the area', '1,296 square meters': 'Multiplied the perimeter by itself (36 &times; 36)'},
-    'the AREA',
-    'A square has 4 equal sides: 36 &divide; 4 = 9 meters. Area = 9 &times; 9 = 81 square meters.',
-    'The real one goes from area to perimeter (49 &rarr; 28); this goes the other way with a stop-early choice, the same two steps as Lower 1 MA #30', free=True)
-assert 36 // 4 == 9 and 9 * 9 == 81 and 36 * 36 == 1296
 
 add('Identifying Multiples', 'Official MA #22', 'last', 76.7, 'o', REC['MULTID'],
     'Mia and her 7 friends each have the same number of stickers. Which number could be the total number of stickers Mia and her friends have?',
@@ -143,14 +127,6 @@ add('Probability (simple, equally likely outcomes)', 'Lower 6 MA #26', 'last', 7
     'Same format as the real one (rolled four times, asks the first roll). Counting 3 outcomes is the same level as the "even number" follow-up exercise (6-sided cube rolled four times); traps are the real ones (times or divided by the number of rolls)')
 assert len([x for x in range(1, 9) if x > 5]) == 3 and F(3, 8) / 4 == F(3, 32) and F(4, 8) == F(1, 2)
 
-add('Multiplying and Dividing Whole Numbers', 'Lower 3 MA #27', 'last', 74.7, 'o', REC['MULW'],
-    'A school orders 125 boxes of paper. Each box holds 40 packs of paper. How many packs of paper does the school order?',
-    ['165', '500', '5,000', '50,000'], '5,000',
-    {'165': 'Added instead of multiplying (125 + 40)', '500': 'Dropped a zero (125 &times; 4)', '50,000': 'Added an extra zero'},
-    'how many packs',
-    '125 &times; 40 = 125 &times; 4 &times; 10 = 500 &times; 10 = 5,000 packs.',
-    'Same as the real one (150 bags &times; 50 pounds); choices differ by one zero, like the real one', free=True)
-assert 125 * 40 == 5000
 
 add('Identifying Points on a Coordinate Plane', 'Lower 2 MA #22', 'last', 71.4, 'o', REC['COORD'],
     'Use the coordinate grid to answer the question. Point Q is 6 units to the right of point P. What are the coordinates of point Q?',
@@ -378,6 +354,61 @@ add('Finding Area/Perimeter of Rectangle, given Length & Width', 'Lower 1 MA #30
     'Same direction and steps as the real one she missed (perimeter &rarr; side &rarr; area &rarr; other side); asks the width this time. No square root (QR13 #35 needed one)')
 assert 32 // 4 == 8 and 8 * 8 == 64 and 64 // 16 == 4
 
+# ======================= replacements 12/4 (parent): hard real originals / her misses, not practiced for 3+ weeks =======================
+def tshapes():
+    c = 16; g = ''; x0 = 6
+    for k in (1, 2, 3):
+        w = 2*k + 1
+        for i in range(w): g += f'<rect x="{x0 + i*c}" y="6" width="{c}" height="{c}" fill="none" stroke="currentColor" stroke-width="1.4"/>'
+        for j in range(1, k + 1): g += f'<rect x="{x0 + k*c}" y="{6 + j*c}" width="{c}" height="{c}" fill="none" stroke="currentColor" stroke-width="1.4"/>'
+        g += txt(x0 + w*c/2, 6 + 4*c + 18, ['1st', '2nd', '3rd'][k-1] + ' object', 12)
+        x0 += w*c + 34
+    return svg(x0, 6 + 4*c + 26, g)
+assert [(2*k + 1) + k for k in (1, 2, 3)] == [4, 7, 10]
+add('Predicting the Next Shapes given Progressive Pattern', 'Lower 1 MA #27', 'last', 50.9, 'x (picked 20)', REC['NEXT'],
+    'Use the figure to answer the question. If the same pattern continues, how many squares would the sixth object have?',
+    ['16', '18', '19', '22'], '19',
+    {'16': 'Stopped early: 16 is the fifth object', '18': 'Multiplied 6 by the 3 added each time (her real-test pick 20 = 5 &times; 4)', '22': 'Went one too far: the seventh object'},
+    'squares in the SIXTH object',
+    'Each object adds 3 squares: 4, 7, 10, 13 (4th), 16 (5th), 19 (6th). (Each object k has a top row of 2k + 1 and a stem of k: 3k + 1 = 19 for k = 6.)',
+    'Same build as the real one she missed (5, 9, 13, fifth object, +4); adds 3 each time and asks the sixth', 'TSHAPES')
+assert 4 + 5*3 == 19 and 4 + 4*3 == 16 and 6 * 3 == 18 and 4 + 6*3 == 22
+
+def eqtri():
+    g = f'<polygon points="40,170 200,170 120,31.4" {SW}/>' + txt(120, 192, '14 mi', 14) + txt(66, 96, '14 mi', 14, 'end') + txt(174, 96, '14 mi', 14, 'start')
+    g += txt(120, 22, 'A', 15) + txt(28, 182, 'B', 15, 'end') + txt(212, 182, 'C', 15, 'start')
+    return svg(240, 200, g)
+add('Equilateral Triangles', 'Official MA #30', 'last', 66.1, 'o', REC['EQUI'],
+    'Three towns are connected by straight roads that form the triangle shown. Each road is 14 miles long. What is the measure of angle A?',
+    ['14&deg;', '45&deg;', '60&deg;', '180&deg;'], '60&deg;',
+    {'14&deg;': 'Copied the side length (27% picked this trap on the real one)', '45&deg;': 'Used the angle of a right isosceles triangle', '180&deg;': 'Gave the total of all three angles'},
+    'the measure of ONE angle',
+    'All three sides are equal, so the triangle is equilateral and all three angles are equal. The angles of a triangle add up to 180&deg;: 180 &divide; 3 = 60&deg;.',
+    'Same as the real one (three 25 ft sides, all three angles); asks one angle', 'EQTRI', free=True)
+assert 180 // 3 == 60
+
+def design8():
+    t = 44
+    def place(x, y, inner): return f'<g transform="translate({x},{y})">{inner[inner.index(">")+1:-6]}</g>'
+    body = (place(0, 0, tile('/', 'TL')) + place(2*t, 0, tile(None, None, q=True)) + place(t, t, tile(None, None, cross=True, mark='LM'))
+            + place(0, 2*t, tile('\\', 'BL')) + place(2*t, 2*t, tile('/', 'BR')))
+    return svg(3*t + 4, 3*t + 4, body)
+# mirror across a HORIZONTAL line: '\\' <-> '/', top <-> bottom
+mh = {'TL': 'BL', 'BL': 'TL', 'TR': 'BR', 'BR': 'TR'}; mv = {'TL': 'TR', 'TR': 'TL', 'BL': 'BR', 'BR': 'BL'}; mir = {'\\': '/', '/': '\\'}
+assert (mir['/'], mh['TL']) == ('\\', 'BL')            # left column: top-left mirrors bottom-left
+assert (mir['/'], mh['BR']) == ('\\', 'TR')            # missing top-right = bottom-right flipped top to bottom
+assert (mir['/'], mv['BR']) == ('\\', 'BL')            # trap: flipped left to right instead
+for d_, c_ in (('/', 'TL'), ('\\', 'BL'), ('/', 'BR'), ('\\', 'TR')):
+    assert c_ not in ({'/': ('BL', 'TR'), '\\': ('TL', 'BR')}[d_])
+add('Shape Construction & Symmetry in 2-D Figures', 'Lower 5 QR #29', 'last', 70.5, 'x', REC['SYM'],
+    'The design, when completed, has one line of symmetry.<div style="margin:8px 0">' + design8() + '</div>Which tile, without rotating, correctly completes the design?',
+    [tile('\\', 'TR'), tile('/', 'BR'), tile('\\', 'BL'), tile('/', 'TL')], tile('\\', 'TR'),
+    {tile('/', 'BR'): 'Copied the bottom-right tile without flipping it (her QR12 #4 pick)', tile('\\', 'BL'): 'Flipped it left to right instead of top to bottom',
+     tile('/', 'TL'): 'Copied the top-left tile'},
+    'the tile that makes it symmetric',
+    'The middle tile\'s black square is at the LEFT middle, so the line of symmetry goes straight across (left to right). The top row mirrors the bottom row. The missing top-right tile is the bottom-right tile flipped top to bottom: its diagonal goes the other way and its black square moves from the bottom corner to the top corner.',
+    'Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)', free=True)
+
 def cgrid():
     c, n, o = 26, 6, 16
     W = o*2 + 2*n*c; cx = o + n*c; cy = o + n*c
@@ -393,7 +424,7 @@ def cgrid():
     px, py = cx - 4*c, cy - 3*c
     g += f'<circle cx="{px}" cy="{py}" r="5" fill="currentColor"/>' + txt(px - 10, py - 8, 'P', 15)
     return svg(W + 16, W + 6, g)
-FIG = {'GRID': cgrid(), 'BARS': bars()}
+FIG = {'GRID': cgrid(), 'BARS': bars(), 'TSHAPES': tshapes(), 'EQTRI': eqtri()}
 for p in P:
     if p['diagram'] in FIG: p['diagram'] = FIG[p['diagram']]
 assert len(P) == 30, len(P)
@@ -414,8 +445,8 @@ seq = ''.join(p['correct'] for p in P)
 assert not [i for i in range(28) if seq[i] == seq[i+1] == seq[i+2]], seq
 assert max(cnt.values()) - min(cnt.values()) <= 3, (cnt, seq)
 for p in P:
-    if re.search(r'shown|the graph|the grid|the figure|the pattern|the list', p['q'], re.I):
-        assert p['diagram'] or '<div' in p['q'], p['ref']
+    if re.search(r'shown|the graph|the grid|the figure|the pattern|the list|the design', p['q'], re.I):
+        assert p['diagram'] or '<div' in p['q'] or '<svg' in p['q'], p['ref']
 out = []
 for n, p in enumerate(P, 1):
     tagline = ' &middot; '.join(f'<b>{"ABCD"[p["ch"].index(c)]}</b>: {v}' for c, v in p['tags'].items())
