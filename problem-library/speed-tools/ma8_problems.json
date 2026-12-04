@@ -25,29 +25,6 @@
  {
   "n": 2,
   "tier": "Medium",
-  "topic": "Adding and Subtracting Fractions",
-  "q": "Rosa had 12<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> yards of ribbon. She used 5<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> yards to wrap gifts. How many yards of ribbon does she have left?",
-  "choices": {
-   "A": "6<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">12</span></span>",
-   "B": "6<span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">12</span></span>",
-   "C": "7<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">12</span></span>",
-   "D": "17<span class=\"frac\"><span class=\"n\">11</span><span class=\"d\">12</span></span>"
-  },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: yards LEFT.</i> Common denominator 12: 12<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">12</span></span> &minus; 5<span class=\"frac\"><span class=\"n\">8</span><span class=\"d\">12</span></span>. 3/12 is less than 8/12, so borrow 1 whole: 11<span class=\"frac\"><span class=\"n\">15</span><span class=\"d\">12</span></span> &minus; 5<span class=\"frac\"><span class=\"n\">8</span><span class=\"d\">12</span></span> = 6<span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">12</span></span>. <br>Wrong choices: <b>A</b>: Borrowed 1 whole but then subtracted the fractions the wrong way (2/3 &minus; 1/4) &middot; <b>C</b>: Did not borrow: took 1/4 from 2/3 instead (7 and 2/3 &minus; 1/4) &middot; <b>D</b>: Added instead of subtracting",
-  "ref": "Topic: Adding and Subtracting Fractions &middot; Built on: Lower 4 MA #23 (last third, 86.8% right; her result: o) &middot; Her record: o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36) &middot; Compared with the real one: Harder than the real one (15 5/6 &minus; 4 2/3, no borrowing): this one needs borrowing across a common denominator of 12",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "A": "Borrowed 1 whole but then subtracted the fractions the wrong way (2/3 &minus; 1/4)",
-   "C": "Did not borrow: took 1/4 from 2/3 instead (7 and 2/3 &minus; 1/4)",
-   "D": "Added instead of subtracting"
-  }
- },
- {
-  "n": 3,
-  "tier": "Medium",
   "topic": "Solving for Subsets in a Venn Diagram",
   "q": "The 24 students in a club were asked whether they play soccer or basketball. The list shows the results.<div style=\"margin:8px 0 0 4px\">&bull; 8 students play only soccer.<br>&bull; 5 students play both soccer and basketball.<br>&bull; 6 students play only basketball.<br>&bull; The rest of the students play neither sport.</div>How many students do NOT play basketball?",
   "choices": {
@@ -69,7 +46,7 @@
   }
  },
  {
-  "n": 4,
+  "n": 3,
   "tier": "Medium",
   "topic": "Value of Digits",
   "q": "In the decimal 3.81652, the digit 5 is equivalent to which value?",
@@ -92,7 +69,7 @@
   }
  },
  {
-  "n": 5,
+  "n": 4,
   "tier": "Medium",
   "topic": "Finding MMMR given Bar Graph Data Table",
   "q": "The graph shows how many minutes Jada read each day for six days. What is the median number of minutes in this set of data?",
@@ -115,7 +92,7 @@
   }
  },
  {
-  "n": 6,
+  "n": 5,
   "tier": "Medium",
   "topic": "Finding Range, given Sets of Numbers, Data Tables or Graphs",
   "q": "The list shows the high temperature, in &deg;F, each day for one week.<div style=\"margin:6px 0 0 4px\">58, 71, 49, 66, 83, 74, 52</div>What is the range of the temperatures?",
@@ -138,7 +115,7 @@
   }
  },
  {
-  "n": 7,
+  "n": 6,
   "tier": "Medium",
   "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
   "q": "Use the number pattern to answer the question.<div style=\"margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em\">1, &nbsp;4, &nbsp;16, &nbsp;64, &nbsp;?, &nbsp;?</div>What is the sixth number in the pattern?",
@@ -161,7 +138,7 @@
   }
  },
  {
-  "n": 8,
+  "n": 7,
   "tier": "Medium",
   "topic": "Area of Square Perimeter",
   "q": "The perimeter of a square garden is 36 meters. What is the area of the garden?",
@@ -184,7 +161,7 @@
   }
  },
  {
-  "n": 9,
+  "n": 8,
   "tier": "Medium",
   "topic": "Identifying Multiples",
   "q": "Mia and her 7 friends each have the same number of stickers. Which number could be the total number of stickers Mia and her friends have?",
@@ -207,30 +184,30 @@
   }
  },
  {
-  "n": 10,
+  "n": 9,
   "tier": "Medium",
   "topic": "Probability (simple, equally likely outcomes)",
-  "q": "A spinner has 8 equal sections numbered 1 to 8. Dev spins it 3 times. What is the probability that his SECOND spin lands on a number greater than 5?",
+  "q": "An eight-sided number cube has the numbers 1 &minus; 8 on it. Dev rolls the number cube four times. What is the probability that the first roll was a number greater than 5?",
   "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">24</span></span>",
+   "A": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">32</span></span>",
    "B": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">8</span></span>",
    "C": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span>",
-   "D": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>"
+   "D": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>"
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: probability for the second spin.</i> Each spin is separate, so the first and third spins do not matter. Greater than 5: 6, 7, 8 = 3 numbers out of 8. Probability = 3/8. <br>Wrong choices: <b>A</b>: Thought spinning 3 times changes it (1 out of 8 &times; 3 = 24) &middot; <b>B</b>: Counted only one number &middot; <b>D</b>: Counted the numbers 5 or less (1 to 5)",
-  "ref": "Topic: Probability (simple, equally likely outcomes) &middot; Built on: Lower 6 MA #26 (last third, 75.1% right; her result: o) &middot; Her record: o o o o &middot; 0/4 &middot; last done 11/8 (Lower 6 MA #26) &middot; last wrong never &middot; Compared with the real one: Same idea as the real one (rolls four times, asks the first); asks the second spin and \"greater than 5\" instead of one number",
+  "key": "<b>Answer: C.</b> <i>The question asks for: probability for the FIRST roll.</i> The other three rolls do not change the first roll. Greater than 5: 6, 7, 8 = 3 numbers out of 8. Probability = 3/8. <br>Wrong choices: <b>A</b>: Divided by the 4 rolls (3/8 &divide; 4), the 1/30 and 1/120 trap in the follow-up exercises &middot; <b>B</b>: Counted only one number &middot; <b>D</b>: Used the 4 rolls: 4 out of 8 (the real trap 1/3 = 4 out of 12)",
+  "ref": "Topic: Probability (simple, equally likely outcomes) &middot; Built on: Lower 6 MA #26 (last third, 75.1% right; her result: o) &middot; Her record: o o o o &middot; 0/4 &middot; last done 11/8 (Lower 6 MA #26) &middot; last wrong never &middot; Compared with the real one: Same format as the real one (rolled four times, asks the first roll). Counting 3 outcomes is the same level as the \"even number\" follow-up exercise (6-sided cube rolled four times); traps are the real ones (times or divided by the number of rolls)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Thought spinning 3 times changes it (1 out of 8 &times; 3 = 24)",
+   "A": "Divided by the 4 rolls (3/8 &divide; 4), the 1/30 and 1/120 trap in the follow-up exercises",
    "B": "Counted only one number",
-   "D": "Counted the numbers 5 or less (1 to 5)"
+   "D": "Used the 4 rolls: 4 out of 8 (the real trap 1/3 = 4 out of 12)"
   }
  },
  {
-  "n": 11,
+  "n": 10,
   "tier": "Medium",
   "topic": "Multiplying and Dividing Whole Numbers",
   "q": "A school orders 125 boxes of paper. Each box holds 40 packs of paper. How many packs of paper does the school order?",
@@ -253,7 +230,7 @@
   }
  },
  {
-  "n": 12,
+  "n": 11,
   "tier": "Medium",
   "topic": "Percent Increase Decrease basic",
   "q": "A bike shop offered a 15% discount off the regular price of a helmet. The amount of the discount is $6. What is the regular price of the helmet?",
@@ -276,7 +253,7 @@
   }
  },
  {
-  "n": 13,
+  "n": 12,
   "tier": "Medium",
   "topic": "Evaluating Percents of Numbers",
   "q": "A store had 480 board games. During a sale, the number of board games decreased by 15%. How many board games does the store have now?",
@@ -299,30 +276,30 @@
   }
  },
  {
-  "n": 14,
+  "n": 13,
   "tier": "Medium",
   "topic": "Translating Math Expressions",
-  "q": "Which phrase is represented by the expression (54 &minus; 18) &divide; 3 + 7?",
+  "q": "Which phrase is represented by the expression (54 &minus; 18) &divide; 3?",
   "choices": {
-   "A": "7 more than one-third of the difference of 54 and 18",
-   "B": "7 more than the difference of 54 and one-third of 18",
-   "C": "one-third of 7 more than the difference of 54 and 18",
-   "D": "7 more than one-third of the sum of 54 and 18"
+   "A": "one-third of the difference of 54 and 18",
+   "B": "18 less than one-third of 54",
+   "C": "one-third of the sum of 54 and 18",
+   "D": "three times the difference of 54 and 18"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 54 and 18. Then divide by 3: one-third of it. Then + 7: 7 more. Check each choice word by word: only the first says difference, one-third of ALL of it, then 7 more. <br>Wrong choices: <b>B</b>: Divided only the 18 by 3 (54 &minus; 18 &divide; 3 + 7) &middot; <b>C</b>: Added 7 before dividing ((54 &minus; 18 + 7) &divide; 3) &middot; <b>D</b>: \"Sum\" means add, not subtract (her QR13 #4 pick)",
-  "ref": "Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (last third, 72.4% right; her result: o (missed our QR13 #4 version)) &middot; Her record: o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4) &middot; Compared with the real one: Harder than the real one ((46 &minus; 22) &divide; 2): three steps, and every choice differs from the right one by a single word or the order",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 54 and 18. Then &divide; 3: one-third of that difference. Check each choice word by word: only the first says difference AND divides all of it by 3. <br>Wrong choices: <b>B</b>: Divided only the 54 by 3 (54 &divide; 3 &minus; 18) &middot; <b>C</b>: \"Sum\" means add, not subtract (her QR13 #4 pick) &middot; <b>D</b>: Multiplied by 3 instead of dividing",
+  "ref": "Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (last third, 72.4% right; her result: o (missed our QR13 #4 version)) &middot; Her record: o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4) &middot; Compared with the real one: Same as the real one ((46 &minus; 22) &divide; 2, \"half the difference\"); dividing by 3 instead of 2, and every wrong choice differs by one word or the order",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Divided only the 18 by 3 (54 &minus; 18 &divide; 3 + 7)",
-   "C": "Added 7 before dividing ((54 &minus; 18 + 7) &divide; 3)",
-   "D": "\"Sum\" means add, not subtract (her QR13 #4 pick)"
+   "B": "Divided only the 54 by 3 (54 &divide; 3 &minus; 18)",
+   "C": "\"Sum\" means add, not subtract (her QR13 #4 pick)",
+   "D": "Multiplied by 3 instead of dividing"
   }
  },
  {
-  "n": 15,
+  "n": 14,
   "tier": "Medium",
   "topic": "Identifying Points on a Coordinate Plane",
   "q": "Use the coordinate grid to answer the question. Point Q is 6 units to the right of point P. What are the coordinates of point Q?",
@@ -345,7 +322,7 @@
   }
  },
  {
-  "n": 16,
+  "n": 15,
   "tier": "Medium",
   "topic": "Estimating Multiplication & Division",
   "q": "There are 41 students in the band. About <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> of the students play a brass instrument. Approximately how many students play a brass instrument?",
@@ -368,7 +345,7 @@
   }
  },
  {
-  "n": 17,
+  "n": 16,
   "tier": "Medium",
   "topic": "Finding Missing Side Length",
   "q": "Which equation can be used to find the length, <i>l</i>, of a rectangle that has a perimeter of 86 centimeters and a width of 17 centimeters?",
@@ -391,7 +368,7 @@
   }
  },
  {
-  "n": 18,
+  "n": 17,
   "tier": "Medium",
   "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
   "q": "A rectangle has a length of 9 inches and a perimeter of 26 inches. What is the area of the rectangle? (A = <i>l</i> &times; <i>w</i>)",
@@ -414,7 +391,7 @@
   }
  },
  {
-  "n": 19,
+  "n": 18,
   "tier": "Medium",
   "topic": "Estimating Multiplication & Division",
   "q": "Lake Wren has an area of 8,941.2 km<sup>2</sup>. Which lake has an area approximately <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> that of Lake Wren?",
@@ -437,7 +414,7 @@
   }
  },
  {
-  "n": 20,
+  "n": 19,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers between 43 and 97 are divisible by 6?",
@@ -460,8 +437,8 @@
   }
  },
  {
-  "n": 21,
-  "tier": "Hard",
+  "n": 20,
+  "tier": "Medium",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers between 38 and 72 are divisible by 6?",
   "choices": {
@@ -483,26 +460,49 @@
   }
  },
  {
-  "n": 22,
+  "n": 21,
   "tier": "Hard",
   "topic": "Multi-step unit conversion (off-by-10, multi-step)",
-  "q": "Tamika is building a ramp. For each meter of length, the ramp's height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp in meters? (1 meter = 100 centimeters)",
+  "q": "Tamika is building a ramp. For each meter of length, the ramp's height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp? (1 meter = 100 centimeters)",
   "choices": {
-   "A": "0.9 meter",
-   "B": "6 meters",
-   "C": "9 meters",
-   "D": "90 meters"
+   "A": "6 meters",
+   "B": "40 centimeters",
+   "C": "90 centimeters",
+   "D": "9,000 centimeters"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the HEIGHT in METERS.</i> 600 cm = 6 meters of length. Each meter adds 15 cm: 6 &times; 15 = 90 cm. 90 cm &divide; 100 = 0.9 meter. <br>Wrong choices: <b>B</b>: Stopped early: 6 meters is the LENGTH &middot; <b>C</b>: Moved the decimal point one place too few (90 cm is not 9 m) &middot; <b>D</b>: Found 90 centimeters but forgot to change it to meters",
-  "ref": "Topic: Multi-step unit conversion (off-by-10, multi-step) &middot; Built on: Official MA #29 (last third, 63.2% right; her result: o) &middot; Her record: o x x x o &middot; 9/20 &middot; last done 12/2 (QR13 #15) &middot; last wrong 12/2 (QR13 #12) &middot; Compared with the real one: Harder than the real one (20 cm per meter, answer in cm): two changes of unit, and the answer is a decimal",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the HEIGHT.</i> 600 cm = 6 meters of length. Each meter adds 15 cm: 6 &times; 15 = 90 centimeters. <br>Wrong choices: <b>A</b>: Stopped early: 6 meters is the LENGTH &middot; <b>B</b>: Divided 600 by 15 (skipped changing to meters) &middot; <b>D</b>: Multiplied 600 by 15 (skipped changing to meters)",
+  "ref": "Topic: Multi-step unit conversion (off-by-10, multi-step) &middot; Built on: Official MA #29 (last third, 63.2% right; her result: o) &middot; Her record: o x x x o &middot; 9/20 &middot; last done 12/2 (QR13 #15) &middot; last wrong 12/2 (QR13 #12) &middot; Compared with the real one: Same as the real one (20 cm per meter, 400 cm long, answer in cm), with a stop-early choice and both skip-the-meters choices",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Stopped early: 6 meters is the LENGTH",
-   "C": "Moved the decimal point one place too few (90 cm is not 9 m)",
-   "D": "Found 90 centimeters but forgot to change it to meters"
+   "A": "Stopped early: 6 meters is the LENGTH",
+   "B": "Divided 600 by 15 (skipped changing to meters)",
+   "D": "Multiplied 600 by 15 (skipped changing to meters)"
+  }
+ },
+ {
+  "n": 22,
+  "tier": "Hard",
+  "topic": "Adding and Subtracting Fractions",
+  "q": "Rosa had 12<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">6</span></span> yards of ribbon. She used 5<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> yards to wrap gifts. How many yards of ribbon does she have left?",
+  "choices": {
+   "A": "6<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">6</span></span>",
+   "B": "6<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
+   "C": "7<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
+   "D": "17<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">6</span></span>"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: yards LEFT.</i> 2/3 = 4/6. 1/6 is less than 4/6, so borrow 1 whole: 12<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">6</span></span> = 11<span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">6</span></span>. 11<span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">6</span></span> &minus; 5<span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">6</span></span> = 6<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">6</span></span> = 6<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>. <br>Wrong choices: <b>A</b>: Borrowed 1 whole but then did 7/6 &minus; 6/6 (took away a whole 1 instead of 4/6) &middot; <b>C</b>: Did not borrow: took 1/6 from 4/6 instead (7 and 3/6) &middot; <b>D</b>: Added instead of subtracting",
+  "ref": "Topic: Adding and Subtracting Fractions &middot; Built on: WTE MA #25 (last third, 62.0% right; her result: o) &middot; Her record: o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36) &middot; Compared with the real one: Same as the real one (5 5/8 &minus; 3 3/4: one denominator is a multiple of the other, and it needs borrowing); the answer also needs simplifying",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "A": "Borrowed 1 whole but then did 7/6 &minus; 6/6 (took away a whole 1 instead of 4/6)",
+   "C": "Did not borrow: took 1/6 from 4/6 instead (7 and 3/6)",
+   "D": "Added instead of subtracting"
   }
  },
  {
@@ -580,21 +580,21 @@
   "topic": "Comparing Volume of Cubes",
   "q": "Cube A has sides of length 3 centimeters. Cube B is 4 times as wide as Cube A. How many Cube A's can fit inside Cube B?",
   "choices": {
-   "A": "12",
-   "B": "16",
-   "C": "64",
-   "D": "1,728"
+   "A": "64",
+   "B": "1,728",
+   "C": "12",
+   "D": "16"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: how many Cube A's.</i> 4 times as wide means 4 Cube A's along each edge: 4 &times; 4 &times; 4 = 64. (Check: Cube B is 12 cm, 12 &times; 12 &times; 12 = 1,728; Cube A is 27; 1,728 &divide; 27 = 64.) <br>Wrong choices: <b>A</b>: Multiplied 4 by the side length 3 &middot; <b>B</b>: Counted only one layer (4 &times; 4) &middot; <b>D</b>: Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: how many Cube A's.</i> 4 times as wide means 4 Cube A's along each edge: 4 &times; 4 &times; 4 = 64. (Check: Cube B is 12 cm, 12 &times; 12 &times; 12 = 1,728; Cube A is 27; 1,728 &divide; 27 = 64.) <br>Wrong choices: <b>C</b>: Multiplied 4 by the side length 3 &middot; <b>D</b>: Counted only one layer (4 &times; 4) &middot; <b>B</b>: Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's",
   "ref": "Topic: Comparing Volume of Cubes &middot; Built on: Lower 4 QR #36 (last third, 48.2% right; her result: x) &middot; Her record: o o o x o &middot; 7/21 &middot; last done 12/2 (QR13 #29) &middot; last wrong 11/29 (MA7 #15) &middot; Compared with the real one: Same as the real one she missed (5 times as wide); the side length 3 is extra information that leads to the 12 and 1,728 choices",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Multiplied 4 by the side length 3",
-   "B": "Counted only one layer (4 &times; 4)",
-   "D": "Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's"
+   "C": "Multiplied 4 by the side length 3",
+   "D": "Counted only one layer (4 &times; 4)",
+   "B": "Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's"
   }
  },
  {

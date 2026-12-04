@@ -98,14 +98,14 @@ add('Estimating Division with Money', 'Lower 4 MA #25', 'last', 90.6, 'o', REC['
     'Same build as the real one; both amounts round UP, so cutting off the cents gives a wrong choice', free=True)
 assert round(35.76) == 36 and round(3.89) == 4 and 36 // 4 == 9
 
-add('Adding and Subtracting Fractions', 'Lower 4 MA #23', 'last', 86.8, 'o', REC['MIXED'],
-    'Rosa had 12' + frac(1, 4) + ' yards of ribbon. She used 5' + frac(2, 3) + ' yards to wrap gifts. How many yards of ribbon does she have left?',
-    ['6' + frac(5, 12), '6' + frac(7, 12), '7' + frac(5, 12), '17' + frac(11, 12)], '6' + frac(7, 12),
-    {'6' + frac(5, 12): 'Borrowed 1 whole but then subtracted the fractions the wrong way (2/3 &minus; 1/4)', '7' + frac(5, 12): 'Did not borrow: took 1/4 from 2/3 instead (7 and 2/3 &minus; 1/4)', '17' + frac(11, 12): 'Added instead of subtracting'},
+add('Adding and Subtracting Fractions', 'WTE MA #25', 'last', 62.0, 'o', REC['MIXED'],
+    'Rosa had 12' + frac(1, 6) + ' yards of ribbon. She used 5' + frac(2, 3) + ' yards to wrap gifts. How many yards of ribbon does she have left?',
+    ['6' + frac(1, 6), '6' + frac(1, 2), '7' + frac(1, 2), '17' + frac(5, 6)], '6' + frac(1, 2),
+    {'6' + frac(1, 6): 'Borrowed 1 whole but then did 7/6 &minus; 6/6 (took away a whole 1 instead of 4/6)', '7' + frac(1, 2): 'Did not borrow: took 1/6 from 4/6 instead (7 and 3/6)', '17' + frac(5, 6): 'Added instead of subtracting'},
     'yards LEFT',
-    'Common denominator 12: 12' + frac(3, 12) + ' &minus; 5' + frac(8, 12) + '. 3/12 is less than 8/12, so borrow 1 whole: 11' + frac(15, 12) + ' &minus; 5' + frac(8, 12) + ' = 6' + frac(7, 12) + '.',
-    'Harder than the real one (15 5/6 &minus; 4 2/3, no borrowing): this one needs borrowing across a common denominator of 12')
-assert F(49, 4) - F(17, 3) == 6 + F(7, 12) and 7 + F(5, 12) == 12 - 5 + (F(2, 3) - F(1, 4)) and F(49, 4) + F(17, 3) == 17 + F(11, 12)
+    '2/3 = 4/6. 1/6 is less than 4/6, so borrow 1 whole: 12' + frac(1, 6) + ' = 11' + frac(7, 6) + '. 11' + frac(7, 6) + ' &minus; 5' + frac(4, 6) + ' = 6' + frac(3, 6) + ' = 6' + frac(1, 2) + '.',
+    'Same as the real one (5 5/8 &minus; 3 3/4: one denominator is a multiple of the other, and it needs borrowing); the answer also needs simplifying')
+assert F(73, 6) - F(17, 3) == 6 + F(1, 2) and 12 - 5 + (F(4, 6) - F(1, 6)) == 7 + F(1, 2) and F(73, 6) + F(17, 3) == 17 + F(5, 6)
 
 add('Solving for Subsets in a Venn Diagram', 'Lower 2 MA #23', 'last', 85.9, 'o', REC['VENN'],
     'The 24 students in a club were asked whether they play soccer or basketball. The list shows the results.<div style="margin:8px 0 0 4px">&bull; 8 students play only soccer.<br>&bull; 5 students play both soccer and basketball.<br>&bull; 6 students play only basketball.<br>&bull; The rest of the students play neither sport.</div>How many students do NOT play basketball?',
@@ -135,13 +135,13 @@ add('Identifying Multiples', 'Official MA #22', 'last', 76.7, 'o', REC['MULTID']
 assert 2016 % 8 == 0 and 1407 % 7 == 0 and all(x % 8 for x in (1407, 3012, 4004)) and 3012 % 4 == 0 and 4004 % 4 == 0
 
 add('Probability (simple, equally likely outcomes)', 'Lower 6 MA #26', 'last', 75.1, 'o', REC['PROB'],
-    'A spinner has 8 equal sections numbered 1 to 8. Dev spins it 3 times. What is the probability that his SECOND spin lands on a number greater than 5?',
-    [frac(1, 24), frac(1, 8), frac(3, 8), frac(5, 8)], frac(3, 8),
-    {frac(1, 24): 'Thought spinning 3 times changes it (1 out of 8 &times; 3 = 24)', frac(1, 8): 'Counted only one number', frac(5, 8): 'Counted the numbers 5 or less (1 to 5)'},
-    'probability for the second spin',
-    'Each spin is separate, so the first and third spins do not matter. Greater than 5: 6, 7, 8 = 3 numbers out of 8. Probability = 3/8.',
-    'Same idea as the real one (rolls four times, asks the first); asks the second spin and "greater than 5" instead of one number')
-assert len([x for x in range(1, 9) if x > 5]) == 3
+    'An eight-sided number cube has the numbers 1 &minus; 8 on it. Dev rolls the number cube four times. What is the probability that the first roll was a number greater than 5?',
+    [frac(3, 32), frac(1, 8), frac(3, 8), frac(1, 2)], frac(3, 8),
+    {frac(3, 32): 'Divided by the 4 rolls (3/8 &divide; 4), the 1/30 and 1/120 trap in the follow-up exercises', frac(1, 8): 'Counted only one number', frac(1, 2): 'Used the 4 rolls: 4 out of 8 (the real trap 1/3 = 4 out of 12)'},
+    'probability for the FIRST roll',
+    'The other three rolls do not change the first roll. Greater than 5: 6, 7, 8 = 3 numbers out of 8. Probability = 3/8.',
+    'Same format as the real one (rolled four times, asks the first roll). Counting 3 outcomes is the same level as the "even number" follow-up exercise (6-sided cube rolled four times); traps are the real ones (times or divided by the number of rolls)')
+assert len([x for x in range(1, 9) if x > 5]) == 3 and F(3, 8) / 4 == F(3, 32) and F(4, 8) == F(1, 2)
 
 add('Multiplying and Dividing Whole Numbers', 'Lower 3 MA #27', 'last', 74.7, 'o', REC['MULW'],
     'A school orders 125 boxes of paper. Each box holds 40 packs of paper. How many packs of paper does the school order?',
@@ -248,14 +248,14 @@ add('Evaluating Percents of Numbers', 'Lower 6 MA #28', 'last', 74.6, 'x', REC['
 assert 480 * 15 // 100 == 72 and 480 - 72 == 408
 
 add('Translating Math Expressions', 'Lower 2 QR #28', 'last', 72.4, 'o (missed our QR13 #4 version)', REC['TRANS'],
-    'Which phrase is represented by the expression (54 &minus; 18) &divide; 3 + 7?',
-    ['7 more than one-third of the difference of 54 and 18', '7 more than the difference of 54 and one-third of 18', 'one-third of 7 more than the difference of 54 and 18', '7 more than one-third of the sum of 54 and 18'],
-    '7 more than one-third of the difference of 54 and 18',
-    {'7 more than the difference of 54 and one-third of 18': 'Divided only the 18 by 3 (54 &minus; 18 &divide; 3 + 7)', 'one-third of 7 more than the difference of 54 and 18': 'Added 7 before dividing ((54 &minus; 18 + 7) &divide; 3)', '7 more than one-third of the sum of 54 and 18': '"Sum" means add, not subtract (her QR13 #4 pick)'},
+    'Which phrase is represented by the expression (54 &minus; 18) &divide; 3?',
+    ['one-third of the difference of 54 and 18', '18 less than one-third of 54', 'one-third of the sum of 54 and 18', 'three times the difference of 54 and 18'],
+    'one-third of the difference of 54 and 18',
+    {'18 less than one-third of 54': 'Divided only the 54 by 3 (54 &divide; 3 &minus; 18)', 'one-third of the sum of 54 and 18': '"Sum" means add, not subtract (her QR13 #4 pick)', 'three times the difference of 54 and 18': 'Multiplied by 3 instead of dividing'},
     'the matching phrase',
-    'Inside the brackets first: the difference of 54 and 18. Then divide by 3: one-third of it. Then + 7: 7 more. Check each choice word by word: only the first says difference, one-third of ALL of it, then 7 more.',
-    'Harder than the real one ((46 &minus; 22) &divide; 2): three steps, and every choice differs from the right one by a single word or the order', free=True)
-assert (54 - 18) / 3 + 7 == 19
+    'Inside the brackets first: the difference of 54 and 18. Then &divide; 3: one-third of that difference. Check each choice word by word: only the first says difference AND divides all of it by 3.',
+    'Same as the real one ((46 &minus; 22) &divide; 2, "half the difference"); dividing by 3 instead of 2, and every wrong choice differs by one word or the order', free=True)
+assert (54 - 18) / 3 == 12
 
 add('Matching Stories to Equations', 'Lower 2 QR #32', 'last', 59.4, 'x', REC['STORY'],
     'Ms. Ortiz covers a bulletin board that is 72 inches wide and 54 inches tall with paper squares. Each paper piece is 9 inches wide and 6 inches tall. The pieces do not overlap and leave no gaps. How many paper pieces does she use?',
@@ -268,13 +268,13 @@ assert 72 // 9 == 8 and 54 // 6 == 9 and 8 * 9 == 72 == (72 * 54) // (9 * 6) and
 P[-1]['q'] = P[-1]['q'].replace('paper squares', 'paper pieces')
 
 add('Multi-step unit conversion (off-by-10, multi-step)', 'Official MA #29', 'last', 63.2, 'o', REC['MSUNIT'],
-    'Tamika is building a ramp. For each meter of length, the ramp\'s height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp in meters? (1 meter = 100 centimeters)',
-    ['0.9 meter', '6 meters', '9 meters', '90 meters'], '0.9 meter',
-    {'6 meters': 'Stopped early: 6 meters is the LENGTH', '9 meters': 'Moved the decimal point one place too few (90 cm is not 9 m)', '90 meters': 'Found 90 centimeters but forgot to change it to meters'},
-    'the HEIGHT in METERS',
-    '600 cm = 6 meters of length. Each meter adds 15 cm: 6 &times; 15 = 90 cm. 90 cm &divide; 100 = 0.9 meter.',
-    'Harder than the real one (20 cm per meter, answer in cm): two changes of unit, and the answer is a decimal', free=True)
-assert 600 // 100 * 15 == 90 and 90 / 100 == 0.9
+    'Tamika is building a ramp. For each meter of length, the ramp\'s height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp? (1 meter = 100 centimeters)',
+    ['6 meters', '40 centimeters', '90 centimeters', '9,000 centimeters'], '90 centimeters',
+    {'6 meters': 'Stopped early: 6 meters is the LENGTH', '40 centimeters': 'Divided 600 by 15 (skipped changing to meters)', '9,000 centimeters': 'Multiplied 600 by 15 (skipped changing to meters)'},
+    'the HEIGHT',
+    '600 cm = 6 meters of length. Each meter adds 15 cm: 6 &times; 15 = 90 centimeters.',
+    'Same as the real one (20 cm per meter, 400 cm long, answer in cm), with a stop-early choice and both skip-the-meters choices', free=True)
+assert 600 // 100 * 15 == 90 and 600 // 15 == 40 and 600 * 15 == 9000
 
 add('Estimating Multiplication & Division', 'Lower 1 MA #22', 'last', 67.4, 'o', REC['EST'],
     'Lake Wren has an area of 8,941.2 km<sup>2</sup>. Which lake has an area approximately ' + frac(1, 4) + ' that of Lake Wren?',
