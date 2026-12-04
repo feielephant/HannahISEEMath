@@ -48,7 +48,7 @@
   "vs_latest": "Percent idea from the real one, with the \"decreased by\" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)",
   "asks": "how many games NOW",
   "stop_early": [
-   "D"
+   "C"
   ]
  },
  "7": {
@@ -82,15 +82,15 @@
   "vs_latest": "Same as the real one (about 2/5 of 19); a fraction with a 3 on top, so 1/8 is a stop-early choice",
   "asks": "about how many play brass",
   "stop_early": [
-   "C"
+   "D"
   ]
  },
  "11": {
-  "topic": "Finding Missing Side Length",
-  "built_on": "Lower 4 MA #29 (last third, 67.8%, her o)",
-  "last5": "o o o o &middot; 0/4 &middot; last done 10/25 (QR7 #22) &middot; last wrong never",
-  "vs_latest": "Same as the real one, asks for the length instead of the width",
-  "asks": "an equation for the LENGTH",
+  "topic": "Estimating Sums Differences of Decimal Numbers",
+  "built_on": "Lower 2 MA #27 (last third, 55.3%, her x (picked $225))",
+  "last5": "o o o o o &middot; 2/14 &middot; last done 11/27 (QR12 #19) &middot; last wrong 10/14 (QR4 #4)",
+  "vs_latest": "Same as the real one she missed (5 water bills, choices $5 apart, and rounding to the nearest $10 lands on a wrong choice: 26.8% picked it there)",
+  "asks": "the CLOSEST estimate of the total",
   "stop_early": []
  },
  "12": {
@@ -100,32 +100,34 @@
   "vs_latest": "Same build as the real one (only certain inputs, two-step rule, find the INPUT; there: even inputs, &divide; 2 + 1); the one-row trap matches her real misses (Lower 6 MA #13: used a number from one row)",
   "asks": "the INPUT for an output of 14",
   "stop_early": [
-   "C"
+   "A"
   ]
  },
  "13": {
-  "topic": "Equilateral Triangles",
-  "built_on": "Official MA #30 (last third, 66.1%, her o)",
-  "last5": "o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never",
-  "vs_latest": "Same as the real one (three 25 ft sides, all three angles); asks one angle",
-  "asks": "the measure of ONE angle",
+  "topic": "Area of Triangles",
+  "built_on": "Lower 2 MA #30 (last third, 32.1%, her x (picked \"A can be the same as the height\"))",
+  "last5": "x o o o o &middot; 2/9 &middot; last done 11/27 (QR12 #36) &middot; last wrong 11/6 (MA4 #17)",
+  "vs_latest": "Same as the real one she missed (base 6 m, so A = 3 &times; height); base 8 so A = 4 &times; height, same four kinds of statements",
+  "asks": "how A compares to the height",
   "stop_early": []
  },
  "14": {
   "topic": "Counting Multiples within a Range",
   "built_on": "Lower 5 MA #29 (last third, 63.7%, her x)",
   "last5": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
-  "vs_latest": "The real format: \"between\", and neither end number divides (the real one: 65 to 85 by 3, which she missed)",
+  "vs_latest": "Parent variant of the real one she missed (65 to 85 by 3): the first end leaves a remainder and the last end divides, so she has to decide from the word \"between\" whether 96 counts",
   "asks": "how many numbers",
   "stop_early": []
  },
  "15": {
-  "topic": "Counting Multiples within a Range",
-  "built_on": "Lower 5 MA #29 (last third, 63.7%, her x)",
-  "last5": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
-  "vs_latest": "Parent variant of the real one: the first end leaves a remainder and the last end divides, so she has to decide from the word \"between\" whether 72 counts",
-  "asks": "how many numbers",
-  "stop_early": []
+  "topic": "Determining Total Cost",
+  "built_on": "Lower 6 MA #30 (last third, 50.2%, her x (picked $106: stopped before the match))",
+  "last5": "o o o o o &middot; 2/16 &middot; last done 12/2 (QR13 #26) &middot; last wrong 11/8 (Lower 6 MA #30)",
+  "vs_latest": "Same build as the real one she missed (Raya's donations matched by her employer; she skipped the matching sentence at the start); four classes instead of three",
+  "asks": "the TOTAL the library received",
+  "stop_early": [
+   "A"
+  ]
  },
  "16": {
   "topic": "Multi-step unit conversion (off-by-10, multi-step)",

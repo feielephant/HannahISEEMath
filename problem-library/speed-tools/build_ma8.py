@@ -144,14 +144,16 @@ add('Identifying Points on a Coordinate Plane', 'Lower 2 MA #22', 'last', 71.4, 
     'P is at (&minus;4, 3): 4 left of 0, 3 up. Moving right changes only the x number: &minus;4 + 6 = 2. Q is (2, 3).',
     'Harder than the real one (read one point with a negative number): read P, then move it, and say the new point', 'GRID')
 
-add('Finding Missing Side Length', 'Lower 4 MA #29', 'last', 67.8, 'o', REC['MSIDE'],
-    'Which equation can be used to find the length, <i>l</i>, of a rectangle that has a perimeter of 86 centimeters and a width of 17 centimeters?',
-    ['86 = 2 &times; <i>l</i> + 2 &times; 17', '<i>l</i> = 2 &times; 17 + 2 &times; 86', '86 = 17 &times; <i>l</i>', '<i>l</i> = 86 &minus; 17'], '86 = 2 &times; <i>l</i> + 2 &times; 17',
-    {'<i>l</i> = 2 &times; 17 + 2 &times; 86': 'Put the perimeter in as a side', '86 = 17 &times; <i>l</i>': 'Used the area formula (length &times; width) for the perimeter', '<i>l</i> = 86 &minus; 17': 'Took away only one width'},
-    'an equation for the LENGTH',
-    'Perimeter = 2 &times; length + 2 &times; width, so 86 = 2 &times; <i>l</i> + 2 &times; 17. (It gives <i>l</i> = 26: 52 + 34 = 86.)',
-    'Same as the real one, asks for the length instead of the width')
-assert 2 * 26 + 2 * 17 == 86
+BILLS = [34.62, 44.71, 25.38, 53.84, 46.55]
+assert abs(sum(BILLS) - 205.10) < 0.001 and sum(round(b, -1) for b in BILLS) == 200
+add('Estimating Sums Differences of Decimal Numbers', 'Lower 2 MA #27', 'last', 55.3, 'x (picked $225)', REC['ESTDEC'],
+    'During a 5-month period, Leo\'s phone bills were $34.62, $44.71, $25.38, $53.84, and $46.55. What is the closest approximation of the total cost of Leo\'s phone bills during the 5-month period?',
+    ['$200', '$205', '$215', '$230'], '$205',
+    {'$200': 'Rounded each bill to the nearest $10 (30 + 40 + 30 + 50 + 50): too rough, the rounding errors add up', '$215': 'Rounded each bill UP to the next $5 (35 + 45 + 30 + 55 + 50)', '$230': 'Rounded every bill UP to the next $10 (40 + 50 + 30 + 60 + 50)'},
+    'the CLOSEST estimate of the total',
+    'Round each bill to the nearest dollar: 35 + 45 + 25 + 54 + 47 = 206. The closest choice is $205. (Exact total: $205.10.) Rounding to the nearest $10 gives 200, which is off by 5, too rough for choices only $5 apart.',
+    'Same as the real one she missed (5 water bills, choices $5 apart, and rounding to the nearest $10 lands on a wrong choice: 26.8% picked it there)', free=True)
+assert 35 + 45 + 25 + 54 + 47 == 206 and 35 + 45 + 30 + 55 + 50 == 215 and 40 + 50 + 30 + 60 + 50 == 230
 
 IO = [(30, 12), (27, 11), (18, 8), (12, 6), (6, 4)]
 assert all(i // 3 + 2 == o and i % 3 == 0 for i, o in IO)
@@ -266,6 +268,16 @@ add('Matching Stories to Equations', 'Lower 2 QR #32', 'last', 59.4, 'x', REC['S
 assert 72 // 9 == 8 and 54 // 6 == 9 and 8 * 9 == 72 == (72 * 54) // (9 * 6) and 8 * 6 == 48
 P[-1]['q'] = P[-1]['q'].replace('paper squares', 'paper pieces')
 
+CL = [('Class 3A', 38), ('Class 3B', 52), ('Class 3C', 29), ('Class 3D', 46)]
+_t = sum(v for _, v in CL); assert _t == 165 and 2 * _t == 330 and _t + 46 == 211
+add('Determining Total Cost', 'Lower 6 MA #30', 'last', 50.2, 'x (picked $106: stopped before the match)', REC['TOTAL'],
+    'A bookstore matches all of the money that students raise for the school library in March. This means that for every dollar the students raise, the bookstore will also give a dollar to the library. The table shows how much money each class raised in March.<div style="margin:8px 0">' + table(['Class', 'Money Raised'], [(c, f'${v}') for c, v in CL], 'MONEY RAISED FOR THE LIBRARY') + '</div>What was the total amount of money the library received?',
+    ['$165', '$211', '$330', '$660'], '$330',
+    {'$165': 'Stopped early: only the money the students raised, before the bookstore\'s match (her pick on the real one)', '$211': 'Matched only one class (165 + 46)', '$660': 'Counted the match twice'},
+    'the TOTAL the library received',
+    'The students raised 38 + 52 + 29 + 46 = $165. The bookstore matches every dollar, so it also gives $165. Total: 165 + 165 = $330.',
+    'Same build as the real one she missed (Raya\'s donations matched by her employer; she skipped the matching sentence at the start); four classes instead of three', free=True)
+
 add('Multi-step unit conversion (off-by-10, multi-step)', 'Official MA #29', 'last', 63.2, 'o', REC['MSUNIT'],
     'Tamika is building a ramp. For each meter of length, the ramp\'s height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp? (1 meter = 100 centimeters)',
     ['6 meters', '40 centimeters', '90 centimeters', '9,000 centimeters'], '90 centimeters',
@@ -294,22 +306,15 @@ add('Estimating Multiplication & Division', 'Official MA #28', 'last', 70.3, 'o'
 assert 40 // 8 * 3 == 15
 
 add('Counting Multiples within a Range', 'Lower 5 MA #29', 'last', 63.7, 'x', REC['CNT'],
-    'How many numbers between 43 and 97 are divisible by 6?',
-    ['7', '8', '9', '10'], '9',
-    {'7': 'Left out both end multiples (48 and 96)', '8': '(96 &minus; 48) &divide; 6 = 8 forgets to count the first one', '10': 'Counted one too many'},
+    'How many numbers between 43 and 96 are divisible by 6?',
+    ['7', '8', '9', '10'], '8',
+    {'7': 'Left out the first multiple, 48', '9': 'Her shortcut 96 &divide; 6 &minus; 43 &divide; 6 = 16 &minus; 7 counts 96, but 96 is not BETWEEN 43 and 96', '10': 'Counted 42 and 96 too'},
     'how many numbers',
-    'Neither 43 nor 97 divides by 6. The first multiple of 6 after 43 is 48 (6 &times; 8); the last before 97 is 96 (6 &times; 16). From 8 to 16 is 16 &minus; 8 + 1 = 9 numbers.',
-    'The real format: "between", and neither end number divides (the real one: 65 to 85 by 3, which she missed)')
-assert len([x for x in range(44, 97) if x % 6 == 0]) == 9 and 43 % 6 and 97 % 6
+    '43 does not divide by 6, so start at the next multiple: 48 (6 &times; 8). 96 divides by 6, but "between 43 and 96" does not include 96, so the last one is 90 (6 &times; 15). From 8 to 15 is 15 &minus; 8 + 1 = 8 numbers.',
+    'Parent variant of the real one she missed (65 to 85 by 3): the first end leaves a remainder and the last end divides, so she has to decide from the word "between" whether 96 counts')
+assert len([x for x in range(44, 96) if x % 6 == 0]) == 8 and 96 // 6 - 43 // 6 == 9
 
-add('Counting Multiples within a Range', 'Lower 5 MA #29', 'last', 63.7, 'x', REC['CNT'],
-    'How many numbers between 38 and 72 are divisible by 6?',
-    ['4', '5', '6', '7'], '5',
-    {'4': 'Left out the first multiple, 42', '6': 'Her shortcut 72 &divide; 6 &minus; 38 &divide; 6 = 12 &minus; 6 counts 72, but 72 is not BETWEEN 38 and 72', '7': 'Counted 36 and 72 too'},
-    'how many numbers',
-    '38 does not divide by 6, so start at the next multiple: 42. 72 divides by 6, but "between 38 and 72" does not include 72, so the last one is 66. 42, 48, 54, 60, 66 = 5 numbers.',
-    'Parent variant of the real one: the first end leaves a remainder and the last end divides, so she has to decide from the word "between" whether 72 counts')
-assert len([x for x in range(39, 72) if x % 6 == 0]) == 5 and 72 // 6 - 38 // 6 == 6
+
 
 add('Comparing & Ordering Fractions & Decimals', 'Lower 1 MA #26', 'last', 58.7, 'o', REC['ORDER'],
     'Nina\'s ribbon is ' + frac(5, 8) + ' yard long. Tom\'s ribbon is longer than Nina\'s. Which measurement could be the length of Tom\'s ribbon?',
@@ -396,18 +401,18 @@ add('Predicting the Next Shapes given Progressive Pattern', 'Lower 1 MA #27', 'l
     'Same build as the real one she missed (5, 9, 13, fifth object, +4); adds 3 each time and asks the sixth', 'TSHAPES')
 assert 4 + 5*3 == 19 and 4 + 4*3 == 16 and 6 * 3 == 18 and 4 + 6*3 == 22
 
-def eqtri():
-    g = f'<polygon points="40,170 200,170 120,31.4" {SW}/>' + txt(120, 192, '14 mi', 14) + txt(66, 96, '14 mi', 14, 'end') + txt(174, 96, '14 mi', 14, 'start')
-    g += txt(120, 22, 'A', 15) + txt(28, 182, 'B', 15, 'end') + txt(212, 182, 'C', 15, 'start')
-    return svg(240, 200, g)
-add('Equilateral Triangles', 'Official MA #30', 'last', 66.1, 'o', REC['EQUI'],
-    'Three towns are connected by straight roads that form the triangle shown. Each road is 14 miles long. What is the measure of angle A?',
-    ['14&deg;', '45&deg;', '60&deg;', '180&deg;'], '60&deg;',
-    {'14&deg;': 'Copied the side length (27% picked this trap on the real one)', '45&deg;': 'Used the angle of a right isosceles triangle', '180&deg;': 'Gave the total of all three angles'},
-    'the measure of ONE angle',
-    'All three sides are equal, so the triangle is equilateral and all three angles are equal. The angles of a triangle add up to 180&deg;: 180 &divide; 3 = 60&deg;.',
-    'Same as the real one (three 25 ft sides, all three angles); asks one angle', 'EQTRI', free=True)
-assert 180 // 3 == 60
+TA = {'The value of A is always ' + frac(1, 2) + ' the value of the height.': False, 'The value of A is always 4 times the value of the height.': True,
+      'The value of A is always 8 times the value of the height.': False, 'The value of A can be the same as the value of the height.': False}
+assert all(F(1, 2) * 8 * h == 4 * h for h in range(1, 20)) and all(F(1, 2) * 8 * h != h for h in range(1, 20))
+add('Area of Triangles', 'Lower 2 MA #30', 'last', 32.1, 'x (picked "A can be the same as the height")', REC['TRI'],
+    'The base of a triangle is 8 centimeters. Which statement correctly compares the value of A, the area of the triangle, to the height of the triangle? (A = ' + frac(1, 2) + ' &times; base &times; height)',
+    list(TA), 'The value of A is always 4 times the value of the height.',
+    {'The value of A is always ' + frac(1, 2) + ' the value of the height.': 'Used only the 1/2 and forgot the base (28.8% picked this on the real one)',
+     'The value of A is always 8 times the value of the height.': 'Forgot the 1/2: 8 &times; height is the area of a rectangle',
+     'The value of A can be the same as the value of the height.': 'Her pick on the real one: A = 4 &times; height, so A is never equal to the height (for any height that is not 0)'},
+    'how A compares to the height',
+    'Put the base into the formula: A = 1/2 &times; 8 &times; height = 4 &times; height. So the area is always 4 times the height. Check: height 5 &rarr; A = 20 = 4 &times; 5.',
+    'Same as the real one she missed (base 6 m, so A = 3 &times; height); base 8 so A = 4 &times; height, same four kinds of statements', free=True)
 
 def design8():
     t = 44
@@ -446,7 +451,7 @@ def cgrid():
     px, py = cx - 4*c, cy - 3*c
     g += f'<circle cx="{px}" cy="{py}" r="5" fill="currentColor"/>' + txt(px - 10, py - 8, 'P', 15)
     return svg(W + 16, W + 6, g)
-FIG = {'GRID': cgrid(), 'BARS': bars(), 'TSHAPES': tshapes(), 'EQTRI': eqtri()}
+FIG = {'GRID': cgrid(), 'BARS': bars(), 'TSHAPES': tshapes()}
 for p in P:
     if p['diagram'] in FIG: p['diagram'] = FIG[p['diagram']]
 assert len(P) == 30, len(P)

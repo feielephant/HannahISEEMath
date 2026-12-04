@@ -97,21 +97,21 @@
   "topic": "Percent Increase Decrease basic",
   "q": "A bike shop offered a 15% discount off the regular price of a helmet. The amount of the discount is $6. What is the regular price of the helmet?",
   "choices": {
-   "A": "$46",
-   "B": "$90",
-   "C": "$12",
-   "D": "$40"
+   "A": "$40",
+   "B": "$46",
+   "C": "$90",
+   "D": "$12"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the REGULAR price.</i> 15% is $6, so 5% is $2 and 100% is 20 &times; $2 = $40. (Check: 10% of $40 = $4, 5% = $2, 15% = $6.) <br>Wrong choices: <b>C</b>: Doubled the discount (her answer on the real one and QR12 #2) &middot; <b>A</b>: Added the $6 discount to $40 &middot; <b>B</b>: Multiplied 6 by 15",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the REGULAR price.</i> 15% is $6, so 5% is $2 and 100% is 20 &times; $2 = $40. (Check: 10% of $40 = $4, 5% = $2, 15% = $6.) <br>Wrong choices: <b>D</b>: Doubled the discount (her answer on the real one and QR12 #2) &middot; <b>B</b>: Added the $6 discount to $40 &middot; <b>C</b>: Multiplied 6 by 15",
   "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (last third, 74.6% right; her result: x) &middot; Her record: o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21) &middot; Compared with the real one: Same as the real one she missed (20% = $3); 15% is a harder percent to scale up",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "C": "Doubled the discount (her answer on the real one and QR12 #2)",
-   "A": "Added the $6 discount to $40",
-   "B": "Multiplied 6 by 15"
+   "D": "Doubled the discount (her answer on the real one and QR12 #2)",
+   "B": "Added the $6 discount to $40",
+   "C": "Multiplied 6 by 15"
   }
  },
  {
@@ -120,21 +120,21 @@
   "topic": "Evaluating Percents of Numbers",
   "q": "A store had 480 board games. During a sale, the number of board games decreased by 15%. How many board games does the store have now?",
   "choices": {
-   "A": "408",
-   "B": "479.85",
-   "C": "552",
-   "D": "72"
+   "A": "479.85",
+   "B": "552",
+   "C": "72",
+   "D": "408"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: how many games NOW.</i> 10% of 480 = 48 and 5% = 24, so 15% = 72. The number went down by 72: 480 &minus; 72 = 408. <br>Wrong choices: <b>D</b>: Stopped early: 72 is how many games were sold (the decrease) &middot; <b>B</b>: Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit) &middot; <b>C</b>: Went UP by 15% instead of down (her MA5 #8 mistake: $4.50 became $4.62)",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: how many games NOW.</i> 10% of 480 = 48 and 5% = 24, so 15% = 72. The number went down by 72: 480 &minus; 72 = 408. <br>Wrong choices: <b>C</b>: Stopped early: 72 is how many games were sold (the decrease) &middot; <b>A</b>: Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit) &middot; <b>B</b>: Went UP by 15% instead of down (her MA5 #8 mistake: $4.50 became $4.62)",
   "ref": "Topic: Evaluating Percents of Numbers &middot; Built on: Lower 6 MA #28 (last third, 74.6% right; her result: x) &middot; Her record: x x o &middot; 2/3 &middot; last done 12/2 (QR13 #3) &middot; last wrong 11/11 (MA5 #8) &middot; Compared with the real one: Percent idea from the real one, with the \"decreased by\" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "D": "Stopped early: 72 is how many games were sold (the decrease)",
-   "B": "Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)",
-   "C": "Went UP by 15% instead of down (her MA5 #8 mistake: $4.50 became $4.62)"
+   "C": "Stopped early: 72 is how many games were sold (the decrease)",
+   "A": "Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)",
+   "B": "Went UP by 15% instead of down (her MA5 #8 mistake: $4.50 became $4.62)"
   }
  },
  {
@@ -143,21 +143,21 @@
   "topic": "Translating Math Expressions",
   "q": "Which phrase is represented by the expression (54 &minus; 18) &divide; 3?",
   "choices": {
-   "A": "18 less than one-third of 54",
-   "B": "one-third of the sum of 54 and 18",
-   "C": "three times the difference of 54 and 18",
-   "D": "one-third of the difference of 54 and 18"
+   "A": "one-third of the difference of 54 and 18",
+   "B": "18 less than one-third of 54",
+   "C": "one-third of the sum of 54 and 18",
+   "D": "three times the difference of 54 and 18"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 54 and 18. Then &divide; 3: one-third of that difference. Check each choice word by word: only the first says difference AND divides all of it by 3. <br>Wrong choices: <b>A</b>: Divided only the 54 by 3 (54 &divide; 3 &minus; 18) &middot; <b>B</b>: \"Sum\" means add, not subtract (her QR13 #4 pick) &middot; <b>C</b>: Multiplied by 3 instead of dividing",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 54 and 18. Then &divide; 3: one-third of that difference. Check each choice word by word: only the first says difference AND divides all of it by 3. <br>Wrong choices: <b>B</b>: Divided only the 54 by 3 (54 &divide; 3 &minus; 18) &middot; <b>C</b>: \"Sum\" means add, not subtract (her QR13 #4 pick) &middot; <b>D</b>: Multiplied by 3 instead of dividing",
   "ref": "Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (last third, 72.4% right; her result: o (missed our QR13 #4 version)) &middot; Her record: o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4) &middot; Compared with the real one: Same as the real one ((46 &minus; 22) &divide; 2, \"half the difference\"); dividing by 3 instead of 2, and every wrong choice differs by one word or the order",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Divided only the 54 by 3 (54 &divide; 3 &minus; 18)",
-   "B": "\"Sum\" means add, not subtract (her QR13 #4 pick)",
-   "C": "Multiplied by 3 instead of dividing"
+   "B": "Divided only the 54 by 3 (54 &divide; 3 &minus; 18)",
+   "C": "\"Sum\" means add, not subtract (her QR13 #4 pick)",
+   "D": "Multiplied by 3 instead of dividing"
   }
  },
  {
@@ -189,21 +189,21 @@
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "q": "The design, when completed, has one line of symmetry.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 136 136\" width=\"136\" height=\"136\" role=\"img\"><g transform=\"translate(0,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"30.0\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">?</text></g><g transform=\"translate(44,44)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"18.6\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(0,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g></svg></div>Which tile, without rotating, correctly completes the design?",
   "choices": {
-   "A": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
-   "B": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
-   "C": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
-   "D": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>"
+   "A": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "B": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "C": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>",
+   "D": "<svg viewBox=\"0 0 46 46\" width=\"46\" height=\"46\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></svg>"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the tile that makes it symmetric.</i> The middle tile's black square is at the LEFT middle, so the line of symmetry goes straight across (left to right). The top row mirrors the bottom row. The missing top-right tile is the bottom-right tile flipped top to bottom: its diagonal goes the other way and its black square moves from the bottom corner to the top corner. <br>Wrong choices: <b>B</b>: Copied the bottom-right tile without flipping it (her QR12 #4 pick) &middot; <b>C</b>: Flipped it left to right instead of top to bottom &middot; <b>D</b>: Copied the top-left tile",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the tile that makes it symmetric.</i> The middle tile's black square is at the LEFT middle, so the line of symmetry goes straight across (left to right). The top row mirrors the bottom row. The missing top-right tile is the bottom-right tile flipped top to bottom: its diagonal goes the other way and its black square moves from the bottom corner to the top corner. <br>Wrong choices: <b>A</b>: Copied the bottom-right tile without flipping it (her QR12 #4 pick) &middot; <b>B</b>: Flipped it left to right instead of top to bottom &middot; <b>C</b>: Copied the top-left tile",
   "ref": "Topic: Shape Construction & Symmetry in 2-D Figures &middot; Built on: Lower 5 QR #29 (last third, 70.5% right; her result: x) &middot; Her record: x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19) &middot; Compared with the real one: Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
-   "C": "Flipped it left to right instead of top to bottom",
-   "D": "Copied the top-left tile"
+   "A": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
+   "B": "Flipped it left to right instead of top to bottom",
+   "C": "Copied the top-left tile"
   }
  },
  {
@@ -212,44 +212,44 @@
   "topic": "Estimating Multiplication & Division",
   "q": "There are 41 students in the band. About <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> of the students play a brass instrument. Approximately how many students play a brass instrument?",
   "choices": {
-   "A": "38",
-   "B": "120",
-   "C": "5",
-   "D": "15"
+   "A": "15",
+   "B": "38",
+   "C": "120",
+   "D": "5"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: about how many play brass.</i> 41 &asymp; 40. 1/8 of 40 = 40 &divide; 8 = 5, so 3/8 = 3 &times; 5 = 15. <br>Wrong choices: <b>C</b>: Stopped early: 40 &divide; 8 = 5 is 1/8, not 3/8 &middot; <b>A</b>: Subtracted 3 from 41 &middot; <b>B</b>: Multiplied by 3 without dividing by 8",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: about how many play brass.</i> 41 &asymp; 40. 1/8 of 40 = 40 &divide; 8 = 5, so 3/8 = 3 &times; 5 = 15. <br>Wrong choices: <b>D</b>: Stopped early: 40 &divide; 8 = 5 is 1/8, not 3/8 &middot; <b>B</b>: Subtracted 3 from 41 &middot; <b>C</b>: Multiplied by 3 without dividing by 8",
   "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Official MA #28 (last third, 70.3% right; her result: o) &middot; Her record: o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14) &middot; Compared with the real one: Same as the real one (about 2/5 of 19); a fraction with a 3 on top, so 1/8 is a stop-early choice",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "C": "Stopped early: 40 &divide; 8 = 5 is 1/8, not 3/8",
-   "A": "Subtracted 3 from 41",
-   "B": "Multiplied by 3 without dividing by 8"
+   "D": "Stopped early: 40 &divide; 8 = 5 is 1/8, not 3/8",
+   "B": "Subtracted 3 from 41",
+   "C": "Multiplied by 3 without dividing by 8"
   }
  },
  {
   "n": 11,
   "tier": "Medium",
-  "topic": "Finding Missing Side Length",
-  "q": "Which equation can be used to find the length, <i>l</i>, of a rectangle that has a perimeter of 86 centimeters and a width of 17 centimeters?",
+  "topic": "Estimating Sums Differences of Decimal Numbers",
+  "q": "During a 5-month period, Leo's phone bills were $34.62, $44.71, $25.38, $53.84, and $46.55. What is the closest approximation of the total cost of Leo's phone bills during the 5-month period?",
   "choices": {
-   "A": "86 = 2 &times; <i>l</i> + 2 &times; 17",
-   "B": "<i>l</i> = 2 &times; 17 + 2 &times; 86",
-   "C": "86 = 17 &times; <i>l</i>",
-   "D": "<i>l</i> = 86 &minus; 17"
+   "A": "$215",
+   "B": "$230",
+   "C": "$200",
+   "D": "$205"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: an equation for the LENGTH.</i> Perimeter = 2 &times; length + 2 &times; width, so 86 = 2 &times; <i>l</i> + 2 &times; 17. (It gives <i>l</i> = 26: 52 + 34 = 86.) <br>Wrong choices: <b>B</b>: Put the perimeter in as a side &middot; <b>C</b>: Used the area formula (length &times; width) for the perimeter &middot; <b>D</b>: Took away only one width",
-  "ref": "Topic: Finding Missing Side Length &middot; Built on: Lower 4 MA #29 (last third, 67.8% right; her result: o) &middot; Her record: o o o o &middot; 0/4 &middot; last done 10/25 (QR7 #22) &middot; last wrong never &middot; Compared with the real one: Same as the real one, asks for the length instead of the width",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the CLOSEST estimate of the total.</i> Round each bill to the nearest dollar: 35 + 45 + 25 + 54 + 47 = 206. The closest choice is $205. (Exact total: $205.10.) Rounding to the nearest $10 gives 200, which is off by 5, too rough for choices only $5 apart. <br>Wrong choices: <b>C</b>: Rounded each bill to the nearest $10 (30 + 40 + 30 + 50 + 50): too rough, the rounding errors add up &middot; <b>A</b>: Rounded each bill UP to the next $5 (35 + 45 + 30 + 55 + 50) &middot; <b>B</b>: Rounded every bill UP to the next $10 (40 + 50 + 30 + 60 + 50)",
+  "ref": "Topic: Estimating Sums Differences of Decimal Numbers &middot; Built on: Lower 2 MA #27 (last third, 55.3% right; her result: x (picked $225)) &middot; Her record: o o o o o &middot; 2/14 &middot; last done 11/27 (QR12 #19) &middot; last wrong 10/14 (QR4 #4) &middot; Compared with the real one: Same as the real one she missed (5 water bills, choices $5 apart, and rounding to the nearest $10 lands on a wrong choice: 26.8% picked it there)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "B": "Put the perimeter in as a side",
-   "C": "Used the area formula (length &times; width) for the perimeter",
-   "D": "Took away only one width"
+   "C": "Rounded each bill to the nearest $10 (30 + 40 + 30 + 50 + 50): too rough, the rounding errors add up",
+   "A": "Rounded each bill UP to the next $5 (35 + 45 + 30 + 55 + 50)",
+   "B": "Rounded every bill UP to the next $10 (40 + 50 + 30 + 60 + 50)"
   }
  },
  {
@@ -258,90 +258,90 @@
   "topic": "Input Output Tables",
   "q": "The number machine only accepts multiples of 3 as input. It performs the same operations on each input number to create an output number.<div style=\"margin:8px 0\"><div style=\"font-weight:600;margin-bottom:4px\">NUMBER MACHINE</div><table class=\"data\"><tr><th>Input</th><th>Output</th></tr><tr><td>30</td><td>12</td></tr><tr><td>27</td><td>11</td></tr><tr><td>18</td><td>8</td></tr><tr><td>12</td><td>6</td></tr><tr><td>6</td><td>4</td></tr></table></div>Which input number creates an output of 14?",
   "choices": {
-   "A": "36",
-   "B": "42",
-   "C": "12",
-   "D": "32"
+   "A": "12",
+   "B": "32",
+   "C": "36",
+   "D": "42"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the INPUT for an output of 14.</i> Check a rule against EVERY row: divide by 3, then add 2. 30 &divide; 3 + 2 = 12, 27 &divide; 3 + 2 = 11, 18 &divide; 3 + 2 = 8, 12 &divide; 3 + 2 = 6, 6 &divide; 3 + 2 = 4. Work backward from 14: take away 2 (12), then multiply by 3: 36. Check: 36 &divide; 3 + 2 = 14. <br>Wrong choices: <b>C</b>: Stopped early: only undid the + 2 (14 &minus; 2 = 12) &middot; <b>D</b>: Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one) &middot; <b>B</b>: Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the INPUT for an output of 14.</i> Check a rule against EVERY row: divide by 3, then add 2. 30 &divide; 3 + 2 = 12, 27 &divide; 3 + 2 = 11, 18 &divide; 3 + 2 = 8, 12 &divide; 3 + 2 = 6, 6 &divide; 3 + 2 = 4. Work backward from 14: take away 2 (12), then multiply by 3: 36. Check: 36 &divide; 3 + 2 = 14. <br>Wrong choices: <b>A</b>: Stopped early: only undid the + 2 (14 &minus; 2 = 12) &middot; <b>B</b>: Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one) &middot; <b>D</b>: Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2",
   "ref": "Topic: Input Output Tables &middot; Built on: Official MA #19 (middle third, 61.6% right; her result: o (real misses on this topic: Lower 1 MA #5, Lower 6 MA #13)) &middot; Her record: x o o o o &middot; 5/17 &middot; last done 11/17 (QR11 #6) &middot; last wrong 11/10 (QR10 #5) &middot; Compared with the real one: Same build as the real one (only certain inputs, two-step rule, find the INPUT; there: even inputs, &divide; 2 + 1); the one-row trap matches her real misses (Lower 6 MA #13: used a number from one row)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "C": "Stopped early: only undid the + 2 (14 &minus; 2 = 12)",
-   "D": "Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one)",
-   "B": "Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2"
+   "A": "Stopped early: only undid the + 2 (14 &minus; 2 = 12)",
+   "B": "Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one)",
+   "D": "Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2"
   }
  },
  {
   "n": 13,
   "tier": "Medium",
-  "topic": "Equilateral Triangles",
-  "q": "Three towns are connected by straight roads that form the triangle shown. Each road is 14 miles long. What is the measure of angle A?",
+  "topic": "Area of Triangles",
+  "q": "The base of a triangle is 8 centimeters. Which statement correctly compares the value of A, the area of the triangle, to the height of the triangle? (A = <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> &times; base &times; height)",
   "choices": {
-   "A": "14&deg;",
-   "B": "45&deg;",
-   "C": "60&deg;",
-   "D": "180&deg;"
+   "A": "The value of A is always 4 times the value of the height.",
+   "B": "The value of A is always 8 times the value of the height.",
+   "C": "The value of A can be the same as the value of the height.",
+   "D": "The value of A is always <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> the value of the height."
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the measure of ONE angle.</i> All three sides are equal, so the triangle is equilateral and all three angles are equal. The angles of a triangle add up to 180&deg;: 180 &divide; 3 = 60&deg;. <br>Wrong choices: <b>A</b>: Copied the side length (27% picked this trap on the real one) &middot; <b>B</b>: Used the angle of a right isosceles triangle &middot; <b>D</b>: Gave the total of all three angles",
-  "ref": "Topic: Equilateral Triangles &middot; Built on: Official MA #30 (last third, 66.1% right; her result: o) &middot; Her record: o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never &middot; Compared with the real one: Same as the real one (three 25 ft sides, all three angles); asks one angle",
-  "diagram": "<svg viewBox=\"0 0 240 200\" width=\"240\" height=\"200\" role=\"img\"><polygon points=\"40,170 200,170 120,31.4\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"120\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">14 mi</text><text x=\"66\" y=\"96\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">14 mi</text><text x=\"174\" y=\"96\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">14 mi</text><text x=\"120\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"28\" y=\"182\" font-size=\"15\" text-anchor=\"end\" fill=\"currentColor\">B</text><text x=\"212\" y=\"182\" font-size=\"15\" text-anchor=\"start\" fill=\"currentColor\">C</text></svg>",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: how A compares to the height.</i> Put the base into the formula: A = 1/2 &times; 8 &times; height = 4 &times; height. So the area is always 4 times the height. Check: height 5 &rarr; A = 20 = 4 &times; 5. <br>Wrong choices: <b>D</b>: Used only the 1/2 and forgot the base (28.8% picked this on the real one) &middot; <b>B</b>: Forgot the 1/2: 8 &times; height is the area of a rectangle &middot; <b>C</b>: Her pick on the real one: A = 4 &times; height, so A is never equal to the height (for any height that is not 0)",
+  "ref": "Topic: Area of Triangles &middot; Built on: Lower 2 MA #30 (last third, 32.1% right; her result: x (picked \"A can be the same as the height\")) &middot; Her record: x o o o o &middot; 2/9 &middot; last done 11/27 (QR12 #36) &middot; last wrong 11/6 (MA4 #17) &middot; Compared with the real one: Same as the real one she missed (base 6 m, so A = 3 &times; height); base 8 so A = 4 &times; height, same four kinds of statements",
+  "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Copied the side length (27% picked this trap on the real one)",
-   "B": "Used the angle of a right isosceles triangle",
-   "D": "Gave the total of all three angles"
+   "D": "Used only the 1/2 and forgot the base (28.8% picked this on the real one)",
+   "B": "Forgot the 1/2: 8 &times; height is the area of a rectangle",
+   "C": "Her pick on the real one: A = 4 &times; height, so A is never equal to the height (for any height that is not 0)"
   }
  },
  {
   "n": 14,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
-  "q": "How many numbers between 43 and 97 are divisible by 6?",
+  "q": "How many numbers between 43 and 96 are divisible by 6?",
   "choices": {
    "A": "7",
    "B": "8",
    "C": "9",
    "D": "10"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: how many numbers.</i> Neither 43 nor 97 divides by 6. The first multiple of 6 after 43 is 48 (6 &times; 8); the last before 97 is 96 (6 &times; 16). From 8 to 16 is 16 &minus; 8 + 1 = 9 numbers. <br>Wrong choices: <b>A</b>: Left out both end multiples (48 and 96) &middot; <b>B</b>: (96 &minus; 48) &divide; 6 = 8 forgets to count the first one &middot; <b>D</b>: Counted one too many",
-  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x) &middot; Her record: x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23) &middot; Compared with the real one: The real format: \"between\", and neither end number divides (the real one: 65 to 85 by 3, which she missed)",
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: how many numbers.</i> 43 does not divide by 6, so start at the next multiple: 48 (6 &times; 8). 96 divides by 6, but \"between 43 and 96\" does not include 96, so the last one is 90 (6 &times; 15). From 8 to 15 is 15 &minus; 8 + 1 = 8 numbers. <br>Wrong choices: <b>A</b>: Left out the first multiple, 48 &middot; <b>C</b>: Her shortcut 96 &divide; 6 &minus; 43 &divide; 6 = 16 &minus; 7 counts 96, but 96 is not BETWEEN 43 and 96 &middot; <b>D</b>: Counted 42 and 96 too",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x) &middot; Her record: x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23) &middot; Compared with the real one: Parent variant of the real one she missed (65 to 85 by 3): the first end leaves a remainder and the last end divides, so she has to decide from the word \"between\" whether 96 counts",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Left out both end multiples (48 and 96)",
-   "B": "(96 &minus; 48) &divide; 6 = 8 forgets to count the first one",
-   "D": "Counted one too many"
+   "A": "Left out the first multiple, 48",
+   "C": "Her shortcut 96 &divide; 6 &minus; 43 &divide; 6 = 16 &minus; 7 counts 96, but 96 is not BETWEEN 43 and 96",
+   "D": "Counted 42 and 96 too"
   }
  },
  {
   "n": 15,
   "tier": "Medium",
-  "topic": "Counting Multiples within a Range",
-  "q": "How many numbers between 38 and 72 are divisible by 6?",
+  "topic": "Determining Total Cost",
+  "q": "A bookstore matches all of the money that students raise for the school library in March. This means that for every dollar the students raise, the bookstore will also give a dollar to the library. The table shows how much money each class raised in March.<div style=\"margin:8px 0\"><div style=\"font-weight:600;margin-bottom:4px\">MONEY RAISED FOR THE LIBRARY</div><table class=\"data\"><tr><th>Class</th><th>Money Raised</th></tr><tr><td>Class 3A</td><td>$38</td></tr><tr><td>Class 3B</td><td>$52</td></tr><tr><td>Class 3C</td><td>$29</td></tr><tr><td>Class 3D</td><td>$46</td></tr></table></div>What was the total amount of money the library received?",
   "choices": {
-   "A": "4",
-   "B": "5",
-   "C": "6",
-   "D": "7"
+   "A": "$165",
+   "B": "$211",
+   "C": "$330",
+   "D": "$660"
   },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: how many numbers.</i> 38 does not divide by 6, so start at the next multiple: 42. 72 divides by 6, but \"between 38 and 72\" does not include 72, so the last one is 66. 42, 48, 54, 60, 66 = 5 numbers. <br>Wrong choices: <b>A</b>: Left out the first multiple, 42 &middot; <b>C</b>: Her shortcut 72 &divide; 6 &minus; 38 &divide; 6 = 12 &minus; 6 counts 72, but 72 is not BETWEEN 38 and 72 &middot; <b>D</b>: Counted 36 and 72 too",
-  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7% right; her result: x) &middot; Her record: x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23) &middot; Compared with the real one: Parent variant of the real one: the first end leaves a remainder and the last end divides, so she has to decide from the word \"between\" whether 72 counts",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the TOTAL the library received.</i> The students raised 38 + 52 + 29 + 46 = $165. The bookstore matches every dollar, so it also gives $165. Total: 165 + 165 = $330. <br>Wrong choices: <b>A</b>: Stopped early: only the money the students raised, before the bookstore's match (her pick on the real one) &middot; <b>B</b>: Matched only one class (165 + 46) &middot; <b>D</b>: Counted the match twice",
+  "ref": "Topic: Determining Total Cost &middot; Built on: Lower 6 MA #30 (last third, 50.2% right; her result: x (picked $106: stopped before the match)) &middot; Her record: o o o o o &middot; 2/16 &middot; last done 12/2 (QR13 #26) &middot; last wrong 11/8 (Lower 6 MA #30) &middot; Compared with the real one: Same build as the real one she missed (Raya's donations matched by her employer; she skipped the matching sentence at the start); four classes instead of three",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "A": "Left out the first multiple, 42",
-   "C": "Her shortcut 72 &divide; 6 &minus; 38 &divide; 6 = 12 &minus; 6 counts 72, but 72 is not BETWEEN 38 and 72",
-   "D": "Counted 36 and 72 too"
+   "A": "Stopped early: only the money the students raised, before the bookstore's match (her pick on the real one)",
+   "B": "Matched only one class (165 + 46)",
+   "D": "Counted the match twice"
   }
  },
  {
