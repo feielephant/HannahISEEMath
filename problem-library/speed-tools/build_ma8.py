@@ -99,14 +99,22 @@ add('Adding and Subtracting Fractions', 'WTE MA #25', 'last', 62.0, 'o', REC['MI
     'Same as the real one (5 5/8 &minus; 3 3/4: one denominator is a multiple of the other, and it needs borrowing); the answer also needs simplifying')
 assert F(73, 6) - F(17, 3) == 6 + F(1, 2) and 12 - 5 + (F(4, 6) - F(1, 6)) == 7 + F(1, 2) and F(73, 6) + F(17, 3) == 17 + F(5, 6)
 
-add('Solving for Subsets in a Venn Diagram', 'Lower 2 MA #23', 'last', 85.9, 'o', REC['VENN'],
-    'The 24 students in a club were asked whether they play soccer or basketball. The list shows the results.<div style="margin:8px 0 0 4px">&bull; 8 students play only soccer.<br>&bull; 5 students play both soccer and basketball.<br>&bull; 6 students play only basketball.<br>&bull; The rest of the students play neither sport.</div>How many students do NOT play basketball?',
-    ['5', '8', '11', '13'], '13',
-    {'5': 'Stopped early: only the students who play neither', '8': 'Counted only soccer-only and forgot the students who play neither', '11': 'Counted the students who DO play basketball (6 + 5)'},
-    'how many do NOT play basketball',
-    'Neither: 24 &minus; 8 &minus; 5 &minus; 6 = 5. Students who do not play basketball are the soccer-only students and the neither students: 8 + 5 = 13.',
-    'Same build as the real one, but "the rest" is not given, so the neither group has to be found first')
-assert 24 - 8 - 5 - 6 == 5 and 8 + 5 == 13 and 6 + 5 == 11
+def venn():
+    g = ('<defs><mask id="v8m"><rect x="0" y="0" width="360" height="250" fill="white"/><circle cx="210" cy="130" r="82" fill="black"/></mask></defs>'
+         '<circle cx="140" cy="130" r="82" fill="#9AA5A1" mask="url(#v8m)"/>'
+         f'<circle cx="140" cy="130" r="82" {SW}/><circle cx="210" cy="130" r="82" {SW}/>')
+    g += txt(110, 24, 'Shapes That Are', 14) + txt(110, 42, 'Orange or Purple', 14) + txt(250, 24, 'Shapes That Are', 14) + txt(250, 42, 'Purple or Yellow', 14)
+    return svg(360, 225, g)
+# regions: left only = orange, overlap = purple, right only = yellow; shaded = left circle NOT in the overlap = orange
+REG = {'orange': 'left only', 'purple': 'overlap', 'yellow': 'right only', 'red': 'neither'}
+assert [c for c, r in REG.items() if r == 'left only'] == ['orange']
+add('Solving for Subsets in a Venn Diagram', 'WTE QR #10', 'first', 84.8, 'x (picked a blue square)', REC['VENN'],
+    'Use the Venn diagram to answer the question.<div style="margin:8px 0">' + venn() + '</div>Which shape could be found in the shaded part of the Venn diagram?',
+    ['a purple triangle', 'an orange square', 'a yellow circle', 'a red triangle'], 'an orange square',
+    {'a purple triangle': 'NOT trap: purple is in BOTH circles, so it sits in the overlap, and the overlap is not shaded', 'a yellow circle': 'In the other circle only (her WTE QR #10 mistake: picked a shape from one circle)', 'a red triangle': 'Red is in neither circle'},
+    'a shape in the SHADED part',
+    'The left circle holds orange or purple shapes; the right circle holds purple or yellow shapes. Purple is in both, so purple shapes go in the overlap. The shaded part is the left circle WITHOUT the overlap: shapes that are orange but NOT purple. An orange square fits.',
+    'Same format as the real one she missed (two circles labeled with "or", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise "States that start with M" but not 5 letters', free=True)
 
 
 add('Identifying Multiples', 'Official MA #22', 'last', 76.7, 'o', REC['MULTID'],

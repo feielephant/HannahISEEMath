@@ -4174,9 +4174,9 @@
    "minutes": 30,
    "planned_for": "2026-12-04",
    "topics": [
-    "Solving for Subsets in a Venn Diagram",
     "Value of Digits",
     "Finding MMMR given Bar Graph Data Table",
+    "Solving for Subsets in a Venn Diagram",
     "Finding Range, given Sets of Numbers, Data Tables or Graphs",
     "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
     "Identifying Multiples",
@@ -4205,11 +4205,11 @@
     "Volume of Solids",
     "Finding Area/Perimeter of Rectangle, given Length & Width"
    ],
-   "answers": "DCBACBCDADCADAABDCBCBBDDCAACAB",
+   "answers": "CBDACBCDADCADAABDCBCBBDDCAACAB",
    "built_on_by_problem": {
-    "1": "Lower 2 MA #23 (last third, 85.9%, her o)",
-    "2": "Lower 5 MA #22 (last third, 85.5%, her o)",
-    "3": "Lower 4 MA #24 (last third, 84.9%, her o)",
+    "1": "Lower 5 MA #22 (last third, 85.5%, her o)",
+    "2": "Lower 4 MA #24 (last third, 84.9%, her o)",
+    "3": "WTE QR #10 (first third, 84.8%, her x (picked a blue square))",
     "4": "Lower 6 MA #25 (last third, 81.5%, her o)",
     "5": "Lower 3 MA #21 (last third, 80.0%, her x)",
     "6": "Official MA #22 (last third, 76.7%, her o)",
@@ -4239,9 +4239,9 @@
     "30": "Lower 1 MA #30 (last third, 35.9%, her x)"
    },
    "records_by_problem": {
-    "1": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
-    "2": "o o o x o &middot; 5/19 &middot; last done 12/2 (QR13 #16) &middot; last wrong 11/29 (MA7 #18)",
-    "3": "o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21)",
+    "1": "o o o x o &middot; 5/19 &middot; last done 12/2 (QR13 #16) &middot; last wrong 11/29 (MA7 #18)",
+    "2": "o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21)",
+    "3": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
     "4": "o o o x o &middot; 1/5 &middot; last done 11/29 (MA7 #1) &middot; last wrong 11/20 (MA6 #17)",
     "5": "o x o o o &middot; 6/20 &middot; last done 11/29 (MA7 #2) &middot; last wrong 11/17 (QR11 #23)",
     "6": "o o o &middot; 0/3 &middot; last done 11/15 (Official MA #22) &middot; last wrong never",
@@ -4271,9 +4271,9 @@
     "30": "x o o o x &middot; 7/23 &middot; last done 12/2 (QR13 #35) &middot; last wrong 12/2 (QR13 #35)"
    },
    "difficulty_vs_original": {
-    "1": "Same build as the real one, but \"the rest\" is not given, so the neither group has to be found first",
-    "2": "Same as the real one (0.78234, digit 3); asks a different place, with a whole number in front",
-    "3": "Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order",
+    "1": "Same as the real one (0.78234, digit 3); asks a different place, with a whole number in front",
+    "2": "Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order",
+    "3": "Same format as the real one she missed (two circles labeled with \"or\", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise \"States that start with M\" but not 5 letters",
     "4": "Same as the real one; the smallest number is in the middle of the list",
     "5": "Same as the real one she missed (1, 3, 9, 27: sixth), times 4 instead of times 3 (QR12 #1 used 2, 6, 18, 54)",
     "6": "Same idea as the real one (Kwai and 5 friends = 6); here \"and her 7 friends\" hides the 8, and two choices pass the test for 4 but not 8",
@@ -4304,19 +4304,19 @@
    },
    "choice_tags": {
     "1": {
-     "A": "Stopped early: only the students who play neither",
-     "B": "Counted only soccer-only and forgot the students who play neither",
-     "C": "Counted the students who DO play basketball (6 + 5)"
-    },
-    "2": {
      "A": "Counted the places from the wrong end",
      "B": "One place off: 6 is in the thousandths place",
      "D": "One place off the other way: the last digit 2 is in the hundred-thousandths place"
     },
-    "3": {
+    "2": {
      "A": "Picked one of the two middle numbers",
      "C": "Picked the other middle number",
      "D": "Did not put the numbers in order: used the two middle bars of the graph (60 and 35)"
+    },
+    "3": {
+     "C": "NOT trap: purple is in BOTH circles, so it sits in the overlap, and the overlap is not shaded",
+     "A": "In the other circle only (her WTE QR #10 mistake: picked a shape from one circle)",
+     "B": "Red is in neither circle"
     },
     "4": {
      "D": "Used the first number (58) instead of the smallest (49)",
@@ -4457,7 +4457,8 @@
    "notes": "Parent plan 12/4 after the QR13 review: topics not secured + real last-third topics she did well on but has not practiced for weeks (money estimate 10/21, missing side 10/25, coordinates/square 11/1, Venn 11/1, mixed numbers 11/8, independent events 11/8, multiples 11/15). Secure topics left out (probability of 1 event, shapes, ratios, pictographs, no-remainder, perimeter, equations, bar graph compare, remaining fractions, patterns in tables, number lines, total cost, classification). Counting in the real \"between\" format (#20) plus the parent variant first end remainder / last end divides (#21). Harder only with real-test steps: no square roots (#30 follows Lower 1 MA #30 direction).",
    "published_commit": "40de7d1c33a8a7b2aa8e1d6b67bdf5a01db02f4d",
    "change_before_taken_2026-12-04": "Parent: harder only if a comparable real/library item exists. #10 independent events now asks the FIRST roll (every library item does) with the library traps; mixed numbers now 12 1/6 - 5 2/3 (library borrows only with one denominator a multiple of the other), built on WTE MA #25; translating now 2 operations ((54-18)/3, real max); ramp answer in cm like the real one. #9 kept (dividing 4 numbers one by one is where she slips).",
-   "change_2_before_taken_2026-12-04": "Parent: refresh problems must have a hard real original or one she missed. Removed money estimate (90.6%, 7/7), square perimeter->area (78.6%, 5/5), whole-number multiply (74.7%). Added Lower 1 MA #27 next shape (50.9%, her miss, T-shapes +3, sixth), Official MA #30 equilateral (66.1%, side-length trap), Lower 5 QR #29 symmetry (her miss; horizontal line, missing top-right)."
+   "change_2_before_taken_2026-12-04": "Parent: refresh problems must have a hard real original or one she missed. Removed money estimate (90.6%, 7/7), square perimeter->area (78.6%, 5/5), whole-number multiply (74.7%). Added Lower 1 MA #27 next shape (50.9%, her miss, T-shapes +3, sixth), Official MA #30 equilateral (66.1%, side-length trap), Lower 5 QR #29 symmetry (her miss; horizontal line, missing top-right).",
+   "change_3_before_taken_2026-12-04": "Parent: Venn must match her actual miss. Survey list (Lower 2 MA #23, she got right) replaced by an original in the WTE QR #10 format she missed (\"or\" labels, which shape is in the shaded part), new colors, with a NOT trap: shaded = left circle NOT including the overlap. Choices: overlap item (NOT trap), other-circle item (her WTE #10 pick type), neither item."
   }
  ],
  "ma_notes": {

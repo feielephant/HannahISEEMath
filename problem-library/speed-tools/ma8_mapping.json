@@ -1,15 +1,5 @@
 {
  "1": {
-  "topic": "Solving for Subsets in a Venn Diagram",
-  "built_on": "Lower 2 MA #23 (last third, 85.9%, her o)",
-  "last5": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
-  "vs_latest": "Same build as the real one, but \"the rest\" is not given, so the neither group has to be found first",
-  "asks": "how many do NOT play basketball",
-  "stop_early": [
-   "A"
-  ]
- },
- "2": {
   "topic": "Value of Digits",
   "built_on": "Lower 5 MA #22 (last third, 85.5%, her o)",
   "last5": "o o o x o &middot; 5/19 &middot; last done 12/2 (QR13 #16) &middot; last wrong 11/29 (MA7 #18)",
@@ -17,12 +7,20 @@
   "asks": "the value of the 5",
   "stop_early": []
  },
- "3": {
+ "2": {
   "topic": "Finding MMMR given Bar Graph Data Table",
   "built_on": "Lower 4 MA #24 (last third, 84.9%, her o)",
   "last5": "o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21)",
   "vs_latest": "Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order",
   "asks": "the MEDIAN",
+  "stop_early": []
+ },
+ "3": {
+  "topic": "Solving for Subsets in a Venn Diagram",
+  "built_on": "WTE QR #10 (first third, 84.8%, her x (picked a blue square))",
+  "last5": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
+  "vs_latest": "Same format as the real one she missed (two circles labeled with \"or\", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise \"States that start with M\" but not 5 letters",
+  "asks": "a shape in the SHADED part",
   "stop_early": []
  },
  "4": {

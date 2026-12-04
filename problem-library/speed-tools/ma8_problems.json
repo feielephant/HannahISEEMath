@@ -2,29 +2,6 @@
  {
   "n": 1,
   "tier": "Medium",
-  "topic": "Solving for Subsets in a Venn Diagram",
-  "q": "The 24 students in a club were asked whether they play soccer or basketball. The list shows the results.<div style=\"margin:8px 0 0 4px\">&bull; 8 students play only soccer.<br>&bull; 5 students play both soccer and basketball.<br>&bull; 6 students play only basketball.<br>&bull; The rest of the students play neither sport.</div>How many students do NOT play basketball?",
-  "choices": {
-   "A": "5",
-   "B": "8",
-   "C": "11",
-   "D": "13"
-  },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: how many do NOT play basketball.</i> Neither: 24 &minus; 8 &minus; 5 &minus; 6 = 5. Students who do not play basketball are the soccer-only students and the neither students: 8 + 5 = 13. <br>Wrong choices: <b>A</b>: Stopped early: only the students who play neither &middot; <b>B</b>: Counted only soccer-only and forgot the students who play neither &middot; <b>C</b>: Counted the students who DO play basketball (6 + 5)",
-  "ref": "Topic: Solving for Subsets in a Venn Diagram &middot; Built on: Lower 2 MA #23 (last third, 85.9% right; her result: o) &middot; Her record: x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10) &middot; Compared with the real one: Same build as the real one, but \"the rest\" is not given, so the neither group has to be found first",
-  "diagram": null,
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "A": "Stopped early: only the students who play neither",
-   "B": "Counted only soccer-only and forgot the students who play neither",
-   "C": "Counted the students who DO play basketball (6 + 5)"
-  }
- },
- {
-  "n": 2,
-  "tier": "Medium",
   "topic": "Value of Digits",
   "q": "In the decimal 3.81652, the digit 5 is equivalent to which value?",
   "choices": {
@@ -46,7 +23,7 @@
   }
  },
  {
-  "n": 3,
+  "n": 2,
   "tier": "Medium",
   "topic": "Finding MMMR given Bar Graph Data Table",
   "q": "The graph shows how many minutes Jada read each day for six days. What is the median number of minutes in this set of data?",
@@ -66,6 +43,29 @@
    "A": "Picked one of the two middle numbers",
    "C": "Picked the other middle number",
    "D": "Did not put the numbers in order: used the two middle bars of the graph (60 and 35)"
+  }
+ },
+ {
+  "n": 3,
+  "tier": "Medium",
+  "topic": "Solving for Subsets in a Venn Diagram",
+  "q": "Use the Venn diagram to answer the question.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 360 225\" width=\"360\" height=\"225\" role=\"img\"><defs><mask id=\"v8m\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"250\" fill=\"white\"/><circle cx=\"210\" cy=\"130\" r=\"82\" fill=\"black\"/></mask></defs><circle cx=\"140\" cy=\"130\" r=\"82\" fill=\"#9AA5A1\" mask=\"url(#v8m)\"/><circle cx=\"140\" cy=\"130\" r=\"82\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"210\" cy=\"130\" r=\"82\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"110\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Shapes That Are</text><text x=\"110\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Orange or Purple</text><text x=\"250\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Shapes That Are</text><text x=\"250\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Purple or Yellow</text></svg></div>Which shape could be found in the shaded part of the Venn diagram?",
+  "choices": {
+   "A": "a yellow circle",
+   "B": "a red triangle",
+   "C": "a purple triangle",
+   "D": "an orange square"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: a shape in the SHADED part.</i> The left circle holds orange or purple shapes; the right circle holds purple or yellow shapes. Purple is in both, so purple shapes go in the overlap. The shaded part is the left circle WITHOUT the overlap: shapes that are orange but NOT purple. An orange square fits. <br>Wrong choices: <b>C</b>: NOT trap: purple is in BOTH circles, so it sits in the overlap, and the overlap is not shaded &middot; <b>A</b>: In the other circle only (her WTE QR #10 mistake: picked a shape from one circle) &middot; <b>B</b>: Red is in neither circle",
+  "ref": "Topic: Solving for Subsets in a Venn Diagram &middot; Built on: WTE QR #10 (first third, 84.8% right; her result: x (picked a blue square)) &middot; Her record: x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10) &middot; Compared with the real one: Same format as the real one she missed (two circles labeled with \"or\", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise \"States that start with M\" but not 5 letters",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "C": "NOT trap: purple is in BOTH circles, so it sits in the overlap, and the overlap is not shaded",
+   "A": "In the other circle only (her WTE QR #10 mistake: picked a shape from one circle)",
+   "B": "Red is in neither circle"
   }
  },
  {
