@@ -449,7 +449,17 @@ for p in P:
 assert len(P) == 30, len(P)
 
 # ======================= order: by the real problem's % right, high to low (hard last, like the real test) =======================
-P.sort(key=lambda p: -p['pct'])
+# Order FROZEN 2026-12-04 (parent: every problem is hard, so order does not matter; keep numbers stable).
+# A replacement problem must take the slot of the one it replaces: edit ma8_order.json (same n, new ref/topic).
+ORDER = json.load(open(os.path.join(HERE, 'ma8_order.json')))
+_slot = {(o['ref'], o['topic'], o['occurrence']): o['n'] for o in ORDER}
+_occ = {}
+for p in P:
+    k = (p['ref'], p['topic']); _occ[k] = _occ.get(k, 0) + 1; p['_key'] = k + (_occ[k],)
+assert len(_slot) == 30 == len(P)
+missing = [p['_key'] for p in P if p['_key'] not in _slot]
+assert not missing, f'new problem needs a slot in ma8_order.json: {missing}'
+P.sort(key=lambda p: _slot[p['_key']])
 for p in P: p['correct'] = 'ABCD'[p['ch'].index(p['right'])]
 cnt = Counter(p['correct'] for p in P if not p['free'])
 for i, p in enumerate(P):

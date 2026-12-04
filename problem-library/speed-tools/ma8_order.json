@@ -1,0 +1,182 @@
+[
+ {
+  "n": 1,
+  "ref": "WTE QR #10",
+  "topic": "Solving for Subsets in a Venn Diagram",
+  "occurrence": 1
+ },
+ {
+  "n": 2,
+  "ref": "Lower 3 MA #21",
+  "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
+  "occurrence": 1
+ },
+ {
+  "n": 3,
+  "ref": "Official MA #22",
+  "topic": "Identifying Multiples",
+  "occurrence": 1
+ },
+ {
+  "n": 4,
+  "ref": "Lower 6 MA #26",
+  "topic": "Probability (simple, equally likely outcomes)",
+  "occurrence": 1
+ },
+ {
+  "n": 5,
+  "ref": "Lower 6 MA #28",
+  "topic": "Percent Increase Decrease basic",
+  "occurrence": 1
+ },
+ {
+  "n": 6,
+  "ref": "Lower 6 MA #28",
+  "topic": "Evaluating Percents of Numbers",
+  "occurrence": 1
+ },
+ {
+  "n": 7,
+  "ref": "Lower 2 QR #28",
+  "topic": "Translating Math Expressions",
+  "occurrence": 1
+ },
+ {
+  "n": 8,
+  "ref": "Lower 2 MA #22",
+  "topic": "Identifying Points on a Coordinate Plane",
+  "occurrence": 1
+ },
+ {
+  "n": 9,
+  "ref": "Lower 5 QR #29",
+  "topic": "Shape Construction & Symmetry in 2-D Figures",
+  "occurrence": 1
+ },
+ {
+  "n": 10,
+  "ref": "Official MA #28",
+  "topic": "Estimating Multiplication & Division",
+  "occurrence": 1
+ },
+ {
+  "n": 11,
+  "ref": "Lower 4 MA #29",
+  "topic": "Finding Missing Side Length",
+  "occurrence": 1
+ },
+ {
+  "n": 12,
+  "ref": "Lower 6 MA #29",
+  "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
+  "occurrence": 1
+ },
+ {
+  "n": 13,
+  "ref": "Official MA #30",
+  "topic": "Equilateral Triangles",
+  "occurrence": 1
+ },
+ {
+  "n": 14,
+  "ref": "Lower 5 MA #29",
+  "topic": "Counting Multiples within a Range",
+  "occurrence": 1
+ },
+ {
+  "n": 15,
+  "ref": "Lower 5 MA #29",
+  "topic": "Counting Multiples within a Range",
+  "occurrence": 2
+ },
+ {
+  "n": 16,
+  "ref": "Official MA #29",
+  "topic": "Multi-step unit conversion (off-by-10, multi-step)",
+  "occurrence": 1
+ },
+ {
+  "n": 17,
+  "ref": "WTE MA #25",
+  "topic": "Adding and Subtracting Fractions",
+  "occurrence": 1
+ },
+ {
+  "n": 18,
+  "ref": "Lower 4 MA #30",
+  "topic": "Equivalent Fractions Decimals and Percents",
+  "occurrence": 1
+ },
+ {
+  "n": 19,
+  "ref": "Lower 2 QR #32",
+  "topic": "Matching Stories to Equations",
+  "occurrence": 1
+ },
+ {
+  "n": 20,
+  "ref": "Lower 1 MA #26",
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "occurrence": 1
+ },
+ {
+  "n": 21,
+  "ref": "WTE QR #29",
+  "topic": "Finding MMMR given Bar Graph Data Table",
+  "occurrence": 1
+ },
+ {
+  "n": 22,
+  "ref": "Official QR #36",
+  "topic": "Value of Digits",
+  "occurrence": 1
+ },
+ {
+  "n": 23,
+  "ref": "Lower 1 QR #21",
+  "topic": "Finding Range, given Sets of Numbers, Data Tables or Graphs",
+  "occurrence": 1
+ },
+ {
+  "n": 24,
+  "ref": "Lower 1 MA #27",
+  "topic": "Predicting the Next Shapes given Progressive Pattern",
+  "occurrence": 1
+ },
+ {
+  "n": 25,
+  "ref": "Lower 6 QR #36",
+  "topic": "Estimating Multiplication & Division",
+  "occurrence": 1
+ },
+ {
+  "n": 26,
+  "ref": "Lower 4 QR #36",
+  "topic": "Comparing Volume of Cubes",
+  "occurrence": 1
+ },
+ {
+  "n": 27,
+  "ref": "Lower 3 QR #37",
+  "topic": "Matching Stories to Equations",
+  "occurrence": 1
+ },
+ {
+  "n": 28,
+  "ref": "Lower 4 QR #37",
+  "topic": "Percent Word Problems",
+  "occurrence": 1
+ },
+ {
+  "n": 29,
+  "ref": "Lower 1 QR #36",
+  "topic": "Volume of Solids",
+  "occurrence": 1
+ },
+ {
+  "n": 30,
+  "ref": "Lower 1 MA #30",
+  "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
+  "occurrence": 1
+ }
+]
