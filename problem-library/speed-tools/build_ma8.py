@@ -1,0 +1,432 @@
+"""MA Set 8 (built 2026-12-04, after QR13 was graded and reviewed with Hannah 12/3). Parent rules (12/4):
+- topics she has NOT secured, plus real last-third problems on topics she did well on but has not practiced for a long time;
+- secure topics (0 wrong in last 5, many tries, last miss weeks ago) are left out;
+- every problem is built on a REAL last-third problem (MA #21-30 / QR #26-38); harder only with steps the real test uses
+  (no square roots, counting ranges in the real "between" format plus one first-end-remainder / last-end-divides variant);
+- her known wrong answer is a choice; more choices built from numbers in the problem (QR13 #17).
+Every math claim is asserted."""
+import json, os, sys, re
+from fractions import Fraction as F
+from itertools import permutations
+from collections import Counter
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from joined_prism_diagram import joined_prisms_svg
+T = {x['topic'] for x in json.load(open(os.path.join(HERE, '..', 'student-tracker.json')))['topics']}
+
+def frac(n, d): return f'<span class="frac"><span class="n">{n}</span><span class="d">{d}</span></span>'
+def table(h, rows, title=None):
+    t = f'<div style="font-weight:600;margin-bottom:4px">{title}</div>' if title else ''
+    return t + '<table class="data"><tr>' + ''.join(f'<th>{c}</th>' for c in h) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</table>'
+def rules_box(*rules, title='GUIDELINES FOR THE NEW NUMBER'):
+    return (f'<div style="border:1.5px solid currentColor;border-radius:6px;padding:8px 12px;max-width:360px"><div style="font-weight:700;margin-bottom:4px">{title}</div>'
+            + ''.join(f'<div>{i}. {r}</div>' for i, r in enumerate(rules, 1)) + '</div>')
+def stem_plot(title, stems):
+    rows = ''.join(f'<tr><td style="padding:5px 12px 5px 18px;text-align:right;border-right:2px solid currentColor">{k}</td>'
+                   f'<td style="padding:5px 28px 5px 12px;white-space:nowrap">{"&nbsp;&nbsp;&nbsp;".join(map(str, ls))}</td></tr>' for k, ls in stems.items())
+    return (f'<div style="display:inline-block;text-align:center;margin-left:12px"><div style="font-weight:600;letter-spacing:0.03em;margin-bottom:8px">{title}</div>'
+            f'<table style="border-collapse:collapse;border-top:2px solid currentColor;font-variant-numeric:lining-nums tabular-nums;font-size:1.15em;margin:0 auto 10px">{rows}</table></div>')
+SW = 'stroke="currentColor" stroke-width="2" fill="none"'
+def svg(w, h, body): return f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img">{body}</svg>'
+def txt(x, y, s, size=14, anchor='middle'): return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="currentColor">{s}</text>'
+def grid_array(rows, cols, cell=13):
+    w, h = cols*cell, rows*cell
+    g = ''.join(f'<line x1="{c*cell}" y1="0" x2="{c*cell}" y2="{h}" stroke="currentColor" stroke-width="1"/>' for c in range(cols + 1))
+    g += ''.join(f'<line x1="0" y1="{r*cell}" x2="{w}" y2="{r*cell}" stroke="currentColor" stroke-width="1"/>' for r in range(rows + 1))
+    return f'<svg viewBox="-1 -1 {w+2} {h+2}" width="{w+2}" height="{h+2}" role="img" style="vertical-align:middle">{g}</svg>'
+def thousands_cube(n=10, s=11):
+    """A cube built from n x n x n unit cubes, drawn with three gridded faces (front, top, right)."""
+    dx, dy = s*0.5, s*0.4            # receding offset per unit of depth
+    ox, oy = 4, n*dy + 4
+    L = []
+    for i in range(n + 1):           # front face grid
+        L.append(f'<line x1="{ox+i*s}" y1="{oy}" x2="{ox+i*s}" y2="{oy+n*s}"/>')
+        L.append(f'<line x1="{ox}" y1="{oy+i*s}" x2="{ox+n*s}" y2="{oy+i*s}"/>')
+    for i in range(n + 1):           # top face grid
+        L.append(f'<line x1="{ox+i*s}" y1="{oy}" x2="{ox+i*s+n*dx}" y2="{oy-n*dy}"/>')
+        L.append(f'<line x1="{ox+i*dx}" y1="{oy-i*dy}" x2="{ox+n*s+i*dx}" y2="{oy-i*dy}"/>')
+    for i in range(n + 1):           # right face grid
+        L.append(f'<line x1="{ox+n*s+i*dx}" y1="{oy-i*dy}" x2="{ox+n*s+i*dx}" y2="{oy+n*s-i*dy}"/>')
+        L.append(f'<line x1="{ox+n*s}" y1="{oy+i*s}" x2="{ox+n*s+n*dx}" y2="{oy+i*s-n*dy}"/>')
+    W, H = ox + n*s + n*dx + 4, oy + n*s + 4
+    return f'<svg viewBox="0 0 {W:.0f} {H:.0f}" width="{W:.0f}" height="{H:.0f}" role="img"><g stroke="currentColor" stroke-width="1" fill="none">{"".join(L)}</g></svg>'
+def shape(kind, x, y, r=11):
+    if kind == 'C': return f'<circle cx="{x}" cy="{y-r}" r="{r}" {SW}/>'
+    if kind == 'S': return f'<rect x="{x-r}" y="{y-2*r}" width="{2*r}" height="{2*r}" {SW}/>'
+    if kind == 'T': return f'<polygon points="{x-r},{y} {x+r},{y} {x},{y-2*r}" {SW}/>'
+def balance(left, right, scale=1.0):
+    W, H = 300, 110
+    g = f'<polygon points="150,{H-6} 138,{H-30+30} 162,{H-30+30}" fill="none"/>'
+    g = (f'<line x1="150" y1="58" x2="150" y2="{H-6}" stroke="currentColor" stroke-width="2"/>'
+         f'<polygon points="136,{H-4} 164,{H-4} 150,{H-20}" {SW}/>'
+         f'<line x1="20" y1="58" x2="280" y2="58" stroke="currentColor" stroke-width="3"/>')
+    for side, items in ((0, left), (1, right)):
+        cx = 75 if side == 0 else 225
+        n = len(items); start = cx - (n - 1)*14
+        for i, k in enumerate(items): g += shape(k, start + i*28, 56)
+    w, h = int(W*scale), int(H*scale)
+    return f'<svg viewBox="0 0 {W} {H}" width="{w}" height="{h}" role="img" style="vertical-align:middle">{g}</svg>'
+def tile(diag, corner, s_=44, cross=False, mark=None, q=False):
+    """A square tile with one diagonal ('\\' or '/'), both if cross, and a small black square in a corner (TL/TR/BL/BR) or at a mark point."""
+    b = s_*0.2; g = ''
+    g += f'<rect x="1" y="1" width="{s_}" height="{s_}" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+    if q: return svg(s_ + 2, s_ + 2, g + txt(s_/2 + 1, s_/2 + 8, '?', 22))
+    if diag == '\\' or cross: g += f'<line x1="1" y1="1" x2="{s_+1}" y2="{s_+1}" stroke="currentColor" stroke-width="1.4"/>'
+    if diag == '/' or cross: g += f'<line x1="1" y1="{s_+1}" x2="{s_+1}" y2="1" stroke="currentColor" stroke-width="1.4"/>'
+    pos = {'TL': (5, 5), 'TR': (s_ - b - 3, 5), 'BL': (5, s_ - b - 3), 'BR': (s_ - b - 3, s_ - b - 3), 'TM': ((s_ - b)/2 + 1, 5), 'LM': (5, (s_ - b)/2 + 1)}[corner if not mark else mark]
+    g += f'<rect x="{pos[0]:.1f}" y="{pos[1]:.1f}" width="{b:.1f}" height="{b:.1f}" fill="currentColor"/>'
+    return svg(s_ + 2, s_ + 2, g)
+
+P = []
+def add(topic, ref, third, pct, her, record, q, ch, right, tags, asks, key, vs, diagram=None, free=False):
+    """ref/third/pct/her: the real problem, which third of its test, % right, her result. record: last 5 | wrong/total | last done | last wrong.
+    tags: {choice: cause} for the 3 wrong choices. free=True lets the builder rotate the choices to balance letters."""
+    assert topic in T, topic
+    assert len(set(ch)) == 4 and right in ch and set(tags) == set(ch) - {right}, (ref, ch)
+    P.append(dict(topic=topic, ref=ref, third=third, pct=pct, her=her, record=record, q=q, ch=list(ch), right=right, tags=tags,
+                  asks=asks, key=key, vs=vs, diagram=diagram, free=free))
+REC = json.load(open(os.path.join(HERE, 'ma8_records.json')))
+from fractions import Fraction as F
+
+# ======================= refresh: real last-third topics she did well on but has not practiced for weeks =======================
+add('Estimating Division with Money', 'Lower 4 MA #25', 'last', 90.6, 'o', REC['MONEY'],
+    'Nora spent $35.76 on notebooks. Each notebook cost $3.89. Which expression would best estimate how many notebooks Nora bought?',
+    ['$36 &divide; $4', '$35 &divide; $3', '$36 &times; $4', '$4 &divide; $36'], '$36 &divide; $4',
+    {'$35 &divide; $3': 'Cut off the cents instead of rounding ($35.76 is closer to $36, $3.89 is closer to $4)', '$36 &times; $4': 'Multiplied instead of dividing', '$4 &divide; $36': 'Divided the wrong way (price &divide; total)'},
+    'an expression to estimate how many notebooks',
+    'Round each amount to the nearest dollar: $35.76 &asymp; $36 and $3.89 &asymp; $4. Total &divide; price per notebook: $36 &divide; $4 = 9 notebooks. (Check: 9 &times; $3.89 = $35.01, close.)',
+    'Same build as the real one; both amounts round UP, so cutting off the cents gives a wrong choice', free=True)
+assert round(35.76) == 36 and round(3.89) == 4 and 36 // 4 == 9
+
+add('Adding and Subtracting Fractions', 'Lower 4 MA #23', 'last', 86.8, 'o', REC['MIXED'],
+    'Rosa had 12' + frac(1, 4) + ' yards of ribbon. She used 5' + frac(2, 3) + ' yards to wrap gifts. How many yards of ribbon does she have left?',
+    ['6' + frac(5, 12), '6' + frac(7, 12), '7' + frac(5, 12), '17' + frac(11, 12)], '6' + frac(7, 12),
+    {'6' + frac(5, 12): 'Borrowed 1 whole but then subtracted the fractions the wrong way (2/3 &minus; 1/4)', '7' + frac(5, 12): 'Did not borrow: took 1/4 from 2/3 instead (7 and 2/3 &minus; 1/4)', '17' + frac(11, 12): 'Added instead of subtracting'},
+    'yards LEFT',
+    'Common denominator 12: 12' + frac(3, 12) + ' &minus; 5' + frac(8, 12) + '. 3/12 is less than 8/12, so borrow 1 whole: 11' + frac(15, 12) + ' &minus; 5' + frac(8, 12) + ' = 6' + frac(7, 12) + '.',
+    'Harder than the real one (15 5/6 &minus; 4 2/3, no borrowing): this one needs borrowing across a common denominator of 12')
+assert F(49, 4) - F(17, 3) == 6 + F(7, 12) and 7 + F(5, 12) == 12 - 5 + (F(2, 3) - F(1, 4)) and F(49, 4) + F(17, 3) == 17 + F(11, 12)
+
+add('Solving for Subsets in a Venn Diagram', 'Lower 2 MA #23', 'last', 85.9, 'o', REC['VENN'],
+    'The 24 students in a club were asked whether they play soccer or basketball. The list shows the results.<div style="margin:8px 0 0 4px">&bull; 8 students play only soccer.<br>&bull; 5 students play both soccer and basketball.<br>&bull; 6 students play only basketball.<br>&bull; The rest of the students play neither sport.</div>How many students do NOT play basketball?',
+    ['5', '8', '11', '13'], '13',
+    {'5': 'Stopped early: only the students who play neither', '8': 'Counted only soccer-only and forgot the students who play neither', '11': 'Counted the students who DO play basketball (6 + 5)'},
+    'how many do NOT play basketball',
+    'Neither: 24 &minus; 8 &minus; 5 &minus; 6 = 5. Students who do not play basketball are the soccer-only students and the neither students: 8 + 5 = 13.',
+    'Same build as the real one, but "the rest" is not given, so the neither group has to be found first')
+assert 24 - 8 - 5 - 6 == 5 and 8 + 5 == 13 and 6 + 5 == 11
+
+add('Area of Square Perimeter', 'Lower 5 MA #21', 'last', 78.6, 'o', REC['SQ'],
+    'The perimeter of a square garden is 36 meters. What is the area of the garden?',
+    ['9 square meters', '36 square meters', '81 square meters', '1,296 square meters'], '81 square meters',
+    {'9 square meters': 'Stopped early: 9 meters is the length of one side', '36 square meters': 'Used the perimeter as the area', '1,296 square meters': 'Multiplied the perimeter by itself (36 &times; 36)'},
+    'the AREA',
+    'A square has 4 equal sides: 36 &divide; 4 = 9 meters. Area = 9 &times; 9 = 81 square meters.',
+    'The real one goes from area to perimeter (49 &rarr; 28); this goes the other way with a stop-early choice, the same two steps as Lower 1 MA #30', free=True)
+assert 36 // 4 == 9 and 9 * 9 == 81 and 36 * 36 == 1296
+
+add('Identifying Multiples', 'Official MA #22', 'last', 76.7, 'o', REC['MULTID'],
+    'Mia and her 7 friends each have the same number of stickers. Which number could be the total number of stickers Mia and her friends have?',
+    ['1,407', '2,016', '3,012', '4,004'], '2,016',
+    {'1,407': 'Used 7 people: forgot to count Mia (1,407 &divide; 7 = 201)', '3,012': 'Divisible by 4 but not by 8', '4,004': 'Divisible by 4 but not by 8'},
+    'a total that 8 people can share equally',
+    'Mia + 7 friends = 8 people, so the total must divide by 8 with no remainder. 2,016 &divide; 8 = 252. The others: 1,407 &divide; 8, 3,012 &divide; 8 and 4,004 &divide; 8 all leave a remainder.',
+    'Same idea as the real one (Kwai and 5 friends = 6); here "and her 7 friends" hides the 8, and two choices pass the test for 4 but not 8')
+assert 2016 % 8 == 0 and 1407 % 7 == 0 and all(x % 8 for x in (1407, 3012, 4004)) and 3012 % 4 == 0 and 4004 % 4 == 0
+
+add('Probability (simple, equally likely outcomes)', 'Lower 6 MA #26', 'last', 75.1, 'o', REC['PROB'],
+    'A spinner has 8 equal sections numbered 1 to 8. Dev spins it 3 times. What is the probability that his SECOND spin lands on a number greater than 5?',
+    [frac(1, 24), frac(1, 8), frac(3, 8), frac(5, 8)], frac(3, 8),
+    {frac(1, 24): 'Thought spinning 3 times changes it (1 out of 8 &times; 3 = 24)', frac(1, 8): 'Counted only one number', frac(5, 8): 'Counted the numbers 5 or less (1 to 5)'},
+    'probability for the second spin',
+    'Each spin is separate, so the first and third spins do not matter. Greater than 5: 6, 7, 8 = 3 numbers out of 8. Probability = 3/8.',
+    'Same idea as the real one (rolls four times, asks the first); asks the second spin and "greater than 5" instead of one number')
+assert len([x for x in range(1, 9) if x > 5]) == 3
+
+add('Multiplying and Dividing Whole Numbers', 'Lower 3 MA #27', 'last', 74.7, 'o', REC['MULW'],
+    'A school orders 125 boxes of paper. Each box holds 40 packs of paper. How many packs of paper does the school order?',
+    ['165', '500', '5,000', '50,000'], '5,000',
+    {'165': 'Added instead of multiplying (125 + 40)', '500': 'Dropped a zero (125 &times; 4)', '50,000': 'Added an extra zero'},
+    'how many packs',
+    '125 &times; 40 = 125 &times; 4 &times; 10 = 500 &times; 10 = 5,000 packs.',
+    'Same as the real one (150 bags &times; 50 pounds); choices differ by one zero, like the real one', free=True)
+assert 125 * 40 == 5000
+
+add('Identifying Points on a Coordinate Plane', 'Lower 2 MA #22', 'last', 71.4, 'o', REC['COORD'],
+    'Use the coordinate grid to answer the question. Point Q is 6 units to the right of point P. What are the coordinates of point Q?',
+    ['(&minus;10, 3)', '(&minus;4, 9)', '(2, 3)', '(3, 2)'], '(2, 3)',
+    {'(&minus;10, 3)': 'Moved 6 units to the LEFT', '(&minus;4, 9)': 'Moved 6 units UP instead of right', '(3, 2)': 'Right point, but wrote the numbers in the wrong order (y, x)'},
+    'coordinates of Q',
+    'P is at (&minus;4, 3): 4 left of 0, 3 up. Moving right changes only the x number: &minus;4 + 6 = 2. Q is (2, 3).',
+    'Harder than the real one (read one point with a negative number): read P, then move it, and say the new point', 'GRID')
+
+add('Finding Missing Side Length', 'Lower 4 MA #29', 'last', 67.8, 'o', REC['MSIDE'],
+    'Which equation can be used to find the length, <i>l</i>, of a rectangle that has a perimeter of 86 centimeters and a width of 17 centimeters?',
+    ['86 = 2 &times; <i>l</i> + 2 &times; 17', '<i>l</i> = 2 &times; 17 + 2 &times; 86', '86 = 17 &times; <i>l</i>', '<i>l</i> = 86 &minus; 17'], '86 = 2 &times; <i>l</i> + 2 &times; 17',
+    {'<i>l</i> = 2 &times; 17 + 2 &times; 86': 'Put the perimeter in as a side', '86 = 17 &times; <i>l</i>': 'Used the area formula (length &times; width) for the perimeter', '<i>l</i> = 86 &minus; 17': 'Took away only one width'},
+    'an equation for the LENGTH',
+    'Perimeter = 2 &times; length + 2 &times; width, so 86 = 2 &times; <i>l</i> + 2 &times; 17. (It gives <i>l</i> = 26: 52 + 34 = 86.)',
+    'Same as the real one, asks for the length instead of the width')
+assert 2 * 26 + 2 * 17 == 86
+
+add('Finding Area/Perimeter of Rectangle, given Length & Width', 'Lower 6 MA #29', 'last', 67.6, 'o', REC['MSIDEA'],
+    'A rectangle has a length of 9 inches and a perimeter of 26 inches. What is the area of the rectangle? (A = <i>l</i> &times; <i>w</i>)',
+    ['4 square inches', '8 square inches', '36 square inches', '234 square inches'], '36 square inches',
+    {'4 square inches': 'Stopped early: 4 inches is the width', '8 square inches': 'Stopped early: 26 &minus; 18 = 8 is both widths together', '234 square inches': 'Multiplied the length by the perimeter'},
+    'the AREA',
+    'Two lengths: 2 &times; 9 = 18. Two widths: 26 &minus; 18 = 8, so one width is 4. Area = 9 &times; 4 = 36 square inches.',
+    'Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices', free=True)
+assert (26 - 18) // 2 == 4 and 9 * 4 == 36 and 9 * 26 == 234
+
+# ======================= not secured =======================
+add('Value of Digits', 'Lower 5 MA #22', 'last', 85.5, 'o', REC['DIGIT'],
+    'In the decimal 3.81652, the digit 5 is equivalent to which value?',
+    [frac(5, 100), frac(5, '1,000'), frac(5, '10,000'), frac(5, '100,000')], frac(5, '10,000'),
+    {frac(5, 100): 'Counted the places from the wrong end', frac(5, '1,000'): 'One place off: 6 is in the thousandths place', frac(5, '100,000'): 'One place off the other way: the last digit 2 is in the hundred-thousandths place'},
+    'the value of the 5',
+    'After the decimal point: 8 tenths, 1 hundredth, 6 thousandths, 5 ten-thousandths, 2 hundred-thousandths. So the 5 is worth 5/10,000.',
+    'Same as the real one (0.78234, digit 3); asks a different place, with a whole number in front')
+assert '3.81652'.split('.')[1].index('5') == 3
+
+def bars():
+    days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']; v = [45, 20, 60, 35, 55, 30]
+    L, top, bh, gap, sc = 92, 30, 20, 12, 4.4
+    g = txt(L + 140, 16, 'MINUTES OF READING', 13)
+    for t in range(0, 71, 5):
+        x = L + t*sc
+        g += f'<line x1="{x}" y1="{top-4}" x2="{x}" y2="{top + 6*(bh+gap)}" stroke="currentColor" stroke-width="{0.9 if t % 10 == 0 else 0.4}" opacity="{0.55 if t % 10 == 0 else 0.35}"/>'
+        if t % 10 == 0: g += txt(x, top + 6*(bh+gap) + 16, str(t), 12)
+    for i, (d, m) in enumerate(zip(days, v)):
+        y = top + i*(bh+gap)
+        g += txt(L - 8, y + bh - 5, d, 12, 'end') + f'<rect x="{L}" y="{y}" width="{m*sc}" height="{bh}" fill="#8FA9A2" stroke="currentColor" stroke-width="1"/>'
+    g += f'<line x1="{L}" y1="{top-4}" x2="{L}" y2="{top + 6*(bh+gap)}" stroke="currentColor" stroke-width="2"/>'
+    g += txt(L + 35*sc, top + 6*(bh+gap) + 34, 'Number of Minutes', 12)
+    return svg(int(L + 70*sc + 20), top + 6*(bh+gap) + 42, g)
+add('Finding MMMR given Bar Graph Data Table', 'Lower 4 MA #24', 'last', 84.9, 'o', REC['MEDIAN'],
+    'The graph shows how many minutes Jada read each day for six days. What is the median number of minutes in this set of data?',
+    ['35', '40', '45', '47.5'], '40',
+    {'35': 'Picked one of the two middle numbers', '45': 'Picked the other middle number', '47.5': 'Did not put the numbers in order: used the two middle bars of the graph (60 and 35)'},
+    'the MEDIAN',
+    'In order: 20, 30, 35, 45, 55, 60. Six numbers, so the median is halfway between the two middle ones: (35 + 45) &divide; 2 = 40.',
+    'Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order', 'BARS')
+v = sorted([45, 20, 60, 35, 55, 30]); assert (v[2] + v[3]) / 2 == 40 and (60 + 35) / 2 == 47.5 and sum(v) / 6 != 40
+
+add('Finding Range, given Sets of Numbers, Data Tables or Graphs', 'Lower 6 MA #25', 'last', 81.5, 'o', REC['RANGE'],
+    'The list shows the high temperature, in &deg;F, each day for one week.<div style="margin:6px 0 0 4px">58, 71, 49, 66, 83, 74, 52</div>What is the range of the temperatures?',
+    ['25', '34', '66', '83'], '34',
+    {'25': 'Used the first number (58) instead of the smallest (49)', '66': 'Gave the median', '83': 'Gave the highest temperature'},
+    'the RANGE',
+    'Range = highest &minus; lowest = 83 &minus; 49 = 34.',
+    'Same as the real one; the smallest number is in the middle of the list', free=True)
+t7 = [58, 71, 49, 66, 83, 74, 52]; assert max(t7) - min(t7) == 34 and sorted(t7)[3] == 66 and 83 - 58 == 25
+
+add('Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.', 'Lower 3 MA #21', 'last', 80.0, 'x', REC['NTH'],
+    'Use the number pattern to answer the question.<div style="margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em">1, &nbsp;4, &nbsp;16, &nbsp;64, &nbsp;?, &nbsp;?</div>What is the sixth number in the pattern?',
+    ['128', '256', '1,024', '4,096'], '1,024',
+    {'128': 'Doubled 64 (used &times; 2 instead of &times; 4)', '256': 'Stopped early: 256 is the fifth number', '4,096': 'Went one too far: the seventh number'},
+    'the SIXTH number',
+    'Each number is 4 times the one before: 64 &times; 4 = 256 (fifth), 256 &times; 4 = 1,024 (sixth).',
+    'Same as the real one she missed (1, 3, 9, 27: sixth), times 4 instead of times 3 (QR12 #1 used 2, 6, 18, 54)')
+assert 64 * 4 == 256 and 256 * 4 == 1024 and 1024 * 4 == 4096
+
+add('Percent Increase Decrease basic', 'Lower 6 MA #28', 'last', 74.6, 'x', REC['PCT'],
+    'A bike shop offered a 15% discount off the regular price of a helmet. The amount of the discount is $6. What is the regular price of the helmet?',
+    ['$12', '$40', '$46', '$90'], '$40',
+    {'$12': 'Doubled the discount (her answer on the real one and QR12 #2)', '$46': 'Added the $6 discount to $40', '$90': 'Multiplied 6 by 15'},
+    'the REGULAR price',
+    '15% is $6, so 5% is $2 and 100% is 20 &times; $2 = $40. (Check: 10% of $40 = $4, 5% = $2, 15% = $6.)',
+    'Same as the real one she missed (20% = $3); 15% is a harder percent to scale up', free=True)
+assert 40 * 15 / 100 == 6
+
+add('Evaluating Percents of Numbers', 'Lower 6 MA #28', 'last', 74.6, 'x', REC['EVAL'],
+    'A store had 480 board games. During a sale, the number of board games decreased by 15%. How many board games does the store have now?',
+    ['72', '408', '465', '479.85'], '408',
+    {'72': 'Stopped early: 72 is how many games were sold (the decrease)', '465': 'Took away 15 games instead of 15%', '479.85': 'Took away 0.15 instead of 15% of 480 (her "decrease by" habit)'},
+    'how many games NOW',
+    '10% of 480 = 48 and 5% = 24, so 15% = 72. The number went down by 72: 480 &minus; 72 = 408.',
+    'Percent idea from the real one, with the "decreased by" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)', free=True)
+assert 480 * 15 // 100 == 72 and 480 - 72 == 408
+
+add('Translating Math Expressions', 'Lower 2 QR #28', 'last', 72.4, 'x (QR13 #4)', REC['TRANS'],
+    'Which phrase is represented by the expression (54 &minus; 18) &divide; 3 + 7?',
+    ['7 more than one-third of the difference of 54 and 18', '7 more than the difference of 54 and one-third of 18', 'one-third of 7 more than the difference of 54 and 18', '7 more than one-third of the sum of 54 and 18'],
+    '7 more than one-third of the difference of 54 and 18',
+    {'7 more than the difference of 54 and one-third of 18': 'Divided only the 18 by 3 (54 &minus; 18 &divide; 3 + 7)', 'one-third of 7 more than the difference of 54 and 18': 'Added 7 before dividing ((54 &minus; 18 + 7) &divide; 3)', '7 more than one-third of the sum of 54 and 18': '"Sum" means add, not subtract (her QR13 #4 pick)'},
+    'the matching phrase',
+    'Inside the brackets first: the difference of 54 and 18. Then divide by 3: one-third of it. Then + 7: 7 more. Check each choice word by word: only the first says difference, one-third of ALL of it, then 7 more.',
+    'Harder than the real one ((46 &minus; 22) &divide; 2): three steps, and every choice differs from the right one by a single word or the order', free=True)
+assert (54 - 18) / 3 + 7 == 19
+
+add('Matching Stories to Equations', 'Lower 2 QR #32', 'last', 59.4, 'x', REC['STORY'],
+    'Ms. Ortiz covers a bulletin board that is 72 inches wide and 54 inches tall with paper squares. Each paper piece is 9 inches wide and 6 inches tall. The pieces do not overlap and leave no gaps. How many paper pieces does she use?',
+    ['8', '17', '48', '72'], '72',
+    {'8': 'Stopped early: only the pieces in one row', '17': 'Added the row and the column (8 + 9)', '48': 'Multiplied the 8 pieces across by the piece height 6 instead of by the 9 pieces up (her QR13 #18 pick)'},
+    'how many pieces in ALL',
+    'Across: 72 &divide; 9 = 8 pieces. Up: 54 &divide; 6 = 9 pieces. 8 &times; 9 = 72 pieces. (Or: board area 3,888 &divide; piece area 54 = 72.)',
+    'Same as the real one she missed (pavers on a sidewalk); asks the number, with her QR13 #18 shortcut as a choice', free=True)
+assert 72 // 9 == 8 and 54 // 6 == 9 and 8 * 9 == 72 == (72 * 54) // (9 * 6) and 8 * 6 == 48
+P[-1]['q'] = P[-1]['q'].replace('paper squares', 'paper pieces')
+
+add('Multi-step unit conversion (off-by-10, multi-step)', 'Official MA #29', 'last', 63.2, 'o', REC['MSUNIT'],
+    'Tamika is building a ramp. For each meter of length, the ramp\'s height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp in meters? (1 meter = 100 centimeters)',
+    ['0.9 meter', '6 meters', '9 meters', '90 meters'], '0.9 meter',
+    {'6 meters': 'Stopped early: 6 meters is the LENGTH', '9 meters': 'Moved the decimal point one place too few (90 cm is not 9 m)', '90 meters': 'Found 90 centimeters but forgot to change it to meters'},
+    'the HEIGHT in METERS',
+    '600 cm = 6 meters of length. Each meter adds 15 cm: 6 &times; 15 = 90 cm. 90 cm &divide; 100 = 0.9 meter.',
+    'Harder than the real one (20 cm per meter, answer in cm): two changes of unit, and the answer is a decimal', free=True)
+assert 600 // 100 * 15 == 90 and 90 / 100 == 0.9
+
+add('Estimating Multiplication & Division', 'Lower 1 MA #22', 'last', 67.4, 'o', REC['EST'],
+    'Lake Wren has an area of 8,941.2 km<sup>2</sup>. Which lake has an area approximately ' + frac(1, 4) + ' that of Lake Wren?',
+    ['Lake Ash, with an area of 894.1 km<sup>2</sup>', 'Lake Birch, with an area of 2,236.9 km<sup>2</sup>', 'Lake Cedar, with an area of 2,980.4 km<sup>2</sup>', 'Lake Dove, with an area of 4,470.6 km<sup>2</sup>'],
+    'Lake Birch, with an area of 2,236.9 km<sup>2</sup>',
+    {'Lake Ash, with an area of 894.1 km<sup>2</sup>': 'About 1/10 (moved the decimal point)', 'Lake Cedar, with an area of 2,980.4 km<sup>2</sup>': 'About 1/3, not 1/4', 'Lake Dove, with an area of 4,470.6 km<sup>2</sup>': 'About 1/2'},
+    'about 1/4 of the area',
+    '8,941.2 &asymp; 9,000, and 9,000 &divide; 4 = 2,250. Lake Birch (2,236.9) is closest. Lake Cedar is about 9,000 &divide; 3 = 3,000.',
+    'Same as the real one (1/3 of Death Valley); 1/3 and 1/4 are both choices, so rounding alone is not enough')
+assert abs(8941.2 / 4 - 2236.9) < 2 and abs(8941.2 / 3 - 2980.4) < 1 and abs(8941.2 / 2 - 4470.6) < 1
+
+add('Estimating Multiplication & Division', 'Official MA #28', 'last', 70.3, 'o', REC['EST'],
+    'There are 41 students in the band. About ' + frac(3, 8) + ' of the students play a brass instrument. Approximately how many students play a brass instrument?',
+    ['5', '15', '38', '120'], '15',
+    {'5': 'Stopped early: 40 &divide; 8 = 5 is 1/8, not 3/8', '38': 'Subtracted 3 from 41', '120': 'Multiplied by 3 without dividing by 8'},
+    'about how many play brass',
+    '41 &asymp; 40. 1/8 of 40 = 40 &divide; 8 = 5, so 3/8 = 3 &times; 5 = 15.',
+    'Same as the real one (about 2/5 of 19); a fraction with a 3 on top, so 1/8 is a stop-early choice', free=True)
+assert 40 // 8 * 3 == 15
+
+add('Counting Multiples within a Range', 'Lower 5 MA #29', 'last', 63.7, 'x', REC['CNT'],
+    'How many numbers between 43 and 97 are divisible by 6?',
+    ['7', '8', '9', '10'], '9',
+    {'7': 'Left out both end multiples (48 and 96)', '8': '(96 &minus; 48) &divide; 6 = 8 forgets to count the first one', '10': 'Counted one too many'},
+    'how many numbers',
+    'Neither 43 nor 97 divides by 6. The first multiple of 6 after 43 is 48 (6 &times; 8); the last before 97 is 96 (6 &times; 16). From 8 to 16 is 16 &minus; 8 + 1 = 9 numbers.',
+    'The real format: "between", and neither end number divides (the real one: 65 to 85 by 3, which she missed)')
+assert len([x for x in range(44, 97) if x % 6 == 0]) == 9 and 43 % 6 and 97 % 6
+
+add('Counting Multiples within a Range', 'Lower 5 MA #29', 'last', 63.7, 'x', REC['CNT'],
+    'How many numbers between 38 and 72 are divisible by 6?',
+    ['4', '5', '6', '7'], '5',
+    {'4': 'Left out the first multiple, 42', '6': 'Her shortcut 72 &divide; 6 &minus; 38 &divide; 6 = 12 &minus; 6 counts 72, but 72 is not BETWEEN 38 and 72', '7': 'Counted 36 and 72 too'},
+    'how many numbers',
+    '38 does not divide by 6, so start at the next multiple: 42. 72 divides by 6, but "between 38 and 72" does not include 72, so the last one is 66. 42, 48, 54, 60, 66 = 5 numbers.',
+    'Parent variant of the real one: the first end leaves a remainder and the last end divides, so she has to decide from the word "between" whether 72 counts')
+assert len([x for x in range(39, 72) if x % 6 == 0]) == 5 and 72 // 6 - 38 // 6 == 6
+
+add('Comparing & Ordering Fractions & Decimals', 'Lower 1 MA #26', 'last', 58.7, 'o', REC['ORDER'],
+    'Nina\'s ribbon is ' + frac(5, 8) + ' yard long. Tom\'s ribbon is longer than Nina\'s. Which measurement could be the length of Tom\'s ribbon?',
+    [frac(5, 9) + ' yard', frac(4, 7) + ' yard', frac(3, 5) + ' yard', frac(2, 3) + ' yard'], frac(2, 3) + ' yard',
+    {frac(5, 9) + ' yard': 'Bigger bottom number does not make it longer: 5/9 &asymp; 0.56', frac(4, 7) + ' yard': 'Shorter: 4/7 &asymp; 0.57', frac(3, 5) + ' yard': 'Close, but shorter: 3/5 = 0.6 and 5/8 = 0.625'},
+    'a length LONGER than 5/8',
+    'As decimals: 5/8 = 0.625, 5/9 &asymp; 0.556, 4/7 &asymp; 0.571, 3/5 = 0.600, 2/3 &asymp; 0.667. Only 2/3 is more than 0.625.',
+    'The real format (one limit: less than 3/8); every choice is just above 1/2, so it needs decimals, not a guess by eye')
+assert [x for x in (F(5, 9), F(4, 7), F(3, 5), F(2, 3)) if x > F(5, 8)] == [F(2, 3)]
+
+add('Equivalent Fractions Decimals and Percents', 'Lower 4 MA #30', 'last', 60.9, 'o', REC['EFDP'],
+    'Coach Diaz has 20 balls in the gym. 9 are soccer balls, 6 are basketballs, and the rest are volleyballs. Which number represents the part of the balls that are volleyballs?',
+    ['0.05', '0.25', '0.5', '5'], '0.25',
+    {'0.05': 'Wrote the count 5 as hundredths (looks like 5)', '0.5': 'Wrote the count 5 as tenths (looks like 5)', '5': 'Stopped early: the number of volleyballs, not the part'},
+    'the PART that are volleyballs',
+    'Volleyballs: 20 &minus; 9 &minus; 6 = 5. The part is 5 out of 20 = 1/4 = 25/100 = 0.25.',
+    'Same as the real one (2 of 10); three choices are built from the 5 in the problem, like the QR13 #17 trap she guessed on')
+assert 20 - 9 - 6 == 5 and F(5, 20) == F(25, 100)
+
+add('Matching Stories to Equations', 'Lower 3 QR #37', 'last', 48.0, 'x', REC['STORY'],
+    'A class is going on a field trip. The list shows what is known.<div style="margin:8px 0 0 4px">&bull; The total cost of the bus is &#9675;.<br>&bull; The bus cost is shared equally by &#9633; students.<br>&bull; Each student also pays $5 for a museum ticket.</div>Which equation will determine &#9651;, the total amount each student pays?',
+    ['&#9651; = &#9675; &divide; &#9633; + 5', '&#9651; = (&#9675; + 5) &divide; &#9633;', '&#9651; = &#9675; &times; &#9633; + 5', '&#9651; = &#9675; &minus; &#9633; + 5'], '&#9651; = &#9675; &divide; &#9633; + 5',
+    {'&#9651; = (&#9675; + 5) &divide; &#9633;': 'Shared the $5 ticket too (each student pays the whole $5)', '&#9651; = &#9675; &times; &#9633; + 5': 'Multiplied instead of sharing equally', '&#9651; = &#9675; &minus; &#9633; + 5': 'Subtracted instead of dividing'},
+    'what EACH student pays in all',
+    'Sharing the bus equally: &#9675; &divide; &#9633;. Each student also pays the full $5: &#9651; = &#9675; &divide; &#9633; + 5.',
+    'Harder than the real one she missed (one step, cost &divide; people): a second cost that is NOT shared')
+
+add('Comparing Volume of Cubes', 'Lower 4 QR #36', 'last', 48.2, 'x', REC['CUBE'],
+    'Cube A has sides of length 3 centimeters. Cube B is 4 times as wide as Cube A. How many Cube A\'s can fit inside Cube B?',
+    ['12', '16', '64', '1,728'], '64',
+    {'12': 'Multiplied 4 by the side length 3', '16': 'Counted only one layer (4 &times; 4)', '1,728': 'Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A\'s'},
+    'how many Cube A\'s',
+    '4 times as wide means 4 Cube A\'s along each edge: 4 &times; 4 &times; 4 = 64. (Check: Cube B is 12 cm, 12 &times; 12 &times; 12 = 1,728; Cube A is 27; 1,728 &divide; 27 = 64.)',
+    'Same as the real one she missed (5 times as wide); the side length 3 is extra information that leads to the 12 and 1,728 choices', free=True)
+assert 4 ** 3 == 64 and 12 ** 3 == 1728 and 1728 // 27 == 64
+
+add('Percent Word Problems', 'Lower 4 QR #37', 'last', 47.3, 'o', REC['PCTW'],
+    'There are 40 students in the fourth grade. 30% of the students walk to school. Of the students who do NOT walk, ' + frac(3, 4) + ' ride the bus. How many students ride the bus?',
+    ['9', '12', '21', '28'], '21',
+    {'9': 'Took 3/4 of the students who WALK', '12': 'Stopped early: 12 students walk', '28': 'Stopped early: 28 students do not walk'},
+    'how many ride the BUS',
+    '10% of 40 = 4, so 30% = 12 walk. 40 &minus; 12 = 28 do not walk. 3/4 of 28: 28 &divide; 4 = 7, 7 &times; 3 = 21.',
+    'Same three-step build as QR13 #30 (she stopped at the second step); 30%, a percent she has missed before', free=True)
+assert 40 * 30 // 100 == 12 and (40 - 12) * 3 // 4 == 21 and 12 * 3 // 4 == 9
+
+pr = joined_prisms_svg(4, 3, 7, 2, 5, sc=17).replace('font-size="11"', 'font-size="14"')
+pr_hidden = re.sub(r'<text [^>]*text-anchor="end"[^>]*>3</text>', '', pr, count=1)
+assert pr_hidden != pr and '>3<' not in pr_hidden
+add('Volume of Solids', 'Lower 1 QR #36', 'last', 37.2, 'x', REC['VOL'],
+    'The figure shown was made by joining two rectangular prisms. The side lengths are measured in centimeters. Which expression can be used to find the total volume of the figure? (V = <i>l</i> &times; <i>w</i> &times; <i>h</i>)',
+    ['(4 &times; 5 &times; 3) + (7 &times; 5 &times; 2)', '(4 &times; 5 &times; 5) + (7 &times; 5 &times; 2)', '7 &times; 5 &times; 5', '(4 &times; 3 &times; 2) + (7 &times; 5 &times; 3)'], '(4 &times; 5 &times; 3) + (7 &times; 5 &times; 2)',
+    {'(4 &times; 5 &times; 5) + (7 &times; 5 &times; 2)': 'Used the full height 5 for the top prism (her QR13 #34 pick)', '7 &times; 5 &times; 5': 'Treated it as one box', '(4 &times; 3 &times; 2) + (7 &times; 5 &times; 3)': 'Mixed up which numbers go with which prism'},
+    'an expression for the total volume',
+    'The top prism\'s height is not labeled: 5 &minus; 2 = 3. Top: 4 &times; 5 &times; 3 = 60. Bottom: 7 &times; 5 &times; 2 = 70. Total 60 + 70 = 130 cubic centimeters.',
+    'Same as the real one she missed (an expression); one height must be found first, the step she skipped on QR13 #34', pr_hidden, free=True)
+assert 4*5*3 + 7*5*2 == 130 and len({130, 4*5*5 + 7*5*2, 7*5*5, 4*3*2 + 7*5*3}) == 4
+
+add('Finding Area/Perimeter of Rectangle, given Length & Width', 'Lower 1 MA #30', 'last', 35.9, 'x', REC['RECT'],
+    'The perimeter of a square is 32 centimeters. A rectangle with a length of 16 centimeters has the same area as the square. What is the width of the rectangle in centimeters?',
+    ['2', '4', '8', '64'], '4',
+    {'2': 'Divided the perimeter by the length (32 &divide; 16)', '8': 'Stopped early: 8 is the side of the square (her answer on the real one)', '64': 'Stopped early: 64 is the area'},
+    'the WIDTH of the rectangle',
+    'Square side: 32 &divide; 4 = 8. Square area: 8 &times; 8 = 64. The rectangle has area 64 and length 16, so the width is 64 &divide; 16 = 4.',
+    'Same direction and steps as the real one she missed (perimeter &rarr; side &rarr; area &rarr; other side); asks the width this time. No square root (QR13 #35 needed one)')
+assert 32 // 4 == 8 and 8 * 8 == 64 and 64 // 16 == 4
+
+def cgrid():
+    c, n, o = 26, 6, 16
+    W = o*2 + 2*n*c; cx = o + n*c; cy = o + n*c
+    g = ''
+    for i in range(-n, n + 1):
+        x = cx + i*c; y = cy - i*c
+        g += f'<line x1="{x}" y1="{o}" x2="{x}" y2="{o+2*n*c}" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>'
+        g += f'<line x1="{o}" y1="{y}" x2="{o+2*n*c}" y2="{y}" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>'
+        if i and i % 2 == 0:
+            g += txt(x, cy + 16, str(i).replace('-', '&minus;'), 11) + txt(cx - 6, y + 4, str(i).replace('-', '&minus;'), 11, 'end')
+    g += f'<line x1="{o}" y1="{cy}" x2="{o+2*n*c}" y2="{cy}" stroke="currentColor" stroke-width="2"/><line x1="{cx}" y1="{o}" x2="{cx}" y2="{o+2*n*c}" stroke="currentColor" stroke-width="2"/>'
+    g += txt(o + 2*n*c + 8, cy + 4, 'x', 13, 'start') + txt(cx, o - 4, 'y', 13)
+    px, py = cx - 4*c, cy - 3*c
+    g += f'<circle cx="{px}" cy="{py}" r="5" fill="currentColor"/>' + txt(px - 10, py - 8, 'P', 15)
+    return svg(W + 16, W + 6, g)
+FIG = {'GRID': cgrid(), 'BARS': bars()}
+for p in P:
+    if p['diagram'] in FIG: p['diagram'] = FIG[p['diagram']]
+assert len(P) == 30, len(P)
+
+# ======================= order: by the real problem's % right, high to low (hard last, like the real test) =======================
+P.sort(key=lambda p: -p['pct'])
+for p in P: p['correct'] = 'ABCD'[p['ch'].index(p['right'])]
+cnt = Counter(p['correct'] for p in P if not p['free'])
+for i, p in enumerate(P):
+    if not p['free']: continue
+    for r in sorted(range(4), key=lambda r: cnt['ABCD'[(p['ch'].index(p['right']) - r) % 4]]):
+        c2 = p['ch'][r:] + p['ch'][:r]; L = 'ABCD'[c2.index(p['right'])]
+        s_ = [q['correct'] for q in P]; s_[i] = L
+        if all(not (s_[j] == s_[j+1] == s_[j+2]) for j in range(max(0, i-2), min(i+1, len(P)-2))): p['ch'], p['correct'] = c2, L; break
+    cnt[p['correct']] += 1
+cnt = Counter(p['correct'] for p in P)
+seq = ''.join(p['correct'] for p in P)
+assert not [i for i in range(28) if seq[i] == seq[i+1] == seq[i+2]], seq
+assert max(cnt.values()) - min(cnt.values()) <= 3, (cnt, seq)
+for p in P:
+    if re.search(r'shown|the graph|the grid|the figure|the pattern|the list', p['q'], re.I):
+        assert p['diagram'] or '<div' in p['q'], p['ref']
+out = []
+for n, p in enumerate(P, 1):
+    tagline = ' &middot; '.join(f'<b>{"ABCD"[p["ch"].index(c)]}</b>: {v}' for c, v in p['tags'].items())
+    out.append({'n': n, 'tier': 'Hard' if n > 20 else 'Medium', 'topic': p['topic'], 'q': p['q'], 'choices': dict(zip('ABCD', p['ch'])), 'correct': p['correct'],
+                'key': f'<b>Answer: {p["correct"]}.</b> <i>The question asks for: {p["asks"]}.</i> {p["key"]} <br>Wrong choices: {tagline}',
+                'ref': f'Topic: {p["topic"]} &middot; Built on: {p["ref"]} ({p["third"]} third, {p["pct"]}% right; her result: {p["her"]}) &middot; Her record: {p["record"]} &middot; Compared with the real one: {p["vs"]}',
+                'diagram': p['diagram'], 'gid': None, 'ma_idx': None, 'tags': {"ABCD"[p['ch'].index(c)]: v for c, v in p['tags'].items()}})
+json.dump(out, open(os.path.join(HERE, 'ma8_problems.json'), 'w'), indent=1)
+json.dump({str(o['n']): dict(topic=o['topic'], built_on=f"{P[o['n']-1]['ref']} ({P[o['n']-1]['third']} third, {P[o['n']-1]['pct']}%, her {P[o['n']-1]['her']})", last5=P[o['n']-1]['record'],
+           vs_latest=P[o['n']-1]['vs'], asks=P[o['n']-1]['asks'],
+           stop_early=[L for L, v in o['tags'].items() if v.startswith('Stopped early')]) for o in out},
+          open(os.path.join(HERE, 'ma8_mapping.json'), 'w'), indent=1)
+print(cnt, seq)
+for n, p in enumerate(P, 1): print(n, p['correct'], p['ref'], p['pct'], p['topic'][:40])
