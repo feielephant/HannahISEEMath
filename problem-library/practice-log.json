@@ -4270,10 +4270,8 @@
    "minutes": 30,
    "planned_for": "2026-12-04",
    "topics": [
-    "Value of Digits",
     "Finding MMMR given Bar Graph Data Table",
     "Solving for Subsets in a Venn Diagram",
-    "Finding Range, given Sets of Numbers, Data Tables or Graphs",
     "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
     "Identifying Multiples",
     "Probability (simple, equally likely outcomes)",
@@ -4285,7 +4283,6 @@
     "Estimating Multiplication & Division",
     "Finding Missing Side Length",
     "Finding Area/Perimeter of Rectangle, given Length & Width",
-    "Estimating Multiplication & Division",
     "Equilateral Triangles",
     "Counting Multiples within a Range",
     "Counting Multiples within a Range",
@@ -4294,40 +4291,43 @@
     "Equivalent Fractions Decimals and Percents",
     "Matching Stories to Equations",
     "Comparing & Ordering Fractions & Decimals",
+    "Value of Digits",
+    "Finding Range, given Sets of Numbers, Data Tables or Graphs",
     "Predicting the Next Shapes given Progressive Pattern",
+    "Estimating Multiplication & Division",
     "Comparing Volume of Cubes",
     "Matching Stories to Equations",
     "Percent Word Problems",
     "Volume of Solids",
     "Finding Area/Perimeter of Rectangle, given Length & Width"
    ],
-   "answers": "CBDACBCDADCADAABDCBCBBDDCAACAB",
+   "answers": "BDCBCDADCADAACCBDBBDDACCBAACAB",
    "built_on_by_problem": {
-    "1": "Lower 5 MA #22 (last third, 85.5%, her o)",
-    "2": "Lower 4 MA #24 (last third, 84.9%, her o)",
-    "3": "WTE QR #10 (first third, 84.8%, her x (picked a blue square))",
-    "4": "Lower 6 MA #25 (last third, 81.5%, her o)",
-    "5": "Lower 3 MA #21 (last third, 80.0%, her x)",
-    "6": "Official MA #22 (last third, 76.7%, her o)",
-    "7": "Lower 6 MA #26 (last third, 75.1%, her o)",
-    "8": "Lower 6 MA #28 (last third, 74.6%, her x)",
-    "9": "Lower 6 MA #28 (last third, 74.6%, her x)",
-    "10": "Lower 2 QR #28 (last third, 72.4%, her o (missed our QR13 #4 version))",
-    "11": "Lower 2 MA #22 (last third, 71.4%, her o)",
-    "12": "Lower 5 QR #29 (last third, 70.5%, her x)",
-    "13": "Official MA #28 (last third, 70.3%, her o)",
-    "14": "Lower 4 MA #29 (last third, 67.8%, her o)",
-    "15": "Lower 6 MA #29 (last third, 67.6%, her o)",
-    "16": "Lower 1 MA #22 (last third, 67.4%, her o)",
-    "17": "Official MA #30 (last third, 66.1%, her o)",
-    "18": "Lower 5 MA #29 (last third, 63.7%, her x)",
-    "19": "Lower 5 MA #29 (last third, 63.7%, her x)",
-    "20": "Official MA #29 (last third, 63.2%, her o)",
-    "21": "WTE MA #25 (last third, 62.0%, her o)",
-    "22": "Lower 4 MA #30 (last third, 60.9%, her o)",
-    "23": "Lower 2 QR #32 (last third, 59.4%, her x)",
-    "24": "Lower 1 MA #26 (last third, 58.7%, her o)",
-    "25": "Lower 1 MA #27 (last third, 50.9%, her x (picked 20))",
+    "1": "Lower 4 MA #24 (last third, 84.9%, her o)",
+    "2": "WTE QR #10 (first third, 84.8%, her x (picked a blue square))",
+    "3": "Lower 3 MA #21 (last third, 80.0%, her x)",
+    "4": "Official MA #22 (last third, 76.7%, her o)",
+    "5": "Lower 6 MA #26 (last third, 75.1%, her o)",
+    "6": "Lower 6 MA #28 (last third, 74.6%, her x)",
+    "7": "Lower 6 MA #28 (last third, 74.6%, her x)",
+    "8": "Lower 2 QR #28 (last third, 72.4%, her o (missed our QR13 #4 version))",
+    "9": "Lower 2 MA #22 (last third, 71.4%, her o)",
+    "10": "Lower 5 QR #29 (last third, 70.5%, her x)",
+    "11": "Official MA #28 (last third, 70.3%, her o)",
+    "12": "Lower 4 MA #29 (last third, 67.8%, her o)",
+    "13": "Lower 6 MA #29 (last third, 67.6%, her o)",
+    "14": "Official MA #30 (last third, 66.1%, her o)",
+    "15": "Lower 5 MA #29 (last third, 63.7%, her x)",
+    "16": "Lower 5 MA #29 (last third, 63.7%, her x)",
+    "17": "Official MA #29 (last third, 63.2%, her o)",
+    "18": "WTE MA #25 (last third, 62.0%, her o)",
+    "19": "Lower 4 MA #30 (last third, 60.9%, her o)",
+    "20": "Lower 2 QR #32 (last third, 59.4%, her x)",
+    "21": "Lower 1 MA #26 (last third, 58.7%, her o)",
+    "22": "Official QR #36 (last third, 57.0%, her x (picked 9))",
+    "23": "Lower 1 QR #21 (middle third, 56.8%, her o)",
+    "24": "Lower 1 MA #27 (last third, 50.9%, her x (picked 20))",
+    "25": "Lower 6 QR #36 (last third, 50.1%, her x (picked between 300 and 600))",
     "26": "Lower 4 QR #36 (last third, 48.2%, her x)",
     "27": "Lower 3 QR #37 (last third, 48.0%, her x)",
     "28": "Lower 4 QR #37 (last third, 47.3%, her o)",
@@ -4335,31 +4335,31 @@
     "30": "Lower 1 MA #30 (last third, 35.9%, her x)"
    },
    "records_by_problem": {
-    "1": "o o o x o &middot; 5/19 &middot; last done 12/2 (QR13 #16) &middot; last wrong 11/29 (MA7 #18)",
-    "2": "o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21)",
-    "3": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
-    "4": "o o o x o &middot; 1/5 &middot; last done 11/29 (MA7 #1) &middot; last wrong 11/20 (MA6 #17)",
-    "5": "o x o o o &middot; 6/20 &middot; last done 11/29 (MA7 #2) &middot; last wrong 11/17 (QR11 #23)",
-    "6": "o o o &middot; 0/3 &middot; last done 11/15 (Official MA #22) &middot; last wrong never",
-    "7": "o o o o &middot; 0/4 &middot; last done 11/8 (Lower 6 MA #26) &middot; last wrong never",
-    "8": "o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21)",
-    "9": "x x o &middot; 2/3 &middot; last done 12/2 (QR13 #3) &middot; last wrong 11/11 (MA5 #8)",
-    "10": "o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4)",
-    "11": "o o o o &middot; 0/4 &middot; last done 11/1 (Lower 5 MA #12) &middot; last wrong never",
-    "12": "x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19)",
-    "13": "o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
-    "14": "o o o o &middot; 0/4 &middot; last done 10/25 (QR7 #22) &middot; last wrong never",
-    "15": "o o o &middot; 0/3 &middot; last done 11/8 (Lower 6 MA #29) &middot; last wrong never",
-    "16": "o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
-    "17": "o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never",
-    "18": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
-    "19": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
-    "20": "o x x x o &middot; 9/20 &middot; last done 12/2 (QR13 #15) &middot; last wrong 12/2 (QR13 #12)",
-    "21": "o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36)",
-    "22": "o o x o x &middot; 5/26 &middot; last done 12/2 (QR13 #17) &middot; last wrong 12/2 (QR13 #17)",
-    "23": "o x o o x &middot; 7/26 &middot; last done 12/2 (QR13 #18) &middot; last wrong 12/2 (QR13 #18)",
-    "24": "x o x x o &middot; 15/39 &middot; last done 12/2 (QR13 #9) &middot; last wrong 12/2 (QR13 #19)",
-    "25": "o o o o o &middot; 1/13 &middot; last done 11/15 (Official QR #38) &middot; last wrong 8/30 (Lower 1 MA #27)",
+    "1": "o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21)",
+    "2": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
+    "3": "o x o o o &middot; 6/20 &middot; last done 11/29 (MA7 #2) &middot; last wrong 11/17 (QR11 #23)",
+    "4": "o o o &middot; 0/3 &middot; last done 11/15 (Official MA #22) &middot; last wrong never",
+    "5": "o o o o &middot; 0/4 &middot; last done 11/8 (Lower 6 MA #26) &middot; last wrong never",
+    "6": "o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21)",
+    "7": "x x o &middot; 2/3 &middot; last done 12/2 (QR13 #3) &middot; last wrong 11/11 (MA5 #8)",
+    "8": "o o o o x &middot; 8/26 &middot; last done 12/2 (QR13 #4) &middot; last wrong 12/2 (QR13 #4)",
+    "9": "o o o o &middot; 0/4 &middot; last done 11/1 (Lower 5 MA #12) &middot; last wrong never",
+    "10": "x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19)",
+    "11": "o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
+    "12": "o o o o &middot; 0/4 &middot; last done 10/25 (QR7 #22) &middot; last wrong never",
+    "13": "o o o &middot; 0/3 &middot; last done 11/8 (Lower 6 MA #29) &middot; last wrong never",
+    "14": "o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never",
+    "15": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
+    "16": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
+    "17": "o x x x o &middot; 9/20 &middot; last done 12/2 (QR13 #15) &middot; last wrong 12/2 (QR13 #12)",
+    "18": "o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36)",
+    "19": "o o x o x &middot; 5/26 &middot; last done 12/2 (QR13 #17) &middot; last wrong 12/2 (QR13 #17)",
+    "20": "o x o o x &middot; 7/26 &middot; last done 12/2 (QR13 #18) &middot; last wrong 12/2 (QR13 #18)",
+    "21": "x o x x o &middot; 15/39 &middot; last done 12/2 (QR13 #9) &middot; last wrong 12/2 (QR13 #19)",
+    "22": "o o o x o &middot; 5/19 &middot; last done 12/2 (QR13 #16) &middot; last wrong 11/29 (MA7 #18)",
+    "23": "o o o x o &middot; 1/5 &middot; last done 11/29 (MA7 #1) &middot; last wrong 11/20 (MA6 #17)",
+    "24": "o o o o o &middot; 1/13 &middot; last done 11/15 (Official QR #38) &middot; last wrong 8/30 (Lower 1 MA #27)",
+    "25": "o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
     "26": "o o o x o &middot; 7/21 &middot; last done 12/2 (QR13 #29) &middot; last wrong 11/29 (MA7 #15)",
     "27": "o x o o x &middot; 7/26 &middot; last done 12/2 (QR13 #18) &middot; last wrong 12/2 (QR13 #18)",
     "28": "o x o o x &middot; 7/15 &middot; last done 12/2 (QR13 #30) &middot; last wrong 12/2 (QR13 #30)",
@@ -4367,31 +4367,31 @@
     "30": "x o o o x &middot; 7/23 &middot; last done 12/2 (QR13 #35) &middot; last wrong 12/2 (QR13 #35)"
    },
    "difficulty_vs_original": {
-    "1": "Same as the real one (0.78234, digit 3); asks a different place, with a whole number in front",
-    "2": "Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order",
-    "3": "Same format as the real one she missed (two circles labeled with \"or\", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise \"States that start with M\" but not 5 letters",
-    "4": "Same as the real one; the smallest number is in the middle of the list",
-    "5": "Same as the real one she missed (1, 3, 9, 27: sixth), times 4 instead of times 3 (QR12 #1 used 2, 6, 18, 54)",
-    "6": "Same idea as the real one (Kwai and 5 friends = 6); here \"and her 7 friends\" hides the 8, and two choices pass the test for 4 but not 8",
-    "7": "Same format as the real one (rolled four times, asks the first roll). Counting 3 outcomes is the same level as the \"even number\" follow-up exercise (6-sided cube rolled four times); traps are the real ones (times or divided by the number of rolls)",
-    "8": "Same as the real one she missed (20% = $3); 15% is a harder percent to scale up",
-    "9": "Percent idea from the real one, with the \"decreased by\" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)",
-    "10": "Same as the real one ((46 &minus; 22) &divide; 2, \"half the difference\"); dividing by 3 instead of 2, and every wrong choice differs by one word or the order",
-    "11": "Harder than the real one (read one point with a negative number): read P, then move it, and say the new point",
-    "12": "Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)",
-    "13": "Same as the real one (about 2/5 of 19); a fraction with a 3 on top, so 1/8 is a stop-early choice",
-    "14": "Same as the real one, asks for the length instead of the width",
-    "15": "Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices",
-    "16": "Same as the real one (1/3 of Death Valley); 1/3 and 1/4 are both choices, so rounding alone is not enough",
-    "17": "Same as the real one (three 25 ft sides, all three angles); asks one angle",
-    "18": "The real format: \"between\", and neither end number divides (the real one: 65 to 85 by 3, which she missed)",
-    "19": "Parent variant of the real one: the first end leaves a remainder and the last end divides, so she has to decide from the word \"between\" whether 72 counts",
-    "20": "Same as the real one (20 cm per meter, 400 cm long, answer in cm), with a stop-early choice and both skip-the-meters choices",
-    "21": "Same as the real one (5 5/8 &minus; 3 3/4: one denominator is a multiple of the other, and it needs borrowing); the answer also needs simplifying",
-    "22": "Same as the real one (2 of 10); three choices are built from the 5 in the problem, like the QR13 #17 trap she guessed on",
-    "23": "Same as the real one she missed (pavers on a sidewalk); asks the number, with her QR13 #18 shortcut as a choice",
-    "24": "The real format (one limit: less than 3/8); every choice is just above 1/2, so it needs decimals, not a guess by eye",
-    "25": "Same build as the real one she missed (5, 9, 13, fifth object, +4); adds 3 each time and asks the sixth",
+    "1": "Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order",
+    "2": "Same format as the real one she missed (two circles labeled with \"or\", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise \"States that start with M\" but not 5 letters",
+    "3": "Same as the real one she missed (1, 3, 9, 27: sixth), times 4 instead of times 3 (QR12 #1 used 2, 6, 18, 54)",
+    "4": "Same idea as the real one (Kwai and 5 friends = 6); here \"and her 7 friends\" hides the 8, and two choices pass the test for 4 but not 8",
+    "5": "Same format as the real one (rolled four times, asks the first roll). Counting 3 outcomes is the same level as the \"even number\" follow-up exercise (6-sided cube rolled four times); traps are the real ones (times or divided by the number of rolls)",
+    "6": "Same as the real one she missed (20% = $3); 15% is a harder percent to scale up",
+    "7": "Percent idea from the real one, with the \"decreased by\" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)",
+    "8": "Same as the real one ((46 &minus; 22) &divide; 2, \"half the difference\"); dividing by 3 instead of 2, and every wrong choice differs by one word or the order",
+    "9": "Harder than the real one (read one point with a negative number): read P, then move it, and say the new point",
+    "10": "Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)",
+    "11": "Same as the real one (about 2/5 of 19); a fraction with a 3 on top, so 1/8 is a stop-early choice",
+    "12": "Same as the real one, asks for the length instead of the width",
+    "13": "Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices",
+    "14": "Same as the real one (three 25 ft sides, all three angles); asks one angle",
+    "15": "The real format: \"between\", and neither end number divides (the real one: 65 to 85 by 3, which she missed)",
+    "16": "Parent variant of the real one: the first end leaves a remainder and the last end divides, so she has to decide from the word \"between\" whether 72 counts",
+    "17": "Same as the real one (20 cm per meter, 400 cm long, answer in cm), with a stop-early choice and both skip-the-meters choices",
+    "18": "Same as the real one (5 5/8 &minus; 3 3/4: one denominator is a multiple of the other, and it needs borrowing); the answer also needs simplifying",
+    "19": "Same as the real one (2 of 10); three choices are built from the 5 in the problem, like the QR13 #17 trap she guessed on",
+    "20": "Same as the real one she missed (pavers on a sidewalk); asks the number, with her QR13 #18 shortcut as a choice",
+    "21": "The real format (one limit: less than 3/8); every choice is just above 1/2, so it needs decimals, not a guess by eye",
+    "22": "Same build as the real one she missed (6 digits, even, largest; there only 8 is even, and it asks the hundreds place); here only 6 is even and it asks the tens place",
+    "23": "Same as the real one (a week in a table; traps: last minus first, a table value close to the answer); adds a near-twin largest value (790 vs 815), her MA6 #17 mistake",
+    "24": "Same build as the real one she missed (5, 9, 13, fifth object, +4); adds 3 each time and asks the sixth",
+    "25": "Same build and the same four ranges as the real one she missed (60 &divide; 13 &times; 152); the first division again is not a whole number",
     "26": "Same as the real one she missed (5 times as wide); the side length 3 is extra information that leads to the 12 and 1,728 choices",
     "27": "Harder than the real one she missed (one step, cost &divide; people): a second cost that is NOT shared",
     "28": "Same three-step build as QR13 #30 (she stopped at the second step); 30%, a percent she has missed before",
@@ -4400,129 +4400,129 @@
    },
    "choice_tags": {
     "1": {
-     "A": "Counted the places from the wrong end",
-     "B": "One place off: 6 is in the thousandths place",
-     "D": "One place off the other way: the last digit 2 is in the hundred-thousandths place"
-    },
-    "2": {
      "A": "Picked one of the two middle numbers",
      "C": "Picked the other middle number",
      "D": "Did not put the numbers in order: used the two middle bars of the graph (60 and 35)"
     },
-    "3": {
+    "2": {
      "C": "NOT trap: purple is in BOTH circles, so it sits in the overlap, and the overlap is not shaded",
      "A": "In the other circle only (her WTE QR #10 mistake: picked a shape from one circle)",
      "B": "Red is in neither circle"
     },
-    "4": {
-     "D": "Used the first number (58) instead of the smallest (49)",
-     "B": "Gave the median",
-     "C": "Gave the highest temperature"
-    },
-    "5": {
+    "3": {
      "A": "Doubled 64 (used &times; 2 instead of &times; 4)",
      "B": "Stopped early: 256 is the fifth number",
      "D": "Went one too far: the seventh number"
     },
-    "6": {
+    "4": {
      "A": "Used 7 people: forgot to count Mia (1,407 &divide; 7 = 201)",
      "C": "Divisible by 4 but not by 8",
      "D": "Divisible by 4 but not by 8"
     },
-    "7": {
+    "5": {
      "A": "Divided by the 4 rolls (3/8 &divide; 4), the 1/30 and 1/120 trap in the follow-up exercises",
      "B": "Counted only one number",
      "D": "Used the 4 rolls: 4 out of 8 (the real trap 1/3 = 4 out of 12)"
     },
-    "8": {
+    "6": {
      "C": "Doubled the discount (her answer on the real one and QR12 #2)",
      "A": "Added the $6 discount to $40",
      "B": "Multiplied 6 by 15"
     },
-    "9": {
+    "7": {
      "D": "Stopped early: 72 is how many games were sold (the decrease)",
-     "B": "Took away 15 games instead of 15%",
-     "C": "Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)"
+     "B": "Took away 0.15 instead of 15% of 480 (her \"decrease by\" habit)",
+     "C": "Went UP by 15% instead of down (her MA5 #8 mistake: $4.50 became $4.62)"
     },
-    "10": {
+    "8": {
      "A": "Divided only the 54 by 3 (54 &divide; 3 &minus; 18)",
      "B": "\"Sum\" means add, not subtract (her QR13 #4 pick)",
      "C": "Multiplied by 3 instead of dividing"
     },
-    "11": {
+    "9": {
      "A": "Moved 6 units to the LEFT",
      "B": "Moved 6 units UP instead of right",
      "D": "Right point, but wrote the numbers in the wrong order (y, x)"
     },
-    "12": {
+    "10": {
      "B": "Copied the bottom-right tile without flipping it (her QR12 #4 pick)",
      "C": "Flipped it left to right instead of top to bottom",
      "D": "Copied the top-left tile"
     },
-    "13": {
+    "11": {
      "C": "Stopped early: 40 &divide; 8 = 5 is 1/8, not 3/8",
      "A": "Subtracted 3 from 41",
      "B": "Multiplied by 3 without dividing by 8"
     },
-    "14": {
+    "12": {
      "B": "Put the perimeter in as a side",
      "C": "Used the area formula (length &times; width) for the perimeter",
      "D": "Took away only one width"
     },
-    "15": {
+    "13": {
      "C": "Stopped early: 4 inches is the width",
      "D": "Stopped early: 26 &minus; 18 = 8 is both widths together",
      "B": "Multiplied the length by the perimeter"
     },
-    "16": {
-     "A": "About 1/10 (moved the decimal point)",
-     "C": "About 1/3, not 1/4",
-     "D": "About 1/2"
+    "14": {
+     "A": "Copied the side length (27% picked this trap on the real one)",
+     "B": "Used the angle of a right isosceles triangle",
+     "D": "Gave the total of all three angles"
     },
-    "17": {
-     "B": "Copied the side length (27% picked this trap on the real one)",
-     "C": "Used the angle of a right isosceles triangle",
-     "A": "Gave the total of all three angles"
-    },
-    "18": {
+    "15": {
      "A": "Left out both end multiples (48 and 96)",
      "B": "(96 &minus; 48) &divide; 6 = 8 forgets to count the first one",
      "D": "Counted one too many"
     },
-    "19": {
+    "16": {
      "A": "Left out the first multiple, 42",
      "C": "Her shortcut 72 &divide; 6 &minus; 38 &divide; 6 = 12 &minus; 6 counts 72, but 72 is not BETWEEN 38 and 72",
      "D": "Counted 36 and 72 too"
     },
-    "20": {
-     "A": "Stopped early: 6 meters is the LENGTH",
-     "B": "Divided 600 by 15 (skipped changing to meters)",
-     "D": "Multiplied 600 by 15 (skipped changing to meters)"
+    "17": {
+     "B": "Stopped early: 6 meters is the LENGTH",
+     "C": "Divided 600 by 15 (skipped changing to meters)",
+     "A": "Multiplied 600 by 15 (skipped changing to meters)"
     },
-    "21": {
+    "18": {
      "A": "Borrowed 1 whole but then did 7/6 &minus; 6/6 (took away a whole 1 instead of 4/6)",
      "C": "Did not borrow: took 1/6 from 4/6 instead (7 and 3/6)",
      "D": "Added instead of subtracting"
     },
-    "22": {
+    "19": {
      "A": "Wrote the count 5 as hundredths (looks like 5)",
      "C": "Wrote the count 5 as tenths (looks like 5)",
      "D": "Stopped early: the number of volleyballs, not the part"
     },
-    "23": {
+    "20": {
      "A": "Stopped early: only the pieces in one row",
      "B": "Added the row and the column (8 + 9)",
      "C": "Multiplied the 8 pieces across by the piece height 6 instead of by the 9 pieces up (her QR13 #18 pick)"
     },
-    "24": {
+    "21": {
      "A": "Bigger bottom number does not make it longer: 5/9 &asymp; 0.56",
      "B": "Shorter: 4/7 &asymp; 0.57",
      "C": "Close, but shorter: 3/5 = 0.6 and 5/8 = 0.625"
     },
-    "25": {
+    "22": {
+     "B": "Skipped \"the number must be even\": 976,531 is the largest number but it is odd",
+     "C": "Gave the ones digit (6 is the only even digit, so it must go in the ones place)",
+     "D": "Gave the largest digit (her pick on the real one)"
+    },
+    "23": {
+     "D": "Subtracted the first day from the last day (605 &minus; 340)",
+     "A": "Used Friday (790) as the largest and missed Tuesday (815)",
+     "B": "Picked a number from the table (Saturday)"
+    },
+    "24": {
      "A": "Stopped early: 16 is the fifth object",
      "B": "Multiplied 6 by the 3 added each time (her real-test pick 20 = 5 &times; 4)",
      "D": "Went one too far: the seventh object"
+    },
+    "25": {
+     "A": "Cut 75 &divide; 16 down to 4 (4 &times; 142 = 568); her pick on the real one",
+     "C": "Rounded 16 down to 10 (75 &divide; 10 &times; 142 &asymp; 1,065)",
+     "D": "Rounded every number up too far (80 &divide; 10 &times; 160 = 1,280)"
     },
     "26": {
      "C": "Multiplied 4 by the side length 3",
@@ -4554,7 +4554,8 @@
    "published_commit": "854e6799638731fb882139fb0dce7f42bc976cb7",
    "change_before_taken_2026-12-04": "Parent: harder only if a comparable real/library item exists. #10 independent events now asks the FIRST roll (every library item does) with the library traps; mixed numbers now 12 1/6 - 5 2/3 (library borrows only with one denominator a multiple of the other), built on WTE MA #25; translating now 2 operations ((54-18)/3, real max); ramp answer in cm like the real one. #9 kept (dividing 4 numbers one by one is where she slips).",
    "change_2_before_taken_2026-12-04": "Parent: refresh problems must have a hard real original or one she missed. Removed money estimate (90.6%, 7/7), square perimeter->area (78.6%, 5/5), whole-number multiply (74.7%). Added Lower 1 MA #27 next shape (50.9%, her miss, T-shapes +3, sixth), Official MA #30 equilateral (66.1%, side-length trap), Lower 5 QR #29 symmetry (her miss; horizontal line, missing top-right).",
-   "change_3_before_taken_2026-12-04": "Parent: Venn must match her actual miss. Survey list (Lower 2 MA #23, she got right) replaced by an original in the WTE QR #10 format she missed (\"or\" labels, which shape is in the shaded part), new colors, with a NOT trap: shaded = left circle NOT including the overlap. Choices: overlap item (NOT trap), other-circle item (her WTE #10 pick type), neither item."
+   "change_3_before_taken_2026-12-04": "Parent: Venn must match her actual miss. Survey list (Lower 2 MA #23, she got right) replaced by an original in the WTE QR #10 format she missed (\"or\" labels, which shape is in the shaded part), new colors, with a NOT trap: shaded = left circle NOT including the overlap. Choices: overlap item (NOT trap), other-circle item (her WTE #10 pick type), neither item.",
+   "change_4_before_taken_2026-12-04": "Parent: every ref must be a REAL practice-test problem she missed or a hard one (our-set misses only inform traps). Digits now built on Official QR #36 (her real miss, 57%: 6 digits, even, largest; asks tens); range on Lower 1 QR #21 (56.8%, week table, near-twin max); estimate on Lower 6 QR #36 (her real miss, 60/13x152 type: 75/16x142, same four ranges); \"decreased by\" adds 552 (went up). Pattern, discount, cubes unchanged: already on her real misses."
   }
  ],
  "ma_notes": {

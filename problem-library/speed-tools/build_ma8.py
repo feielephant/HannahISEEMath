@@ -163,14 +163,17 @@ add('Finding Area/Perimeter of Rectangle, given Length & Width', 'Lower 6 MA #29
 assert (26 - 18) // 2 == 4 and 9 * 4 == 36 and 9 * 26 == 234
 
 # ======================= not secured =======================
-add('Value of Digits', 'Lower 5 MA #22', 'last', 85.5, 'o', REC['DIGIT'],
-    'In the decimal 3.81652, the digit 5 is equivalent to which value?',
-    [frac(5, 100), frac(5, '1,000'), frac(5, '10,000'), frac(5, '100,000')], frac(5, '10,000'),
-    {frac(5, 100): 'Counted the places from the wrong end', frac(5, '1,000'): 'One place off: 6 is in the thousandths place', frac(5, '100,000'): 'One place off the other way: the last digit 2 is in the hundred-thousandths place'},
-    'the value of the 5',
-    'After the decimal point: 8 tenths, 1 hundredth, 6 thousandths, 5 ten-thousandths, 2 hundred-thousandths. So the 5 is worth 5/10,000.',
-    'Same as the real one (0.78234, digit 3); asks a different place, with a whole number in front')
-assert '3.81652'.split('.')[1].index('5') == 3
+add('Value of Digits', 'Official QR #36', 'last', 57.0, 'x (picked 9)', REC['DIGIT'],
+    'Students were asked to write a new number using all the guidelines shown. What digit is in the tens place of the new number?',
+    ['1', '3', '6', '9'], '1',
+    {'3': 'Skipped "the number must be even": 976,531 is the largest number but it is odd', '6': 'Gave the ones digit (6 is the only even digit, so it must go in the ones place)', '9': 'Gave the largest digit (her pick on the real one)'},
+    'the TENS digit',
+    'Even means the ones digit must be even, and 6 is the only even digit, so 6 goes in the ones place. Largest possible means the other digits go from greatest to least: 9, 7, 5, 3, 1. The number is 975,316, so the tens digit is 1.',
+    'Same build as the real one she missed (6 digits, even, largest; there only 8 is even, and it asks the hundreds place); here only 6 is even and it asks the tens place',
+    rules_box('The number must use the digits 1, 3, 5, 6, 7, and 9.', 'Each digit is used one time.', 'The number must have 6 digits.', 'The number must be even.', 'The number must be the largest possible number.', title='GUIDELINES FOR THE NEW NUMBER'))
+from itertools import permutations as _pm
+_ev = [int(''.join(map(str, p))) for p in _pm([1, 3, 5, 6, 7, 9]) if p[-1] % 2 == 0]
+assert max(_ev) == 975316 and str(max(_ev))[-2] == '1' and max(int(''.join(map(str, p))) for p in _pm([1, 3, 5, 6, 7, 9])) == 976531
 
 def bars():
     days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']; v = [45, 20, 60, 35, 55, 30]
@@ -195,14 +198,15 @@ add('Finding MMMR given Bar Graph Data Table', 'Lower 4 MA #24', 'last', 84.9, '
     'Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order', 'BARS')
 v = sorted([45, 20, 60, 35, 55, 30]); assert (v[2] + v[3]) / 2 == 40 and (60 + 35) / 2 == 47.5 and sum(v) / 6 != 40
 
-add('Finding Range, given Sets of Numbers, Data Tables or Graphs', 'Lower 6 MA #25', 'last', 81.5, 'o', REC['RANGE'],
-    'The list shows the high temperature, in &deg;F, each day for one week.<div style="margin:6px 0 0 4px">58, 71, 49, 66, 83, 74, 52</div>What is the range of the temperatures?',
-    ['25', '34', '66', '83'], '34',
-    {'25': 'Used the first number (58) instead of the smallest (49)', '66': 'Gave the median', '83': 'Gave the highest temperature'},
+TK = [('Monday', 340), ('Tuesday', 815), ('Wednesday', 290), ('Thursday', 465), ('Friday', 790), ('Saturday', 520), ('Sunday', 605)]
+add('Finding Range, given Sets of Numbers, Data Tables or Graphs', 'Lower 1 QR #21', 'middle', 56.8, 'o', REC['RANGE'],
+    'The table shows the number of tickets sold at a museum during one week.<div style="margin:8px 0">' + table(['Day', 'Number of Tickets'], [(d, v) for d, v in TK], 'TICKETS SOLD') + '</div>What is the range of the number of tickets sold during that week?',
+    ['265', '500', '520', '525'], '525',
+    {'265': 'Subtracted the first day from the last day (605 &minus; 340)', '500': 'Used Friday (790) as the largest and missed Tuesday (815)', '520': 'Picked a number from the table (Saturday)'},
     'the RANGE',
-    'Range = highest &minus; lowest = 83 &minus; 49 = 34.',
-    'Same as the real one; the smallest number is in the middle of the list', free=True)
-t7 = [58, 71, 49, 66, 83, 74, 52]; assert max(t7) - min(t7) == 34 and sorted(t7)[3] == 66 and 83 - 58 == 25
+    'Largest: 815 (Tuesday). Smallest: 290 (Wednesday). Range = 815 &minus; 290 = 525.',
+    'Same as the real one (a week in a table; traps: last minus first, a table value close to the answer); adds a near-twin largest value (790 vs 815), her MA6 #17 mistake', free=True)
+_v = [v for _, v in TK]; assert max(_v) - min(_v) == 525 and 605 - 340 == 265 and 790 - 290 == 500 and 520 in _v
 
 add('Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.', 'Lower 3 MA #21', 'last', 80.0, 'x', REC['NTH'],
     'Use the number pattern to answer the question.<div style="margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em">1, &nbsp;4, &nbsp;16, &nbsp;64, &nbsp;?, &nbsp;?</div>What is the sixth number in the pattern?',
@@ -224,12 +228,12 @@ assert 40 * 15 / 100 == 6
 
 add('Evaluating Percents of Numbers', 'Lower 6 MA #28', 'last', 74.6, 'x', REC['EVAL'],
     'A store had 480 board games. During a sale, the number of board games decreased by 15%. How many board games does the store have now?',
-    ['72', '408', '465', '479.85'], '408',
-    {'72': 'Stopped early: 72 is how many games were sold (the decrease)', '465': 'Took away 15 games instead of 15%', '479.85': 'Took away 0.15 instead of 15% of 480 (her "decrease by" habit)'},
+    ['72', '408', '479.85', '552'], '408',
+    {'72': 'Stopped early: 72 is how many games were sold (the decrease)', '479.85': 'Took away 0.15 instead of 15% of 480 (her "decrease by" habit)', '552': 'Went UP by 15% instead of down (her MA5 #8 mistake: $4.50 became $4.62)'},
     'how many games NOW',
     '10% of 480 = 48 and 5% = 24, so 15% = 72. The number went down by 72: 480 &minus; 72 = 408.',
     'Percent idea from the real one, with the "decreased by" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)', free=True)
-assert 480 * 15 // 100 == 72 and 480 - 72 == 408
+assert 480 * 15 // 100 == 72 and 480 - 72 == 408 and 480 + 72 == 552
 
 add('Translating Math Expressions', 'Lower 2 QR #28', 'last', 72.4, 'o (missed our QR13 #4 version)', REC['TRANS'],
     'Which phrase is represented by the expression (54 &minus; 18) &divide; 3?',
@@ -260,15 +264,14 @@ add('Multi-step unit conversion (off-by-10, multi-step)', 'Official MA #29', 'la
     'Same as the real one (20 cm per meter, 400 cm long, answer in cm), with a stop-early choice and both skip-the-meters choices', free=True)
 assert 600 // 100 * 15 == 90 and 600 // 15 == 40 and 600 * 15 == 9000
 
-add('Estimating Multiplication & Division', 'Lower 1 MA #22', 'last', 67.4, 'o', REC['EST'],
-    'Lake Wren has an area of 8,941.2 km<sup>2</sup>. Which lake has an area approximately ' + frac(1, 4) + ' that of Lake Wren?',
-    ['Lake Ash, with an area of 894.1 km<sup>2</sup>', 'Lake Birch, with an area of 2,236.9 km<sup>2</sup>', 'Lake Cedar, with an area of 2,980.4 km<sup>2</sup>', 'Lake Dove, with an area of 4,470.6 km<sup>2</sup>'],
-    'Lake Birch, with an area of 2,236.9 km<sup>2</sup>',
-    {'Lake Ash, with an area of 894.1 km<sup>2</sup>': 'About 1/10 (moved the decimal point)', 'Lake Cedar, with an area of 2,980.4 km<sup>2</sup>': 'About 1/3, not 1/4', 'Lake Dove, with an area of 4,470.6 km<sup>2</sup>': 'About 1/2'},
-    'about 1/4 of the area',
-    '8,941.2 &asymp; 9,000, and 9,000 &divide; 4 = 2,250. Lake Birch (2,236.9) is closest. Lake Cedar is about 9,000 &divide; 3 = 3,000.',
-    'Same as the real one (1/3 of Death Valley); 1/3 and 1/4 are both choices, so rounding alone is not enough')
-assert abs(8941.2 / 4 - 2236.9) < 2 and abs(8941.2 / 3 - 2980.4) < 1 and abs(8941.2 / 2 - 4470.6) < 1
+add('Estimating Multiplication & Division', 'Lower 6 QR #36', 'last', 50.1, 'x (picked between 300 and 600)', REC['EST'],
+    'Nadia did the problem 75 &divide; 16 &times; 142. Approximately what was her answer?',
+    ['between 300 and 600', 'between 600 and 900', 'between 900 and 1,200', 'between 1,200 and 1,500'], 'between 600 and 900',
+    {'between 300 and 600': 'Cut 75 &divide; 16 down to 4 (4 &times; 142 = 568); her pick on the real one', 'between 900 and 1,200': 'Rounded 16 down to 10 (75 &divide; 10 &times; 142 &asymp; 1,065)', 'between 1,200 and 1,500': 'Rounded every number up too far (80 &divide; 10 &times; 160 = 1,280)'},
+    'about how big the answer is',
+    'Work left to right. 75 &divide; 16 is a little less than 5 (16 &times; 5 = 80). About 4.7 &times; 142: 4 &times; 142 = 568 and 5 &times; 142 = 710, so the answer is between 568 and 710, closer to 710 (about 666). That is between 600 and 900.',
+    'Same build and the same four ranges as the real one she missed (60 &divide; 13 &times; 152); the first division again is not a whole number')
+assert 600 < 75 / 16 * 142 < 900 and 4 * 142 == 568 and 900 < 75 / 10 * 142 < 1200 and 1200 < 80 / 10 * 160 < 1500
 
 add('Estimating Multiplication & Division', 'Official MA #28', 'last', 70.3, 'o', REC['EST'],
     'There are 41 students in the band. About ' + frac(3, 8) + ' of the students play a brass instrument. Approximately how many students play a brass instrument?',
