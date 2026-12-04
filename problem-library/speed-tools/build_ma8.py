@@ -175,28 +175,36 @@ from itertools import permutations as _pm
 _ev = [int(''.join(map(str, p))) for p in _pm([1, 3, 5, 6, 7, 9]) if p[-1] % 2 == 0]
 assert max(_ev) == 975316 and str(max(_ev))[-2] == '1' and max(int(''.join(map(str, p))) for p in _pm([1, 3, 5, 6, 7, 9])) == 976531
 
+RD = [('Ava', 14), ('Ben', 29), ('Cole', 18), ('Dina', 36), ('Eli', 24)]
 def bars():
-    days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']; v = [45, 20, 60, 35, 55, 30]
-    L, top, bh, gap, sc = 92, 30, 20, 12, 4.4
-    g = txt(L + 140, 16, 'MINUTES OF READING', 13)
-    for t in range(0, 71, 5):
-        x = L + t*sc
-        g += f'<line x1="{x}" y1="{top-4}" x2="{x}" y2="{top + 6*(bh+gap)}" stroke="currentColor" stroke-width="{0.9 if t % 10 == 0 else 0.4}" opacity="{0.55 if t % 10 == 0 else 0.35}"/>'
-        if t % 10 == 0: g += txt(x, top + 6*(bh+gap) + 16, str(t), 12)
-    for i, (d, m) in enumerate(zip(days, v)):
-        y = top + i*(bh+gap)
-        g += txt(L - 8, y + bh - 5, d, 12, 'end') + f'<rect x="{L}" y="{y}" width="{m*sc}" height="{bh}" fill="#8FA9A2" stroke="currentColor" stroke-width="1"/>'
-    g += f'<line x1="{L}" y1="{top-4}" x2="{L}" y2="{top + 6*(bh+gap)}" stroke="currentColor" stroke-width="2"/>'
-    g += txt(L + 35*sc, top + 6*(bh+gap) + 34, 'Number of Minutes', 12)
-    return svg(int(L + 70*sc + 20), top + 6*(bh+gap) + 42, g)
-add('Finding MMMR given Bar Graph Data Table', 'Lower 4 MA #24', 'last', 84.9, 'o', REC['MEDIAN'],
-    'The graph shows how many minutes Jada read each day for six days. What is the median number of minutes in this set of data?',
-    ['35', '40', '45', '47.5'], '40',
-    {'35': 'Picked one of the two middle numbers', '45': 'Picked the other middle number', '47.5': 'Did not put the numbers in order: used the two middle bars of the graph (60 and 35)'},
-    'the MEDIAN',
-    'In order: 20, 30, 35, 45, 55, 60. Six numbers, so the median is halfway between the two middle ones: (35 + 45) &divide; 2 = 40.',
-    'Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order', 'BARS')
-v = sorted([45, 20, 60, 35, 55, 30]); assert (v[2] + v[3]) / 2 == 40 and (60 + 35) / 2 == 47.5 and sum(v) / 6 != 40
+    L, base, bw, gap, sc = 46, 210, 44, 22, 4.6
+    g = txt(L + 150, 16, 'MINUTES SPENT READING', 13)
+    for t in range(0, 41, 5):
+        y = base - t*sc
+        g += f'<line x1="{L}" y1="{y}" x2="{L + 5*(bw+gap) + 6}" y2="{y}" stroke="currentColor" stroke-width="0.5" opacity="0.4"/>' + txt(L - 8, y + 4, str(t), 11, 'end')
+    for i, (nm, v) in enumerate(RD):
+        x = L + 12 + i*(bw+gap)
+        g += f'<rect x="{x}" y="{base - v*sc}" width="{bw}" height="{v*sc}" fill="#8FA9A2" stroke="currentColor" stroke-width="1"/>'
+        g += txt(x + bw/2, base - v*sc - 6, str(v), 12) + txt(x + bw/2, base + 16, nm, 12)
+    g += f'<line x1="{L}" y1="{base}" x2="{L + 5*(bw+gap) + 6}" y2="{base}" stroke="currentColor" stroke-width="2"/><line x1="{L}" y1="{base}" x2="{L}" y2="22" stroke="currentColor" stroke-width="2"/>'
+    g += f'<text x="14" y="{base/2 + 20}" font-size="12" fill="currentColor" transform="rotate(-90 14 {base/2 + 20})" text-anchor="middle">Time (in minutes)</text>'
+    return svg(L + 5*(bw+gap) + 16, base + 26, g)
+_v = [v for _, v in RD]; _mean = F(sum(_v), 5); _med = sorted(_v)[2]; _rng = max(_v) - min(_v); _d = dict(RD)
+assert _mean == F(121, 5) and 24 < _mean < 25 and _med == 24 and _rng == 22
+ST = {'The mean is between 24 and 25 minutes.': 24 < _mean < 25,
+      'The range is greater than the number of minutes Eli read.': _rng > _d['Eli'],
+      'The median is greater than the mean.': _med > _mean,
+      'Dina read the same number of minutes as Ava and Cole combined.': _d['Dina'] == _d['Ava'] + _d['Cole']}
+assert [k for k, v in ST.items() if v] == ['The mean is between 24 and 25 minutes.']
+add('Finding MMMR given Bar Graph Data Table', 'WTE QR #29', 'last', 57.4, 'o (missed our QR13 #21 version)', REC['MEDIAN'],
+    'Five students recorded the number of minutes they spent reading at home one night. The graph shows their data. Based on the graph, which conclusion is true?',
+    list(ST), 'The mean is between 24 and 25 minutes.',
+    {'The range is greater than the number of minutes Eli read.': 'Close but false: range 36 &minus; 14 = 22, and Eli read 24 (her QR13 #21 mistake; 33.7% picked the range trap on the real one)',
+     'The median is greater than the mean.': 'Close but false: the median is 24 and the mean is 24.2',
+     'Dina read the same number of minutes as Ava and Cole combined.': 'Close but false: 14 + 18 = 32, Dina read 36'},
+    'the TRUE statement',
+    'Total 14 + 29 + 18 + 36 + 24 = 121. The mean is 121 &divide; 5. You do not need the exact mean: 120 &divide; 5 = 24 and 125 &divide; 5 = 25, so it is between 24 and 25 (it is 24.2). Check the others: range 36 &minus; 14 = 22, which is NOT greater than 24; median (14, 18, 24, 29, 36) = 24, NOT greater than 24.2; Ava + Cole = 32, not 36.',
+    'Same build as the real one (bar graph, four statements: mean between two numbers, a range comparison, a combined-total comparison); five students and a median statement, and the mean is not a whole number (her QR13 #21 slowdown)', 'BARS', free=True)
 
 TK = [('Monday', 340), ('Tuesday', 815), ('Wednesday', 290), ('Thursday', 465), ('Friday', 790), ('Saturday', 520), ('Sunday', 605)]
 add('Finding Range, given Sets of Numbers, Data Tables or Graphs', 'Lower 1 QR #21', 'middle', 56.8, 'o', REC['RANGE'],

@@ -2,29 +2,6 @@
  {
   "n": 1,
   "tier": "Medium",
-  "topic": "Finding MMMR given Bar Graph Data Table",
-  "q": "The graph shows how many minutes Jada read each day for six days. What is the median number of minutes in this set of data?",
-  "choices": {
-   "A": "35",
-   "B": "40",
-   "C": "45",
-   "D": "47.5"
-  },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: the MEDIAN.</i> In order: 20, 30, 35, 45, 55, 60. Six numbers, so the median is halfway between the two middle ones: (35 + 45) &divide; 2 = 40. <br>Wrong choices: <b>A</b>: Picked one of the two middle numbers &middot; <b>C</b>: Picked the other middle number &middot; <b>D</b>: Did not put the numbers in order: used the two middle bars of the graph (60 and 35)",
-  "ref": "Topic: Finding MMMR given Bar Graph Data Table &middot; Built on: Lower 4 MA #24 (last third, 84.9% right; her result: o) &middot; Her record: o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21) &middot; Compared with the real one: Harder than the real one (7 days, one middle number): 6 days, so the median is between two numbers, and the graph is not in order",
-  "diagram": "<svg viewBox=\"0 0 420 264\" width=\"420\" height=\"264\" role=\"img\"><text x=\"232\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">MINUTES OF READING</text><line x1=\"92.0\" y1=\"26\" x2=\"92.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"92.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0</text><line x1=\"114.0\" y1=\"26\" x2=\"114.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.4\" opacity=\"0.35\"/><line x1=\"136.0\" y1=\"26\" x2=\"136.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"136.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">10</text><line x1=\"158.0\" y1=\"26\" x2=\"158.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.4\" opacity=\"0.35\"/><line x1=\"180.0\" y1=\"26\" x2=\"180.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"180.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">20</text><line x1=\"202.0\" y1=\"26\" x2=\"202.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.4\" opacity=\"0.35\"/><line x1=\"224.0\" y1=\"26\" x2=\"224.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"224.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">30</text><line x1=\"246.0\" y1=\"26\" x2=\"246.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.4\" opacity=\"0.35\"/><line x1=\"268.0\" y1=\"26\" x2=\"268.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"268.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">40</text><line x1=\"290.0\" y1=\"26\" x2=\"290.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.4\" opacity=\"0.35\"/><line x1=\"312.0\" y1=\"26\" x2=\"312.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"312.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">50</text><line x1=\"334.0\" y1=\"26\" x2=\"334.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.4\" opacity=\"0.35\"/><line x1=\"356.0\" y1=\"26\" x2=\"356.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"356.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">60</text><line x1=\"378.0\" y1=\"26\" x2=\"378.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.4\" opacity=\"0.35\"/><line x1=\"400.0\" y1=\"26\" x2=\"400.0\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"0.9\" opacity=\"0.55\"/><text x=\"400.0\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">70</text><text x=\"84\" y=\"45\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">Monday</text><rect x=\"92\" y=\"30\" width=\"198.00000000000003\" height=\"20\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"84\" y=\"77\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">Tuesday</text><rect x=\"92\" y=\"62\" width=\"88.0\" height=\"20\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"84\" y=\"109\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">Wednesday</text><rect x=\"92\" y=\"94\" width=\"264.0\" height=\"20\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"84\" y=\"141\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">Thursday</text><rect x=\"92\" y=\"126\" width=\"154.0\" height=\"20\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"84\" y=\"173\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">Friday</text><rect x=\"92\" y=\"158\" width=\"242.00000000000003\" height=\"20\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"84\" y=\"205\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">Saturday</text><rect x=\"92\" y=\"190\" width=\"132.0\" height=\"20\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"92\" y1=\"26\" x2=\"92\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"246.0\" y=\"256\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Number of Minutes</text></svg>",
-  "gid": null,
-  "ma_idx": null,
-  "tags": {
-   "A": "Picked one of the two middle numbers",
-   "C": "Picked the other middle number",
-   "D": "Did not put the numbers in order: used the two middle bars of the graph (60 and 35)"
-  }
- },
- {
-  "n": 2,
-  "tier": "Medium",
   "topic": "Solving for Subsets in a Venn Diagram",
   "q": "Use the Venn diagram to answer the question.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 360 225\" width=\"360\" height=\"225\" role=\"img\"><defs><mask id=\"v8m\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"250\" fill=\"white\"/><circle cx=\"210\" cy=\"130\" r=\"82\" fill=\"black\"/></mask></defs><circle cx=\"140\" cy=\"130\" r=\"82\" fill=\"#9AA5A1\" mask=\"url(#v8m)\"/><circle cx=\"140\" cy=\"130\" r=\"82\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"210\" cy=\"130\" r=\"82\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"110\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Shapes That Are</text><text x=\"110\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Orange or Purple</text><text x=\"250\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Shapes That Are</text><text x=\"250\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Purple or Yellow</text></svg></div>Which shape could be found in the shaded part of the Venn diagram?",
   "choices": {
@@ -46,7 +23,7 @@
   }
  },
  {
-  "n": 3,
+  "n": 2,
   "tier": "Medium",
   "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
   "q": "Use the number pattern to answer the question.<div style=\"margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em\">1, &nbsp;4, &nbsp;16, &nbsp;64, &nbsp;?, &nbsp;?</div>What is the sixth number in the pattern?",
@@ -69,7 +46,7 @@
   }
  },
  {
-  "n": 4,
+  "n": 3,
   "tier": "Medium",
   "topic": "Identifying Multiples",
   "q": "Mia and her 7 friends each have the same number of stickers. Which number could be the total number of stickers Mia and her friends have?",
@@ -92,7 +69,7 @@
   }
  },
  {
-  "n": 5,
+  "n": 4,
   "tier": "Medium",
   "topic": "Probability (simple, equally likely outcomes)",
   "q": "An eight-sided number cube has the numbers 1 &minus; 8 on it. Dev rolls the number cube four times. What is the probability that the first roll was a number greater than 5?",
@@ -115,7 +92,7 @@
   }
  },
  {
-  "n": 6,
+  "n": 5,
   "tier": "Medium",
   "topic": "Percent Increase Decrease basic",
   "q": "A bike shop offered a 15% discount off the regular price of a helmet. The amount of the discount is $6. What is the regular price of the helmet?",
@@ -138,7 +115,7 @@
   }
  },
  {
-  "n": 7,
+  "n": 6,
   "tier": "Medium",
   "topic": "Evaluating Percents of Numbers",
   "q": "A store had 480 board games. During a sale, the number of board games decreased by 15%. How many board games does the store have now?",
@@ -161,7 +138,7 @@
   }
  },
  {
-  "n": 8,
+  "n": 7,
   "tier": "Medium",
   "topic": "Translating Math Expressions",
   "q": "Which phrase is represented by the expression (54 &minus; 18) &divide; 3?",
@@ -184,7 +161,7 @@
   }
  },
  {
-  "n": 9,
+  "n": 8,
   "tier": "Medium",
   "topic": "Identifying Points on a Coordinate Plane",
   "q": "Use the coordinate grid to answer the question. Point Q is 6 units to the right of point P. What are the coordinates of point Q?",
@@ -207,7 +184,7 @@
   }
  },
  {
-  "n": 10,
+  "n": 9,
   "tier": "Medium",
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "q": "The design, when completed, has one line of symmetry.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 136 136\" width=\"136\" height=\"136\" role=\"img\"><g transform=\"translate(0,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"30.0\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">?</text></g><g transform=\"translate(44,44)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"18.6\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(0,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g></svg></div>Which tile, without rotating, correctly completes the design?",
@@ -230,7 +207,7 @@
   }
  },
  {
-  "n": 11,
+  "n": 10,
   "tier": "Medium",
   "topic": "Estimating Multiplication & Division",
   "q": "There are 41 students in the band. About <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> of the students play a brass instrument. Approximately how many students play a brass instrument?",
@@ -253,7 +230,7 @@
   }
  },
  {
-  "n": 12,
+  "n": 11,
   "tier": "Medium",
   "topic": "Finding Missing Side Length",
   "q": "Which equation can be used to find the length, <i>l</i>, of a rectangle that has a perimeter of 86 centimeters and a width of 17 centimeters?",
@@ -276,7 +253,7 @@
   }
  },
  {
-  "n": 13,
+  "n": 12,
   "tier": "Medium",
   "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
   "q": "A rectangle has a length of 9 inches and a perimeter of 26 inches. What is the area of the rectangle? (A = <i>l</i> &times; <i>w</i>)",
@@ -299,7 +276,7 @@
   }
  },
  {
-  "n": 14,
+  "n": 13,
   "tier": "Medium",
   "topic": "Equilateral Triangles",
   "q": "Three towns are connected by straight roads that form the triangle shown. Each road is 14 miles long. What is the measure of angle A?",
@@ -322,7 +299,7 @@
   }
  },
  {
-  "n": 15,
+  "n": 14,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers between 43 and 97 are divisible by 6?",
@@ -345,7 +322,7 @@
   }
  },
  {
-  "n": 16,
+  "n": 15,
   "tier": "Medium",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers between 38 and 72 are divisible by 6?",
@@ -368,7 +345,7 @@
   }
  },
  {
-  "n": 17,
+  "n": 16,
   "tier": "Medium",
   "topic": "Multi-step unit conversion (off-by-10, multi-step)",
   "q": "Tamika is building a ramp. For each meter of length, the ramp's height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp? (1 meter = 100 centimeters)",
@@ -391,7 +368,7 @@
   }
  },
  {
-  "n": 18,
+  "n": 17,
   "tier": "Medium",
   "topic": "Adding and Subtracting Fractions",
   "q": "Rosa had 12<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">6</span></span> yards of ribbon. She used 5<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> yards to wrap gifts. How many yards of ribbon does she have left?",
@@ -414,7 +391,7 @@
   }
  },
  {
-  "n": 19,
+  "n": 18,
   "tier": "Medium",
   "topic": "Equivalent Fractions Decimals and Percents",
   "q": "Coach Diaz has 20 balls in the gym. 9 are soccer balls, 6 are basketballs, and the rest are volleyballs. Which number represents the part of the balls that are volleyballs?",
@@ -437,7 +414,7 @@
   }
  },
  {
-  "n": 20,
+  "n": 19,
   "tier": "Medium",
   "topic": "Matching Stories to Equations",
   "q": "Ms. Ortiz covers a bulletin board that is 72 inches wide and 54 inches tall with paper pieces. Each paper piece is 9 inches wide and 6 inches tall. The pieces do not overlap and leave no gaps. How many paper pieces does she use?",
@@ -460,8 +437,8 @@
   }
  },
  {
-  "n": 21,
-  "tier": "Hard",
+  "n": 20,
+  "tier": "Medium",
   "topic": "Comparing & Ordering Fractions & Decimals",
   "q": "Nina's ribbon is <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> yard long. Tom's ribbon is longer than Nina's. Which measurement could be the length of Tom's ribbon?",
   "choices": {
@@ -480,6 +457,29 @@
    "A": "Bigger bottom number does not make it longer: 5/9 &asymp; 0.56",
    "B": "Shorter: 4/7 &asymp; 0.57",
    "C": "Close, but shorter: 3/5 = 0.6 and 5/8 = 0.625"
+  }
+ },
+ {
+  "n": 21,
+  "tier": "Hard",
+  "topic": "Finding MMMR given Bar Graph Data Table",
+  "q": "Five students recorded the number of minutes they spent reading at home one night. The graph shows their data. Based on the graph, which conclusion is true?",
+  "choices": {
+   "A": "The mean is between 24 and 25 minutes.",
+   "B": "The range is greater than the number of minutes Eli read.",
+   "C": "The median is greater than the mean.",
+   "D": "Dina read the same number of minutes as Ava and Cole combined."
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the TRUE statement.</i> Total 14 + 29 + 18 + 36 + 24 = 121. The mean is 121 &divide; 5. You do not need the exact mean: 120 &divide; 5 = 24 and 125 &divide; 5 = 25, so it is between 24 and 25 (it is 24.2). Check the others: range 36 &minus; 14 = 22, which is NOT greater than 24; median (14, 18, 24, 29, 36) = 24, NOT greater than 24.2; Ava + Cole = 32, not 36. <br>Wrong choices: <b>B</b>: Close but false: range 36 &minus; 14 = 22, and Eli read 24 (her QR13 #21 mistake; 33.7% picked the range trap on the real one) &middot; <b>C</b>: Close but false: the median is 24 and the mean is 24.2 &middot; <b>D</b>: Close but false: 14 + 18 = 32, Dina read 36",
+  "ref": "Topic: Finding MMMR given Bar Graph Data Table &middot; Built on: WTE QR #29 (last third, 57.4% right; her result: o (missed our QR13 #21 version)) &middot; Her record: o o o o x &middot; 3/24 &middot; last done 12/2 (QR13 #21) &middot; last wrong 12/2 (QR13 #21) &middot; Compared with the real one: Same build as the real one (bar graph, four statements: mean between two numbers, a range comparison, a combined-total comparison); five students and a median statement, and the mean is not a whole number (her QR13 #21 slowdown)",
+  "diagram": "<svg viewBox=\"0 0 392 236\" width=\"392\" height=\"236\" role=\"img\"><text x=\"196\" y=\"16\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">MINUTES SPENT READING</text><line x1=\"46\" y1=\"210.0\" x2=\"382\" y2=\"210.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"214.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"46\" y1=\"187.0\" x2=\"382\" y2=\"187.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"191.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">5</text><line x1=\"46\" y1=\"164.0\" x2=\"382\" y2=\"164.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"168.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"46\" y1=\"141.0\" x2=\"382\" y2=\"141.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"145.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">15</text><line x1=\"46\" y1=\"118.0\" x2=\"382\" y2=\"118.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"122.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"46\" y1=\"95.00000000000001\" x2=\"382\" y2=\"95.00000000000001\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"99.00000000000001\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">25</text><line x1=\"46\" y1=\"72.0\" x2=\"382\" y2=\"72.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"76.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">30</text><line x1=\"46\" y1=\"49.0\" x2=\"382\" y2=\"49.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"53.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">35</text><line x1=\"46\" y1=\"26.0\" x2=\"382\" y2=\"26.0\" stroke=\"currentColor\" stroke-width=\"0.5\" opacity=\"0.4\"/><text x=\"38\" y=\"30.0\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\">40</text><rect x=\"58\" y=\"145.60000000000002\" width=\"44\" height=\"64.39999999999999\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"80.0\" y=\"139.60000000000002\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">14</text><text x=\"80.0\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Ava</text><rect x=\"124\" y=\"76.60000000000002\" width=\"44\" height=\"133.39999999999998\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"146.0\" y=\"70.60000000000002\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">29</text><text x=\"146.0\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Ben</text><rect x=\"190\" y=\"127.2\" width=\"44\" height=\"82.8\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"212.0\" y=\"121.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">18</text><text x=\"212.0\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Cole</text><rect x=\"256\" y=\"44.400000000000006\" width=\"44\" height=\"165.6\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"278.0\" y=\"38.400000000000006\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">36</text><text x=\"278.0\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Dina</text><rect x=\"322\" y=\"99.60000000000001\" width=\"44\" height=\"110.39999999999999\" fill=\"#8FA9A2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"344.0\" y=\"93.60000000000001\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">24</text><text x=\"344.0\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">Eli</text><line x1=\"46\" y1=\"210\" x2=\"382\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"46\" y1=\"210\" x2=\"46\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"14\" y=\"125.0\" font-size=\"12\" fill=\"currentColor\" transform=\"rotate(-90 14 125.0)\" text-anchor=\"middle\">Time (in minutes)</text></svg>",
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "B": "Close but false: range 36 &minus; 14 = 22, and Eli read 24 (her QR13 #21 mistake; 33.7% picked the range trap on the real one)",
+   "C": "Close but false: the median is 24 and the mean is 24.2",
+   "D": "Close but false: 14 + 18 = 32, Dina read 36"
   }
  },
  {
@@ -580,21 +580,21 @@
   "topic": "Comparing Volume of Cubes",
   "q": "Cube A has sides of length 3 centimeters. Cube B is 4 times as wide as Cube A. How many Cube A's can fit inside Cube B?",
   "choices": {
-   "A": "64",
-   "B": "1,728",
-   "C": "12",
-   "D": "16"
+   "A": "16",
+   "B": "64",
+   "C": "1,728",
+   "D": "12"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: how many Cube A's.</i> 4 times as wide means 4 Cube A's along each edge: 4 &times; 4 &times; 4 = 64. (Check: Cube B is 12 cm, 12 &times; 12 &times; 12 = 1,728; Cube A is 27; 1,728 &divide; 27 = 64.) <br>Wrong choices: <b>C</b>: Multiplied 4 by the side length 3 &middot; <b>D</b>: Counted only one layer (4 &times; 4) &middot; <b>B</b>: Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's",
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: how many Cube A's.</i> 4 times as wide means 4 Cube A's along each edge: 4 &times; 4 &times; 4 = 64. (Check: Cube B is 12 cm, 12 &times; 12 &times; 12 = 1,728; Cube A is 27; 1,728 &divide; 27 = 64.) <br>Wrong choices: <b>D</b>: Multiplied 4 by the side length 3 &middot; <b>A</b>: Counted only one layer (4 &times; 4) &middot; <b>C</b>: Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's",
   "ref": "Topic: Comparing Volume of Cubes &middot; Built on: Lower 4 QR #36 (last third, 48.2% right; her result: x) &middot; Her record: o o o x o &middot; 7/21 &middot; last done 12/2 (QR13 #29) &middot; last wrong 11/29 (MA7 #15) &middot; Compared with the real one: Same as the real one she missed (5 times as wide); the side length 3 is extra information that leads to the 12 and 1,728 choices",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "C": "Multiplied 4 by the side length 3",
-   "D": "Counted only one layer (4 &times; 4)",
-   "B": "Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's"
+   "D": "Multiplied 4 by the side length 3",
+   "A": "Counted only one layer (4 &times; 4)",
+   "C": "Gave the volume of Cube B (12 &times; 12 &times; 12), not how many Cube A's"
   }
  },
  {
