@@ -1,7 +1,7 @@
 [
  {
   "n": 1,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Solving for Subsets in a Venn Diagram",
   "q": "Use the Venn diagram to answer the question.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 360 225\" width=\"360\" height=\"225\" role=\"img\"><defs><mask id=\"v8m\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"250\" fill=\"white\"/><circle cx=\"210\" cy=\"130\" r=\"82\" fill=\"black\"/></mask></defs><circle cx=\"140\" cy=\"130\" r=\"82\" fill=\"#9AA5A1\" mask=\"url(#v8m)\"/><circle cx=\"140\" cy=\"130\" r=\"82\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"210\" cy=\"130\" r=\"82\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"110\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Shapes That Are</text><text x=\"110\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Orange or Purple</text><text x=\"250\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Shapes That Are</text><text x=\"250\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Purple or Yellow</text></svg></div>Which shape could be found in the shaded part of the Venn diagram?",
   "choices": {
@@ -24,7 +24,7 @@
  },
  {
   "n": 2,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
   "q": "Use the number pattern to answer the question.<div style=\"margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em\">1, &nbsp;4, &nbsp;16, &nbsp;64, &nbsp;?, &nbsp;?</div>What is the sixth number in the pattern?",
   "choices": {
@@ -47,7 +47,7 @@
  },
  {
   "n": 3,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Identifying Multiples",
   "q": "Mia and her 7 friends each have the same number of stickers. Which number could be the total number of stickers Mia and her friends have?",
   "choices": {
@@ -58,7 +58,7 @@
   },
   "correct": "B",
   "key": "<b>Answer: B.</b> <i>The question asks for: a total that 8 people can share equally.</i> Mia + 7 friends = 8 people, so the total must divide by 8 with no remainder. 2,016 &divide; 8 = 252. The others: 1,407 &divide; 8, 3,012 &divide; 8 and 4,004 &divide; 8 all leave a remainder. <br>Wrong choices: <b>A</b>: Used 7 people: forgot to count Mia (1,407 &divide; 7 = 201) &middot; <b>C</b>: Divisible by 4 but not by 8 &middot; <b>D</b>: Divisible by 4 but not by 8",
-  "ref": "Topic: Identifying Multiples &middot; Built on: Official MA #22 (last third, 76.7% right; her result: o) &middot; Her record: o o o &middot; 0/3 &middot; last done 11/15 (Official MA #22) &middot; last wrong never &middot; Compared with the real one: Same idea as the real one (Kwai and 5 friends = 6); here \"and her 7 friends\" hides the 8, and two choices pass the test for 4 but not 8",
+  "ref": "Topic: Identifying Multiples &middot; Built on: Lower 1 MA #29 (last third, 39.1% right; her result: x (picked 1,420)) &middot; Her record: o o o &middot; 0/3 &middot; last done 11/15 (Official MA #22) &middot; last wrong never &middot; Compared with the real one: Same build as the real one she missed (Lillian and 7 other students = 8 people, which total divides by 8); here two choices pass the test for 4 but not 8, and one divides by 7 (forgot Mia)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -70,7 +70,7 @@
  },
  {
   "n": 4,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Probability (simple, equally likely outcomes)",
   "q": "An eight-sided number cube has the numbers 1 &minus; 8 on it. Dev rolls the number cube four times. What is the probability that the first roll was a number greater than 5?",
   "choices": {
@@ -93,7 +93,7 @@
  },
  {
   "n": 5,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Percent Increase Decrease basic",
   "q": "A bike shop offered a 15% discount off the regular price of a helmet. The amount of the discount is $6. What is the regular price of the helmet?",
   "choices": {
@@ -116,7 +116,7 @@
  },
  {
   "n": 6,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Evaluating Percents of Numbers",
   "q": "A store had 480 board games. During a sale, the number of board games decreased by 15%. How many board games does the store have now?",
   "choices": {
@@ -139,7 +139,7 @@
  },
  {
   "n": 7,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Translating Math Expressions",
   "q": "Which phrase is represented by the expression (54 &minus; 18) &divide; 3?",
   "choices": {
@@ -162,7 +162,7 @@
  },
  {
   "n": 8,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Identifying Points on a Coordinate Plane",
   "q": "Use the coordinate grid to answer the question. Point Q is 6 units to the right of point P. What are the coordinates of point Q?",
   "choices": {
@@ -185,7 +185,7 @@
  },
  {
   "n": 9,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "q": "The design, when completed, has one line of symmetry.<div style=\"margin:8px 0\"><svg viewBox=\"0 0 136 136\" width=\"136\" height=\"136\" role=\"img\"><g transform=\"translate(0,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"5.0\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,0)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"23.0\" y=\"30.0\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\">?</text></g><g transform=\"translate(44,44)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"18.6\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(0,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"1\" x2=\"45\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"5.0\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g><g transform=\"translate(88,88)\"><rect x=\"1\" y=\"1\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"1\" y1=\"45\" x2=\"45\" y2=\"1\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"32.2\" y=\"32.2\" width=\"8.8\" height=\"8.8\" fill=\"currentColor\"/></g></svg></div>Which tile, without rotating, correctly completes the design?",
   "choices": {
@@ -208,7 +208,7 @@
  },
  {
   "n": 10,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Estimating Multiplication & Division",
   "q": "There are 41 students in the band. About <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> of the students play a brass instrument. Approximately how many students play a brass instrument?",
   "choices": {
@@ -231,7 +231,7 @@
  },
  {
   "n": 11,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Estimating Sums Differences of Decimal Numbers",
   "q": "During a 5-month period, Leo's phone bills were $34.62, $44.71, $25.38, $53.84, and $46.55. What is the closest approximation of the total cost of Leo's phone bills during the 5-month period?",
   "choices": {
@@ -254,7 +254,7 @@
  },
  {
   "n": 12,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Input Output Tables",
   "q": "The number machine only accepts multiples of 3 as input. It performs the same operations on each input number to create an output number.<div style=\"margin:8px 0\"><div style=\"font-weight:600;margin-bottom:4px\">NUMBER MACHINE</div><table class=\"data\"><tr><th>Input</th><th>Output</th></tr><tr><td>30</td><td>12</td></tr><tr><td>27</td><td>11</td></tr><tr><td>18</td><td>8</td></tr><tr><td>12</td><td>6</td></tr><tr><td>6</td><td>4</td></tr></table></div>Which input number creates an output of 14?",
   "choices": {
@@ -277,7 +277,7 @@
  },
  {
   "n": 13,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Area of Triangles",
   "q": "The base of a triangle is 8 centimeters. Which statement correctly compares the value of A, the area of the triangle, to the height of the triangle? (A = <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span> &times; base &times; height)",
   "choices": {
@@ -300,7 +300,7 @@
  },
  {
   "n": 14,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Counting Multiples within a Range",
   "q": "How many numbers between 43 and 96 are divisible by 6?",
   "choices": {
@@ -323,7 +323,7 @@
  },
  {
   "n": 15,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Determining Total Cost",
   "q": "A bookstore matches all of the money that students raise for the school library in March. This means that for every dollar the students raise, the bookstore will also give a dollar to the library. The table shows how much money each class raised in March.<div style=\"margin:8px 0\"><div style=\"font-weight:600;margin-bottom:4px\">MONEY RAISED FOR THE LIBRARY</div><table class=\"data\"><tr><th>Class</th><th>Money Raised</th></tr><tr><td>Class 3A</td><td>$38</td></tr><tr><td>Class 3B</td><td>$52</td></tr><tr><td>Class 3C</td><td>$29</td></tr><tr><td>Class 3D</td><td>$46</td></tr></table></div>What was the total amount of money the library received?",
   "choices": {
@@ -346,7 +346,7 @@
  },
  {
   "n": 16,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Multi-step unit conversion (off-by-10, multi-step)",
   "q": "Tamika is building a ramp. For each meter of length, the ramp's height increases by 15 centimeters. The finished ramp is 600 centimeters long. What is the height of the ramp? (1 meter = 100 centimeters)",
   "choices": {
@@ -369,7 +369,7 @@
  },
  {
   "n": 17,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Adding and Subtracting Fractions",
   "q": "Rosa had 12<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">6</span></span> yards of ribbon. She used 5<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> yards to wrap gifts. How many yards of ribbon does she have left?",
   "choices": {
@@ -392,7 +392,7 @@
  },
  {
   "n": 18,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Equivalent Fractions Decimals and Percents",
   "q": "Coach Diaz has 20 balls in the gym. 9 are soccer balls, 6 are basketballs, and the rest are volleyballs. Which number represents the part of the balls that are volleyballs?",
   "choices": {
@@ -415,7 +415,7 @@
  },
  {
   "n": 19,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Matching Stories to Equations",
   "q": "Ms. Ortiz covers a bulletin board that is 72 inches wide and 54 inches tall with paper pieces. Each paper piece is 9 inches wide and 6 inches tall. The pieces do not overlap and leave no gaps. How many paper pieces does she use?",
   "choices": {
@@ -438,7 +438,7 @@
  },
  {
   "n": 20,
-  "tier": "Medium",
+  "tier": "Hard",
   "topic": "Comparing & Ordering Fractions & Decimals",
   "q": "Nina's ribbon is <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> yard long. Tom's ribbon is longer than Nina's. Which measurement could be the length of Tom's ribbon?",
   "choices": {
@@ -687,6 +687,29 @@
    "A": "Divided the perimeter by the length (32 &divide; 16)",
    "C": "Stopped early: 8 is the side of the square (her answer on the real one)",
    "D": "Stopped early: 64 is the area"
+  }
+ },
+ {
+  "n": 31,
+  "tier": "Hard",
+  "topic": "Equivalent Fractions Decimals and Percents",
+  "q": "What is the sum of 3.8 + 2.6?",
+  "choices": {
+   "A": "6<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>",
+   "B": "6<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">5</span></span>",
+   "C": "6<span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">5</span></span>",
+   "D": "5<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">5</span></span>"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the sum as a mixed number.</i> 3.8 + 2.6 = 6.4. The 0.4 means 4 tenths: 4/10 = 2/5. So the sum is 6 and 2/5. <br>Wrong choices: <b>D</b>: Forgot to carry: 0.8 + 0.6 = 1.4, so the whole number goes up by 1 (5.4 instead of 6.4) &middot; <b>A</b>: Simplified 4/10 wrong (4/10 = 2/5, not 1/5) &middot; <b>C</b>: Kept the 4 on top: 0.4 is 4 TENTHS = 4/10 = 2/5, not 4/5",
+  "ref": "Topic: Equivalent Fractions Decimals and Percents &middot; Built on: WTE MA #22 (last third, 64.5% right; her result: x (picked 4 2/5)) &middot; Her record: o o x o x &middot; 5/26 &middot; last done 12/2 (QR13 #17) &middot; last wrong 12/2 (QR13 #17) &middot; Compared with the real one: Same as the real one she missed (2.9 + 1.7 = 4 3/5, she picked 4 2/5): add two decimals with a carry, then write the tenths as a fraction in lowest terms",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "tags": {
+   "D": "Forgot to carry: 0.8 + 0.6 = 1.4, so the whole number goes up by 1 (5.4 instead of 6.4)",
+   "A": "Simplified 4/10 wrong (4/10 = 2/5, not 1/5)",
+   "C": "Kept the 4 on top: 0.4 is 4 TENTHS = 4/10 = 2/5, not 4/5"
   }
  }
 ]

@@ -4267,7 +4267,7 @@
    "set_no": 8,
    "built": "2026-12-04",
    "builder": "speed-tools/build_ma8.py",
-   "minutes": 30,
+   "minutes": 35,
    "planned_for": "2026-12-04",
    "topics": [
     "Solving for Subsets in a Venn Diagram",
@@ -4299,13 +4299,14 @@
     "Matching Stories to Equations",
     "Percent Word Problems",
     "Volume of Solids",
-    "Finding Area/Perimeter of Rectangle, given Length & Width"
+    "Finding Area/Perimeter of Rectangle, given Length & Width",
+    "Equivalent Fractions Decimals and Percents"
    ],
-   "answers": "DCBCADACDADCABCDBBDDAACCBBACAB",
+   "answers": "DCBCADACDADCABCDBBDDAACCBBACABB",
    "built_on_by_problem": {
     "1": "WTE QR #10 (first third, 84.8%, her x (picked a blue square))",
     "2": "Lower 3 MA #21 (last third, 80.0%, her x)",
-    "3": "Official MA #22 (last third, 76.7%, her o)",
+    "3": "Lower 1 MA #29 (last third, 39.1%, her x (picked 1,420))",
     "4": "Lower 6 MA #26 (last third, 75.1%, her o)",
     "5": "Lower 6 MA #28 (last third, 74.6%, her x)",
     "6": "Lower 6 MA #28 (last third, 74.6%, her x)",
@@ -4332,7 +4333,8 @@
     "27": "Lower 3 QR #37 (last third, 48.0%, her x)",
     "28": "Lower 4 QR #37 (last third, 47.3%, her o)",
     "29": "Lower 1 QR #36 (last third, 37.2%, her x)",
-    "30": "Lower 1 MA #30 (last third, 35.9%, her x)"
+    "30": "Lower 1 MA #30 (last third, 35.9%, her x)",
+    "31": "WTE MA #22 (last third, 64.5%, her x (picked 4 2/5))"
    },
    "records_by_problem": {
     "1": "x o o o &middot; 1/4 &middot; last done 11/1 (Lower 5 QR #3) &middot; last wrong 9/5 (WTE QR #10)",
@@ -4364,12 +4366,13 @@
     "27": "o x o o x &middot; 7/26 &middot; last done 12/2 (QR13 #18) &middot; last wrong 12/2 (QR13 #18)",
     "28": "o x o o x &middot; 7/15 &middot; last done 12/2 (QR13 #30) &middot; last wrong 12/2 (QR13 #30)",
     "29": "x o o o x &middot; 3/9 &middot; last done 12/2 (QR13 #34) &middot; last wrong 12/2 (QR13 #34)",
-    "30": "x o o o x &middot; 7/23 &middot; last done 12/2 (QR13 #35) &middot; last wrong 12/2 (QR13 #35)"
+    "30": "x o o o x &middot; 7/23 &middot; last done 12/2 (QR13 #35) &middot; last wrong 12/2 (QR13 #35)",
+    "31": "o o x o x &middot; 5/26 &middot; last done 12/2 (QR13 #17) &middot; last wrong 12/2 (QR13 #17)"
    },
    "difficulty_vs_original": {
     "1": "Same format as the real one she missed (two circles labeled with \"or\", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise \"States that start with M\" but not 5 letters",
     "2": "Same as the real one she missed (1, 3, 9, 27: sixth), times 4 instead of times 3 (QR12 #1 used 2, 6, 18, 54)",
-    "3": "Same idea as the real one (Kwai and 5 friends = 6); here \"and her 7 friends\" hides the 8, and two choices pass the test for 4 but not 8",
+    "3": "Same build as the real one she missed (Lillian and 7 other students = 8 people, which total divides by 8); here two choices pass the test for 4 but not 8, and one divides by 7 (forgot Mia)",
     "4": "Same format as the real one (rolled four times, asks the first roll). Counting 3 outcomes is the same level as the \"even number\" follow-up exercise (6-sided cube rolled four times); traps are the real ones (times or divided by the number of rolls)",
     "5": "Same as the real one she missed (20% = $3); 15% is a harder percent to scale up",
     "6": "Percent idea from the real one, with the \"decreased by\" wording she reads as subtract 0.15 (QR8, MA3, QR13 #3)",
@@ -4396,7 +4399,8 @@
     "27": "Harder than the real one she missed (one step, cost &divide; people): a second cost that is NOT shared",
     "28": "Same three-step build as QR13 #30 (she stopped at the second step); 30%, a percent she has missed before",
     "29": "Same as the real one she missed (an expression); one height must be found first, the step she skipped on QR13 #34",
-    "30": "Same direction and steps as the real one she missed (perimeter &rarr; side &rarr; area &rarr; other side); asks the width this time. No square root (QR13 #35 needed one)"
+    "30": "Same direction and steps as the real one she missed (perimeter &rarr; side &rarr; area &rarr; other side); asks the width this time. No square root (QR13 #35 needed one)",
+    "31": "Same as the real one she missed (2.9 + 1.7 = 4 3/5, she picked 4 2/5): add two decimals with a carry, then write the tenths as a fraction in lowest terms"
    },
    "choice_tags": {
     "1": {
@@ -4548,6 +4552,11 @@
      "A": "Divided the perimeter by the length (32 &divide; 16)",
      "C": "Stopped early: 8 is the side of the square (her answer on the real one)",
      "D": "Stopped early: 64 is the area"
+    },
+    "31": {
+     "D": "Forgot to carry: 0.8 + 0.6 = 1.4, so the whole number goes up by 1 (5.4 instead of 6.4)",
+     "A": "Simplified 4/10 wrong (4/10 = 2/5, not 1/5)",
+     "C": "Kept the 4 on top: 0.4 is 4 TENTHS = 4/10 = 2/5, not 4/5"
     }
    },
    "notes": "Parent plan 12/4 after the QR13 review: topics not secured + real last-third topics she did well on but has not practiced for weeks (money estimate 10/21, missing side 10/25, coordinates/square 11/1, Venn 11/1, mixed numbers 11/8, independent events 11/8, multiples 11/15). Secure topics left out (probability of 1 event, shapes, ratios, pictographs, no-remainder, perimeter, equations, bar graph compare, remaining fractions, patterns in tables, number lines, total cost, classification). Counting in the real \"between\" format (#20) plus the parent variant first end remainder / last end divides (#21). Harder only with real-test steps: no square roots (#30 follows Lower 1 MA #30 direction).",
@@ -4558,7 +4567,8 @@
    "change_4_before_taken_2026-12-04": "Parent: every ref must be a REAL practice-test problem she missed or a hard one (our-set misses only inform traps). Digits now built on Official QR #36 (her real miss, 57%: 6 digits, even, largest; asks tens); range on Lower 1 QR #21 (56.8%, week table, near-twin max); estimate on Lower 6 QR #36 (her real miss, 60/13x152 type: 75/16x142, same four ranges); \"decreased by\" adds 552 (went up). Pattern, discount, cubes unchanged: already on her real misses.",
    "change_5_before_taken_2026-12-04": "Parent: median problem too easy. Replaced the plain median bar graph (Lower 4 MA #24, 84.9%) with the statement format of WTE QR #29 (57.4%, real) that she missed on our QR13 #21: 5-student bar graph, mean 24.2 not whole (\"between 24 and 25\"), close-but-false range, median-vs-mean, combined-total statements. QR-native format used in MA at parent request.",
    "change_6_before_taken_2026-12-04": "Parent asked for input/output (5/17 wrong incl. real misses Lower 1 MA #5, Lower 6 MA #13; dropped since 11/17 only because IO is never in a real last third). Slot #12 (perimeter->area refresh, 0/3) replaced by an IO built on Official MA #19 (61.6%): multiples of 3 only, divide by 3 then add 2, find the INPUT for 14 (=36); traps one-row rule (32), one step only (42, 12). Order frozen; other slots unchanged.",
-   "change_7_before_taken_2026-12-04": "Parent: #14 counting now \"between 43 and 96\" (last end divides, shortcut trap 9); old #15 (38-72, duplicate) replaced by A = Lower 6 MA #30 total cost with matching (her real miss, stopped before the match); #13 equilateral (0/4 refresh) replaced by B = Lower 2 MA #30 triangle-area statements (her real miss, 32.1%); #11 perimeter equation (0/4 refresh) replaced by C = Lower 2 MA #27 estimating decimal sums (her real miss, 55.3%). Other slots unchanged (order frozen); answer letters re-balanced."
+   "change_7_before_taken_2026-12-04": "Parent: #14 counting now \"between 43 and 96\" (last end divides, shortcut trap 9); old #15 (38-72, duplicate) replaced by A = Lower 6 MA #30 total cost with matching (her real miss, stopped before the match); #13 equilateral (0/4 refresh) replaced by B = Lower 2 MA #30 triangle-area statements (her real miss, 32.1%); #11 perimeter equation (0/4 refresh) replaced by C = Lower 2 MA #27 estimating decimal sums (her real miss, 55.3%). Other slots unchanged (order frozen); answer letters re-balanced.",
+   "change_8_before_taken_2026-12-04": "Parent: keep #8 coordinates; add #31 on WTE MA #22 (her real miss, 64.5%: 2.9 + 1.7 as a mixed number) with new numbers 3.8 + 2.6 = 6 2/5; timer 35 min for 31 problems. #3 re-credited to Lower 1 MA #29 (Lillian and 7 other students, her real miss, 39.1%). Option 4 (statistical question) and option 1 (prime x odd product) left out: 3+ rights in a row since the miss (verified)."
   }
  ],
  "ma_notes": {

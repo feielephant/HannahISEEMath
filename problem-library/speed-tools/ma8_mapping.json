@@ -19,9 +19,9 @@
  },
  "3": {
   "topic": "Identifying Multiples",
-  "built_on": "Official MA #22 (last third, 76.7%, her o)",
+  "built_on": "Lower 1 MA #29 (last third, 39.1%, her x (picked 1,420))",
   "last5": "o o o &middot; 0/3 &middot; last done 11/15 (Official MA #22) &middot; last wrong never",
-  "vs_latest": "Same idea as the real one (Kwai and 5 friends = 6); here \"and her 7 friends\" hides the 8, and two choices pass the test for 4 but not 8",
+  "vs_latest": "Same build as the real one she missed (Lillian and 7 other students = 8 people, which total divides by 8); here two choices pass the test for 4 but not 8, and one divides by 7 (forgot Mia)",
   "asks": "a total that 8 people can share equally",
   "stop_early": []
  },
@@ -262,5 +262,13 @@
    "C",
    "D"
   ]
+ },
+ "31": {
+  "topic": "Equivalent Fractions Decimals and Percents",
+  "built_on": "WTE MA #22 (last third, 64.5%, her x (picked 4 2/5))",
+  "last5": "o o x o x &middot; 5/26 &middot; last done 12/2 (QR13 #17) &middot; last wrong 12/2 (QR13 #17)",
+  "vs_latest": "Same as the real one she missed (2.9 + 1.7 = 4 3/5, she picked 4 2/5): add two decimals with a carry, then write the tenths as a fraction in lowest terms",
+  "asks": "the sum as a mixed number",
+  "stop_early": []
  }
 }

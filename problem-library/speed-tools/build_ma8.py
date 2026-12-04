@@ -117,13 +117,13 @@ add('Solving for Subsets in a Venn Diagram', 'WTE QR #10', 'first', 84.8, 'x (pi
     'Same format as the real one she missed (two circles labeled with "or", which shape is in the shaded part); the shading is the left circle NOT including the overlap, like the library exercise "States that start with M" but not 5 letters', free=True)
 
 
-add('Identifying Multiples', 'Official MA #22', 'last', 76.7, 'o', REC['MULTID'],
+add('Identifying Multiples', 'Lower 1 MA #29', 'last', 39.1, 'x (picked 1,420)', REC['MULTID'],
     'Mia and her 7 friends each have the same number of stickers. Which number could be the total number of stickers Mia and her friends have?',
     ['1,407', '2,016', '3,012', '4,004'], '2,016',
     {'1,407': 'Used 7 people: forgot to count Mia (1,407 &divide; 7 = 201)', '3,012': 'Divisible by 4 but not by 8', '4,004': 'Divisible by 4 but not by 8'},
     'a total that 8 people can share equally',
     'Mia + 7 friends = 8 people, so the total must divide by 8 with no remainder. 2,016 &divide; 8 = 252. The others: 1,407 &divide; 8, 3,012 &divide; 8 and 4,004 &divide; 8 all leave a remainder.',
-    'Same idea as the real one (Kwai and 5 friends = 6); here "and her 7 friends" hides the 8, and two choices pass the test for 4 but not 8')
+    'Same build as the real one she missed (Lillian and 7 other students = 8 people, which total divides by 8); here two choices pass the test for 4 but not 8, and one divides by 7 (forgot Mia)')
 assert 2016 % 8 == 0 and 1407 % 7 == 0 and all(x % 8 for x in (1407, 3012, 4004)) and 3012 % 4 == 0 and 4004 % 4 == 0
 
 add('Probability (simple, equally likely outcomes)', 'Lower 6 MA #26', 'last', 75.1, 'o', REC['PROB'],
@@ -436,6 +436,15 @@ add('Shape Construction & Symmetry in 2-D Figures', 'Lower 5 QR #29', 'last', 70
     'The middle tile\'s black square is at the LEFT middle, so the line of symmetry goes straight across (left to right). The top row mirrors the bottom row. The missing top-right tile is the bottom-right tile flipped top to bottom: its diagonal goes the other way and its black square moves from the bottom corner to the top corner.',
     'Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)', free=True)
 
+add('Equivalent Fractions Decimals and Percents', 'WTE MA #22', 'last', 64.5, 'x (picked 4 2/5)', REC['EFDP'],
+    'What is the sum of 3.8 + 2.6?',
+    ['5' + frac(2, 5), '6' + frac(1, 5), '6' + frac(2, 5), '6' + frac(4, 5)], '6' + frac(2, 5),
+    {'5' + frac(2, 5): 'Forgot to carry: 0.8 + 0.6 = 1.4, so the whole number goes up by 1 (5.4 instead of 6.4)', '6' + frac(1, 5): 'Simplified 4/10 wrong (4/10 = 2/5, not 1/5)', '6' + frac(4, 5): 'Kept the 4 on top: 0.4 is 4 TENTHS = 4/10 = 2/5, not 4/5'},
+    'the sum as a mixed number',
+    '3.8 + 2.6 = 6.4. The 0.4 means 4 tenths: 4/10 = 2/5. So the sum is 6 and 2/5.',
+    'Same as the real one she missed (2.9 + 1.7 = 4 3/5, she picked 4 2/5): add two decimals with a carry, then write the tenths as a fraction in lowest terms', free=True)
+assert abs(3.8 + 2.6 - 6.4) < 1e-9 and F(4, 10) == F(2, 5)
+
 def cgrid():
     c, n, o = 26, 6, 16
     W = o*2 + 2*n*c; cx = o + n*c; cy = o + n*c
@@ -454,7 +463,7 @@ def cgrid():
 FIG = {'GRID': cgrid(), 'BARS': bars(), 'TSHAPES': tshapes()}
 for p in P:
     if p['diagram'] in FIG: p['diagram'] = FIG[p['diagram']]
-assert len(P) == 30, len(P)
+assert len(P) == 31, len(P)
 
 # ======================= order: by the real problem's % right, high to low (hard last, like the real test) =======================
 # Order FROZEN 2026-12-04 (parent: every problem is hard, so order does not matter; keep numbers stable).
@@ -464,7 +473,7 @@ _slot = {(o['ref'], o['topic'], o['occurrence']): o['n'] for o in ORDER}
 _occ = {}
 for p in P:
     k = (p['ref'], p['topic']); _occ[k] = _occ.get(k, 0) + 1; p['_key'] = k + (_occ[k],)
-assert len(_slot) == 30 == len(P)
+assert len(_slot) == 31 == len(P)
 missing = [p['_key'] for p in P if p['_key'] not in _slot]
 assert not missing, f'new problem needs a slot in ma8_order.json: {missing}'
 P.sort(key=lambda p: _slot[p['_key']])
@@ -479,7 +488,7 @@ for i, p in enumerate(P):
     cnt[p['correct']] += 1
 cnt = Counter(p['correct'] for p in P)
 seq = ''.join(p['correct'] for p in P)
-assert not [i for i in range(28) if seq[i] == seq[i+1] == seq[i+2]], seq
+assert not [i for i in range(len(seq) - 2) if seq[i] == seq[i+1] == seq[i+2]], seq
 assert max(cnt.values()) - min(cnt.values()) <= 3, (cnt, seq)
 for p in P:
     if re.search(r'shown|the graph|the grid|the figure|the pattern|the list|the design', p['q'], re.I):
@@ -487,7 +496,7 @@ for p in P:
 out = []
 for n, p in enumerate(P, 1):
     tagline = ' &middot; '.join(f'<b>{"ABCD"[p["ch"].index(c)]}</b>: {v}' for c, v in p['tags'].items())
-    out.append({'n': n, 'tier': 'Hard' if n > 20 else 'Medium', 'topic': p['topic'], 'q': p['q'], 'choices': dict(zip('ABCD', p['ch'])), 'correct': p['correct'],
+    out.append({'n': n, 'tier': 'Hard', 'topic': p['topic'], 'q': p['q'], 'choices': dict(zip('ABCD', p['ch'])), 'correct': p['correct'],
                 'key': f'<b>Answer: {p["correct"]}.</b> <i>The question asks for: {p["asks"]}.</i> {p["key"]} <br>Wrong choices: {tagline}',
                 'ref': f'Topic: {p["topic"]} &middot; Built on: {p["ref"]} ({p["third"]} third, {p["pct"]}% right; her result: {p["her"]}) &middot; Her record: {p["record"]} &middot; Compared with the real one: {p["vs"]}',
                 'diagram': p['diagram'], 'gid': None, 'ma_idx': None, 'tags': {"ABCD"[p['ch'].index(c)]: v for c, v in p['tags'].items()}})
