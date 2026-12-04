@@ -4281,7 +4281,7 @@
     "Shape Construction & Symmetry in 2-D Figures",
     "Estimating Multiplication & Division",
     "Finding Missing Side Length",
-    "Finding Area/Perimeter of Rectangle, given Length & Width",
+    "Input Output Tables",
     "Equilateral Triangles",
     "Counting Multiples within a Range",
     "Counting Multiples within a Range",
@@ -4314,7 +4314,7 @@
     "9": "Lower 5 QR #29 (last third, 70.5%, her x)",
     "10": "Official MA #28 (last third, 70.3%, her o)",
     "11": "Lower 4 MA #29 (last third, 67.8%, her o)",
-    "12": "Lower 6 MA #29 (last third, 67.6%, her o)",
+    "12": "Official MA #19 (middle third, 61.6%, her o (real misses on this topic: Lower 1 MA #5, Lower 6 MA #13))",
     "13": "Official MA #30 (last third, 66.1%, her o)",
     "14": "Lower 5 MA #29 (last third, 63.7%, her x)",
     "15": "Lower 5 MA #29 (last third, 63.7%, her x)",
@@ -4346,7 +4346,7 @@
     "9": "x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19)",
     "10": "o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
     "11": "o o o o &middot; 0/4 &middot; last done 10/25 (QR7 #22) &middot; last wrong never",
-    "12": "o o o &middot; 0/3 &middot; last done 11/8 (Lower 6 MA #29) &middot; last wrong never",
+    "12": "x o o o o &middot; 5/17 &middot; last done 11/17 (QR11 #6) &middot; last wrong 11/10 (QR10 #5)",
     "13": "o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never",
     "14": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
     "15": "x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
@@ -4378,7 +4378,7 @@
     "9": "Same as the real one she missed (horizontal line, X of five tiles); the missing tile is top-right this time (MA7 #19 and QR13 #5 were vertical, bottom-left)",
     "10": "Same as the real one (about 2/5 of 19); a fraction with a 3 on top, so 1/8 is a stop-early choice",
     "11": "Same as the real one, asks for the length instead of the width",
-    "12": "Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices",
+    "12": "Same build as the real one (only certain inputs, two-step rule, find the INPUT; there: even inputs, &divide; 2 + 1); the one-row trap matches her real misses (Lower 6 MA #13: used a number from one row)",
     "13": "Same as the real one (three 25 ft sides, all three angles); asks one angle",
     "14": "The real format: \"between\", and neither end number divides (the real one: 65 to 85 by 3, which she missed)",
     "15": "Parent variant of the real one: the first end leaves a remainder and the last end divides, so she has to decide from the word \"between\" whether 72 counts",
@@ -4455,9 +4455,9 @@
      "D": "Took away only one width"
     },
     "12": {
-     "C": "Stopped early: 4 inches is the width",
-     "D": "Stopped early: 26 &minus; 18 = 8 is both widths together",
-     "B": "Multiplied the length by the perimeter"
+     "C": "Stopped early: only undid the + 2 (14 &minus; 2 = 12)",
+     "D": "Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one)",
+     "B": "Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2"
     },
     "13": {
      "A": "Copied the side length (27% picked this trap on the real one)",
@@ -4556,7 +4556,8 @@
    "change_2_before_taken_2026-12-04": "Parent: refresh problems must have a hard real original or one she missed. Removed money estimate (90.6%, 7/7), square perimeter->area (78.6%, 5/5), whole-number multiply (74.7%). Added Lower 1 MA #27 next shape (50.9%, her miss, T-shapes +3, sixth), Official MA #30 equilateral (66.1%, side-length trap), Lower 5 QR #29 symmetry (her miss; horizontal line, missing top-right).",
    "change_3_before_taken_2026-12-04": "Parent: Venn must match her actual miss. Survey list (Lower 2 MA #23, she got right) replaced by an original in the WTE QR #10 format she missed (\"or\" labels, which shape is in the shaded part), new colors, with a NOT trap: shaded = left circle NOT including the overlap. Choices: overlap item (NOT trap), other-circle item (her WTE #10 pick type), neither item.",
    "change_4_before_taken_2026-12-04": "Parent: every ref must be a REAL practice-test problem she missed or a hard one (our-set misses only inform traps). Digits now built on Official QR #36 (her real miss, 57%: 6 digits, even, largest; asks tens); range on Lower 1 QR #21 (56.8%, week table, near-twin max); estimate on Lower 6 QR #36 (her real miss, 60/13x152 type: 75/16x142, same four ranges); \"decreased by\" adds 552 (went up). Pattern, discount, cubes unchanged: already on her real misses.",
-   "change_5_before_taken_2026-12-04": "Parent: median problem too easy. Replaced the plain median bar graph (Lower 4 MA #24, 84.9%) with the statement format of WTE QR #29 (57.4%, real) that she missed on our QR13 #21: 5-student bar graph, mean 24.2 not whole (\"between 24 and 25\"), close-but-false range, median-vs-mean, combined-total statements. QR-native format used in MA at parent request."
+   "change_5_before_taken_2026-12-04": "Parent: median problem too easy. Replaced the plain median bar graph (Lower 4 MA #24, 84.9%) with the statement format of WTE QR #29 (57.4%, real) that she missed on our QR13 #21: 5-student bar graph, mean 24.2 not whole (\"between 24 and 25\"), close-but-false range, median-vs-mean, combined-total statements. QR-native format used in MA at parent request.",
+   "change_6_before_taken_2026-12-04": "Parent asked for input/output (5/17 wrong incl. real misses Lower 1 MA #5, Lower 6 MA #13; dropped since 11/17 only because IO is never in a real last third). Slot #12 (perimeter->area refresh, 0/3) replaced by an IO built on Official MA #19 (61.6%): multiples of 3 only, divide by 3 then add 2, find the INPUT for 14 (=36); traps one-row rule (32), one step only (42, 12). Order frozen; other slots unchanged."
   }
  ],
  "ma_notes": {

@@ -255,24 +255,24 @@
  {
   "n": 12,
   "tier": "Medium",
-  "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
-  "q": "A rectangle has a length of 9 inches and a perimeter of 26 inches. What is the area of the rectangle? (A = <i>l</i> &times; <i>w</i>)",
+  "topic": "Input Output Tables",
+  "q": "The number machine only accepts multiples of 3 as input. It performs the same operations on each input number to create an output number.<div style=\"margin:8px 0\"><div style=\"font-weight:600;margin-bottom:4px\">NUMBER MACHINE</div><table class=\"data\"><tr><th>Input</th><th>Output</th></tr><tr><td>30</td><td>12</td></tr><tr><td>27</td><td>11</td></tr><tr><td>18</td><td>8</td></tr><tr><td>12</td><td>6</td></tr><tr><td>6</td><td>4</td></tr></table></div>Which input number creates an output of 14?",
   "choices": {
-   "A": "36 square inches",
-   "B": "234 square inches",
-   "C": "4 square inches",
-   "D": "8 square inches"
+   "A": "36",
+   "B": "42",
+   "C": "12",
+   "D": "32"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the AREA.</i> Two lengths: 2 &times; 9 = 18. Two widths: 26 &minus; 18 = 8, so one width is 4. Area = 9 &times; 4 = 36 square inches. <br>Wrong choices: <b>C</b>: Stopped early: 4 inches is the width &middot; <b>D</b>: Stopped early: 26 &minus; 18 = 8 is both widths together &middot; <b>B</b>: Multiplied the length by the perimeter",
-  "ref": "Topic: Finding Area/Perimeter of Rectangle, given Length & Width &middot; Built on: Lower 6 MA #29 (last third, 67.6% right; her result: o) &middot; Her record: o o o &middot; 0/3 &middot; last done 11/8 (Lower 6 MA #29) &middot; last wrong never &middot; Compared with the real one: Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the INPUT for an output of 14.</i> Check a rule against EVERY row: divide by 3, then add 2. 30 &divide; 3 + 2 = 12, 27 &divide; 3 + 2 = 11, 18 &divide; 3 + 2 = 8, 12 &divide; 3 + 2 = 6, 6 &divide; 3 + 2 = 4. Work backward from 14: take away 2 (12), then multiply by 3: 36. Check: 36 &divide; 3 + 2 = 14. <br>Wrong choices: <b>C</b>: Stopped early: only undid the + 2 (14 &minus; 2 = 12) &middot; <b>D</b>: Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one) &middot; <b>B</b>: Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2",
+  "ref": "Topic: Input Output Tables &middot; Built on: Official MA #19 (middle third, 61.6% right; her result: o (real misses on this topic: Lower 1 MA #5, Lower 6 MA #13)) &middot; Her record: x o o o o &middot; 5/17 &middot; last done 11/17 (QR11 #6) &middot; last wrong 11/10 (QR10 #5) &middot; Compared with the real one: Same build as the real one (only certain inputs, two-step rule, find the INPUT; there: even inputs, &divide; 2 + 1); the one-row trap matches her real misses (Lower 6 MA #13: used a number from one row)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "tags": {
-   "C": "Stopped early: 4 inches is the width",
-   "D": "Stopped early: 26 &minus; 18 = 8 is both widths together",
-   "B": "Multiplied the length by the perimeter"
+   "C": "Stopped early: only undid the + 2 (14 &minus; 2 = 12)",
+   "D": "Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one)",
+   "B": "Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2"
   }
  },
  {

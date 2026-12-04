@@ -153,14 +153,17 @@ add('Finding Missing Side Length', 'Lower 4 MA #29', 'last', 67.8, 'o', REC['MSI
     'Same as the real one, asks for the length instead of the width')
 assert 2 * 26 + 2 * 17 == 86
 
-add('Finding Area/Perimeter of Rectangle, given Length & Width', 'Lower 6 MA #29', 'last', 67.6, 'o', REC['MSIDEA'],
-    'A rectangle has a length of 9 inches and a perimeter of 26 inches. What is the area of the rectangle? (A = <i>l</i> &times; <i>w</i>)',
-    ['4 square inches', '8 square inches', '36 square inches', '234 square inches'], '36 square inches',
-    {'4 square inches': 'Stopped early: 4 inches is the width', '8 square inches': 'Stopped early: 26 &minus; 18 = 8 is both widths together', '234 square inches': 'Multiplied the length by the perimeter'},
-    'the AREA',
-    'Two lengths: 2 &times; 9 = 18. Two widths: 26 &minus; 18 = 8, so one width is 4. Area = 9 &times; 4 = 36 square inches.',
-    'Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices', free=True)
-assert (26 - 18) // 2 == 4 and 9 * 4 == 36 and 9 * 26 == 234
+IO = [(30, 12), (27, 11), (18, 8), (12, 6), (6, 4)]
+assert all(i // 3 + 2 == o and i % 3 == 0 for i, o in IO)
+add('Input Output Tables', 'Official MA #19', 'middle', 61.6, 'o (real misses on this topic: Lower 1 MA #5, Lower 6 MA #13)', REC['IO'],
+    'The number machine only accepts multiples of 3 as input. It performs the same operations on each input number to create an output number.<div style="margin:8px 0">' + table(['Input', 'Output'], IO, 'NUMBER MACHINE') + '</div>Which input number creates an output of 14?',
+    ['12', '32', '36', '42'], '36',
+    {'12': 'Stopped early: only undid the + 2 (14 &minus; 2 = 12)', '32': 'Found the rule from ONE row (30 &rarr; 12 looks like &minus; 18), so 14 + 18 = 32; it does not work for the other rows (her rule-from-one-row habit; 20.5% picked this trap on the real one)', '42': 'Undid only the &divide; 3 (14 &times; 3 = 42) and skipped the + 2'},
+    'the INPUT for an output of 14',
+    'Check a rule against EVERY row: divide by 3, then add 2. 30 &divide; 3 + 2 = 12, 27 &divide; 3 + 2 = 11, 18 &divide; 3 + 2 = 8, 12 &divide; 3 + 2 = 6, 6 &divide; 3 + 2 = 4. Work backward from 14: take away 2 (12), then multiply by 3: 36. Check: 36 &divide; 3 + 2 = 14.',
+    'Same build as the real one (only certain inputs, two-step rule, find the INPUT; there: even inputs, &divide; 2 + 1); the one-row trap matches her real misses (Lower 6 MA #13: used a number from one row)', free=True)
+assert (14 - 2) * 3 == 36 and 36 // 3 + 2 == 14 and 30 - 12 == 18 and 14 + 18 == 32 and 14 * 3 == 42
+assert not (32 % 3 == 0 and 32 // 3 + 2 == 14) and not (42 // 3 + 2 == 14) and not (12 // 3 + 2 == 14)
 
 # ======================= not secured =======================
 add('Value of Digits', 'Official QR #36', 'last', 57.0, 'x (picked 9)', REC['DIGIT'],

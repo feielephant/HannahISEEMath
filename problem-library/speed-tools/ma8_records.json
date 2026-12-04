@@ -28,5 +28,6 @@
 "RECT": "x o o o x &middot; 7/23 &middot; last done 12/2 (QR13 #35) &middot; last wrong 12/2 (QR13 #35)",
 "NEXT": "o o o o o &middot; 1/13 &middot; last done 11/15 (Official QR #38) &middot; last wrong 8/30 (Lower 1 MA #27)",
 "EQUI": "o o o o &middot; 0/4 &middot; last done 11/15 (Official MA #30) &middot; last wrong never",
-"SYM": "x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19)"
+"SYM": "x x o o o &middot; 3/16 &middot; last done 12/2 (QR13 #5) &middot; last wrong 11/29 (MA7 #19)",
+"IO": "x o o o o &middot; 5/17 &middot; last done 11/17 (QR11 #6) &middot; last wrong 11/10 (QR10 #5)"
 }

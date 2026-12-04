@@ -94,14 +94,13 @@
   "stop_early": []
  },
  "12": {
-  "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
-  "built_on": "Lower 6 MA #29 (last third, 67.6%, her o)",
-  "last5": "o o o &middot; 0/3 &middot; last done 11/8 (Lower 6 MA #29) &middot; last wrong never",
-  "vs_latest": "Same build as the real one (length 2, perimeter 6); larger numbers and two stop-early choices",
-  "asks": "the AREA",
+  "topic": "Input Output Tables",
+  "built_on": "Official MA #19 (middle third, 61.6%, her o (real misses on this topic: Lower 1 MA #5, Lower 6 MA #13))",
+  "last5": "x o o o o &middot; 5/17 &middot; last done 11/17 (QR11 #6) &middot; last wrong 11/10 (QR10 #5)",
+  "vs_latest": "Same build as the real one (only certain inputs, two-step rule, find the INPUT; there: even inputs, &divide; 2 + 1); the one-row trap matches her real misses (Lower 6 MA #13: used a number from one row)",
+  "asks": "the INPUT for an output of 14",
   "stop_early": [
-   "C",
-   "D"
+   "C"
   ]
  },
  "13": {
