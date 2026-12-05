@@ -6122,8 +6122,8 @@
      "A": "Doubled the $12"
     },
     "9": {
-     "C": "Her shortcut 120 &divide; 8 &minus; 50 &divide; 8 = 15 &minus; 6 counts 120, but 120 is not BETWEEN 50 and 120",
-     "A": "Left out the first multiple, 56",
+     "A": "Left out 120, as if it said \"between\": \"from 50 to 120\" includes 120",
+     "C": "Counted 48 too: 48 is less than 50, so it is not in the list",
      "D": "Stopped early: 15 is 120 &divide; 8, only the last end"
     },
     "10": {
@@ -6143,7 +6143,8 @@
     }
    },
    "note": "Parent request 12/4 after MA8 25/31: short quiz on the 6 missed topics, 2 each, new numbers.",
-   "published_commit": "a08d18ceb0554bed3fee539394d94ecc18090f82"
+   "published_commit": "a08d18ceb0554bed3fee539394d94ecc18090f82",
+   "change_1_before_taken_2026-12-05": "#9 counting multiples: \"between 50 and 120\" -> \"from 50 to 120\" (includes 120, answer 9), so #3 and #9 test both wordings (parent request)"
   }
  ]
 }

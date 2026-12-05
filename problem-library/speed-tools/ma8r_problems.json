@@ -171,20 +171,20 @@
   "n": 9,
   "tier": "Hard",
   "topic": "Counting Multiples within a Range",
-  "q": "How many numbers between 50 and 120 are divisible by 8?",
+  "q": "How many numbers from 50 to 120 are divisible by 8?",
   "choices": {
-   "A": "7",
-   "B": "8",
-   "C": "9",
+   "A": "8",
+   "B": "9",
+   "C": "10",
    "D": "15"
   },
   "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: how many numbers.</i> 50 is not a multiple of 8, so start at 56 (8 &times; 7). 120 is 8 &times; 15, but \"between\" leaves out 120, so the last one is 112 (8 &times; 14). From 7 to 14 is 14 &minus; 7 + 1 = 8 numbers. <br>Wrong choices: <b>A</b>: Left out the first multiple, 56 &middot; <b>C</b>: Her shortcut 120 &divide; 8 &minus; 50 &divide; 8 = 15 &minus; 6 counts 120, but 120 is not BETWEEN 50 and 120 &middot; <b>D</b>: Stopped early: 15 is 120 &divide; 8, only the last end",
+  "key": "<b>Answer: B.</b> <i>The question asks for: how many numbers.</i> 50 is not a multiple of 8, so start at 56 (8 &times; 7). \"From 50 to 120\" includes 120, and 120 = 8 &times; 15, so the last one is 120. From 7 to 15 is 15 &minus; 7 + 1 = 9 numbers. <br>Wrong choices: <b>A</b>: Left out 120, as if it said \"between\": \"from 50 to 120\" includes 120 &middot; <b>C</b>: Counted 48 too: 48 is less than 50, so it is not in the list &middot; <b>D</b>: Stopped early: 15 is 120 &divide; 8, only the last end",
   "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7%, her x) &middot; Her MA8 miss: #14 &middot; Her record before MA8: x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
   "diagram": null,
   "tags": {
-   "C": "Her shortcut 120 &divide; 8 &minus; 50 &divide; 8 = 15 &minus; 6 counts 120, but 120 is not BETWEEN 50 and 120",
-   "A": "Left out the first multiple, 56",
+   "A": "Left out 120, as if it said \"between\": \"from 50 to 120\" includes 120",
+   "C": "Counted 48 too: 48 is less than 50, so it is not in the list",
    "D": "Stopped early: 15 is 120 &divide; 8, only the last end"
   }
  },

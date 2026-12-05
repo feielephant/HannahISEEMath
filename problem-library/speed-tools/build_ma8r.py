@@ -71,14 +71,14 @@ def C1():  # count multiples (Lower 5 MA #29: between 65 and 85 by 3)
          '7': 'Left out the first multiple, 35', '10': 'Counted 28 and 91 too'},
         'how many numbers', '34 is not a multiple of 7, so start at 35 (7 &times; 5). 91 is 7 &times; 13, but "between 34 and 91" leaves out 91, so the last one is 84 (7 &times; 12). From 5 to 12 is 12 &minus; 5 + 1 = 8 numbers.',
         'Parent variant of the real one (first end leaves a remainder, last end divides), same as MA8 #14 with new numbers', order=[1, 0, 2, 3])
-def C2():
-    L = [k for k in range(51, 120) if k % 8 == 0]
-    assert L[0] == 56 and L[-1] == 112 and len(L) == 8 and 120 % 8 == 0 and 120 // 8 - 50 // 8 == 9
-    add(14, 'How many numbers between 50 and 120 are divisible by 8?', ['7', '8', '9', '15'], '8',
-        {'9': 'Her shortcut 120 &divide; 8 &minus; 50 &divide; 8 = 15 &minus; 6 counts 120, but 120 is not BETWEEN 50 and 120', '7': 'Left out the first multiple, 56',
+def C2():  # parent 12/5: second one INCLUDES the last number ("from ... to")
+    L = [k for k in range(50, 121) if k % 8 == 0]
+    assert L[0] == 56 and L[-1] == 120 and len(L) == 9 and 120 % 8 == 0 and 50 % 8 != 0 and 120 // 8 - 50 // 8 == 9
+    add(14, 'How many numbers from 50 to 120 are divisible by 8?', ['8', '9', '10', '15'], '9',
+        {'8': 'Left out 120, as if it said "between": "from 50 to 120" includes 120', '10': 'Counted 48 too: 48 is less than 50, so it is not in the list',
          '15': 'Stopped early: 15 is 120 &divide; 8, only the last end'},
-        'how many numbers', '50 is not a multiple of 8, so start at 56 (8 &times; 7). 120 is 8 &times; 15, but "between" leaves out 120, so the last one is 112 (8 &times; 14). From 7 to 14 is 14 &minus; 7 + 1 = 8 numbers.',
-        'Same variant as C1 with a different divisor')
+        'how many numbers', '50 is not a multiple of 8, so start at 56 (8 &times; 7). "From 50 to 120" includes 120, and 120 = 8 &times; 15, so the last one is 120. From 7 to 15 is 15 &minus; 7 + 1 = 9 numbers.',
+        'Parent request 12/5: pairs with #3 ("between" leaves out the last number); here "from ... to" keeps it, so she has to decide from the words')
 def D1():  # mixed numbers with borrowing (WTE MA #25: 5 5/8 - 3 3/4)
     a, b = F(37, 4), F(29, 8)
     assert a - b == F(45, 8) and (8 + F(10, 8)) - (3 + 1) == F(21, 4) and (9 - 3) + (F(5, 8) - F(2, 8)) == F(51, 8) and a + b == F(103, 8)
