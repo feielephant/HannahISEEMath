@@ -6143,7 +6143,7 @@
     }
    },
    "note": "Parent request 12/4 after MA8 25/31: short quiz on the 6 missed topics, 2 each, new numbers.",
-   "published_commit": "a08d18ceb0554bed3fee539394d94ecc18090f82",
+   "published_commit": "0c2109fcfa0caa3ea8bf33c9cf0e07690f0c707f",
    "change_1_before_taken_2026-12-05": "#9 counting multiples: \"between 50 and 120\" -> \"from 50 to 120\" (includes 120, answer 9), so #3 and #9 test both wordings (parent request)"
   }
  ]
