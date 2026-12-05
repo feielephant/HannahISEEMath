@@ -4267,7 +4267,7 @@
    "set_no": 8,
    "built": "2026-12-04",
    "builder": "speed-tools/build_ma8.py",
-   "minutes": 35,
+   "minutes": 36,
    "planned_for": "2026-12-04",
    "topics": [
     "Solving for Subsets in a Venn Diagram",
@@ -4568,7 +4568,8 @@
    "change_5_before_taken_2026-12-04": "Parent: median problem too easy. Replaced the plain median bar graph (Lower 4 MA #24, 84.9%) with the statement format of WTE QR #29 (57.4%, real) that she missed on our QR13 #21: 5-student bar graph, mean 24.2 not whole (\"between 24 and 25\"), close-but-false range, median-vs-mean, combined-total statements. QR-native format used in MA at parent request.",
    "change_6_before_taken_2026-12-04": "Parent asked for input/output (5/17 wrong incl. real misses Lower 1 MA #5, Lower 6 MA #13; dropped since 11/17 only because IO is never in a real last third). Slot #12 (perimeter->area refresh, 0/3) replaced by an IO built on Official MA #19 (61.6%): multiples of 3 only, divide by 3 then add 2, find the INPUT for 14 (=36); traps one-row rule (32), one step only (42, 12). Order frozen; other slots unchanged.",
    "change_7_before_taken_2026-12-04": "Parent: #14 counting now \"between 43 and 96\" (last end divides, shortcut trap 9); old #15 (38-72, duplicate) replaced by A = Lower 6 MA #30 total cost with matching (her real miss, stopped before the match); #13 equilateral (0/4 refresh) replaced by B = Lower 2 MA #30 triangle-area statements (her real miss, 32.1%); #11 perimeter equation (0/4 refresh) replaced by C = Lower 2 MA #27 estimating decimal sums (her real miss, 55.3%). Other slots unchanged (order frozen); answer letters re-balanced.",
-   "change_8_before_taken_2026-12-04": "Parent: keep #8 coordinates; add #31 on WTE MA #22 (her real miss, 64.5%: 2.9 + 1.7 as a mixed number) with new numbers 3.8 + 2.6 = 6 2/5; timer 35 min for 31 problems. #3 re-credited to Lower 1 MA #29 (Lillian and 7 other students, her real miss, 39.1%). Option 4 (statistical question) and option 1 (prime x odd product) left out: 3+ rights in a row since the miss (verified)."
+   "change_8_before_taken_2026-12-04": "Parent: keep #8 coordinates; add #31 on WTE MA #22 (her real miss, 64.5%: 2.9 + 1.7 as a mixed number) with new numbers 3.8 + 2.6 = 6 2/5; timer 35 min for 31 problems. #3 re-credited to Lower 1 MA #29 (Lillian and 7 other students, her real miss, 39.1%). Option 4 (statistical question) and option 1 (prime x odd product) left out: 3+ rights in a row since the miss (verified).",
+   "change_9_before_taken_2026-12-04": "Parent: timer 36 min (her worked pace on all-hard sets is 70-87 s; 36 keeps pressure so she tries to meet the time). Grade also reports where she was at 31 min (real-test pace)."
   }
  ],
  "ma_notes": {
