@@ -4569,7 +4569,44 @@
    "change_6_before_taken_2026-12-04": "Parent asked for input/output (5/17 wrong incl. real misses Lower 1 MA #5, Lower 6 MA #13; dropped since 11/17 only because IO is never in a real last third). Slot #12 (perimeter->area refresh, 0/3) replaced by an IO built on Official MA #19 (61.6%): multiples of 3 only, divide by 3 then add 2, find the INPUT for 14 (=36); traps one-row rule (32), one step only (42, 12). Order frozen; other slots unchanged.",
    "change_7_before_taken_2026-12-04": "Parent: #14 counting now \"between 43 and 96\" (last end divides, shortcut trap 9); old #15 (38-72, duplicate) replaced by A = Lower 6 MA #30 total cost with matching (her real miss, stopped before the match); #13 equilateral (0/4 refresh) replaced by B = Lower 2 MA #30 triangle-area statements (her real miss, 32.1%); #11 perimeter equation (0/4 refresh) replaced by C = Lower 2 MA #27 estimating decimal sums (her real miss, 55.3%). Other slots unchanged (order frozen); answer letters re-balanced.",
    "change_8_before_taken_2026-12-04": "Parent: keep #8 coordinates; add #31 on WTE MA #22 (her real miss, 64.5%: 2.9 + 1.7 as a mixed number) with new numbers 3.8 + 2.6 = 6 2/5; timer 35 min for 31 problems. #3 re-credited to Lower 1 MA #29 (Lillian and 7 other students, her real miss, 39.1%). Option 4 (statistical question) and option 1 (prime x odd product) left out: 3+ rights in a row since the miss (verified).",
-   "change_9_before_taken_2026-12-04": "Parent: timer 36 min (her worked pace on all-hard sets is 70-87 s; 36 keeps pressure so she tries to meet the time). Grade also reports where she was at 31 min (real-test pace)."
+   "change_9_before_taken_2026-12-04": "Parent: timer 36 min (her worked pace on all-hard sets is 70-87 s; 36 keeps pressure so she tries to meet the time). Grade also reports where she was at 31 min (real-test pace).",
+   "graded_2026-12-04": {
+    "score": "25/31",
+    "wrong": [
+     2,
+     5,
+     14,
+     17,
+     20,
+     25
+    ],
+    "blank": [],
+    "total_elapsed_minutes": 34.5,
+    "first_then_changed": {
+     "wrong_to_right": [],
+     "wrong_to_wrong": [],
+     "right_to_wrong": []
+    },
+    "notes_summary": {
+     "2": "Stopped early at 256, the fifth number (165 s)",
+     "5": "$46: added the $6 discount to $40 (112 s)",
+     "14": "Count multiples: her shortcut again, 16 &minus; 7 = 9 (138 s)",
+     "17": "Mixed numbers: borrowed, then took away a whole 1 (43 s)",
+     "20": "Picked 4/7, which is shorter than 5/8 (38 s)",
+     "25": "a &divide; b &times; c: cut 75 &divide; 16 to 4 again (paper)"
+    },
+    "wrong_causes": {
+     "2": "Stopped early: 256 is the fifth number",
+     "5": "Added the $6 discount to $40",
+     "14": "Her shortcut 96 &divide; 6 &minus; 43 &divide; 6 = 16 &minus; 7 counts 96, but 96 is not BETWEEN 43 and 96",
+     "17": "Borrowed 1 whole but then did 7/6 &minus; 6/6 (took away a whole 1 instead of 4/6)",
+     "20": "Shorter: 4/7 &asymp; 0.57",
+     "25": "Cut 75 &divide; 16 down to 4 (4 &times; 142 = 568); her pick on the real one"
+    },
+    "timed_score": "21/26 answered in 36 min (#1-23 in order, then 26, 27, 31); 5 left (#24, 25, 28, 29, 30) done on paper after, 4/5. Total 25/31",
+    "pacing": "#1-23 took 32.8 min (avg 85 s). At 31:00 she had done #1-21 (16/21 right). Slow: #6 186 s, #11 169 s, #2 165 s, #5 112 s... no idle gap over 3.1 min between clicks. Last click 34.3 min.",
+    "parent_note": "Parent saw game sites in her web history during this set, so times may include off-task time."
+   }
   }
  ],
  "ma_notes": {
