@@ -6143,7 +6143,7 @@
     }
    },
    "note": "Parent request 12/4 after MA8 25/31: short quiz on the 6 missed topics, 2 each, new numbers.",
-   "published_commit": "929528394b49e87a38afdc79c564b1757aa9bf9b",
+   "published_commit": "8d4bc49493db8691d81c409231c9a0df5b712fb0",
    "change_1_before_taken_2026-12-05": "#9 counting multiples: \"between 50 and 120\" -> \"from 50 to 120\" (includes 120, answer 9), so #3 and #9 test both wordings (parent request)",
    "change_2_before_taken_2026-12-05": "#8 discount: now forward (35% off $80, sale price = multiply); #2 stays reverse (25% = $9, regular price = divide). #10 choice order moved to keep letters 3 each.",
    "change_3_before_taken_2026-12-05": "#12 estimation: now the normal type (189 + (42 x 19), best estimate; real Lower 2 QR #24) next to the hard a/b x c in #6, so she does not only practice the hard type (parent request). #4 choice order moved to keep letters 3 each."
