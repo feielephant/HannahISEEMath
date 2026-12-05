@@ -108,11 +108,13 @@
  },
  "12": {
   "topic": "Estimating Multiplication & Division",
-  "built_on": "Lower 6 QR #36 (last third, 50.1%, her x (picked between 300 and 600)); MA8 #25 (her miss 12/4)",
+  "built_on": "Lower 2 QR #24 (74.5% right, normal estimation; her miss: picked 600 = 30 x 20, left off the 112); MA8 #25 (her miss 12/4)",
   "last5": "o o x o o <u>x</u> (MA8)",
   "comparable_wrong": "10/41",
-  "asks": "about how big the answer is",
-  "stop_early": [],
-  "vs_latest": "Same build as the real one; here the right range is the next one up from her habit"
+  "asks": "the best estimate of ALL the books",
+  "stop_early": [
+   "A"
+  ],
+  "vs_latest": "Parent request 12/5: the normal estimation type, built on real Lower 2 QR #24 (74.5% right: 112 + (31 &times; 18), best estimate); paired with the hard a &divide; b &times; c in #6"
  }
 }

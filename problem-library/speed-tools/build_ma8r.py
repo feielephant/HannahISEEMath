@@ -14,7 +14,7 @@ def mixed(x):
     w, r = divmod(x.numerator, x.denominator)
     return fr(w, r, x.denominator) if r else str(w)
 
-def add(src, q, ch, right, tags, asks, why, vs, order=None):
+def add(src, q, ch, right, tags, asks, why, vs, order=None, built=None):
     m = M8[str(src)]
     assert len(set(ch)) == 4 and right in ch and set(tags) == set(ch) - {right}
     if order: ch = [ch[i] for i in order]
@@ -23,9 +23,9 @@ def add(src, q, ch, right, tags, asks, why, vs, order=None):
     tagline = ' &middot; '.join(f'<b>{"ABCD"[ch.index(c)]}</b>: {v}' for c, v in sorted(tags.items(), key=lambda kv: ch.index(kv[0])))
     P.append({'n': n, 'tier': 'Hard', 'topic': m['topic'], 'q': q, 'choices': dict(zip('ABCD', ch)), 'correct': ans,
               'key': f'<b>Answer: {ans}.</b> <i>The question asks for: {asks}.</i> {why} <br>Wrong choices: {tagline}',
-              'ref': f'Topic: {m["topic"]} &middot; Built on: {m["built_on"]} &middot; Her MA8 miss: #{src} &middot; Her record before MA8: {m["last5"]}',
+              'ref': f'Topic: {m["topic"]} &middot; Built on: {built or m["built_on"]} &middot; Her MA8 miss: #{src} &middot; Her record before MA8: {m["last5"]}',
               'diagram': None, 'tags': {"ABCD"[ch.index(c)]: v for c, v in tags.items()}})
-    MAP[n] = dict(topic=m['topic'], built_on=m['built_on'] + f'; MA8 #{src} (her miss 12/4)', last5=m['last5'].split(' &middot; ')[0] + ' <u>x</u> (MA8)',
+    MAP[n] = dict(topic=m['topic'], built_on=(built or m['built_on']) + f'; MA8 #{src} (her miss 12/4)', last5=m['last5'].split(' &middot; ')[0] + ' <u>x</u> (MA8)',
                   comparable_wrong=m['last5'].split(' &middot; ')[1] if ' &middot; ' in m['last5'] else '', asks=asks,
                   stop_early=['ABCD'[ch.index(c)] for c, v in tags.items() if v.startswith('Stopped early')], vs_latest=vs)
 
@@ -88,7 +88,7 @@ def D1():  # mixed numbers with borrowing (WTE MA #25: 5 5/8 - 3 3/4)
         {mixed(F(21, 4)) + ' feet': 'Borrowed 1 whole (8 10/8), then took away a whole 8/8 instead of 5/8 (her MA8 #17 miss)',
          mixed(F(51, 8)) + ' feet': 'Did not borrow: took 2/8 from 5/8 instead', mixed(F(103, 8)) + ' feet': 'Added instead of subtracting'},
         'feet LEFT', f'1/4 = 2/8. 2/8 is less than 5/8, so borrow 1 whole: 9 2/8 = 8 10/8. Then 8 10/8 &minus; 3 5/8 = 5 5/8.',
-        'Same as the real one (one denominator a multiple of the other, needs borrowing)', order=[1, 0, 2, 3])
+        'Same as the real one (one denominator a multiple of the other, needs borrowing)', order=[1, 2, 0, 3])
 def D2():
     a, b = F(41, 5), F(47, 10)
     assert a - b == F(7, 2) and (7 + F(12, 10)) - (4 + 1) == F(16, 5) and (8 - 4) + (F(7, 10) - F(2, 10)) == F(9, 2) and a + b == F(129, 10)
@@ -125,15 +125,17 @@ def F1():  # a / b x c estimate (Lower 6 QR #36: 60 / 13 x 152)
          RANGES[3]: 'Rounded too far (70 &divide; 10 &times; 200 = 1,400)'},
         'about how big the answer is', 'Work left to right. 67 &divide; 14 is a little less than 5 (14 &times; 5 = 70), about 4.8. 4.8 &times; 138: 4 &times; 138 = 552 and 5 &times; 138 = 690, so the answer is about 660, between 600 and 900.',
         'Same build and same four ranges as the real one she missed')
-def F2():
-    v = F(57, 15) * 260
-    assert 900 < v < 1200 and 600 < 3 * 260 < 900 and 1200 < F(57, 10) * 260 < 1500
-    R = ['between 300 and 600', 'between 600 and 900', 'between 900 and 1,200', 'between 1,200 and 1,500']
-    add(25, 'Kim did the problem 57 &divide; 15 &times; 260. Approximately what was her answer?', R, R[2],
-        {R[1]: 'Cut 57 &divide; 15 down to 3 (3 &times; 260 = 780): her habit of dropping the leftover', R[3]: 'Rounded 15 down to 10 (5.7 &times; 260 &asymp; 1,482)',
-         R[0]: 'Rounded 57 &divide; 15 down to 2 (2 &times; 260 = 520)'},
-        'about how big the answer is', '57 &divide; 15 is a little less than 4 (15 &times; 4 = 60), about 3.8. 3.8 &times; 260: 3 &times; 260 = 780 and 4 &times; 260 = 1,040, so the answer is about 990, between 900 and 1,200.',
-        'Same build as the real one; here the right range is the next one up from her habit')
+def F2():  # parent 12/5: one NORMAL estimate (this one) next to the hard a / b x c (#6), so the hard type is not the only kind she practices
+    exact = 189 + 42 * 19
+    est = 200 + 40 * 20
+    assert exact == 987 and est == 1000 and 40 * 20 == 800 and 200 + 50 * 20 == 1200 and (200 + 40) * 20 == 4800
+    add(25, 'A library had 189 books on a cart. Then 42 boxes of books came in, with 19 books in each box. The expression<div style="margin:6px 0 6px 4px">189 + (42 &times; 19)</div>gives the exact number of books the library has now. Which of these is the best estimate of the number of books?',
+        ['800', '1,000', '1,200', '4,800'], '1,000',
+        {'800': 'Stopped early: 40 &times; 20 = 800 is only the boxes; the 189 still needs adding (her miss on the real one: 600 = 30 &times; 20)', '1,200': 'Rounded 42 up to 50 (200 + 50 &times; 20)',
+         '4,800': 'Added before multiplying: (200 + 40) &times; 20, but the brackets say multiply 42 &times; 19 first'},
+        'the best estimate of ALL the books', 'Multiply in the brackets first: 42 &times; 19 is about 40 &times; 20 = 800. Then add the 189 (about 200): 800 + 200 = 1,000. (Exact: 798 + 189 = 987.)',
+        'Parent request 12/5: the normal estimation type, built on real Lower 2 QR #24 (74.5% right: 112 + (31 &times; 18), best estimate); paired with the hard a &divide; b &times; c in #6',
+        built='Lower 2 QR #24 (74.5% right, normal estimation; her miss: picked 600 = 30 x 20, left off the 112)')
 
 for f in [A1, B1, C1, D1, E1, F1, A2, B2, C2, D2, E2, F2]: f()
 ans = ''.join(p['correct'] for p in P)

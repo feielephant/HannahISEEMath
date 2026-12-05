@@ -6051,7 +6051,7 @@
    "built": "2026-12-04",
    "builder": "speed-tools/build_ma8r.py",
    "minutes": 15,
-   "answers": "DCABDBACBDAC",
+   "answers": "DCACDBACBDAB",
    "topics": [
     "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
     "Percent Increase Decrease basic",
@@ -6078,7 +6078,7 @@
     "9": "Lower 5 MA #29 (last third, 63.7%, her x); MA8 #14 (her miss 12/4)",
     "10": "WTE MA #25 (last third, 62.0%, her o); MA8 #17 (her miss 12/4)",
     "11": "Lower 1 MA #26 (last third, 58.7%, her o); MA8 #20 (her miss 12/4)",
-    "12": "Lower 6 QR #36 (last third, 50.1%, her x (picked between 300 and 600)); MA8 #25 (her miss 12/4)"
+    "12": "Lower 2 QR #24 (74.5% right, normal estimation; her miss: picked 600 = 30 x 20, left off the 112); MA8 #25 (her miss 12/4)"
    },
    "choice_tags": {
     "1": {
@@ -6098,7 +6098,7 @@
     },
     "4": {
      "A": "Borrowed 1 whole (8 10/8), then took away a whole 8/8 instead of 5/8 (her MA8 #17 miss)",
-     "C": "Did not borrow: took 2/8 from 5/8 instead",
+     "B": "Did not borrow: took 2/8 from 5/8 instead",
      "D": "Added instead of subtracting"
     },
     "5": {
@@ -6137,15 +6137,16 @@
      "B": "Under: 2/3 &asymp; 0.667"
     },
     "12": {
-     "B": "Cut 57 &divide; 15 down to 3 (3 &times; 260 = 780): her habit of dropping the leftover",
-     "D": "Rounded 15 down to 10 (5.7 &times; 260 &asymp; 1,482)",
-     "A": "Rounded 57 &divide; 15 down to 2 (2 &times; 260 = 520)"
+     "A": "Stopped early: 40 &times; 20 = 800 is only the boxes; the 189 still needs adding (her miss on the real one: 600 = 30 &times; 20)",
+     "C": "Rounded 42 up to 50 (200 + 50 &times; 20)",
+     "D": "Added before multiplying: (200 + 40) &times; 20, but the brackets say multiply 42 &times; 19 first"
     }
    },
    "note": "Parent request 12/4 after MA8 25/31: short quiz on the 6 missed topics, 2 each, new numbers.",
    "published_commit": "929528394b49e87a38afdc79c564b1757aa9bf9b",
    "change_1_before_taken_2026-12-05": "#9 counting multiples: \"between 50 and 120\" -> \"from 50 to 120\" (includes 120, answer 9), so #3 and #9 test both wordings (parent request)",
-   "change_2_before_taken_2026-12-05": "#8 discount: now forward (35% off $80, sale price = multiply); #2 stays reverse (25% = $9, regular price = divide). #10 choice order moved to keep letters 3 each."
+   "change_2_before_taken_2026-12-05": "#8 discount: now forward (35% off $80, sale price = multiply); #2 stays reverse (25% = $9, regular price = divide). #10 choice order moved to keep letters 3 each.",
+   "change_3_before_taken_2026-12-05": "#12 estimation: now the normal type (189 + (42 x 19), best estimate; real Lower 2 QR #24) next to the hard a/b x c in #6, so she does not only practice the hard type (parent request). #4 choice order moved to keep letters 3 each."
   }
  ]
 }
