@@ -6051,7 +6051,7 @@
    "built": "2026-12-04",
    "builder": "speed-tools/build_ma8r.py",
    "minutes": 15,
-   "answers": "DCABDBADBCAC",
+   "answers": "DCABDBACBDAC",
    "topics": [
     "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
     "Percent Increase Decrease basic",
@@ -6117,9 +6117,9 @@
      "B": "Doubled 75 (used &times; 2 instead of &times; 5)"
     },
     "8": {
-     "B": "Stopped early: $40 is the regular price",
-     "C": "Added the $12 to the regular price (her MA8 #5 habit)",
-     "A": "Doubled the $12"
+     "A": "Stopped early: $28 is the amount taken off, not the sale price",
+     "D": "Added the $28 to the regular price (her MA8 #5 habit of adding the discount)",
+     "B": "Took off 35 dollars instead of 35% ($80 &minus; $35)"
     },
     "9": {
      "A": "Left out 120, as if it said \"between\": \"from 50 to 120\" includes 120",
@@ -6127,7 +6127,7 @@
      "D": "Stopped early: 15 is 120 &divide; 8, only the last end"
     },
     "10": {
-     "D": "Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
+     "C": "Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
      "A": "Did not borrow: took 2/10 from 7/10 instead (4 5/10)",
      "B": "Added instead of subtracting"
     },
@@ -6144,7 +6144,8 @@
    },
    "note": "Parent request 12/4 after MA8 25/31: short quiz on the 6 missed topics, 2 each, new numbers.",
    "published_commit": "0c2109fcfa0caa3ea8bf33c9cf0e07690f0c707f",
-   "change_1_before_taken_2026-12-05": "#9 counting multiples: \"between 50 and 120\" -> \"from 50 to 120\" (includes 120, answer 9), so #3 and #9 test both wordings (parent request)"
+   "change_1_before_taken_2026-12-05": "#9 counting multiples: \"between 50 and 120\" -> \"from 50 to 120\" (includes 120, answer 9), so #3 and #9 test both wordings (parent request)",
+   "change_2_before_taken_2026-12-05": "#8 discount: now forward (35% off $80, sale price = multiply); #2 stays reverse (25% = $9, regular price = divide). #10 choice order moved to keep letters 3 each."
   }
  ]
 }

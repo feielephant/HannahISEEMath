@@ -73,9 +73,9 @@
   "comparable_wrong": "6/15",
   "asks": "the SALE price",
   "stop_early": [
-   "B"
+   "A"
   ],
-  "vs_latest": "Same as the real one, then one more step it asks for: the sale price, not the regular price"
+  "vs_latest": "Parent request 12/5: the forward direction (multiply by the percent) to pair with #2 (divide by the percent); a 2-step percent like the real last-third discount items"
  },
  "9": {
   "topic": "Counting Multiples within a Range",

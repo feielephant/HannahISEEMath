@@ -150,21 +150,21 @@
   "n": 8,
   "tier": "Hard",
   "topic": "Percent Increase Decrease basic",
-  "q": "A lamp is on sale for 30% off. The sale saves $12. What is the sale price of the lamp?",
+  "q": "A bike regularly costs $80. It is on sale for 35% off. What is the sale price of the bike?",
   "choices": {
-   "A": "$24",
-   "B": "$40",
+   "A": "$28",
+   "B": "$45",
    "C": "$52",
-   "D": "$28"
+   "D": "$108"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the SALE price.</i> 30% is $12, so 10% is $4 and 100% is $40 (the regular price). The sale price is $40 &minus; $12 = $28. <br>Wrong choices: <b>A</b>: Doubled the $12 &middot; <b>B</b>: Stopped early: $40 is the regular price &middot; <b>C</b>: Added the $12 to the regular price (her MA8 #5 habit)",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the SALE price.</i> 35% of $80: 10% is $8, so 30% is $24 and 5% is $4; 35% = $28. Sale price = $80 &minus; $28 = $52. <br>Wrong choices: <b>A</b>: Stopped early: $28 is the amount taken off, not the sale price &middot; <b>B</b>: Took off 35 dollars instead of 35% ($80 &minus; $35) &middot; <b>D</b>: Added the $28 to the regular price (her MA8 #5 habit of adding the discount)",
   "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (last third, 74.6%, her x) &middot; Her MA8 miss: #5 &middot; Her record before MA8: o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21)",
   "diagram": null,
   "tags": {
-   "B": "Stopped early: $40 is the regular price",
-   "C": "Added the $12 to the regular price (her MA8 #5 habit)",
-   "A": "Doubled the $12"
+   "A": "Stopped early: $28 is the amount taken off, not the sale price",
+   "D": "Added the $28 to the regular price (her MA8 #5 habit of adding the discount)",
+   "B": "Took off 35 dollars instead of 35% ($80 &minus; $35)"
   }
  },
  {
@@ -196,15 +196,15 @@
   "choices": {
    "A": "4<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
    "B": "12<span class=\"frac\"><span class=\"n\">9</span><span class=\"d\">10</span></span>",
-   "C": "3<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
-   "D": "3<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>"
+   "C": "3<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>",
+   "D": "3<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: liters LEFT.</i> 1/5 = 2/10. 2/10 is less than 7/10, so borrow: 8 2/10 = 7 12/10. Then 7 12/10 &minus; 4 7/10 = 3 5/10 = 3 1/2. <br>Wrong choices: <b>A</b>: Did not borrow: took 2/10 from 7/10 instead (4 5/10) &middot; <b>B</b>: Added instead of subtracting &middot; <b>D</b>: Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: liters LEFT.</i> 1/5 = 2/10. 2/10 is less than 7/10, so borrow: 8 2/10 = 7 12/10. Then 7 12/10 &minus; 4 7/10 = 3 5/10 = 3 1/2. <br>Wrong choices: <b>A</b>: Did not borrow: took 2/10 from 7/10 instead (4 5/10) &middot; <b>B</b>: Added instead of subtracting &middot; <b>C</b>: Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
   "ref": "Topic: Adding and Subtracting Fractions &middot; Built on: WTE MA #25 (last third, 62.0%, her o) &middot; Her MA8 miss: #17 &middot; Her record before MA8: o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36)",
   "diagram": null,
   "tags": {
-   "D": "Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
+   "C": "Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
    "A": "Did not borrow: took 2/10 from 7/10 instead (4 5/10)",
    "B": "Added instead of subtracting"
   }

@@ -56,13 +56,14 @@ def B1():  # discount -> regular price (Lower 6 MA #28: 20% = $3)
         {'$45': 'Found $36, then added the $9 again (her MA8 #5 miss)', '$18': 'Doubled the $9 (her pick on the real one)', '$27': 'Found $36, then took $9 off: that is the sale price, not the regular price'},
         'the REGULAR price', '25% is $9, so 100% is 4 &times; $9 = $36. (Check: 25% of $36 = $9.)',
         'Same as the real one she missed (20% = $3, regular price?); 25%')
-def B2():
-    assert F(30, 100) * 40 == 12 and 40 - 12 == 28
-    add(5, 'A lamp is on sale for 30% off. The sale saves $12. What is the sale price of the lamp?',
-        ['$24', '$28', '$40', '$52'], '$28',
-        {'$40': 'Stopped early: $40 is the regular price', '$52': 'Added the $12 to the regular price (her MA8 #5 habit)', '$24': 'Doubled the $12'},
-        'the SALE price', '30% is $12, so 10% is $4 and 100% is $40 (the regular price). The sale price is $40 &minus; $12 = $28.',
-        'Same as the real one, then one more step it asks for: the sale price, not the regular price', order=[0, 2, 3, 1])
+def B2():  # parent 12/5: one discount problem divides by the percent (B1), the other multiplies (this one)
+    assert F(35, 100) * 80 == 28 and 80 - 28 == 52 and 80 + 28 == 108 and 80 - 35 == 45
+    add(5, 'A bike regularly costs $80. It is on sale for 35% off. What is the sale price of the bike?',
+        ['$28', '$45', '$52', '$108'], '$52',
+        {'$28': 'Stopped early: $28 is the amount taken off, not the sale price', '$108': 'Added the $28 to the regular price (her MA8 #5 habit of adding the discount)',
+         '$45': 'Took off 35 dollars instead of 35% ($80 &minus; $35)'},
+        'the SALE price', '35% of $80: 10% is $8, so 30% is $24 and 5% is $4; 35% = $28. Sale price = $80 &minus; $28 = $52.',
+        'Parent request 12/5: the forward direction (multiply by the percent) to pair with #2 (divide by the percent); a 2-step percent like the real last-third discount items')
 def C1():  # count multiples (Lower 5 MA #29: between 65 and 85 by 3)
     L = [k for k in range(35, 91) if k % 7 == 0]
     assert L[0] == 35 and L[-1] == 84 and len(L) == 8 and 91 % 7 == 0 and 91 // 7 - 34 // 7 == 9
@@ -96,7 +97,7 @@ def D2():
         {mixed(F(16, 5)): 'Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10', mixed(F(9, 2)): 'Did not borrow: took 2/10 from 7/10 instead (4 5/10)',
          mixed(F(129, 10)): 'Added instead of subtracting'},
         'liters LEFT', '1/5 = 2/10. 2/10 is less than 7/10, so borrow: 8 2/10 = 7 12/10. Then 7 12/10 &minus; 4 7/10 = 3 5/10 = 3 1/2.',
-        'Same as the real one; the answer also needs simplifying (5/10 = 1/2)', order=[2, 3, 0, 1])
+        'Same as the real one; the answer also needs simplifying (5/10 = 1/2)', order=[2, 3, 1, 0])
 def E1():  # compare fractions, one bound (Lower 1 MA #26: less than 3/8)
     b = F(5, 12); c = [F(3, 7), F(4, 9), F(2, 5), F(5, 11)]
     assert [x < b for x in c] == [False, False, True, False]
