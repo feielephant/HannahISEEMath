@@ -19,11 +19,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LOG_PATH = os.path.join(HERE, '..', 'practice-log.json')
 
 def main():
-    if len(sys.argv) != 3 or sys.argv[1] not in ('qr', 'ma', 'vac'):
+    if len(sys.argv) != 3 or sys.argv[1] not in ('qr', 'ma', 'vac', 'mart'):
         print(__doc__)
         sys.exit(1)
     kind, set_no = sys.argv[1], int(sys.argv[2])
-    key = {'qr': 'sets', 'ma': 'ma_sets', 'vac': 'vacation_sets'}[kind]
+    key = {'qr': 'sets', 'ma': 'ma_sets', 'vac': 'vacation_sets', 'mart': 'retest_sets'}[kind]
 
     commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=HERE).decode().strip()
     status = subprocess.check_output(['git', 'status', '--porcelain'], cwd=HERE).decode()

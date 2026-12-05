@@ -1,0 +1,254 @@
+[
+ {
+  "n": 1,
+  "tier": "Hard",
+  "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
+  "q": "Use the number pattern to answer the question.<div style=\"margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em\">5, &nbsp;10, &nbsp;20, &nbsp;40, &nbsp;?, &nbsp;?</div>What is the sixth number in the pattern?",
+  "choices": {
+   "A": "320",
+   "B": "80",
+   "C": "60",
+   "D": "160"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the SIXTH number.</i> Each number is 2 times the one before: 40 &times; 2 = 80 (fifth), 80 &times; 2 = 160 (sixth). <br>Wrong choices: <b>A</b>: Went one too far: the seventh number &middot; <b>B</b>: Stopped early: 80 is the fifth number (her MA8 #2 miss) &middot; <b>C</b>: Added 20 each time instead of doubling",
+  "ref": "Topic: Nth Term, given Arithmetic Sequence, Progressive Pattern, etc. &middot; Built on: Lower 3 MA #21 (last third, 80.0%, her x) &middot; Her MA8 miss: #2 &middot; Her record before MA8: o x o o o &middot; 6/20 &middot; last done 11/29 (MA7 #2) &middot; last wrong 11/17 (QR11 #23)",
+  "diagram": null,
+  "tags": {
+   "B": "Stopped early: 80 is the fifth number (her MA8 #2 miss)",
+   "A": "Went one too far: the seventh number",
+   "C": "Added 20 each time instead of doubling"
+  }
+ },
+ {
+  "n": 2,
+  "tier": "Hard",
+  "topic": "Percent Increase Decrease basic",
+  "q": "A store took 25% off the regular price of a jacket. The amount taken off was $9. What is the regular price of the jacket?",
+  "choices": {
+   "A": "$18",
+   "B": "$27",
+   "C": "$36",
+   "D": "$45"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the REGULAR price.</i> 25% is $9, so 100% is 4 &times; $9 = $36. (Check: 25% of $36 = $9.) <br>Wrong choices: <b>A</b>: Doubled the $9 (her pick on the real one) &middot; <b>B</b>: Found $36, then took $9 off: that is the sale price, not the regular price &middot; <b>D</b>: Found $36, then added the $9 again (her MA8 #5 miss)",
+  "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (last third, 74.6%, her x) &middot; Her MA8 miss: #5 &middot; Her record before MA8: o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21)",
+  "diagram": null,
+  "tags": {
+   "D": "Found $36, then added the $9 again (her MA8 #5 miss)",
+   "A": "Doubled the $9 (her pick on the real one)",
+   "B": "Found $36, then took $9 off: that is the sale price, not the regular price"
+  }
+ },
+ {
+  "n": 3,
+  "tier": "Hard",
+  "topic": "Counting Multiples within a Range",
+  "q": "How many numbers between 34 and 91 are divisible by 7?",
+  "choices": {
+   "A": "8",
+   "B": "7",
+   "C": "9",
+   "D": "10"
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: how many numbers.</i> 34 is not a multiple of 7, so start at 35 (7 &times; 5). 91 is 7 &times; 13, but \"between 34 and 91\" leaves out 91, so the last one is 84 (7 &times; 12). From 5 to 12 is 12 &minus; 5 + 1 = 8 numbers. <br>Wrong choices: <b>B</b>: Left out the first multiple, 35 &middot; <b>C</b>: Her shortcut 91 &divide; 7 &minus; 34 &divide; 7 = 13 &minus; 4 counts 91, but 91 is not BETWEEN 34 and 91 (her MA8 #14 miss) &middot; <b>D</b>: Counted 28 and 91 too",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7%, her x) &middot; Her MA8 miss: #14 &middot; Her record before MA8: x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
+  "diagram": null,
+  "tags": {
+   "C": "Her shortcut 91 &divide; 7 &minus; 34 &divide; 7 = 13 &minus; 4 counts 91, but 91 is not BETWEEN 34 and 91 (her MA8 #14 miss)",
+   "B": "Left out the first multiple, 35",
+   "D": "Counted 28 and 91 too"
+  }
+ },
+ {
+  "n": 4,
+  "tier": "Hard",
+  "topic": "Adding and Subtracting Fractions",
+  "q": "A board is 9<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> feet long. Mr. Lee cuts off 3<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> feet. How long is the board that is left?",
+  "choices": {
+   "A": "5<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> feet",
+   "B": "5<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> feet",
+   "C": "6<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> feet",
+   "D": "12<span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">8</span></span> feet"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: feet LEFT.</i> 1/4 = 2/8. 2/8 is less than 5/8, so borrow 1 whole: 9 2/8 = 8 10/8. Then 8 10/8 &minus; 3 5/8 = 5 5/8. <br>Wrong choices: <b>A</b>: Borrowed 1 whole (8 10/8), then took away a whole 8/8 instead of 5/8 (her MA8 #17 miss) &middot; <b>C</b>: Did not borrow: took 2/8 from 5/8 instead &middot; <b>D</b>: Added instead of subtracting",
+  "ref": "Topic: Adding and Subtracting Fractions &middot; Built on: WTE MA #25 (last third, 62.0%, her o) &middot; Her MA8 miss: #17 &middot; Her record before MA8: o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36)",
+  "diagram": null,
+  "tags": {
+   "A": "Borrowed 1 whole (8 10/8), then took away a whole 8/8 instead of 5/8 (her MA8 #17 miss)",
+   "C": "Did not borrow: took 2/8 from 5/8 instead",
+   "D": "Added instead of subtracting"
+  }
+ },
+ {
+  "n": 5,
+  "tier": "Hard",
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "q": "Maya walked <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">12</span></span> mile. Leo walked less than Maya. Which distance could Leo have walked?",
+  "choices": {
+   "A": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">11</span></span> mile",
+   "B": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">7</span></span> mile",
+   "C": "<span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">9</span></span> mile",
+   "D": "<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">5</span></span> mile"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: a distance LESS than 5/12.</i> As decimals: 5/12 &asymp; 0.417, 5/11 &asymp; 0.455, 3/7 &asymp; 0.429, 4/9 &asymp; 0.444, 2/5 = 0.400. Only 2/5 is less than 0.417. <br>Wrong choices: <b>A</b>: Bigger bottom number does not make it smaller here: 5/11 &asymp; 0.455 is MORE than 5/12 &middot; <b>B</b>: Just above: 3/7 &asymp; 0.429 &middot; <b>C</b>: More: 4/9 &asymp; 0.444",
+  "ref": "Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 1 MA #26 (last third, 58.7%, her o) &middot; Her MA8 miss: #20 &middot; Her record before MA8: x o x x o &middot; 15/39 &middot; last done 12/2 (QR13 #9) &middot; last wrong 12/2 (QR13 #19)",
+  "diagram": null,
+  "tags": {
+   "A": "Bigger bottom number does not make it smaller here: 5/11 &asymp; 0.455 is MORE than 5/12",
+   "B": "Just above: 3/7 &asymp; 0.429",
+   "C": "More: 4/9 &asymp; 0.444"
+  }
+ },
+ {
+  "n": 6,
+  "tier": "Hard",
+  "topic": "Estimating Multiplication & Division",
+  "q": "Omar did the problem 67 &divide; 14 &times; 138. Approximately what was his answer?",
+  "choices": {
+   "A": "between 300 and 600",
+   "B": "between 600 and 900",
+   "C": "between 900 and 1,200",
+   "D": "between 1,200 and 1,500"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: about how big the answer is.</i> Work left to right. 67 &divide; 14 is a little less than 5 (14 &times; 5 = 70), about 4.8. 4.8 &times; 138: 4 &times; 138 = 552 and 5 &times; 138 = 690, so the answer is about 660, between 600 and 900. <br>Wrong choices: <b>A</b>: Cut 67 &divide; 14 down to 4 (4 &times; 138 = 552): her MA8 #25 and real-test pick &middot; <b>C</b>: Rounded 14 down to 10 (6.7 &times; 138 &asymp; 925) &middot; <b>D</b>: Rounded too far (70 &divide; 10 &times; 200 = 1,400)",
+  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 6 QR #36 (last third, 50.1%, her x (picked between 300 and 600)) &middot; Her MA8 miss: #25 &middot; Her record before MA8: o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
+  "diagram": null,
+  "tags": {
+   "A": "Cut 67 &divide; 14 down to 4 (4 &times; 138 = 552): her MA8 #25 and real-test pick",
+   "C": "Rounded 14 down to 10 (6.7 &times; 138 &asymp; 925)",
+   "D": "Rounded too far (70 &divide; 10 &times; 200 = 1,400)"
+  }
+ },
+ {
+  "n": 7,
+  "tier": "Hard",
+  "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
+  "q": "Use the number pattern to answer the question.<div style=\"margin:6px 0 0 4px;font-size:1.1em;letter-spacing:0.05em\">3, &nbsp;15, &nbsp;75, &nbsp;?, &nbsp;?</div>What is the fifth number in the pattern?",
+  "choices": {
+   "A": "1,875",
+   "B": "150",
+   "C": "375",
+   "D": "9,375"
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the FIFTH number.</i> Each number is 5 times the one before: 75 &times; 5 = 375 (fourth), 375 &times; 5 = 1,875 (fifth). <br>Wrong choices: <b>B</b>: Doubled 75 (used &times; 2 instead of &times; 5) &middot; <b>C</b>: Stopped early: 375 is the fourth number &middot; <b>D</b>: Went one too far: the sixth number",
+  "ref": "Topic: Nth Term, given Arithmetic Sequence, Progressive Pattern, etc. &middot; Built on: Lower 3 MA #21 (last third, 80.0%, her x) &middot; Her MA8 miss: #2 &middot; Her record before MA8: o x o o o &middot; 6/20 &middot; last done 11/29 (MA7 #2) &middot; last wrong 11/17 (QR11 #23)",
+  "diagram": null,
+  "tags": {
+   "C": "Stopped early: 375 is the fourth number",
+   "D": "Went one too far: the sixth number",
+   "B": "Doubled 75 (used &times; 2 instead of &times; 5)"
+  }
+ },
+ {
+  "n": 8,
+  "tier": "Hard",
+  "topic": "Percent Increase Decrease basic",
+  "q": "A lamp is on sale for 30% off. The sale saves $12. What is the sale price of the lamp?",
+  "choices": {
+   "A": "$24",
+   "B": "$40",
+   "C": "$52",
+   "D": "$28"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the SALE price.</i> 30% is $12, so 10% is $4 and 100% is $40 (the regular price). The sale price is $40 &minus; $12 = $28. <br>Wrong choices: <b>A</b>: Doubled the $12 &middot; <b>B</b>: Stopped early: $40 is the regular price &middot; <b>C</b>: Added the $12 to the regular price (her MA8 #5 habit)",
+  "ref": "Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (last third, 74.6%, her x) &middot; Her MA8 miss: #5 &middot; Her record before MA8: o x o o o &middot; 6/15 &middot; last done 12/2 (QR13 #33) &middot; last wrong 11/29 (MA7 #21)",
+  "diagram": null,
+  "tags": {
+   "B": "Stopped early: $40 is the regular price",
+   "C": "Added the $12 to the regular price (her MA8 #5 habit)",
+   "A": "Doubled the $12"
+  }
+ },
+ {
+  "n": 9,
+  "tier": "Hard",
+  "topic": "Counting Multiples within a Range",
+  "q": "How many numbers between 50 and 120 are divisible by 8?",
+  "choices": {
+   "A": "7",
+   "B": "8",
+   "C": "9",
+   "D": "15"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: how many numbers.</i> 50 is not a multiple of 8, so start at 56 (8 &times; 7). 120 is 8 &times; 15, but \"between\" leaves out 120, so the last one is 112 (8 &times; 14). From 7 to 14 is 14 &minus; 7 + 1 = 8 numbers. <br>Wrong choices: <b>A</b>: Left out the first multiple, 56 &middot; <b>C</b>: Her shortcut 120 &divide; 8 &minus; 50 &divide; 8 = 15 &minus; 6 counts 120, but 120 is not BETWEEN 50 and 120 &middot; <b>D</b>: Stopped early: 15 is 120 &divide; 8, only the last end",
+  "ref": "Topic: Counting Multiples within a Range &middot; Built on: Lower 5 MA #29 (last third, 63.7%, her x) &middot; Her MA8 miss: #14 &middot; Her record before MA8: x x o x x &middot; 10/18 &middot; last done 12/2 (QR13 #23) &middot; last wrong 12/2 (QR13 #23)",
+  "diagram": null,
+  "tags": {
+   "C": "Her shortcut 120 &divide; 8 &minus; 50 &divide; 8 = 15 &minus; 6 counts 120, but 120 is not BETWEEN 50 and 120",
+   "A": "Left out the first multiple, 56",
+   "D": "Stopped early: 15 is 120 &divide; 8, only the last end"
+  }
+ },
+ {
+  "n": 10,
+  "tier": "Hard",
+  "topic": "Adding and Subtracting Fractions",
+  "q": "A jug held 8<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span> liters of juice. The class drank 4<span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">10</span></span> liters. How many liters of juice are left?",
+  "choices": {
+   "A": "4<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
+   "B": "12<span class=\"frac\"><span class=\"n\">9</span><span class=\"d\">10</span></span>",
+   "C": "3<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
+   "D": "3<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: liters LEFT.</i> 1/5 = 2/10. 2/10 is less than 7/10, so borrow: 8 2/10 = 7 12/10. Then 7 12/10 &minus; 4 7/10 = 3 5/10 = 3 1/2. <br>Wrong choices: <b>A</b>: Did not borrow: took 2/10 from 7/10 instead (4 5/10) &middot; <b>B</b>: Added instead of subtracting &middot; <b>D</b>: Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
+  "ref": "Topic: Adding and Subtracting Fractions &middot; Built on: WTE MA #25 (last third, 62.0%, her o) &middot; Her MA8 miss: #17 &middot; Her record before MA8: o o o o o &middot; 1/16 &middot; last done 11/8 (Lower 6 MA #20) &middot; last wrong 9/13 (Lower 2 QR #36)",
+  "diagram": null,
+  "tags": {
+   "D": "Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10",
+   "A": "Did not borrow: took 2/10 from 7/10 instead (4 5/10)",
+   "B": "Added instead of subtracting"
+  }
+ },
+ {
+  "n": 11,
+  "tier": "Hard",
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "q": "A recipe needs <span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">10</span></span> cup of milk. Sam used more milk than the recipe needs. Which amount could Sam have used?",
+  "choices": {
+   "A": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> cup",
+   "B": "<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> cup",
+   "C": "<span class=\"frac\"><span class=\"n\">9</span><span class=\"d\">13</span></span> cup",
+   "D": "<span class=\"frac\"><span class=\"n\">11</span><span class=\"d\">16</span></span> cup"
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: an amount MORE than 7/10.</i> As decimals: 7/10 = 0.700, 2/3 &asymp; 0.667, 9/13 &asymp; 0.692, 11/16 = 0.6875, 5/7 &asymp; 0.714. Only 5/7 is more than 0.7. <br>Wrong choices: <b>B</b>: Under: 2/3 &asymp; 0.667 &middot; <b>C</b>: Just under: 9/13 &asymp; 0.692 (her MA8 #20 / QR13 #19 miss: a fraction just under the limit) &middot; <b>D</b>: Under: 11/16 = 0.6875",
+  "ref": "Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 1 MA #26 (last third, 58.7%, her o) &middot; Her MA8 miss: #20 &middot; Her record before MA8: x o x x o &middot; 15/39 &middot; last done 12/2 (QR13 #9) &middot; last wrong 12/2 (QR13 #19)",
+  "diagram": null,
+  "tags": {
+   "C": "Just under: 9/13 &asymp; 0.692 (her MA8 #20 / QR13 #19 miss: a fraction just under the limit)",
+   "D": "Under: 11/16 = 0.6875",
+   "B": "Under: 2/3 &asymp; 0.667"
+  }
+ },
+ {
+  "n": 12,
+  "tier": "Hard",
+  "topic": "Estimating Multiplication & Division",
+  "q": "Kim did the problem 57 &divide; 15 &times; 260. Approximately what was her answer?",
+  "choices": {
+   "A": "between 300 and 600",
+   "B": "between 600 and 900",
+   "C": "between 900 and 1,200",
+   "D": "between 1,200 and 1,500"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: about how big the answer is.</i> 57 &divide; 15 is a little less than 4 (15 &times; 4 = 60), about 3.8. 3.8 &times; 260: 3 &times; 260 = 780 and 4 &times; 260 = 1,040, so the answer is about 990, between 900 and 1,200. <br>Wrong choices: <b>A</b>: Rounded 57 &divide; 15 down to 2 (2 &times; 260 = 520) &middot; <b>B</b>: Cut 57 &divide; 15 down to 3 (3 &times; 260 = 780): her habit of dropping the leftover &middot; <b>D</b>: Rounded 15 down to 10 (5.7 &times; 260 &asymp; 1,482)",
+  "ref": "Topic: Estimating Multiplication & Division &middot; Built on: Lower 6 QR #36 (last third, 50.1%, her x (picked between 300 and 600)) &middot; Her MA8 miss: #25 &middot; Her record before MA8: o o x o o &middot; 10/41 &middot; last done 12/2 (QR13 #31) &middot; last wrong 11/29 (MA7 #14)",
+  "diagram": null,
+  "tags": {
+   "B": "Cut 57 &divide; 15 down to 3 (3 &times; 260 = 780): her habit of dropping the leftover",
+   "D": "Rounded 15 down to 10 (5.7 &times; 260 &asymp; 1,482)",
+   "A": "Rounded 57 &divide; 15 down to 2 (2 &times; 260 = 520)"
+  }
+ }
+]

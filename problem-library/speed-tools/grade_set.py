@@ -54,8 +54,8 @@ REPO = os.path.join(HERE, '..', '..')
 LOG_PATH = os.path.join(HERE, '..', 'practice-log.json')
 TRACKER_PATH = os.path.join(HERE, '..', 'student-tracker.json')
 
-SLUG = {'qr': 'speed-set-{}', 'ma': 'ma-set-{}', 'vac': 'vacation-day-{}'}
-LOGKEY = {'qr': 'sets', 'ma': 'ma_sets', 'vac': 'vacation_sets'}
+SLUG = {'qr': 'speed-set-{}', 'ma': 'ma-set-{}', 'vac': 'vacation-day-{}', 'mart': 'ma-set-{}-retest'}
+LOGKEY = {'qr': 'sets', 'ma': 'ma_sets', 'vac': 'vacation_sets', 'mart': 'retest_sets'}
 
 
 # ---------- 1. Pull the exact as-published snapshot ----------
