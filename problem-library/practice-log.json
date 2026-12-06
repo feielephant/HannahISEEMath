@@ -6146,7 +6146,51 @@
    "published_commit": "8d4bc49493db8691d81c409231c9a0df5b712fb0",
    "change_1_before_taken_2026-12-05": "#9 counting multiples: \"between 50 and 120\" -> \"from 50 to 120\" (includes 120, answer 9), so #3 and #9 test both wordings (parent request)",
    "change_2_before_taken_2026-12-05": "#8 discount: now forward (35% off $80, sale price = multiply); #2 stays reverse (25% = $9, regular price = divide). #10 choice order moved to keep letters 3 each.",
-   "change_3_before_taken_2026-12-05": "#12 estimation: now the normal type (189 + (42 x 19), best estimate; real Lower 2 QR #24) next to the hard a/b x c in #6, so she does not only practice the hard type (parent request). #4 choice order moved to keep letters 3 each."
+   "change_3_before_taken_2026-12-05": "#12 estimation: now the normal type (189 + (42 x 19), best estimate; real Lower 2 QR #24) next to the hard a/b x c in #6, so she does not only practice the hard type (parent request). #4 choice order moved to keep letters 3 each.",
+   "graded_2026-12-05": {
+    "score": "6/12",
+    "wrong": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     10
+    ],
+    "blank": [],
+    "total_elapsed_minutes": 14.22,
+    "first_then_changed": {
+     "wrong_to_right": [],
+     "wrong_to_wrong": [],
+     "right_to_wrong": []
+    },
+    "notes_summary": {
+     "3": "\"Between 34 and 91\": counted both ends, 10 (163 s)",
+     "4": "Mixed numbers: borrowed, then took away 8/8 (154 s)",
+     "6": "a &divide; b &times; c: cut 67 &divide; 14 to 4 again (99 s)",
+     "7": "Pattern: stopped at 375, the fourth number",
+     "8": "Discount: stopped at $28, the amount taken off",
+     "10": "Mixed numbers: borrowed, then took away 10/10 (87 s)"
+    },
+    "wrong_causes": {
+     "3": "Counted 28 and 91 too",
+     "4": "Borrowed 1 whole (8 10/8), then took away a whole 8/8 instead of 5/8 (her MA8 #17 miss)",
+     "6": "Cut 67 &divide; 14 down to 4 (4 &times; 138 = 552): her MA8 #25 and real-test pick",
+     "7": "Stopped early: 375 is the fourth number",
+     "8": "Stopped early: $28 is the amount taken off, not the sale price",
+     "10": "Borrowed 1 whole (7 12/10), then took away 10/10 instead of 7/10"
+    },
+    "timed_score": "3/7 answered in 15 min (#1-6 in order, then #10); 5 left (#7, 8, 9, 11, 12) done on paper after, 3/5. Total 6/12",
+    "pacing": "7 answered in 13.2 min, avg 113 s. Slow: #5 180 s, #3 163 s, #4 154 s, #2 113 s.",
+    "by_topic": {
+     "pattern": "1/2 (6th right, 5th stopped early)",
+     "discount": "1/2 (divide right, multiply stopped early)",
+     "count multiples": "1/2 (between wrong 10; from-to right via shortcut)",
+     "mixed-number borrow": "0/2 same mistake both",
+     "fraction compare": "2/2",
+     "estimate": "1/2 (normal right, a/b x c wrong again)"
+    }
+   }
   }
  ]
 }
