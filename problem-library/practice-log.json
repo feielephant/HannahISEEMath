@@ -3008,7 +3008,7 @@
     "Percent Increase Decrease basic",
     "English Unit Conversions",
     "Comparing & Ordering Fractions & Decimals",
-    "Finding Median, given Sets of Numbers",
+    "Fractional Parts Word Problems",
     "Shape Construction & Symmetry in 2-D Figures",
     "Identifying Correct Conclusions from Bar Graph Data Table",
     "Solving for Remaining Value, given Total & All Other Values",
@@ -3019,13 +3019,13 @@
     "Area and Perimeter of Complex Polygons",
     "Finding Area/Perimeter of Rectangle, given Length & Width",
     "Adding and Subtracting Fractions",
-    "Finding Ratios given Probability",
+    "Number of Unique Paths Diagonals",
     "Comparing Areas",
     "Estimating Multiplication & Division",
     "Solving Problems with Geometric Formulas",
     "Numerical Patterns"
    ],
-   "answers": "DBBCDCDBBAABAADADCABDCADCACDABCDCBABBC",
+   "answers": "DBBCDCDBBAABAADADCABDCBADCCDABCADBCBBC",
    "built_with": "Parent 12/6 after the 12/6 practice test (QR 29/38, ran out of time: #34-38 guessed): real-test mix again (#1-13 easy, #14-26 medium, #27-38 hard) so she practices finishing; focus on long story -> equation/expression/steps and picking the true sentence from wordy choices; every problem built on a real practice-test problem of exactly the same type; parent added mid-build: still cover her weaknesses (mixed-number borrow, decreased-by-X%, composite perimeter, a/b*c estimate, squared units, stop-early, median replace).",
    "tiers": {
     "1": "Easy",
@@ -3121,17 +3121,17 @@
     "11": "12/6 practice test QR #11 (59.5%) (her o (74 s, others 51 s))",
     "12": "What to Expect MA #25 (62.0%, Terry: 5 5/8 &minus; 3 3/4, must borrow; same source as MA8 #17 and retest #4/#10) (her o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10)",
     "13": "Lower 1 QR #12 (89.9%) (her o)",
-    "14": "Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her o but 120 s on Official #21 (others 28 s))",
+    "14": "Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her o (Official #21: 20 s first pass))",
     "15": "Lower 2 QR #28 (72.4%) (her o)",
     "16": "12/6 practice test QR #16 (83.2%) (her x (picked \"twice as fast\"))",
     "17": "12/6 practice test QR #19 (81.1%) (her x (picked \"the jacket is twice the hat\"))",
     "18": "12/6 practice test QR #26 (89.8%) / Lower 4 QR #32 (62.7%) (her o but 77 s on 12/6 #26 (others 30 s))",
-    "19": "12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35 (her x on 12/6 #21 (120 s, picked \"divide 8 by 2, then multiply\"))",
+    "19": "12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35 (her x on 12/6 #21 (120 s first pass, picked \"divide 8 by 2, then multiply\"))",
     "20": "Lower 6 MA #28 (74.6%) / Lower 4 QR #38 (40.6%) (her x on both; \"decreased by X%\" read as \"subtract X\" (QR8, MA3))",
     "21": "Lower 6 QR #25 (83.5%) (her x (110 s))",
     "22": "Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%) (her x on Lower 1 #22)",
-    "23": "Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her o)",
-    "24": "12/6 practice test QR #24 (55%) / Official Lower QR #27 / Lower 6 QR #35 (her o, but 185 s on Official #27)",
+    "23": "12/6 practice test QR #29 (59.8%) / Lower 5 QR #14 (90.8%) / Official QR #11 (her o but 96 s on 12/6 #29 (64 s on Lower 5 #14))",
+    "24": "12/6 practice test QR #24 (55%) / Official Lower QR #27 / Lower 6 QR #35 (her o (Official #27: 31 s first pass))",
     "25": "What to Expect QR #29 (57.4%) / Lower 1 QR #5 (her o)",
     "26": "Lower 2 QR #11 (88.9%) (her o)",
     "27": "Lower 1 QR #33 (54.4%) (her x)",
@@ -3141,7 +3141,7 @@
     "31": "Lower 6 QR #30 (69.5%) (her x (picked the sum of the labeled sides); same miss on QR4 #30 and QR5 #1)",
     "32": "Lower 2 QR #32 (59.4%) / Official Lower QR #26 (73.2%) (her x on Lower 2 #32)",
     "33": "Lower 2 QR #36 (43.6%) / Lower 4 QR #27 (75.4%) (her x on Lower 2 #36)",
-    "34": "What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her o)",
+    "34": "12/6 practice test QR #27 (48.7%) / Lower 1 QR #35; our QR13 #37 (octagon, done on paper) (her o but 99 s on 12/6 #27; never timed in our sets)",
     "35": "Lower 2 QR #38 (41.1%) (her x)",
     "36": "Lower 6 QR #36 (50.1%) (her x 4 times (did 13 &times; 152 first; MA5 x3, MA8 #25, retest #6))",
     "37": "12/6 practice test QR #34 (52.3%) (her x (7 s, a guess when time ran out))",
@@ -3170,7 +3170,7 @@
     "20": "Same idea as the real ones (percent change of an amount); \"decreased by 30%\" wording she misreads (30% is one of the percents she misses)",
     "21": "Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)",
     "22": "Same type as the real ones (which statement shows the comparison); new fractions",
-    "23": "Same type as the real one (compare medians from a table, statement choices)",
+    "23": "Same as 12/6 #29 (coins, some removed, fraction of what is left)",
     "24": "Same type as the real ones (flip and turn, wordy choices); the turn is clockwise this time",
     "25": "Same build as the real What to Expect #29 (a mean range, a comparison, range vs one person, a \"combined\" statement)",
     "26": "Same as the real one; new numbers",
@@ -3181,7 +3181,7 @@
     "31": "Same as her Lower 6 #30 miss (right-angle shape, missing sides)",
     "32": "Same as the real ones (expression to count tiles)",
     "33": "Same type as the real ones (fill fractions with n, test each statement)",
-    "34": "Same as the real ones (probability to possible counts); 3 out of 8",
+    "34": "Same as 12/6 #27 (decagon, 8) and our QR13 #37 (octagon, 6); 9 sides this time",
     "35": "Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers",
     "36": "Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)",
     "37": "Same as the real one (ring area); new radii",
@@ -3299,24 +3299,24 @@
      "B": "A bigger bottom number does not make a bigger fraction"
     },
     "23": {
-     "B": "Found the middle without putting the scores in order",
-     "C": "Names swapped",
-     "D": "Took the middle number of the list as written (not in order)"
+     "A": "Forgot to take the 10 removed coins off the total",
+     "C": "Forgot to take the 4 nickels out",
+     "D": "Used the OTHER coins as the bottom number, not all the coins"
     },
     "24": {
-     "C": "A turn alone cannot make the mirror image",
-     "A": "A slide and a half turn give a different picture",
-     "B": "Right flip, wrong turn direction"
+     "D": "A turn alone cannot make the mirror image",
+     "B": "A slide and a half turn give a different picture",
+     "C": "Right flip, wrong turn direction"
     },
     "25": {
-     "D": "The mean is 80 &divide; 4 = 20",
-     "A": "Misread the bars (12 vs 16)",
-     "B": "The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater"
+     "A": "The mean is 80 &divide; 4 = 20",
+     "B": "Misread the bars (12 vs 16)",
+     "C": "The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater"
     },
     "26": {
-     "B": "Week 4 ADDS to the total",
-     "C": "Weeks are added, not multiplied",
-     "D": "Weeks are added, not divided"
+     "D": "Week 4 ADDS to the total",
+     "A": "Weeks are added, not multiplied",
+     "B": "Weeks are added, not divided"
     },
     "27": {
      "A": "Each tray HOLDS that many: multiply, not divide",
@@ -3344,24 +3344,24 @@
      "D": "Counted a side twice"
     },
     "32": {
-     "C": "Subtracted the tile sizes (her Lower 2 pick type)",
-     "A": "Squared the tile sides and subtracted",
-     "B": "Squared the tile sides before dividing"
+     "D": "Subtracted the tile sizes (her Lower 2 pick type)",
+     "B": "Squared the tile sides and subtracted",
+     "C": "Squared the tile sides before dividing"
     },
     "33": {
-     "B": "1/6 + 2/6 = 3/6, EXACTLY 1/2",
-     "D": "3/6 + 2/6 = 5/6, fits",
-     "A": "4/6 + 2/6 = 6/6, exactly one full jar: it fits"
+     "C": "1/6 + 2/6 = 3/6, EXACTLY 1/2",
+     "A": "3/6 + 2/6 = 5/6, fits",
+     "B": "4/6 + 2/6 = 6/6, exactly one full jar: it fits"
     },
     "34": {
-     "A": "Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)",
-     "C": "Same mistake, times 4 (12 out of 44)",
-     "D": "6 out of 21 is not 3 out of 8"
+     "A": "Counted the line segments you can draw (9 &minus; 3 = 6), not the triangles",
+     "C": "One too many (9 &minus; 1)",
+     "D": "Used the number of sides"
     },
     "35": {
-     "D": "Both areas are 144",
-     "B": "Same area does not mean same perimeter",
-     "C": "Both areas are 144"
+     "B": "Both areas are 144",
+     "D": "Same area does not mean same perimeter",
+     "A": "Both areas are 144"
     },
     "36": {
      "A": "Rounded 13 up to 20 (too far): 95 &divide; 20 &times; 106 &asymp; 500",
@@ -3380,7 +3380,7 @@
     }
    },
    "published_commit": "a38c723d341fbb1fc548032b96841bc940f2f876",
-   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books)"
+   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books); #23 (medians table, 0/6 wrong) -> coins fraction after removal (12/6 #29 type); #34 (probability combination, 1/9) -> triangles from one vertex of a 9-sided figure (12/6 #27 type), per parent: cover all 12/6 slow types"
   }
  ],
  "rotation_notes": {

@@ -6,6 +6,7 @@
 - her known wrong answer (or its match) is a choice; new numbers and stories, not copies of earlier sets.
 Every math claim is asserted."""
 import json, os, re, math
+import statistics as stt
 from fractions import Fraction as F
 from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -287,20 +288,16 @@ add('Medium', 'Comparing & Ordering Fractions & Decimals', 'true', 'Lower 1 QR #
     'Common denominator 28: 3/4 = 21/28 (&times;7) and 5/7 = 20/28 (&times;4). 21/28 &gt; 20/28, so Tess rode farther. Check every part of each sentence.',
     'Same type as the real ones (which statement shows the comparison); new fractions', free=True)
 
-A_s, B_s = [72, 85, 90, 64, 88], [80, 95, 70, 85, 75]
-import statistics as stt
-assert stt.median(A_s) == 85 and stt.median(B_s) == 80
-add('Medium', 'Finding Median, given Sets of Numbers', 'true', 'Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23', 'o',
-    'The table shows the spelling test scores of two students. Which statement about their median scores is true?',
-    ["Gina's median score is 5 points higher than Dev's median score.", "Gina's median score is the same as Dev's median score.",
-     "Dev's median score is 5 points higher than Gina's median score.", "Gina's median score is 90."],
-    "Gina's median score is 5 points higher than Dev's median score.",
-    {"Gina's median score is the same as Dev's median score.": 'Found the middle without putting the scores in order', "Dev's median score is 5 points higher than Gina's median score.": 'Names swapped',
-     "Gina's median score is 90.": 'Took the middle number of the list as written (not in order)'},
-    'the TRUE statement about the medians',
-    "In order: Gina 64, 72, 85, 88, 90 &rarr; median 85. Dev 70, 75, 80, 85, 95 &rarr; median 80. 85 is 5 more than 80.",
-    'Same type as the real one (compare medians from a table, statement choices)', free=True,
-    diagram=table(['Student', 'Test 1', 'Test 2', 'Test 3', 'Test 4', 'Test 5'], [['Gina'] + A_s, ['Dev'] + B_s], 'SPELLING TEST SCORES'))
+pen, nic, dim = 26, 18, 16
+tot = pen + nic + dim; left = tot - 6 - 4; nleft = nic - 4
+assert tot == 60 and left == 50 and nleft == 14 and F(14, 50) != F(14, 60)
+add('Medium', 'Fractional Parts Word Problems', '', '12/6 practice test QR #29 (59.8%) / Lower 5 QR #14 (90.8%) / Official QR #11', 'o but 96 s on 12/6 #29 (64 s on Lower 5 #14)',
+    'Ella has 26 pennies, 18 nickels, and 16 dimes in a jar. Her brother takes 6 of the pennies and 4 of the nickels out of the jar. What fraction of the coins left in the jar are nickels?',
+    [frac(14, 60), frac(14, 50), frac(18, 50), frac(14, 36)], frac(14, 50),
+    {frac(14, 60): 'Forgot to take the 10 removed coins off the total', frac(18, 50): 'Forgot to take the 4 nickels out', frac(14, 36): 'Used the OTHER coins as the bottom number, not all the coins'},
+    'nickels out of ALL the coins LEFT',
+    'Coins at first: 26 + 18 + 16 = 60. Removed: 6 + 4 = 10, so 50 are left. Nickels left: 18 &minus; 4 = 14. Fraction: 14/50.',
+    'Same as 12/6 #29 (coins, some removed, fraction of what is left)')
 
 # transformation: Figure B = flip Figure A over the vertical line, then turn it CLOCKWISE a quarter turn
 A_pts = [(0, 0), (60, 0), (60, 30), (30, 30), (30, 80), (0, 80)]   # an L
@@ -459,16 +456,22 @@ add('Hard', 'Adding and Subtracting Fractions', 'true', 'Lower 2 QR #36 (43.6%) 
     '1/3 = 2/6. Add n/6 + 2/6 for each choice: n = 1: 3/6 = 1/2. n = 2: 4/6, more than 1/2 (true). n = 3: 5/6. n = 4: 6/6 = exactly full, fits.',
     'Same type as the real ones (fill fractions with n, test each statement)', free=True)
 
-combos = {'3 red and 8 others': (3, 8), '9 red and 15 others': (9, 15), '12 red and 32 others': (12, 32), '6 red and 15 others': (6, 15)}
-assert [k for k, (g, o) in combos.items() if F(g, g + o) == F(3, 8)] == ['9 red and 15 others']
-add('Hard', 'Finding Ratios given Probability', 'true', 'What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%)', 'o',
-    'A jar holds buttons of four colors: red, white, black, and gold. The probability of choosing a red button is exactly 3 out of 8. Which combination of buttons is possible?',
-    list(combos), '9 red and 15 others',
-    {'3 red and 8 others': 'Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)', '12 red and 32 others': 'Same mistake, times 4 (12 out of 44)',
-     '6 red and 15 others': '6 out of 21 is not 3 out of 8'},
-    'a possible red / others combination',
-    '3 out of 8 means 3 red in every 8 buttons, so 5 others in every 8. 9 red and 15 others: 9 out of 24 = 3 out of 8 (times 3).',
-    'Same as the real ones (probability to possible counts); 3 out of 8', free=True)
+nside = 9
+assert nside - 2 == 7
+def nonagon():
+    cx, cy, r = 150, 120, 95
+    pts = [(cx + r*math.sin(2*math.pi*i/nside + math.pi), cy - r*math.cos(2*math.pi*i/nside + math.pi)) for i in range(nside)]
+    b = '<polygon points="' + ' '.join(f'{x:.1f},{y:.1f}' for x, y in pts) + f'" {SW}/>'
+    X = max(pts, key=lambda p: p[1])
+    b += txt(X[0], X[1] + 22, '<tspan font-style="italic">X</tspan>', 18)
+    return svg(300, 250, b)
+add('Hard', 'Number of Unique Paths Diagonals', '', '12/6 practice test QR #27 (48.7%) / Lower 1 QR #35; our QR13 #37 (octagon, done on paper)', 'o but 99 s on 12/6 #27; never timed in our sets',
+    'Use the figure to answer the question. The figure has 9 sides. How many triangular regions can be made inside the figure by drawing line segments from vertex <i>X</i> to the other vertices?',
+    ['6', '7', '8', '9'], '7',
+    {'6': 'Counted the line segments you can draw (9 &minus; 3 = 6), not the triangles', '8': 'One too many (9 &minus; 1)', '9': 'Used the number of sides'},
+    'number of TRIANGLES',
+    'From X you can draw segments to every vertex except X and its two neighbors: 9 &minus; 3 = 6 segments. 6 segments split the shape into 7 triangles. Rule: triangles = sides &minus; 2 = 7.',
+    'Same as 12/6 #27 (decagon, 8) and our QR13 #37 (octagon, 6); 9 sides this time', diagram=nonagon())
 
 assert 12 * 12 == 144 == 8 * 18 and 4 * 12 == 48 < 2 * (8 + 18) == 52
 add('Hard', 'Comparing Areas', 'true', 'Lower 2 QR #38 (41.1%)', 'x',

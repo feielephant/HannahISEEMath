@@ -208,12 +208,12 @@
   "stop_early": []
  },
  "23": {
-  "topic": "Finding Median, given Sets of Numbers",
+  "topic": "Fractional Parts Word Problems",
   "tier": "Medium",
-  "focus": "true",
-  "built_on": "Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her o)",
-  "vs_latest": "Same type as the real one (compare medians from a table, statement choices)",
-  "asks": "the TRUE statement about the medians",
+  "focus": "",
+  "built_on": "12/6 practice test QR #29 (59.8%) / Lower 5 QR #14 (90.8%) / Official QR #11 (her o but 96 s on 12/6 #29 (64 s on Lower 5 #14))",
+  "vs_latest": "Same as 12/6 #29 (coins, some removed, fraction of what is left)",
+  "asks": "nickels out of ALL the coins LEFT",
   "stop_early": []
  },
  "24": {
@@ -311,12 +311,12 @@
   "stop_early": []
  },
  "34": {
-  "topic": "Finding Ratios given Probability",
+  "topic": "Number of Unique Paths Diagonals",
   "tier": "Hard",
-  "focus": "true",
-  "built_on": "What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her o)",
-  "vs_latest": "Same as the real ones (probability to possible counts); 3 out of 8",
-  "asks": "a possible red / others combination",
+  "focus": "",
+  "built_on": "12/6 practice test QR #27 (48.7%) / Lower 1 QR #35; our QR13 #37 (octagon, done on paper) (her o but 99 s on 12/6 #27; never timed in our sets)",
+  "vs_latest": "Same as 12/6 #27 (decagon, 8) and our QR13 #37 (octagon, 6); 9 sides this time",
+  "asks": "number of TRIANGLES",
   "stop_early": []
  },
  "35": {
