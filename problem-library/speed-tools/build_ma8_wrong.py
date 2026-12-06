@@ -14,7 +14,7 @@ HER = {n: r['final_answer'] for n, r in ROWS.items()}
 ASK = {
  2: 'Which number is the fifth? Which is the sixth? Write all six numbers before you pick.',
  5: 'You got $40 as the regular price. The question asks for the regular price. Why add $6 again?',
- 14: '"Between 43 and 96": does 96 count? Write the first and the last multiple of 6 that count, then count.',
+ 14: '"Between 43 and 96": does 96 count? Write the first and the last multiple of 6 that count, then count. Then: if it said "from 43 to 96", 96 WOULD count, and the answer would be 9.',
  17: 'After borrowing you have 11 and 7/6. What do you take away: 6/6 or 4/6? Why 4/6?',
  20: 'Change 5/8 and every choice to a decimal. Which one is bigger than 0.625?',
  25: '75 &divide; 16: is it closer to 4 or to 5? Is 16 &times; 5 = 80 close to 75? Now times 142.',
@@ -25,6 +25,8 @@ PAPER = {25}
 for n in WRONG:
     assert HER[n] != P[n]['ans'], n
 REDO = []
+WORDS = {14: '<div class="words"><b>Word check: do the end numbers count?</b><ul><li><b>between</b> 43 and 96 &rarr; 43 and 96 do <b>NOT</b> count</li><li><b>greater than</b> 43 and <b>less than</b> 96 &rarr; do <b>NOT</b> count</li><li><b>from</b> 43 <b>to</b> 96 &rarr; <b>DO</b> count (if they divide evenly)</li><li><b>at least</b> 43 and <b>at most</b> 96 &rarr; <b>DO</b> count</li><li>43 <b>through</b> 96, or <b>including</b> 43 and 96 &rarr; <b>DO</b> count</li></ul></div>'}
+
 
 def choices(n):
     return '<div class="choices">' + ''.join(
@@ -40,7 +42,7 @@ for i, n in enumerate(WRONG + NOTREACHED, 1):
     src = f'MA8 #{n}' + (' &middot; done on paper' if n in PAPER else '')
     cards += (f'<section class="card" data-ans="{p["ans"]}" data-her="{HER.get(n, "")}">'
               f'<div class="num">{i}. &nbsp;<span class="src">{src}</span></div>'
-              f'<div class="q">{p["q"]}</div>' + (f'<div class="diag">{p["diag"]}</div>' if p['diag'] else '') + choices(n) +
+              f'<div class="q">{p["q"]}</div>' + (f'<div class="diag">{p["diag"]}</div>' if p['diag'] else '') + choices(n) + WORDS.get(n, '') +
               f'<div class="btns">{her_btn}<button type="button" class="rev key">Show answer + explanation</button></div>'
               f'{her_box}<div class="keybox" hidden><b>Answer: {p["ans"]}.</b> {p["why"]}{ask}</div></section>')
 
@@ -59,7 +61,7 @@ button.choice.right{border-color:var(--right);background:var(--right-soft);}butt
 .herbox,.keybox{margin-top:10px;border-left:3px solid var(--accent);padding:6px 10px;color:var(--muted);font-size:0.93rem;}.herbox{border-color:var(--wrong);}.ask{margin-top:6px;color:var(--ink);}
 table.data{border-collapse:collapse;font-size:0.9rem;}table.data th,table.data td{border:1px solid var(--border);padding:4px 10px;text-align:left;}
 .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1;font-size:0.82em;margin:0 1px;}.frac .n{border-bottom:2px solid currentColor;padding:0 3px 2px;}.frac .d{padding:2px 3px 0;}
-svg{max-width:100%;height:auto;}'''
+svg{max-width:100%;height:auto;}.words{margin-top:12px;background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:0.93rem;}.words ul{margin:4px 0 0 18px;padding:0;}'''
 JS = '''document.querySelectorAll('.card').forEach(function(c){
  c.querySelectorAll('.choice').forEach(function(b){b.addEventListener('click',function(){c.querySelectorAll('.choice').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');});});
  function tog(btn,box,on,off,mark){btn.addEventListener('click',function(){var show=box.hidden;box.hidden=!show;btn.textContent=show?off:on;mark(show);});}

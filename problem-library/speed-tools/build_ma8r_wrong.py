@@ -12,7 +12,7 @@ ROWS = {int(r['problem']): r for r in
         csv.DictReader(open(os.path.expanduser('~/Documents/HannahISEEMath/reviews/ma-set-8-retest-times-graded.csv')))}
 HER = {n: r['final_answer'] for n, r in ROWS.items()}
 ASK = {
- 3: '"Between 34 and 91": is 28 between 34 and 91? Does 91 count? Write the first and last multiple of 7 that count.',
+ 3: '"Between 34 and 91": is 28 between 34 and 91? Does 91 count? Write the first and last multiple of 7 that count. Then: if it said "from 34 to 91", 91 = 7 &times; 13 WOULD count, and the answer would be 9.',
  4: 'After borrowing you have 8 and 10/8. The problem takes away 3 and 5/8. Which fraction do you subtract: 8/8 or 5/8?',
  6: '67 &divide; 14: is it closer to 4 or to 5? 14 &times; 5 = 70. So about 4.8 &times; 138.',
  7: 'Which number is the fourth? Which is the fifth? Write all five.',
@@ -25,6 +25,8 @@ PAPER = {7, 8}
 for n in WRONG:
     assert HER[n] != P[n]['ans'], n
 REDO = []
+WORDS = {3: '<div class="words"><b>Word check: do the end numbers count?</b><ul><li><b>between</b> 34 and 91 &rarr; 34 and 91 do <b>NOT</b> count</li><li><b>greater than</b> 34 and <b>less than</b> 91 &rarr; do <b>NOT</b> count</li><li><b>from</b> 34 <b>to</b> 91 &rarr; <b>DO</b> count (if they divide evenly)</li><li><b>at least</b> 34 and <b>at most</b> 91 &rarr; <b>DO</b> count</li><li>34 <b>through</b> 91, or <b>including</b> 34 and 91 &rarr; <b>DO</b> count</li></ul></div>'}
+
 
 def choices(n):
     return '<div class="choices">' + ''.join(
@@ -40,7 +42,7 @@ for i, n in enumerate(WRONG + NOTREACHED, 1):
     src = f'MA8 Retest #{n}' + (' &middot; done on paper' if n in PAPER else '')
     cards += (f'<section class="card" data-ans="{p["ans"]}" data-her="{HER.get(n, "")}">'
               f'<div class="num">{i}. &nbsp;<span class="src">{src}</span></div>'
-              f'<div class="q">{p["q"]}</div>' + (f'<div class="diag">{p["diag"]}</div>' if p['diag'] else '') + choices(n) +
+              f'<div class="q">{p["q"]}</div>' + (f'<div class="diag">{p["diag"]}</div>' if p['diag'] else '') + choices(n) + WORDS.get(n, '') +
               f'<div class="btns">{her_btn}<button type="button" class="rev key">Show answer + explanation</button></div>'
               f'{her_box}<div class="keybox" hidden><b>Answer: {p["ans"]}.</b> {p["why"]}{ask}</div></section>')
 
@@ -59,7 +61,7 @@ button.choice.right{border-color:var(--right);background:var(--right-soft);}butt
 .herbox,.keybox{margin-top:10px;border-left:3px solid var(--accent);padding:6px 10px;color:var(--muted);font-size:0.93rem;}.herbox{border-color:var(--wrong);}.ask{margin-top:6px;color:var(--ink);}
 table.data{border-collapse:collapse;font-size:0.9rem;}table.data th,table.data td{border:1px solid var(--border);padding:4px 10px;text-align:left;}
 .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1;font-size:0.82em;margin:0 1px;}.frac .n{border-bottom:2px solid currentColor;padding:0 3px 2px;}.frac .d{padding:2px 3px 0;}
-svg{max-width:100%;height:auto;}'''
+svg{max-width:100%;height:auto;}.words{margin-top:12px;background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:0.93rem;}.words ul{margin:4px 0 0 18px;padding:0;}'''
 JS = '''document.querySelectorAll('.card').forEach(function(c){
  c.querySelectorAll('.choice').forEach(function(b){b.addEventListener('click',function(){c.querySelectorAll('.choice').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');});});
  function tog(btn,box,on,off,mark){btn.addEventListener('click',function(){var show=box.hidden;box.hidden=!show;btn.textContent=show?off:on;mark(show);});}
