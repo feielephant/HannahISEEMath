@@ -252,41 +252,40 @@ add('Medium', 'Interpreting Linear Equations from Word Problems', 'story', '12/6
     'Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6.',
     'Same as her 12/6 #21 miss (which steps find how many to buy); tip: try a number of players', free=True)
 
-assert 240 * F(85, 100) == 204 and 240 * F(15, 100) == 36
+assert 350 * F(70, 100) == 245 and 350 * F(30, 100) == 105
 add('Medium', 'Percent Increase Decrease basic', 'story', 'Lower 6 MA #28 (74.6%) / Lower 4 QR #38 (40.6%)', 'x on both; "decreased by X%" read as "subtract X" (QR8, MA3)',
-    'A store had 240 winter jackets in November. In December, the number of jackets decreased by 15%. How many jackets did the store have in December?',
-    ['36', '204', '225', '276'], '204',
-    {'36': 'Stopped early: that is the DECREASE (15% of 240)', '225': 'Her "decreased by 15%" slip: subtracted 15, not 15% of 240', '276': 'Increased instead of decreased'},
-    'jackets in DECEMBER',
-    '15% of 240: 10% = 24, 5% = 12, so 15% = 36. Decreased by 36: 240 &minus; 36 = 204.',
-    'Same idea as the real ones (percent change of an amount); "decreased by 15%" wording she misreads')
+    'The town pool had 350 visitors on Saturday. On Sunday, the number of visitors decreased by 30%. How many visitors did the pool have on Sunday?',
+    ['105', '245', '320', '455'], '245',
+    {'105': 'Stopped early: that is the DECREASE (30% of 350)', '320': 'Her "decreased by X%" slip: subtracted 30, not 30% of 350', '455': 'Increased instead of decreased'},
+    'visitors on SUNDAY',
+    '10% of 350 = 35, so 30% = 3 &times; 35 = 105. Decreased by 105: 350 &minus; 105 = 245.',
+    'Same idea as the real ones (percent change of an amount); "decreased by 30%" wording she misreads (30% is one of the percents she misses)')
 
-assert 15 * 3 == 45 < 50
+assert 12 * 3 == 36 < 40
 add('Medium', 'English Unit Conversions', 'true', 'Lower 6 QR #25 (83.5%)', 'x (110 s)',
-    'A roll has 15 yards of ribbon. There are 3 feet in 1 yard. Maya needs 50 feet of ribbon to wrap gifts. Which statement best explains how Maya can tell if she has enough ribbon?',
-    ['Since 15 multiplied by 3 is less than 50, Maya does not have enough ribbon.', 'Since 15 multiplied by 3 is less than 50, Maya does have enough ribbon.',
-     'Since 15 divided by 3 is less than 50, Maya does not have enough ribbon.', 'Since 15 is less than 50, Maya does not have enough ribbon.'],
-    'Since 15 multiplied by 3 is less than 50, Maya does not have enough ribbon.',
-    {'Since 15 multiplied by 3 is less than 50, Maya does have enough ribbon.': 'Right math, wrong conclusion', 'Since 15 divided by 3 is less than 50, Maya does not have enough ribbon.': 'Yards to feet is TIMES 3, not divide',
-     'Since 15 is less than 50, Maya does not have enough ribbon.': 'Compared yards with feet without changing units'},
+    'A spool has 12 yards of wire. There are 3 feet in 1 yard. Omar needs 40 feet of wire for a science project. Which statement best explains how Omar can tell if he has enough wire?',
+    ['Since 12 multiplied by 3 is less than 40, Omar does not have enough wire.', 'Since 12 multiplied by 3 is less than 40, Omar does have enough wire.',
+     'Since 12 divided by 3 is less than 40, Omar does not have enough wire.', 'Since 12 divided by 3 is less than 40, Omar does have enough wire.'],
+    'Since 12 multiplied by 3 is less than 40, Omar does not have enough wire.',
+    {'Since 12 multiplied by 3 is less than 40, Omar does have enough wire.': 'Right math, wrong conclusion', 'Since 12 divided by 3 is less than 40, Omar does not have enough wire.': 'Yards to feet is TIMES 3, not divide',
+     'Since 12 divided by 3 is less than 40, Omar does have enough wire.': 'Wrong operation and wrong conclusion'},
     'the statement with the right math AND the right conclusion',
-    '15 yards &times; 3 = 45 feet. 45 is less than 50, so she does NOT have enough. Check both halves of each sentence.',
-    'Same as her Lower 6 #25 miss (yards to feet, long statement choices); this time the answer is "not enough"', free=True)
+    '12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence.',
+    'Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)', free=True)
 
-assert F(4, 6) == F(16, 24) and F(5, 8) == F(15, 24) and F(4, 6) > F(5, 8)
+assert F(3, 4) == F(21, 28) and F(5, 7) == F(20, 28) and F(3, 4) > F(5, 7) and F(6, 8) > F(5, 7)
+fa, fb = frac(3, 4), frac(5, 7)
+c22 = [fa + ' = ' + frac(21, 28) + ' and ' + fb + ' = ' + frac(20, 28) + ', so ' + fa + ' &gt; ' + fb,
+       fa + ' = ' + frac(21, 28) + ' and ' + fb + ' = ' + frac(20, 28) + ', so ' + fa + ' &lt; ' + fb,
+       fa + ' = ' + frac(6, 8) + ' and ' + frac(6, 8) + ' &lt; ' + fb,
+       fb + ' &gt; ' + fa + ' because 7 is greater than 4']
 add('Medium', 'Comparing & Ordering Fractions & Decimals', 'true', 'Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%)', 'x on Lower 1 #22',
-    'Ty ran ' + frac(4, 6) + ' of a mile. Ana ran ' + frac(5, 8) + ' of a mile. Which statement shows how to find the greater distance?',
-    [frac(4, 6) + ' = ' + frac(16, 24) + ' and ' + frac(5, 8) + ' = ' + frac(15, 24) + ', so ' + frac(4, 6) + ' &gt; ' + frac(5, 8),
-     frac(4, 6) + ' = ' + frac(16, 24) + ' and ' + frac(5, 8) + ' = ' + frac(15, 24) + ', so ' + frac(4, 6) + ' &lt; ' + frac(5, 8),
-     frac(4, 6) + ' = ' + frac(12, 24) + ' and ' + frac(5, 8) + ' = ' + frac(15, 24) + ', so ' + frac(4, 6) + ' &lt; ' + frac(5, 8),
-     frac(5, 8) + ' &gt; ' + frac(4, 6) + ' because 8 is greater than 6'],
-    frac(4, 6) + ' = ' + frac(16, 24) + ' and ' + frac(5, 8) + ' = ' + frac(15, 24) + ', so ' + frac(4, 6) + ' &gt; ' + frac(5, 8),
-    {frac(4, 6) + ' = ' + frac(16, 24) + ' and ' + frac(5, 8) + ' = ' + frac(15, 24) + ', so ' + frac(4, 6) + ' &lt; ' + frac(5, 8): 'Right fractions, wrong sign',
-     frac(4, 6) + ' = ' + frac(12, 24) + ' and ' + frac(5, 8) + ' = ' + frac(15, 24) + ', so ' + frac(4, 6) + ' &lt; ' + frac(5, 8): '4/6 is 16/24 (times 4), not 12/24',
-     frac(5, 8) + ' &gt; ' + frac(4, 6) + ' because 8 is greater than 6': 'A bigger bottom number does not make a bigger fraction'},
+    'Tess rode her bike ' + fa + ' of a mile. Kim rode her bike ' + fb + ' of a mile. Which statement shows how to find the greater distance?',
+    c22, c22[0],
+    {c22[1]: 'Right fractions, wrong sign', c22[2]: '6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong', c22[3]: 'A bigger bottom number does not make a bigger fraction'},
     'the statement with correct steps',
-    'Common denominator 24: 4/6 = 16/24 (&times;4) and 5/8 = 15/24 (&times;3). 16/24 &gt; 15/24, so Ty ran farther. Check every part of each sentence.',
-    'Same type as the real ones (which statement shows the comparison)', free=True)
+    'Common denominator 28: 3/4 = 21/28 (&times;7) and 5/7 = 20/28 (&times;4). 21/28 &gt; 20/28, so Tess rode farther. Check every part of each sentence.',
+    'Same type as the real ones (which statement shows the comparison); new fractions', free=True)
 
 A_s, B_s = [72, 85, 90, 64, 88], [80, 95, 70, 85, 75]
 import statistics as stt
@@ -334,9 +333,9 @@ add('Medium', 'Shape Construction & Symmetry in 2-D Figures', 'true', '12/6 prac
     'Figure B is a mirror image of A, so there must be a flip (a turn or slide alone cannot make a mirror image). Flip A over the dashed line: the long top bar now points left. Turn that a quarter turn clockwise (like a clock hand from 9 to 12): the long bar now points up on the right, exactly like Figure B. Turning counterclockwise instead would point it down.',
     'Same type as the real ones (flip and turn, wordy choices); the turn is clockwise this time', diagram=transf(), free=True)
 
-mins = {'Ava': 25, 'Ben': 15, 'Cal': 20, 'Dee': 30}
+mins = {'Eli': 16, 'Fay': 24, 'Gus': 12, 'Hal': 28}
 mean = F(sum(mins.values()), 4)
-assert mean == F(45, 2) and not (20 <= mean <= 22) and mins['Ben'] < mins['Cal'] and (max(mins.values()) - min(mins.values())) == mins['Ben'] and mins['Dee'] == 2 * mins['Ben'] and mins['Dee'] != mins['Ava'] + mins['Ben']
+assert mean == 20 and not (21 <= mean <= 23) and mins['Gus'] < mins['Eli'] and (max(mins.values()) - min(mins.values())) == mins['Eli'] and mins['Hal'] == mins['Gus'] + mins['Eli']
 def bars():
     b = ''
     x0, y0, h = 50, 200, 6
@@ -347,17 +346,17 @@ def bars():
         x = x0 + 20 + i * 72
         b += f'<rect x="{x}" y="{y0 - v*h}" width="44" height="{v*h}" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>' + txt(x + 22, y0 + 18, k, 13)
     b += f'<line x1="{x0}" y1="{y0}" x2="{x0+300}" y2="{y0}" stroke="currentColor" stroke-width="2"/><line x1="{x0}" y1="{y0}" x2="{x0}" y2="{y0-34*h}" stroke="currentColor" stroke-width="2"/>'
-    b += txt(200, 14, 'MINUTES SPENT READING', 13, weight='bold') + f'<text x="14" y="110" font-size="12" fill="currentColor" transform="rotate(-90 14 110)" text-anchor="middle">Minutes</text>'
+    b += txt(200, 14, 'MINUTES SPENT DRAWING', 13, weight='bold') + f'<text x="14" y="110" font-size="12" fill="currentColor" transform="rotate(-90 14 110)" text-anchor="middle">Minutes</text>'
     return svg(370, 230, b)
 add('Medium', 'Identifying Correct Conclusions from Bar Graph Data Table', 'true', 'What to Expect QR #29 (57.4%) / Lower 1 QR #5', 'o',
-    'Four students recorded how many minutes they spent reading one night. Based on this graph, which conclusion is true?',
-    ['The mean is between 20 and 22 minutes.', 'Ben read more minutes than Cal.', 'The range is greater than the number of minutes Ben read.', 'Dee read twice as many minutes as Ben.'],
-    'Dee read twice as many minutes as Ben.',
-    {'The mean is between 20 and 22 minutes.': 'The mean is 90 &divide; 4 = 22.5', 'Ben read more minutes than Cal.': 'Misread the bars (15 vs 20)',
-     'The range is greater than the number of minutes Ben read.': 'The range (30 &minus; 15 = 15) is EQUAL to Ben\'s 15, not greater'},
+    'Four students recorded how many minutes they spent drawing one afternoon, as shown in the graph. Based on this graph, which conclusion is true?',
+    ['The mean is between 21 and 23 minutes.', 'Gus spent more minutes drawing than Eli.', 'The range is greater than the number of minutes Eli spent drawing.', 'Hal spent the same number of minutes as Gus and Eli combined.'],
+    'Hal spent the same number of minutes as Gus and Eli combined.',
+    {'The mean is between 21 and 23 minutes.': 'The mean is 80 &divide; 4 = 20', 'Gus spent more minutes drawing than Eli.': 'Misread the bars (12 vs 16)',
+     'The range is greater than the number of minutes Eli spent drawing.': "The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater"},
     'the TRUE conclusion',
-    'Read the bars: Ava 25, Ben 15, Cal 20, Dee 30. Mean 90 &divide; 4 = 22.5. Range 30 &minus; 15 = 15. Dee 30 = 2 &times; Ben 15: true.',
-    'Same type as the real one (graph, four statements about mean, range, and comparisons)', diagram=bars(), free=True)
+    'Read the bars: Eli 16, Fay 24, Gus 12, Hal 28. Mean 80 &divide; 4 = 20. Range 28 &minus; 12 = 16. Gus + Eli = 12 + 16 = 28 = Hal: true.',
+    'Same build as the real What to Expect #29 (a mean range, a comparison, range vs one person, a "combined" statement)', diagram=bars(), free=True)
 
 assert 2400 + 3150 + 1800 == 7350 and 9000 - 7350 == 1650
 add('Medium', 'Solving for Remaining Value, given Total & All Other Values', 'story', 'Lower 2 QR #11 (88.9%)', 'o',
@@ -419,21 +418,21 @@ add('Hard', 'Finding Median, given Sets of Numbers', '', '12/6 practice test QR 
     'Same as her 12/6 #25 miss (replace a number, find which one, even-size list)')
 
 # L-shape: 12 wide, 9 tall, top-right corner cut out; labeled: bottom 12, left 9, top 5, right 4
-W, H, topw, rh = 12, 9, 5, 4
-assert 2 * (W + H) == 42 and W + H + topw + rh == 30
+W, H, topw, rh = 14, 10, 6, 3
+assert 2 * (W + H) == 48 and W + H + topw + rh == 33
 def lshape():
     s_ = 22; ox, oy = 40, 20
     pts = [(0, 0), (topw, 0), (topw, H - rh), (W, H - rh), (W, H), (0, H)]
     b = '<polygon points="' + ' '.join(f'{ox + x*s_},{oy + y*s_}' for x, y in pts) + f'" {SW}/>'
-    b += txt(ox + W*s_/2, oy + H*s_ + 22, '12 ft', 15) + txt(ox - 8, oy + H*s_/2, '9 ft', 15, 'end')
-    b += txt(ox + topw*s_/2, oy - 6, '5 ft', 15) + txt(ox + W*s_ + 8, oy + (H - rh/2)*s_ + 5, '4 ft', 15, 'start')
+    b += txt(ox + W*s_/2, oy + H*s_ + 22, '14 ft', 15) + txt(ox - 8, oy + H*s_/2, '10 ft', 15, 'end')
+    b += txt(ox + topw*s_/2, oy - 6, '6 ft', 15) + txt(ox + W*s_ + 8, oy + (H - rh/2)*s_ + 5, '3 ft', 15, 'start')
     return svg(ox + W*s_ + 60, oy + H*s_ + 34, b)
 add('Hard', 'Area and Perimeter of Complex Polygons', '', 'Lower 6 QR #30 (69.5%)', 'x (picked the sum of the labeled sides); same miss on QR4 #30 and QR5 #1',
     'In the figure shown, all angles are right angles. What is the perimeter of the figure, in feet?',
-    ['30', '38', '42', '46'], '42',
-    {'30': 'Added only the 4 labeled sides (her Lower 6 #30 mistake)', '38': 'Missed one of the two unlabeled sides', '46': 'Counted a side twice'},
+    ['33', '41', '48', '54'], '48',
+    {'33': 'Added only the 4 labeled sides (her Lower 6 #30 mistake)', '41': 'Missed one of the two unlabeled sides (the 7 ft step)', '54': 'Counted a side twice'},
     'distance all the way AROUND',
-    'Find the two missing sides. Top-right short side: 12 &minus; 5 = 7. Middle step: 9 &minus; 4 = 5. Around: 12 + 9 + 5 + 5 + 7 + 4 = 42. (Shortcut: an L-shape has the same perimeter as its full rectangle, 2 &times; (12 + 9) = 42.)',
+    'Find the two missing sides. The step down: 10 &minus; 3 = 7. The step across: 14 &minus; 6 = 8. Around: 14 + 10 + 6 + 7 + 8 + 3 = 48. (Shortcut: this L-shape has the same perimeter as its full rectangle, 2 &times; (14 + 10) = 48.)',
     'Same as her Lower 6 #30 miss (right-angle shape, missing sides)', diagram=lshape())
 
 assert (96 // 8) * (54 // 6) == 108 and 96 * 54 // 48 == 108
@@ -460,38 +459,38 @@ add('Hard', 'Adding and Subtracting Fractions', 'true', 'Lower 2 QR #36 (43.6%) 
     '1/3 = 2/6. Add n/6 + 2/6 for each choice: n = 1: 3/6 = 1/2. n = 2: 4/6, more than 1/2 (true). n = 3: 5/6. n = 4: 6/6 = exactly full, fits.',
     'Same type as the real ones (fill fractions with n, test each statement)', free=True)
 
-combos = {'2 green and 7 others': (2, 7), '8 green and 20 others': (8, 20), '10 green and 35 others': (10, 35), '6 green and 28 others': (6, 28)}
-assert [k for k, (g, o) in combos.items() if F(g, g + o) == F(2, 7)] == ['8 green and 20 others']
+combos = {'3 red and 8 others': (3, 8), '9 red and 15 others': (9, 15), '12 red and 32 others': (12, 32), '6 red and 15 others': (6, 15)}
+assert [k for k, (g, o) in combos.items() if F(g, g + o) == F(3, 8)] == ['9 red and 15 others']
 add('Hard', 'Finding Ratios given Probability', 'true', 'What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%)', 'o',
-    'A bag has marbles of five colors: green, red, blue, white, and black. The probability of choosing a green marble is exactly 2 out of 7. Which combination of marbles is possible?',
-    list(combos), '8 green and 20 others',
-    {'2 green and 7 others': 'Used 7 as the OTHERS; 7 must be the TOTAL (2 + 7 = 9)', '10 green and 35 others': 'Same mistake, times 5 (10 out of 45)',
-     '6 green and 28 others': 'Kept 28 from the right answer but 6 out of 34 is not 2 out of 7'},
-    'a possible green / others combination',
-    '2 out of 7 means 2 green in every 7 marbles, so 5 others in every 7. 8 green and 20 others: 8 out of 28 = 2 out of 7 (times 4).',
-    'Same as the real ones (probability &rarr; possible counts)', free=True)
+    'A jar holds buttons of four colors: red, white, black, and gold. The probability of choosing a red button is exactly 3 out of 8. Which combination of buttons is possible?',
+    list(combos), '9 red and 15 others',
+    {'3 red and 8 others': 'Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)', '12 red and 32 others': 'Same mistake, times 4 (12 out of 44)',
+     '6 red and 15 others': '6 out of 21 is not 3 out of 8'},
+    'a possible red / others combination',
+    '3 out of 8 means 3 red in every 8 buttons, so 5 others in every 8. 9 red and 15 others: 9 out of 24 = 3 out of 8 (times 3).',
+    'Same as the real ones (probability to possible counts); 3 out of 8', free=True)
 
-assert 10 * 10 == 100 == 5 * 20 and 4 * 10 == 40 < 2 * (5 + 20) == 50
+assert 12 * 12 == 144 == 8 * 18 and 4 * 12 == 48 < 2 * (8 + 18) == 52
 add('Hard', 'Comparing Areas', 'true', 'Lower 2 QR #38 (41.1%)', 'x',
-    'The floor of Room A is a square with an area of 100 square feet. The floor of Room B is a rectangle 5 feet wide and 20 feet long. Which statement correctly compares the floors of the two rooms?',
-    ['The area of the floor in Room A is greater than the area of the floor in Room B.', 'The perimeter of the floor in Room A is less than the perimeter of the floor in Room B.',
-     'The perimeter of the floor in Room A is equal to the perimeter of the floor in Room B.', 'The area of the floor in Room A is less than the area of the floor in Room B.'],
-    'The perimeter of the floor in Room A is less than the perimeter of the floor in Room B.',
-    {'The area of the floor in Room A is greater than the area of the floor in Room B.': 'Both areas are 100', 'The perimeter of the floor in Room A is equal to the perimeter of the floor in Room B.': 'Same area does not mean same perimeter',
-     'The area of the floor in Room A is less than the area of the floor in Room B.': 'Both areas are 100'},
+    'The floor of a kitchen is a square with an area of 144 square feet. The floor of a hallway is a rectangle 8 feet wide and 18 feet long. Which statement correctly compares the two floors?',
+    ['The area of the kitchen floor is greater than the area of the hallway floor.', 'The perimeter of the kitchen floor is less than the perimeter of the hallway floor.',
+     'The perimeter of the kitchen floor is equal to the perimeter of the hallway floor.', 'The area of the kitchen floor is less than the area of the hallway floor.'],
+    'The perimeter of the kitchen floor is less than the perimeter of the hallway floor.',
+    {'The area of the kitchen floor is greater than the area of the hallway floor.': 'Both areas are 144', 'The perimeter of the kitchen floor is equal to the perimeter of the hallway floor.': 'Same area does not mean same perimeter',
+     'The area of the kitchen floor is less than the area of the hallway floor.': 'Both areas are 144'},
     'the TRUE comparison',
-    'Room A: side 10 (10 &times; 10 = 100), perimeter 40. Room B: area 5 &times; 20 = 100, perimeter 2 &times; (5 + 20) = 50. Areas equal; A\'s perimeter is less.',
-    'Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements)', free=True)
+    "Kitchen: side 12 (12 &times; 12 = 144), perimeter 48. Hallway: area 8 &times; 18 = 144, perimeter 2 &times; (8 + 18) = 52. Areas equal; the kitchen's perimeter is less.",
+    'Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers', free=True)
 
-v = F(70, 12) * 148
-assert 600 < v < 900 and F(70, 10) * 150 == 1050 and F(70, 12 * 148) < 1
+v = F(95, 13) * 106
+assert 600 < v < 900 and 300 < F(95, 20) * 106 < 600 and 900 < F(95, 10) * 106 < 1200 and F(95, 13 * 106) < 1
 add('Hard', 'Estimating Multiplication & Division', '', 'Lower 6 QR #36 (50.1%)', 'x 4 times (did 13 &times; 152 first; MA5 x3, MA8 #25, retest #6)',
-    'Lily did the problem 70 &divide; 12 &times; 148. Approximately what was her answer?',
+    'Lily did the problem 95 &divide; 13 &times; 106. Approximately what was her answer?',
     ['between 300 and 600', 'between 600 and 900', 'between 900 and 1,200', 'between 1,200 and 1,500'], 'between 600 and 900',
-    {'between 300 and 600': 'Rounded 70 &divide; 12 down to 4 or 5 and stopped there', 'between 900 and 1,200': 'Rounded 12 to 10 (too far): 7 &times; 150 = 1,050',
-     'between 1,200 and 1,500': 'Rounded 70 up and 12 down'},
+    {'between 300 and 600': 'Rounded 13 up to 20 (too far): 95 &divide; 20 &times; 106 &asymp; 500', 'between 900 and 1,200': 'Rounded 13 down to 10 (too far): 9.5 &times; 106 &asymp; 1,010',
+     'between 1,200 and 1,500': 'Rounded 95 up and 13 down'},
     'the estimate, LEFT TO RIGHT',
-    'Left to right: 70 &divide; 12 first. 72 &divide; 12 = 6, so 70 &divide; 12 is a little less than 6 (about 5.8). Then 5.8 &times; 148 &asymp; 6 &times; 148 = 888, a bit less: about 860. Between 600 and 900. (12 &times; 148 first would be wrong: never multiply the last two first.)',
+    'Left to right: 95 &divide; 13 first. 91 &divide; 13 = 7, so 95 &divide; 13 is a little more than 7 (about 7.3). Then 7.3 &times; 106 &asymp; 7 &times; 106 = 742, plus a bit: about 775. Between 600 and 900. (13 &times; 106 first would be wrong: never multiply the last two first.)',
     'Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)')
 
 assert 6 ** 2 - 3 ** 2 == 27

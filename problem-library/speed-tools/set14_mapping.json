@@ -183,8 +183,8 @@
   "tier": "Medium",
   "focus": "story",
   "built_on": "Lower 6 MA #28 (74.6%) / Lower 4 QR #38 (40.6%) (her x on both; \"decreased by X%\" read as \"subtract X\" (QR8, MA3))",
-  "vs_latest": "Same idea as the real ones (percent change of an amount); \"decreased by 15%\" wording she misreads",
-  "asks": "jackets in DECEMBER",
+  "vs_latest": "Same idea as the real ones (percent change of an amount); \"decreased by 30%\" wording she misreads (30% is one of the percents she misses)",
+  "asks": "visitors on SUNDAY",
   "stop_early": [
    "A"
   ]
@@ -194,7 +194,7 @@
   "tier": "Medium",
   "focus": "true",
   "built_on": "Lower 6 QR #25 (83.5%) (her x (110 s))",
-  "vs_latest": "Same as her Lower 6 #25 miss (yards to feet, long statement choices); this time the answer is \"not enough\"",
+  "vs_latest": "Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)",
   "asks": "the statement with the right math AND the right conclusion",
   "stop_early": []
  },
@@ -203,7 +203,7 @@
   "tier": "Medium",
   "focus": "true",
   "built_on": "Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%) (her x on Lower 1 #22)",
-  "vs_latest": "Same type as the real ones (which statement shows the comparison)",
+  "vs_latest": "Same type as the real ones (which statement shows the comparison); new fractions",
   "asks": "the statement with correct steps",
   "stop_early": []
  },
@@ -230,7 +230,7 @@
   "tier": "Medium",
   "focus": "true",
   "built_on": "What to Expect QR #29 (57.4%) / Lower 1 QR #5 (her o)",
-  "vs_latest": "Same type as the real one (graph, four statements about mean, range, and comparisons)",
+  "vs_latest": "Same build as the real What to Expect #29 (a mean range, a comparison, range vs one person, a \"combined\" statement)",
   "asks": "the TRUE conclusion",
   "stop_early": []
  },
@@ -315,8 +315,8 @@
   "tier": "Hard",
   "focus": "true",
   "built_on": "What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her o)",
-  "vs_latest": "Same as the real ones (probability &rarr; possible counts)",
-  "asks": "a possible green / others combination",
+  "vs_latest": "Same as the real ones (probability to possible counts); 3 out of 8",
+  "asks": "a possible red / others combination",
   "stop_early": []
  },
  "35": {
@@ -324,7 +324,7 @@
   "tier": "Hard",
   "focus": "true",
   "built_on": "Lower 2 QR #38 (41.1%) (her x)",
-  "vs_latest": "Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements)",
+  "vs_latest": "Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers",
   "asks": "the TRUE comparison",
   "stop_early": []
  },

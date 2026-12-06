@@ -3167,12 +3167,12 @@
     "17": "Same as her 12/6 #19 miss (two percents of the same whole, wordy choices); tip: pick $100",
     "18": "Same type as the real ones (\"fewer/more than\", then the total of both)",
     "19": "Same as her 12/6 #21 miss (which steps find how many to buy); tip: try a number of players",
-    "20": "Same idea as the real ones (percent change of an amount); \"decreased by 15%\" wording she misreads",
-    "21": "Same as her Lower 6 #25 miss (yards to feet, long statement choices); this time the answer is \"not enough\"",
-    "22": "Same type as the real ones (which statement shows the comparison)",
+    "20": "Same idea as the real ones (percent change of an amount); \"decreased by 30%\" wording she misreads (30% is one of the percents she misses)",
+    "21": "Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)",
+    "22": "Same type as the real ones (which statement shows the comparison); new fractions",
     "23": "Same type as the real one (compare medians from a table, statement choices)",
     "24": "Same type as the real ones (flip and turn, wordy choices); the turn is clockwise this time",
-    "25": "Same type as the real one (graph, four statements about mean, range, and comparisons)",
+    "25": "Same build as the real What to Expect #29 (a mean range, a comparison, range vs one person, a \"combined\" statement)",
     "26": "Same as the real one; new numbers",
     "27": "Same as her Lower 1 #33 miss (symbol story to expression)",
     "28": "Same as her 12/6 #28 miss (perimeter &rarr; side &rarr; change units &rarr; area); feet to inches instead of yards",
@@ -3181,8 +3181,8 @@
     "31": "Same as her Lower 6 #30 miss (right-angle shape, missing sides)",
     "32": "Same as the real ones (expression to count tiles)",
     "33": "Same type as the real ones (fill fractions with n, test each statement)",
-    "34": "Same as the real ones (probability &rarr; possible counts)",
-    "35": "Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements)",
+    "34": "Same as the real ones (probability to possible counts); 3 out of 8",
+    "35": "Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers",
     "36": "Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)",
     "37": "Same as the real one (ring area); new radii",
     "38": "Same as the real one (add-the-two-before pattern); different start numbers, asks for the 12th"
@@ -3219,9 +3219,9 @@
      "D": "Counted each mark as 1 back from 60"
     },
     "7": {
-     "C": "Subtracting takes away ONE team, not all of them",
-     "D": "Multiplying makes the number bigger than the campers",
-     "B": "Uses t to find t"
+     "B": "Subtracting takes away ONE team, not all of them",
+     "C": "Multiplying makes the number bigger than the campers",
+     "A": "Uses t to find t"
     },
     "8": {
      "A": "Added the packs and the stickers per pack",
@@ -3234,9 +3234,9 @@
      "D": "A slip in one step"
     },
     "10": {
-     "A": "Same 32 stickers, but more boys share them",
-     "B": "Thought more students means more each",
-     "C": "Right numbers, people swapped"
+     "B": "Same 32 stickers, but more boys share them",
+     "C": "Thought more students means more each",
+     "D": "Right numbers, people swapped"
     },
     "11": {
      "B": "Counted the multiples of 3 wrong (3, 6, 9, 12 is only 4)",
@@ -3284,18 +3284,18 @@
      "D": "Swapped the 3 and the 6"
     },
     "20": {
-     "A": "Stopped early: that is the DECREASE (15% of 240)",
-     "C": "Her \"decreased by 15%\" slip: subtracted 15, not 15% of 240",
+     "A": "Stopped early: that is the DECREASE (30% of 350)",
+     "C": "Her \"decreased by X%\" slip: subtracted 30, not 30% of 350",
      "D": "Increased instead of decreased"
     },
     "21": {
      "A": "Right math, wrong conclusion",
      "B": "Yards to feet is TIMES 3, not divide",
-     "C": "Compared yards with feet without changing units"
+     "C": "Wrong operation and wrong conclusion"
     },
     "22": {
      "D": "Right fractions, wrong sign",
-     "A": "4/6 is 16/24 (times 4), not 12/24",
+     "A": "6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong",
      "B": "A bigger bottom number does not make a bigger fraction"
     },
     "23": {
@@ -3309,9 +3309,9 @@
      "B": "Right flip, wrong turn direction"
     },
     "25": {
-     "D": "The mean is 90 &divide; 4 = 22.5",
-     "A": "Misread the bars (15 vs 20)",
-     "B": "The range (30 &minus; 15 = 15) is EQUAL to Ben's 15, not greater"
+     "D": "The mean is 80 &divide; 4 = 20",
+     "A": "Misread the bars (12 vs 16)",
+     "B": "The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater"
     },
     "26": {
      "B": "Week 4 ADDS to the total",
@@ -3340,7 +3340,7 @@
     },
     "31": {
      "A": "Added only the 4 labeled sides (her Lower 6 #30 mistake)",
-     "B": "Missed one of the two unlabeled sides",
+     "B": "Missed one of the two unlabeled sides (the 7 ft step)",
      "D": "Counted a side twice"
     },
     "32": {
@@ -3354,19 +3354,19 @@
      "A": "4/6 + 2/6 = 6/6, exactly one full jar: it fits"
     },
     "34": {
-     "A": "Used 7 as the OTHERS; 7 must be the TOTAL (2 + 7 = 9)",
-     "C": "Same mistake, times 5 (10 out of 45)",
-     "D": "Kept 28 from the right answer but 6 out of 34 is not 2 out of 7"
+     "A": "Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)",
+     "C": "Same mistake, times 4 (12 out of 44)",
+     "D": "6 out of 21 is not 3 out of 8"
     },
     "35": {
-     "D": "Both areas are 100",
+     "D": "Both areas are 144",
      "B": "Same area does not mean same perimeter",
-     "C": "Both areas are 100"
+     "C": "Both areas are 144"
     },
     "36": {
-     "A": "Rounded 70 &divide; 12 down to 4 or 5 and stopped there",
-     "C": "Rounded 12 to 10 (too far): 7 &times; 150 = 1,050",
-     "D": "Rounded 70 up and 12 down"
+     "A": "Rounded 13 up to 20 (too far): 95 &divide; 20 &times; 106 &asymp; 500",
+     "C": "Rounded 13 down to 10 (too far): 9.5 &times; 106 &asymp; 1,010",
+     "D": "Rounded 95 up and 13 down"
     },
     "37": {
      "A": "Stopped early: that is the small circle",
@@ -3380,7 +3380,7 @@
     }
    },
    "published_commit": "a38c723d341fbb1fc548032b96841bc940f2f876",
-   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00)"
+   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6)"
   }
  ],
  "rotation_notes": {
