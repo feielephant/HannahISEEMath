@@ -25,6 +25,8 @@ PAPER = {7, 8}
 for n in WRONG:
     assert HER[n] != P[n]['ans'], n
 REDO = []
+KEYX = {8: '<div class="words"><b>All the ways this bike problem can be asked</b> (same numbers; the last words decide the answer)<table class="data" style="margin-top:6px"><tr><th></th><th>Given</th><th>Asks</th><th>Work</th><th>Steps</th></tr><tr><td>Discount</td><td>$80, 35% off</td><td>How much is taken off?</td><td>&times;: 35% of $80 = <b>$28</b></td><td>1</td></tr><tr><td>Discount</td><td>$80, 35% off</td><td>What is the SALE price?</td><td>$80 &minus; $28 = <b>$52</b></td><td>2</td></tr><tr><td>Discount</td><td>35% off is $28</td><td>What is the REGULAR price?</td><td>&divide;: $28 is 35%, so 100% = <b>$80</b></td><td>1</td></tr><tr><td>Discount</td><td>35% off is $28</td><td>What is the SALE price?</td><td>find $80 first, then $80 &minus; $28 = <b>$52</b></td><td>2</td></tr><tr><td>Increase</td><td>$80, goes up 35%</td><td>How much does it go up?</td><td>&times;: 35% of $80 = <b>$28</b></td><td>1</td></tr><tr><td>Increase</td><td>$80, goes up 35%</td><td>What is the NEW price?</td><td>$80 <b>+</b> $28 = <b>$108</b></td><td>2</td></tr><tr><td>Increase</td><td>a 35% increase is $28</td><td>What was the ORIGINAL price?</td><td>&divide;: same as discount, <b>$80</b></td><td>1</td></tr><tr><td>Increase</td><td>a 35% increase is $28</td><td>What is the NEW price?</td><td>find $80 first, then $80 <b>+</b> $28 = <b>$108</b></td><td>2</td></tr></table><div style="margin-top:6px">Finding the ORIGINAL price is the same for a discount and an increase. Only the 2-step questions change: <b>subtract</b> for a discount, <b>add</b> for an increase.</div></div>'}
+
 WORDS = {3: '<div class="words"><b>Word check: do the end numbers count?</b><ul><li><b>between</b> 34 and 91 &rarr; 34 and 91 do <b>NOT</b> count</li><li><b>greater than</b> 34 and <b>less than</b> 91 &rarr; do <b>NOT</b> count</li><li><b>from</b> 34 <b>to</b> 91 &rarr; <b>DO</b> count (if they divide evenly)</li><li><b>at least</b> 34 and <b>at most</b> 91 &rarr; <b>DO</b> count</li><li>34 <b>through</b> 91, or <b>including</b> 34 and 91 &rarr; <b>DO</b> count</li></ul></div>'}
 
 
@@ -44,7 +46,7 @@ for i, n in enumerate(WRONG + NOTREACHED, 1):
               f'<div class="num">{i}. &nbsp;<span class="src">{src}</span></div>'
               f'<div class="q">{p["q"]}</div>' + (f'<div class="diag">{p["diag"]}</div>' if p['diag'] else '') + choices(n) + WORDS.get(n, '') +
               f'<div class="btns">{her_btn}<button type="button" class="rev key">Show answer + explanation</button></div>'
-              f'{her_box}<div class="keybox" hidden><b>Answer: {p["ans"]}.</b> {p["why"]}{ask}</div></section>')
+              f'{her_box}<div class="keybox" hidden><b>Answer: {p["ans"]}.</b> {p["why"]}{ask}{KEYX.get(n, "")}</div></section>')
 
 CSS = ''':root{--bg:#EEF2F0;--surface:#FFFFFF;--surface-alt:#E7EDEA;--ink:#1E2A28;--muted:#57655F;--border:#D6DFDA;--accent:#1C7A69;--accent-soft:#E1F2EC;--right:#2E7D4F;--right-soft:#E3F3E8;--wrong:#B5452E;--wrong-soft:#FBE7E1;}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-soft:rgba(79,196,172,0.14);--right:#6FD39A;--right-soft:rgba(111,211,154,0.14);--wrong:#E58A74;--wrong-soft:rgba(229,138,116,0.14);color-scheme:dark;}}
