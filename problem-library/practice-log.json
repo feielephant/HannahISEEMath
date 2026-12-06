@@ -3025,7 +3025,7 @@
     "Solving Problems with Geometric Formulas",
     "Numerical Patterns"
    ],
-   "answers": "DBBCDCABBDABAADADCABDCADCACDABCDCBABBC",
+   "answers": "DBBCDCDBBAABAADADCABDCADCACDABCDCBABBC",
    "built_with": "Parent 12/6 after the 12/6 practice test (QR 29/38, ran out of time: #34-38 guessed): real-test mix again (#1-13 easy, #14-26 medium, #27-38 hard) so she practices finishing; focus on long story -> equation/expression/steps and picking the true sentence from wordy choices; every problem built on a real practice-test problem of exactly the same type; parent added mid-build: still cover her weaknesses (mixed-number borrow, decreased-by-X%, composite perimeter, a/b*c estimate, squared units, stop-early, median replace).",
    "tiers": {
     "1": "Easy",
@@ -3160,7 +3160,7 @@
     "10": "Same type as the real one (divide equally, pick the true sentence)",
     "11": "Same as the real one (two win rules, compare the counts); the answer is not \"equal\" this time",
     "12": "Same as the real one (a length minus a length used, mixed numbers, must borrow), eighths and fourths like Terry; Lower 4 MA #23 and Lower 6 MA #20 are the same story but need no borrow",
-    "13": "Same as the real one; 40% instead of 25%",
+    "13": "Exactly the real one's build (the 2 x 2 grid: 40/100 or 1/40, then 0.40 or 4.00, like 25/100 or 1/25, then 0.25 or 2.50); 40% instead of 25%",
     "14": "Same type as the real ones (symbol story, \"how many more\"); tip: put in small numbers to check",
     "15": "Same as the real one (expression with brackets to words); thirds instead of half",
     "16": "Same as her 12/6 #16 miss (a fraction of an hour vs minutes, wordy choices)",
@@ -3249,8 +3249,8 @@
      "D": "Borrowed for the fraction but did not take 1 from the 7"
     },
     "13": {
-     "B": "40 hundredths is 0.40, not 4.0",
-     "C": "Percent means \"out of 100\", not \"1 out of\"",
+     "B": "40 hundredths is 0.40; 4.00 moves the decimal point one place too far",
+     "C": "Percent means \"out of 100\", not \"1 out of 40\"",
      "D": "Both parts wrong"
     },
     "14": {
@@ -3380,7 +3380,7 @@
     }
    },
    "published_commit": "a38c723d341fbb1fc548032b96841bc940f2f876",
-   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged"
+   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00)"
   }
  ],
  "rotation_notes": {

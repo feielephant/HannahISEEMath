@@ -149,22 +149,22 @@
   "topic": "Interpreting Linear Equations from Word Problems",
   "q": "A camp director is putting all of the campers into teams. She knows how many campers there are, and she knows how many campers will be on each team. How would she figure out how many teams (<i>t</i>) to make?",
   "choices": {
-   "A": "<i>t</i> = the number of campers &divide; the number of campers on each team",
-   "B": "<i>t</i> = the number of teams + the number of campers on each team",
-   "C": "<i>t</i> = the number of campers &minus; the number of campers on each team",
-   "D": "<i>t</i> = the number of campers &times; the number of campers on each team"
+   "A": "<i>t</i> = the number of teams + the number of campers on each team",
+   "B": "<i>t</i> = the number of campers &minus; the number of campers on each team",
+   "C": "<i>t</i> = the number of campers &times; the number of campers on each team",
+   "D": "<i>t</i> = the number of campers &divide; the number of campers on each team"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the number of TEAMS.</i> Try numbers: 40 campers, 8 on each team. 40 &divide; 8 = 5 teams. So t = campers &divide; campers on each team. <br>Wrong choices: <b>C</b>: Subtracting takes away ONE team, not all of them &middot; <b>D</b>: Multiplying makes the number bigger than the campers &middot; <b>B</b>: Uses t to find t",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the number of TEAMS.</i> Try numbers: 40 campers, 8 on each team. 40 &divide; 8 = 5 teams. So t = campers &divide; campers on each team. <br>Wrong choices: <b>B</b>: Subtracting takes away ONE team, not all of them &middot; <b>C</b>: Multiplying makes the number bigger than the campers &middot; <b>A</b>: Uses t to find t",
   "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Interpreting Linear Equations from Word Problems &middot; Built on: Official Lower QR #3 (73.1%) / Lower 1 QR #18 (78.5%) (her result: o) &middot; Compared with the real one: Same type as the real ones (word equation: which operation); tip: try numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "C": "Subtracting takes away ONE team, not all of them",
-   "D": "Multiplying makes the number bigger than the campers",
-   "B": "Uses t to find t"
+   "B": "Subtracting takes away ONE team, not all of them",
+   "C": "Multiplying makes the number bigger than the campers",
+   "A": "Uses t to find t"
   }
  },
  {
@@ -221,22 +221,22 @@
   "topic": "Dividing Equally From a Total",
   "q": "Mr. Ortiz has 8 girls and 16 boys in his class. He divided 32 red stickers equally among the girls and divided 32 blue stickers equally among the boys. Which statement is true about how many stickers the students received?",
   "choices": {
-   "A": "Each girl and each boy received the same number of stickers.",
-   "B": "Each girl received fewer stickers than each boy.",
-   "C": "Each boy received twice as many stickers as each girl.",
-   "D": "Each girl received twice as many stickers as each boy."
+   "A": "Each girl received twice as many stickers as each boy.",
+   "B": "Each girl and each boy received the same number of stickers.",
+   "C": "Each girl received fewer stickers than each boy.",
+   "D": "Each boy received twice as many stickers as each girl."
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: who got more, and how many times more.</i> Each girl: 32 &divide; 8 = 4. Each boy: 32 &divide; 16 = 2. 4 is twice 2, so each girl got twice as many as each boy. <br>Wrong choices: <b>A</b>: Same 32 stickers, but more boys share them &middot; <b>B</b>: Thought more students means more each &middot; <b>C</b>: Right numbers, people swapped",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: who got more, and how many times more.</i> Each girl: 32 &divide; 8 = 4. Each boy: 32 &divide; 16 = 2. 4 is twice 2, so each girl got twice as many as each boy. <br>Wrong choices: <b>B</b>: Same 32 stickers, but more boys share them &middot; <b>C</b>: Thought more students means more each &middot; <b>D</b>: Right numbers, people swapped",
   "ref": "Easy &middot; Focus: pick the true sentence &middot; Topic: Dividing Equally From a Total &middot; Built on: Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her result: o) &middot; Compared with the real one: Same type as the real one (divide equally, pick the true sentence)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Same 32 stickers, but more boys share them",
-   "B": "Thought more students means more each",
-   "C": "Right numbers, people swapped"
+   "B": "Same 32 stickers, but more boys share them",
+   "C": "Thought more students means more each",
+   "D": "Right numbers, people swapped"
   }
  },
  {
@@ -293,21 +293,21 @@
   "topic": "Equivalent Fractions Decimals and Percents",
   "q": "Which statement is true?",
   "choices": {
-   "A": "40% = <span class=\"frac\"><span class=\"n\">40</span><span class=\"d\">100</span></span> = 0.4",
-   "B": "40% = <span class=\"frac\"><span class=\"n\">40</span><span class=\"d\">100</span></span> = 4.0",
-   "C": "40% = <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">40</span></span> = 0.4",
-   "D": "40% = <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">40</span></span> = 0.04"
+   "A": "40% = <span class=\"frac\"><span class=\"n\">40</span><span class=\"d\">100</span></span> = 0.40",
+   "B": "40% = <span class=\"frac\"><span class=\"n\">40</span><span class=\"d\">100</span></span> = 4.00",
+   "C": "40% = <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">40</span></span> = 0.40",
+   "D": "40% = <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">40</span></span> = 4.00"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the true statement.</i> Percent means out of 100: 40% = 40/100 = 40 hundredths = 0.40 = 0.4. <br>Wrong choices: <b>B</b>: 40 hundredths is 0.40, not 4.0 &middot; <b>C</b>: Percent means \"out of 100\", not \"1 out of\" &middot; <b>D</b>: Both parts wrong",
-  "ref": "Easy &middot; Focus: pick the true sentence &middot; Topic: Equivalent Fractions Decimals and Percents &middot; Built on: Lower 1 QR #12 (89.9%) (her result: o) &middot; Compared with the real one: Same as the real one; 40% instead of 25%",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the true statement.</i> Percent means out of 100: 40% = 40/100. 40 hundredths = 0.40. <br>Wrong choices: <b>B</b>: 40 hundredths is 0.40; 4.00 moves the decimal point one place too far &middot; <b>C</b>: Percent means \"out of 100\", not \"1 out of 40\" &middot; <b>D</b>: Both parts wrong",
+  "ref": "Easy &middot; Focus: pick the true sentence &middot; Topic: Equivalent Fractions Decimals and Percents &middot; Built on: Lower 1 QR #12 (89.9%) (her result: o) &middot; Compared with the real one: Exactly the real one's build (the 2 x 2 grid: 40/100 or 1/40, then 0.40 or 4.00, like 25/100 or 1/25, then 0.25 or 2.50); 40% instead of 25%",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "B": "40 hundredths is 0.40, not 4.0",
-   "C": "Percent means \"out of 100\", not \"1 out of\"",
+   "B": "40 hundredths is 0.40; 4.00 moves the decimal point one place too far",
+   "C": "Percent means \"out of 100\", not \"1 out of 40\"",
    "D": "Both parts wrong"
   }
  },

@@ -177,16 +177,17 @@ add('Easy', 'Adding and Subtracting Fractions', 'story', 'What to Expect MA #25 
     '7 1/4 = 7 2/8. 2/8 is less than 5/8, so borrow 1 whole = 8/8: 6 10/8. Then 6 10/8 &minus; 4 5/8 = 2 5/8.',
     'Same as the real one (a length minus a length used, mixed numbers, must borrow), eighths and fourths like Terry; Lower 4 MA #23 and Lower 6 MA #20 are the same story but need no borrow')
 
-assert F(40, 100) == F(2, 5) == F(4, 10)
+assert F(40, 100) == F(4, 10) and F(1, 40) != F(40, 100)
+c = lambda f_, d: '40% = ' + f_ + ' = ' + d
+A_, B_, C_, D_ = c(frac(40, 100), '0.40'), c(frac(40, 100), '4.00'), c(frac(1, 40), '0.40'), c(frac(1, 40), '4.00')
 add('Easy', 'Equivalent Fractions Decimals and Percents', 'true', 'Lower 1 QR #12 (89.9%)', 'o',
     'Which statement is true?',
-    ['40% = ' + frac(40, 100) + ' = 0.4', '40% = ' + frac(40, 100) + ' = 4.0', '40% = ' + frac(1, 40) + ' = 0.4', '40% = ' + frac(1, 40) + ' = 0.04'],
-    '40% = ' + frac(40, 100) + ' = 0.4',
-    {'40% = ' + frac(40, 100) + ' = 4.0': '40 hundredths is 0.40, not 4.0', '40% = ' + frac(1, 40) + ' = 0.4': 'Percent means "out of 100", not "1 out of"',
-     '40% = ' + frac(1, 40) + ' = 0.04': 'Both parts wrong'},
+    [A_, B_, C_, D_], A_,
+    {B_: '40 hundredths is 0.40; 4.00 moves the decimal point one place too far', C_: 'Percent means "out of 100", not "1 out of 40"',
+     D_: 'Both parts wrong'},
     'the true statement',
-    'Percent means out of 100: 40% = 40/100 = 40 hundredths = 0.40 = 0.4.',
-    'Same as the real one; 40% instead of 25%', free=True)
+    'Percent means out of 100: 40% = 40/100. 40 hundredths = 0.40.',
+    'Exactly the real one\'s build (the 2 x 2 grid: 40/100 or 1/40, then 0.40 or 4.00, like 25/100 or 1/25, then 0.25 or 2.50); 40% instead of 25%')
 
 # =============================== MEDIUM THIRD (#14-26) ===============================
 add('Medium', 'Algebraic Equations with Symbol Variables', 'story', 'Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%)', 'o but 120 s on Official #21 (others 28 s)',
