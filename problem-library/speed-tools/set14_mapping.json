@@ -284,12 +284,12 @@
   "stop_early": []
  },
  "31": {
-  "topic": "Area and Perimeter of Complex Polygons",
+  "topic": "Finding Median, given Sets of Numbers",
   "tier": "Hard",
-  "focus": "",
-  "built_on": "Lower 6 QR #30 (69.5%) (her x (picked the sum of the labeled sides); same miss on QR4 #30 and QR5 #1)",
-  "vs_latest": "Same as her Lower 6 #30 miss (right-angle shape, missing sides)",
-  "asks": "distance all the way AROUND",
+  "focus": "true",
+  "built_on": "Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her o)",
+  "vs_latest": "Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
+  "asks": "the TRUE statement about the medians",
   "stop_early": []
  },
  "32": {

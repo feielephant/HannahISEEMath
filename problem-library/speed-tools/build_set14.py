@@ -414,23 +414,19 @@ add('Hard', 'Finding Median, given Sets of Numbers', '', '12/6 practice test QR 
     'Now the middle pair is 6 and 8, median 7. Adding a 2 pushes everything right by one place. Remove 6: 2, 3, 3, 4, 5, 8, 9, 9, 9, 11, middle pair 5 and 8, median 6.5. Check each choice the same way.',
     'Same as her 12/6 #25 miss (replace a number, find which one, even-size list)')
 
-# L-shape: 12 wide, 9 tall, top-right corner cut out; labeled: bottom 12, left 9, top 5, right 4
-W, H, topw, rh = 14, 10, 6, 3
-assert 2 * (W + H) == 48 and W + H + topw + rh == 33
-def lshape():
-    s_ = 22; ox, oy = 40, 20
-    pts = [(0, 0), (topw, 0), (topw, H - rh), (W, H - rh), (W, H), (0, H)]
-    b = '<polygon points="' + ' '.join(f'{ox + x*s_},{oy + y*s_}' for x, y in pts) + f'" {SW}/>'
-    b += txt(ox + W*s_/2, oy + H*s_ + 22, '14 ft', 15) + txt(ox - 8, oy + H*s_/2, '10 ft', 15, 'end')
-    b += txt(ox + topw*s_/2, oy - 6, '6 ft', 15) + txt(ox + W*s_ + 8, oy + (H - rh/2)*s_ + 5, '3 ft', 15, 'start')
-    return svg(ox + W*s_ + 60, oy + H*s_ + 34, b)
-add('Hard', 'Area and Perimeter of Complex Polygons', '', 'Lower 6 QR #30 (69.5%)', 'x (picked the sum of the labeled sides); same miss on QR4 #30 and QR5 #1',
-    'In the figure shown, all angles are right angles. What is the perimeter of the figure, in feet?',
-    ['33', '41', '48', '54'], '48',
-    {'33': 'Added only the 4 labeled sides (her Lower 6 #30 mistake)', '41': 'Missed one of the two unlabeled sides (the 7 ft step)', '54': 'Counted a side twice'},
-    'distance all the way AROUND',
-    'Find the two missing sides. The step down: 10 &minus; 3 = 7. The step across: 14 &minus; 6 = 8. Around: 14 + 10 + 6 + 7 + 8 + 3 = 48. (Shortcut: this L-shape has the same perimeter as its full rectangle, 2 &times; (14 + 10) = 48.)',
-    'Same as her Lower 6 #30 miss (right-angle shape, missing sides)', diagram=lshape())
+A_s, B_s = [72, 85, 90, 64, 88], [80, 95, 70, 85, 75]
+assert stt.median(A_s) == 85 and stt.median(B_s) == 80
+add('Hard', 'Finding Median, given Sets of Numbers', 'true', 'Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23', 'o',
+    'The table shows the spelling test scores of two students. Which statement about their median scores is true?',
+    ["Gina's median score is 5 points higher than Dev's median score.", "Gina's median score is the same as Dev's median score.",
+     "Dev's median score is 5 points higher than Gina's median score.", "Gina's median score is 90."],
+    "Gina's median score is 5 points higher than Dev's median score.",
+    {"Gina's median score is the same as Dev's median score.": 'Found the middle without putting the scores in order', "Dev's median score is 5 points higher than Gina's median score.": 'Names swapped',
+     "Gina's median score is 90.": 'Took the middle number of the list as written (not in order)'},
+    'the TRUE statement about the medians',
+    "In order: Gina 64, 72, 85, 88, 90 &rarr; median 85. Dev 70, 75, 80, 85, 95 &rarr; median 80. 85 is 5 more than 80.",
+    'Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)', free=True,
+    diagram=table(['Student', 'Test 1', 'Test 2', 'Test 3', 'Test 4', 'Test 5'], [['Gina'] + A_s, ['Dev'] + B_s], 'SPELLING TEST SCORES'))
 
 assert (96 // 8) * (54 // 6) == 108 and 96 * 54 // 48 == 108
 add('Hard', 'Finding Area/Perimeter of Rectangle, given Length & Width', 'story', 'Lower 2 QR #32 (59.4%) / Official Lower QR #26 (73.2%)', 'x on Lower 2 #32',

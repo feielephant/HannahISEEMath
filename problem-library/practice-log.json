@@ -3016,7 +3016,7 @@
     "Area of Square Perimeter",
     "Remaining Amount after Reducing by Fractions",
     "Finding Median, given Sets of Numbers",
-    "Area and Perimeter of Complex Polygons",
+    "Finding Median, given Sets of Numbers",
     "Finding Area/Perimeter of Rectangle, given Length & Width",
     "Adding and Subtracting Fractions",
     "Number of Unique Paths Diagonals",
@@ -3025,7 +3025,7 @@
     "Solving Problems with Geometric Formulas",
     "Numerical Patterns"
    ],
-   "answers": "DBBCDCDBBAABAADADCABDCBADCCDABCADBCBBC",
+   "answers": "DBBCDCDBBAABAADADCCBADBCDACDABCADBCBBC",
    "built_with": "Parent 12/6 after the 12/6 practice test (QR 29/38, ran out of time: #34-38 guessed): real-test mix again (#1-13 easy, #14-26 medium, #27-38 hard) so she practices finishing; focus on long story -> equation/expression/steps and picking the true sentence from wordy choices; every problem built on a real practice-test problem of exactly the same type; parent added mid-build: still cover her weaknesses (mixed-number borrow, decreased-by-X%, composite perimeter, a/b*c estimate, squared units, stop-early, median replace).",
    "tiers": {
     "1": "Easy",
@@ -3138,7 +3138,7 @@
     "28": "12/6 practice test QR #28 (37.7%) (her x (165 s, picked 144 = square yards &times; 36))",
     "29": "12/6 practice test QR #32 (42.9%); same build as our QR9 #38 (x), QR11 #36 (o), MA6 #22 (o), all untimed on paper (her x (173 s, picked the amount left after the FIRST step))",
     "30": "12/6 practice test QR #25 (51.8%) (her x (picked 7, a number above the middle))",
-    "31": "Lower 6 QR #30 (69.5%) (her x (picked the sum of the labeled sides); same miss on QR4 #30 and QR5 #1)",
+    "31": "Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her o)",
     "32": "Lower 2 QR #32 (59.4%) / Official Lower QR #26 (73.2%) (her x on Lower 2 #32)",
     "33": "Lower 2 QR #36 (43.6%) / Lower 4 QR #27 (75.4%) (her x on Lower 2 #36)",
     "34": "12/6 practice test QR #27 (48.7%) / Lower 1 QR #35; our QR13 #37 (octagon, done on paper) (her o but 99 s on 12/6 #27; never timed in our sets)",
@@ -3178,7 +3178,7 @@
     "28": "Same as her 12/6 #28 miss (perimeter &rarr; side &rarr; change units &rarr; area); feet to inches instead of yards",
     "29": "Same as her 12/6 #32 miss (fraction, then a fraction of the rest)",
     "30": "Same as her 12/6 #25 miss (replace a number, find which one, even-size list)",
-    "31": "Same as her Lower 6 #30 miss (right-angle shape, missing sides)",
+    "31": "Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
     "32": "Same as the real ones (expression to count tiles)",
     "33": "Same type as the real ones (fill fractions with n, test each statement)",
     "34": "Same as 12/6 #27 (decagon, 8) and our QR13 #37 (octagon, 6); 9 sides this time",
@@ -3279,9 +3279,9 @@
      "D": "Stopped early: that is the PEARS only"
     },
     "19": {
-     "B": "Multiplied the two given numbers first",
-     "C": "Her 12/6 #21 pick type: split the pack by bottles per player",
-     "D": "Swapped the 3 and the 6"
+     "D": "Multiplied the two given numbers first",
+     "A": "Her 12/6 #21 pick type: split the pack by bottles per player",
+     "B": "Swapped the 3 and the 6"
     },
     "20": {
      "A": "Stopped early: that is the DECREASE (30% of 350)",
@@ -3289,14 +3289,14 @@
      "D": "Increased instead of decreased"
     },
     "21": {
-     "A": "Right math, wrong conclusion",
-     "B": "Yards to feet is TIMES 3, not divide",
-     "C": "Wrong operation and wrong conclusion"
+     "B": "Right math, wrong conclusion",
+     "C": "Yards to feet is TIMES 3, not divide",
+     "D": "Wrong operation and wrong conclusion"
     },
     "22": {
-     "D": "Right fractions, wrong sign",
-     "A": "6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong",
-     "B": "A bigger bottom number does not make a bigger fraction"
+     "A": "Right fractions, wrong sign",
+     "B": "6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong",
+     "C": "A bigger bottom number does not make a bigger fraction"
     },
     "23": {
      "A": "Forgot to take the 10 removed coins off the total",
@@ -3304,9 +3304,9 @@
      "D": "Used the OTHER coins as the bottom number, not all the coins"
     },
     "24": {
-     "D": "A turn alone cannot make the mirror image",
-     "B": "A slide and a half turn give a different picture",
-     "C": "Right flip, wrong turn direction"
+     "B": "A turn alone cannot make the mirror image",
+     "D": "A slide and a half turn give a different picture",
+     "A": "Right flip, wrong turn direction"
     },
     "25": {
      "A": "The mean is 80 &divide; 4 = 20",
@@ -3314,9 +3314,9 @@
      "C": "The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater"
     },
     "26": {
-     "D": "Week 4 ADDS to the total",
-     "A": "Weeks are added, not multiplied",
-     "B": "Weeks are added, not divided"
+     "B": "Week 4 ADDS to the total",
+     "C": "Weeks are added, not multiplied",
+     "D": "Weeks are added, not divided"
     },
     "27": {
      "A": "Each tray HOLDS that many: multiply, not divide",
@@ -3339,9 +3339,9 @@
      "D": "The middle pair becomes 5 and 6: median 5.5"
     },
     "31": {
-     "A": "Added only the 4 labeled sides (her Lower 6 #30 mistake)",
-     "B": "Missed one of the two unlabeled sides (the 7 ft step)",
-     "D": "Counted a side twice"
+     "D": "Found the middle without putting the scores in order",
+     "A": "Names swapped",
+     "B": "Took the middle number of the list as written (not in order)"
     },
     "32": {
      "D": "Subtracted the tile sizes (her Lower 2 pick type)",
@@ -3380,7 +3380,7 @@
     }
    },
    "published_commit": "a38c723d341fbb1fc548032b96841bc940f2f876",
-   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books); #23 (medians table, 0/6 wrong) -> coins fraction after removal (12/6 #29 type); #34 (probability combination, 1/9) -> triangles from one vertex of a 9-sided figure (12/6 #27 type), per parent: cover all 12/6 slow types"
+   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books); #23 (medians table, 0/6 wrong) -> coins fraction after removal (12/6 #29 type); #34 (probability combination, 1/9) -> triangles from one vertex of a 9-sided figure (12/6 #27 type), per parent: cover all 12/6 slow types; #31 L-shape perimeter removed (secure: 6 right in a row incl. QR12 #5 28 s and QR13 #6 35 s, same type) and replaced by the old #23 median-table problem (parent liked it)"
   }
  ],
  "rotation_notes": {

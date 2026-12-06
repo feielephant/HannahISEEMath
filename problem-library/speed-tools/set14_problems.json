@@ -437,22 +437,22 @@
   "topic": "Interpreting Linear Equations from Word Problems",
   "q": "Coach Rivera wants to have 3 water bottles for each player on her team. Water bottles come in packs of 6. How can Coach Rivera figure out how many packs of water bottles to buy?",
   "choices": {
-   "A": "multiply the number of players by 3, then divide by 6",
-   "B": "multiply 3 by 6, then divide by the number of players",
-   "C": "divide 6 by 3, then multiply by the number of players",
-   "D": "multiply the number of players by 6, then divide by 3"
+   "A": "divide 6 by 3, then multiply by the number of players",
+   "B": "multiply the number of players by 6, then divide by 3",
+   "C": "multiply the number of players by 3, then divide by 6",
+   "D": "multiply 3 by 6, then divide by the number of players"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the STEPS to get the number of packs.</i> Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6. <br>Wrong choices: <b>B</b>: Multiplied the two given numbers first &middot; <b>C</b>: Her 12/6 #21 pick type: split the pack by bottles per player &middot; <b>D</b>: Swapped the 3 and the 6",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the STEPS to get the number of packs.</i> Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6. <br>Wrong choices: <b>D</b>: Multiplied the two given numbers first &middot; <b>A</b>: Her 12/6 #21 pick type: split the pack by bottles per player &middot; <b>B</b>: Swapped the 3 and the 6",
   "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Interpreting Linear Equations from Word Problems &middot; Built on: 12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35 (her result: x on 12/6 #21 (120 s first pass, picked \"divide 8 by 2, then multiply\")) &middot; Compared with the real one: Same as her 12/6 #21 miss (which steps find how many to buy); tip: try a number of players",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "B": "Multiplied the two given numbers first",
-   "C": "Her 12/6 #21 pick type: split the pack by bottles per player",
-   "D": "Swapped the 3 and the 6"
+   "D": "Multiplied the two given numbers first",
+   "A": "Her 12/6 #21 pick type: split the pack by bottles per player",
+   "B": "Swapped the 3 and the 6"
   }
  },
  {
@@ -485,22 +485,22 @@
   "topic": "English Unit Conversions",
   "q": "A spool has 12 yards of wire. There are 3 feet in 1 yard. Omar needs 40 feet of wire for a science project. Which statement best explains how Omar can tell if he has enough wire?",
   "choices": {
-   "A": "Since 12 multiplied by 3 is less than 40, Omar does have enough wire.",
-   "B": "Since 12 divided by 3 is less than 40, Omar does not have enough wire.",
-   "C": "Since 12 divided by 3 is less than 40, Omar does have enough wire.",
-   "D": "Since 12 multiplied by 3 is less than 40, Omar does not have enough wire."
+   "A": "Since 12 multiplied by 3 is less than 40, Omar does not have enough wire.",
+   "B": "Since 12 multiplied by 3 is less than 40, Omar does have enough wire.",
+   "C": "Since 12 divided by 3 is less than 40, Omar does not have enough wire.",
+   "D": "Since 12 divided by 3 is less than 40, Omar does have enough wire."
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the statement with the right math AND the right conclusion.</i> 12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence. <br>Wrong choices: <b>A</b>: Right math, wrong conclusion &middot; <b>B</b>: Yards to feet is TIMES 3, not divide &middot; <b>C</b>: Wrong operation and wrong conclusion",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the statement with the right math AND the right conclusion.</i> 12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence. <br>Wrong choices: <b>B</b>: Right math, wrong conclusion &middot; <b>C</b>: Yards to feet is TIMES 3, not divide &middot; <b>D</b>: Wrong operation and wrong conclusion",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: English Unit Conversions &middot; Built on: Lower 6 QR #25 (83.5%) (her result: x (110 s)) &middot; Compared with the real one: Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Right math, wrong conclusion",
-   "B": "Yards to feet is TIMES 3, not divide",
-   "C": "Wrong operation and wrong conclusion"
+   "B": "Right math, wrong conclusion",
+   "C": "Yards to feet is TIMES 3, not divide",
+   "D": "Wrong operation and wrong conclusion"
   }
  },
  {
@@ -509,22 +509,22 @@
   "topic": "Comparing & Ordering Fractions & Decimals",
   "q": "Tess rode her bike <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> of a mile. Kim rode her bike <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> of a mile. Which statement shows how to find the greater distance?",
   "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">8</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">8</span></span> &lt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>",
-   "B": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> &gt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> because 7 is greater than 4",
-   "C": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">28</span></span> and <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> = <span class=\"frac\"><span class=\"n\">20</span><span class=\"d\">28</span></span>, so <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> &gt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>",
-   "D": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">28</span></span> and <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> = <span class=\"frac\"><span class=\"n\">20</span><span class=\"d\">28</span></span>, so <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> &lt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>"
+   "A": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">28</span></span> and <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> = <span class=\"frac\"><span class=\"n\">20</span><span class=\"d\">28</span></span>, so <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> &lt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">8</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">8</span></span> &lt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> &gt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> because 7 is greater than 4",
+   "D": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">28</span></span> and <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> = <span class=\"frac\"><span class=\"n\">20</span><span class=\"d\">28</span></span>, so <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> &gt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the statement with correct steps.</i> Common denominator 28: 3/4 = 21/28 (&times;7) and 5/7 = 20/28 (&times;4). 21/28 &gt; 20/28, so Tess rode farther. Check every part of each sentence. <br>Wrong choices: <b>D</b>: Right fractions, wrong sign &middot; <b>A</b>: 6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong &middot; <b>B</b>: A bigger bottom number does not make a bigger fraction",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the statement with correct steps.</i> Common denominator 28: 3/4 = 21/28 (&times;7) and 5/7 = 20/28 (&times;4). 21/28 &gt; 20/28, so Tess rode farther. Check every part of each sentence. <br>Wrong choices: <b>A</b>: Right fractions, wrong sign &middot; <b>B</b>: 6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong &middot; <b>C</b>: A bigger bottom number does not make a bigger fraction",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%) (her result: x on Lower 1 #22) &middot; Compared with the real one: Same type as the real ones (which statement shows the comparison); new fractions",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "D": "Right fractions, wrong sign",
-   "A": "6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong",
-   "B": "A bigger bottom number does not make a bigger fraction"
+   "A": "Right fractions, wrong sign",
+   "B": "6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong",
+   "C": "A bigger bottom number does not make a bigger fraction"
   }
  },
  {
@@ -557,22 +557,22 @@
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "q": "Jada wants to prove that Figure A and Figure B are the same shape and size. What must she do?",
   "choices": {
-   "A": "Flip Figure A over the vertical line and turn it clockwise a quarter of a turn.",
-   "B": "Slide Figure A across the vertical line and turn it clockwise a half of a turn.",
-   "C": "Flip Figure A over the vertical line and turn it counterclockwise a quarter of a turn.",
-   "D": "Turn Figure A counterclockwise a quarter of a turn."
+   "A": "Flip Figure A over the vertical line and turn it counterclockwise a quarter of a turn.",
+   "B": "Turn Figure A counterclockwise a quarter of a turn.",
+   "C": "Flip Figure A over the vertical line and turn it clockwise a quarter of a turn.",
+   "D": "Slide Figure A across the vertical line and turn it clockwise a half of a turn."
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: flip / turn / slide steps.</i> Figure B is a mirror image of A, so there must be a flip (a turn or slide alone cannot make a mirror image). Flip A over the dashed line: the long top bar now points left. Turn that a quarter turn clockwise (like a clock hand from 9 to 12): the long bar now points up on the right, exactly like Figure B. Turning counterclockwise instead would point it down. <br>Wrong choices: <b>D</b>: A turn alone cannot make the mirror image &middot; <b>B</b>: A slide and a half turn give a different picture &middot; <b>C</b>: Right flip, wrong turn direction",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: flip / turn / slide steps.</i> Figure B is a mirror image of A, so there must be a flip (a turn or slide alone cannot make a mirror image). Flip A over the dashed line: the long top bar now points left. Turn that a quarter turn clockwise (like a clock hand from 9 to 12): the long bar now points up on the right, exactly like Figure B. Turning counterclockwise instead would point it down. <br>Wrong choices: <b>B</b>: A turn alone cannot make the mirror image &middot; <b>D</b>: A slide and a half turn give a different picture &middot; <b>A</b>: Right flip, wrong turn direction",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Shape Construction & Symmetry in 2-D Figures &middot; Built on: 12/6 practice test QR #24 (55%) / Official Lower QR #27 / Lower 6 QR #35 (her result: o (Official #27: 31 s first pass)) &middot; Compared with the real one: Same type as the real ones (flip and turn, wordy choices); the turn is clockwise this time",
   "diagram": "<svg viewBox=\"0 0 360 180\" width=\"360\" height=\"180\" role=\"img\"><polygon points=\"40,50 110,50 110,75 80,75 65,135 40,135\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"315,130 315,60 290,60 290,90 230,105 230,130\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"75\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Figure A</text><text x=\"275\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Figure B</text></svg>",
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "D": "A turn alone cannot make the mirror image",
-   "B": "A slide and a half turn give a different picture",
-   "C": "Right flip, wrong turn direction"
+   "B": "A turn alone cannot make the mirror image",
+   "D": "A slide and a half turn give a different picture",
+   "A": "Right flip, wrong turn direction"
   }
  },
  {
@@ -605,22 +605,22 @@
   "topic": "Solving for Remaining Value, given Total & All Other Values",
   "q": "The table shows how many cans a school collected in the first three weeks of a food drive. The number of cans collected in week 4 is <i>n</i>. The school collected 9,000 cans in all. Which equation represents the situation?",
   "choices": {
-   "A": "9,000 = (2,400 + 3,150 + 1,800) &times; <i>n</i>",
-   "B": "9,000 = (2,400 + 3,150 + 1,800) &divide; <i>n</i>",
-   "C": "9,000 = (2,400 + 3,150 + 1,800) + <i>n</i>",
-   "D": "9,000 = (2,400 + 3,150 + 1,800) &minus; <i>n</i>"
+   "A": "9,000 = (2,400 + 3,150 + 1,800) + <i>n</i>",
+   "B": "9,000 = (2,400 + 3,150 + 1,800) &minus; <i>n</i>",
+   "C": "9,000 = (2,400 + 3,150 + 1,800) &times; <i>n</i>",
+   "D": "9,000 = (2,400 + 3,150 + 1,800) &divide; <i>n</i>"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the equation for the total.</i> All four weeks add up to the total: week 1 + week 2 + week 3 + week 4 = 9,000. <br>Wrong choices: <b>D</b>: Week 4 ADDS to the total &middot; <b>A</b>: Weeks are added, not multiplied &middot; <b>B</b>: Weeks are added, not divided",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the equation for the total.</i> All four weeks add up to the total: week 1 + week 2 + week 3 + week 4 = 9,000. <br>Wrong choices: <b>B</b>: Week 4 ADDS to the total &middot; <b>C</b>: Weeks are added, not multiplied &middot; <b>D</b>: Weeks are added, not divided",
   "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Solving for Remaining Value, given Total & All Other Values &middot; Built on: Lower 2 QR #11 (88.9%) (her result: o) &middot; Compared with the real one: Same as the real one; new numbers",
   "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">FOOD DRIVE</div><table class=\"data\"><tr><th>Week</th><th>Cans collected</th></tr><tr><td>1</td><td>2,400</td></tr><tr><td>2</td><td>3,150</td></tr><tr><td>3</td><td>1,800</td></tr></table>",
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "D": "Week 4 ADDS to the total",
-   "A": "Weeks are added, not multiplied",
-   "B": "Weeks are added, not divided"
+   "B": "Week 4 ADDS to the total",
+   "C": "Weeks are added, not multiplied",
+   "D": "Weeks are added, not divided"
   }
  },
  {
@@ -722,25 +722,25 @@
  {
   "n": 31,
   "tier": "Hard",
-  "topic": "Area and Perimeter of Complex Polygons",
-  "q": "In the figure shown, all angles are right angles. What is the perimeter of the figure, in feet?",
+  "topic": "Finding Median, given Sets of Numbers",
+  "q": "The table shows the spelling test scores of two students. Which statement about their median scores is true?",
   "choices": {
-   "A": "33",
-   "B": "41",
-   "C": "48",
-   "D": "54"
+   "A": "Dev's median score is 5 points higher than Gina's median score.",
+   "B": "Gina's median score is 90.",
+   "C": "Gina's median score is 5 points higher than Dev's median score.",
+   "D": "Gina's median score is the same as Dev's median score."
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: distance all the way AROUND.</i> Find the two missing sides. The step down: 10 &minus; 3 = 7. The step across: 14 &minus; 6 = 8. Around: 14 + 10 + 6 + 7 + 8 + 3 = 48. (Shortcut: this L-shape has the same perimeter as its full rectangle, 2 &times; (14 + 10) = 48.) <br>Wrong choices: <b>A</b>: Added only the 4 labeled sides (her Lower 6 #30 mistake) &middot; <b>B</b>: Missed one of the two unlabeled sides (the 7 ft step) &middot; <b>D</b>: Counted a side twice",
-  "ref": "Hard &middot; Real-test mix &middot; Topic: Area and Perimeter of Complex Polygons &middot; Built on: Lower 6 QR #30 (69.5%) (her result: x (picked the sum of the labeled sides); same miss on QR4 #30 and QR5 #1) &middot; Compared with the real one: Same as her Lower 6 #30 miss (right-angle shape, missing sides)",
-  "diagram": "<svg viewBox=\"0 0 408 274\" width=\"408\" height=\"274\" role=\"img\"><polygon points=\"40,20 172,20 172,174 348,174 348,240 40,240\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"194.0\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">14 ft</text><text x=\"32\" y=\"130.0\" font-size=\"15\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">10 ft</text><text x=\"106.0\" y=\"14\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">6 ft</text><text x=\"356\" y=\"212.0\" font-size=\"15\" text-anchor=\"start\" font-weight=\"normal\" fill=\"currentColor\">3 ft</text></svg>",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the TRUE statement about the medians.</i> In order: Gina 64, 72, 85, 88, 90 &rarr; median 85. Dev 70, 75, 80, 85, 95 &rarr; median 80. 85 is 5 more than 80. <br>Wrong choices: <b>D</b>: Found the middle without putting the scores in order &middot; <b>A</b>: Names swapped &middot; <b>B</b>: Took the middle number of the list as written (not in order)",
+  "ref": "Hard &middot; Focus: pick the true sentence &middot; Topic: Finding Median, given Sets of Numbers &middot; Built on: Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her result: o) &middot; Compared with the real one: Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
+  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">SPELLING TEST SCORES</div><table class=\"data\"><tr><th>Student</th><th>Test 1</th><th>Test 2</th><th>Test 3</th><th>Test 4</th><th>Test 5</th></tr><tr><td>Gina</td><td>72</td><td>85</td><td>90</td><td>64</td><td>88</td></tr><tr><td>Dev</td><td>80</td><td>95</td><td>70</td><td>85</td><td>75</td></tr></table>",
   "gid": null,
   "ma_idx": null,
-  "focus": "",
+  "focus": "true",
   "tags": {
-   "A": "Added only the 4 labeled sides (her Lower 6 #30 mistake)",
-   "B": "Missed one of the two unlabeled sides (the 7 ft step)",
-   "D": "Counted a side twice"
+   "D": "Found the middle without putting the scores in order",
+   "A": "Names swapped",
+   "B": "Took the middle number of the list as written (not in order)"
   }
  },
  {
