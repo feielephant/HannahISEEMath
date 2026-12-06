@@ -276,7 +276,7 @@
   },
   "correct": "B",
   "key": "<b>Answer: B.</b> <i>The question asks for: fabric LEFT.</i> 7 1/4 = 7 2/8. 2/8 is less than 5/8, so borrow 1 whole = 8/8: 6 10/8. Then 6 10/8 &minus; 4 5/8 = 2 5/8. <br>Wrong choices: <b>A</b>: Borrowed 1 but then subtracted the small fraction from the big one (5/8 &minus; 2/8) &middot; <b>C</b>: Did not borrow: 7 &minus; 4 and 5/8 &minus; 2/8 (backward) &middot; <b>D</b>: Borrowed for the fraction but did not take 1 from the 7",
-  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Adding and Subtracting Fractions &middot; Built on: Lower 4 MA #23 (86.8%) / Lower 6 MA #20 (89.1%) (her result: mixed-number borrow 0/2 on the MA8 retest, MA8 #17 wrong) &middot; Compared with the real one: Same type as the real ones (mixed numbers, take away, must borrow); her open gap",
+  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Adding and Subtracting Fractions &middot; Built on: What to Expect MA #25 (62.0%, Terry: 5 5/8 &minus; 3 3/4, must borrow; same source as MA8 #17 and retest #4/#10) (her result: o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10) &middot; Compared with the real one: Same as the real one (a length minus a length used, mixed numbers, must borrow), eighths and fourths like Terry; Lower 4 MA #23 and Lower 6 MA #20 are the same story but need no borrow",
   "diagram": null,
   "gid": null,
   "ma_idx": null,

@@ -168,14 +168,14 @@ add('Easy', 'Probability of 1 Event, given a List of Items', 'true', '12/6 pract
     'Same as the real one (two win rules, compare the counts); the answer is not "equal" this time')
 
 assert F(29, 4) - F(37, 8) == F(21, 8)
-add('Easy', 'Adding and Subtracting Fractions', 'story', 'Lower 4 MA #23 (86.8%) / Lower 6 MA #20 (89.1%)', 'mixed-number borrow 0/2 on the MA8 retest, MA8 #17 wrong',
+add('Easy', 'Adding and Subtracting Fractions', 'story', 'What to Expect MA #25 (62.0%, Terry: 5 5/8 &minus; 3 3/4, must borrow; same source as MA8 #17 and retest #4/#10)', 'o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10',
     'Ivy had 7 ' + frac(1, 4) + ' yards of fabric. She used 4 ' + frac(5, 8) + ' yards to make a costume. How many yards of fabric does she have left?',
     ['2 ' + frac(3, 8), '2 ' + frac(5, 8), '3 ' + frac(3, 8), '3 ' + frac(5, 8)], '2 ' + frac(5, 8),
     {'2 ' + frac(3, 8): 'Borrowed 1 but then subtracted the small fraction from the big one (5/8 &minus; 2/8)', '3 ' + frac(3, 8): 'Did not borrow: 7 &minus; 4 and 5/8 &minus; 2/8 (backward)',
      '3 ' + frac(5, 8): 'Borrowed for the fraction but did not take 1 from the 7'},
     'fabric LEFT',
     '7 1/4 = 7 2/8. 2/8 is less than 5/8, so borrow 1 whole = 8/8: 6 10/8. Then 6 10/8 &minus; 4 5/8 = 2 5/8.',
-    'Same type as the real ones (mixed numbers, take away, must borrow); her open gap')
+    'Same as the real one (a length minus a length used, mixed numbers, must borrow), eighths and fourths like Terry; Lower 4 MA #23 and Lower 6 MA #20 are the same story but need no borrow')
 
 assert F(40, 100) == F(2, 5) == F(4, 10)
 add('Easy', 'Equivalent Fractions Decimals and Percents', 'true', 'Lower 1 QR #12 (89.9%)', 'o',
