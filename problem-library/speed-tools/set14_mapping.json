@@ -1,0 +1,363 @@
+{
+ "1": {
+  "topic": "Matching Stories to Equations",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Lower 2 QR #4 (95%) / What to Expect QR #2 (96.6%) (her o)",
+  "vs_latest": "Same type as the real one (story that fits a division equation); long story choices",
+  "asks": "the story that is 54 divided into groups of 9",
+  "stop_early": []
+ },
+ "2": {
+  "topic": "Numerical Patterns",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "12/6 practice test QR #6 (95.5%) (her o but 154 s (others 26 s))",
+  "vs_latest": "Same as the 12/6 #6 she was slow on (go backward in an add pattern); she must go back TWO steps this time, not one",
+  "asks": "the FIRST number",
+  "stop_early": [
+   "C"
+  ]
+ },
+ "3": {
+  "topic": "Matching Stories to Equations",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #8 (97.2%) (her o but 154 s (others 26 s))",
+  "vs_latest": "Same as the 12/6 #8 she was slow on (equal groups story to equation)",
+  "asks": "the equation for the story",
+  "stop_early": []
+ },
+ "4": {
+  "topic": "Algebraic Equations with Symbol Variables",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "12/6 practice test QR #2 (95.5%) (her o)",
+  "vs_latest": "Same as the real one; four symbols instead of three",
+  "asks": "&clubs; + &#9651;",
+  "stop_early": [
+   "A",
+   "B"
+  ]
+ },
+ "5": {
+  "topic": "Input Output Tables",
+  "tier": "Easy",
+  "focus": "true",
+  "built_on": "Lower 1 QR #1 (96.7%) / Lower 5 QR #6 (96.2%) (her o)",
+  "vs_latest": "Same type as the real one (number machine, pick the sentence that states the rule)",
+  "asks": "the rule from IN to OUT",
+  "stop_early": []
+ },
+ "6": {
+  "topic": "Determining Points on Number Lines",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "12/6 practice test QR #9 (97.3%) (her o (39 s, others 21 s))",
+  "vs_latest": "Same as the real one; jumps of 6 instead of 5",
+  "asks": "the value at the arrow",
+  "stop_early": []
+ },
+ "7": {
+  "topic": "Interpreting Linear Equations from Word Problems",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Official Lower QR #3 (73.1%) / Lower 1 QR #18 (78.5%) (her o)",
+  "vs_latest": "Same type as the real ones (word equation: which operation); tip: try numbers",
+  "asks": "the number of TEAMS",
+  "stop_early": []
+ },
+ "8": {
+  "topic": "Matching Stories to Equations",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Lower 5 QR #10 (94.9%) / Lower 2 QR #18 (80.8%) (her o (68 s, others 37 s on #10))",
+  "vs_latest": "Same type as the real one (two-step story to equation); her slow one on Lower 5",
+  "asks": "stickers LEFT",
+  "stop_early": []
+ },
+ "9": {
+  "topic": "Order of Operations and Equivalence",
+  "tier": "Easy",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #7 (98.1%) (her o (50 s, others 31 s))",
+  "vs_latest": "Same as the real one; new numbers",
+  "asks": "who is right",
+  "stop_early": []
+ },
+ "10": {
+  "topic": "Dividing Equally From a Total",
+  "tier": "Easy",
+  "focus": "true",
+  "built_on": "Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her o)",
+  "vs_latest": "Same type as the real one (divide equally, pick the true sentence)",
+  "asks": "who got more, and how many times more",
+  "stop_early": []
+ },
+ "11": {
+  "topic": "Probability of 1 Event, given a List of Items",
+  "tier": "Easy",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #11 (59.5%) (her o (74 s, others 51 s))",
+  "vs_latest": "Same as the real one (two win rules, compare the counts); the answer is not \"equal\" this time",
+  "asks": "who is more likely to win",
+  "stop_early": []
+ },
+ "12": {
+  "topic": "Adding and Subtracting Fractions",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Lower 4 MA #23 (86.8%) / Lower 6 MA #20 (89.1%) (her mixed-number borrow 0/2 on the MA8 retest, MA8 #17 wrong)",
+  "vs_latest": "Same type as the real ones (mixed numbers, take away, must borrow); her open gap",
+  "asks": "fabric LEFT",
+  "stop_early": []
+ },
+ "13": {
+  "topic": "Equivalent Fractions Decimals and Percents",
+  "tier": "Easy",
+  "focus": "true",
+  "built_on": "Lower 1 QR #12 (89.9%) (her o)",
+  "vs_latest": "Same as the real one; 40% instead of 25%",
+  "asks": "the true statement",
+  "stop_early": []
+ },
+ "14": {
+  "topic": "Algebraic Equations with Symbol Variables",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her o but 120 s on Official #21 (others 28 s))",
+  "vs_latest": "Same type as the real ones (symbol story, \"how many more\"); tip: put in small numbers to check",
+  "asks": "stamps he STILL needs",
+  "stop_early": []
+ },
+ "15": {
+  "topic": "Translating Math Expressions",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "Lower 2 QR #28 (72.4%) (her o)",
+  "vs_latest": "Same as the real one (expression with brackets to words); thirds instead of half",
+  "asks": "the matching phrase",
+  "stop_early": []
+ },
+ "16": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #16 (83.2%) (her x (picked \"twice as fast\"))",
+  "vs_latest": "Same as her 12/6 #16 miss (a fraction of an hour vs minutes, wordy choices)",
+  "asks": "compare the RATES (same amount of time)",
+  "stop_early": []
+ },
+ "17": {
+  "topic": "Percent Word Problems",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #19 (81.1%) (her x (picked \"the jacket is twice the hat\"))",
+  "vs_latest": "Same as her 12/6 #19 miss (two percents of the same whole, wordy choices); tip: pick $100",
+  "asks": "the TRUE statement",
+  "stop_early": []
+ },
+ "18": {
+  "topic": "Matching Stories to Equations",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #26 (89.8%) / Lower 4 QR #32 (62.7%) (her o but 77 s on 12/6 #26 (others 30 s))",
+  "vs_latest": "Same type as the real ones (\"fewer/more than\", then the total of both)",
+  "asks": "the TOTAL of apples and pears",
+  "stop_early": [
+   "B",
+   "D"
+  ]
+ },
+ "19": {
+  "topic": "Interpreting Linear Equations from Word Problems",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35 (her x on 12/6 #21 (120 s, picked \"divide 8 by 2, then multiply\"))",
+  "vs_latest": "Same as her 12/6 #21 miss (which steps find how many to buy); tip: try a number of players",
+  "asks": "the STEPS to get the number of packs",
+  "stop_early": []
+ },
+ "20": {
+  "topic": "Percent Increase Decrease basic",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "Lower 6 MA #28 (74.6%) / Lower 4 QR #38 (40.6%) (her x on both; \"decreased by X%\" read as \"subtract X\" (QR8, MA3))",
+  "vs_latest": "Same idea as the real ones (percent change of an amount); \"decreased by 15%\" wording she misreads",
+  "asks": "jackets in DECEMBER",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "21": {
+  "topic": "English Unit Conversions",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "Lower 6 QR #25 (83.5%) (her x (110 s))",
+  "vs_latest": "Same as her Lower 6 #25 miss (yards to feet, long statement choices); this time the answer is \"not enough\"",
+  "asks": "the statement with the right math AND the right conclusion",
+  "stop_early": []
+ },
+ "22": {
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%) (her x on Lower 1 #22)",
+  "vs_latest": "Same type as the real ones (which statement shows the comparison)",
+  "asks": "the statement with correct steps",
+  "stop_early": []
+ },
+ "23": {
+  "topic": "Finding Median, given Sets of Numbers",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her o)",
+  "vs_latest": "Same type as the real one (compare medians from a table, statement choices)",
+  "asks": "the TRUE statement about the medians",
+  "stop_early": []
+ },
+ "24": {
+  "topic": "Shape Construction & Symmetry in 2-D Figures",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #24 (55%) / Official Lower QR #27 / Lower 6 QR #35 (her o, but 185 s on Official #27)",
+  "vs_latest": "Same type as the real ones (flip and turn, wordy choices); the turn is clockwise this time",
+  "asks": "flip / turn / slide steps",
+  "stop_early": []
+ },
+ "25": {
+  "topic": "Identifying Correct Conclusions from Bar Graph Data Table",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "What to Expect QR #29 (57.4%) / Lower 1 QR #5 (her o)",
+  "vs_latest": "Same type as the real one (graph, four statements about mean, range, and comparisons)",
+  "asks": "the TRUE conclusion",
+  "stop_early": []
+ },
+ "26": {
+  "topic": "Solving for Remaining Value, given Total & All Other Values",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "Lower 2 QR #11 (88.9%) (her o)",
+  "vs_latest": "Same as the real one; new numbers",
+  "asks": "the equation for the total",
+  "stop_early": []
+ },
+ "27": {
+  "topic": "Algebraic Equations with Symbol Variables",
+  "tier": "Hard",
+  "focus": "story",
+  "built_on": "Lower 1 QR #33 (54.4%) (her x)",
+  "vs_latest": "Same as her Lower 1 #33 miss (symbol story to expression)",
+  "asks": "total pieces",
+  "stop_early": []
+ },
+ "28": {
+  "topic": "Area of Square Perimeter",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #28 (37.7%) (her x (165 s, picked 144 = square yards &times; 36))",
+  "vs_latest": "Same as her 12/6 #28 miss (perimeter &rarr; side &rarr; change units &rarr; area); feet to inches instead of yards",
+  "asks": "AREA in square INCHES",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "29": {
+  "topic": "Remaining Amount after Reducing by Fractions",
+  "tier": "Hard",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #32 (42.9%) (her x (173 s, picked the amount left after the FIRST step))",
+  "vs_latest": "Same as her 12/6 #32 miss (fraction, then a fraction of the rest)",
+  "asks": "books NOT shelved at the END of Tuesday",
+  "stop_early": [
+   "B"
+  ]
+ },
+ "30": {
+  "topic": "Finding Median, given Sets of Numbers",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #25 (51.8%) (her x (picked 7, a number above the middle))",
+  "vs_latest": "Same as her 12/6 #25 miss (replace a number, find which one, even-size list)",
+  "asks": "which number was REMOVED",
+  "stop_early": []
+ },
+ "31": {
+  "topic": "Area and Perimeter of Complex Polygons",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "Lower 6 QR #30 (69.5%) (her x (picked the sum of the labeled sides); same miss on QR4 #30 and QR5 #1)",
+  "vs_latest": "Same as her Lower 6 #30 miss (right-angle shape, missing sides)",
+  "asks": "distance all the way AROUND",
+  "stop_early": []
+ },
+ "32": {
+  "topic": "Finding Area/Perimeter of Rectangle, given Length & Width",
+  "tier": "Hard",
+  "focus": "story",
+  "built_on": "Lower 2 QR #32 (59.4%) / Official Lower QR #26 (73.2%) (her x on Lower 2 #32)",
+  "vs_latest": "Same as the real ones (expression to count tiles)",
+  "asks": "number of tiles",
+  "stop_early": []
+ },
+ "33": {
+  "topic": "Adding and Subtracting Fractions",
+  "tier": "Hard",
+  "focus": "true",
+  "built_on": "Lower 2 QR #36 (43.6%) / Lower 4 QR #27 (75.4%) (her x on Lower 2 #36)",
+  "vs_latest": "Same type as the real ones (fill fractions with n, test each statement)",
+  "asks": "the TRUE statement",
+  "stop_early": []
+ },
+ "34": {
+  "topic": "Finding Ratios given Probability",
+  "tier": "Hard",
+  "focus": "true",
+  "built_on": "What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her o)",
+  "vs_latest": "Same as the real ones (probability &rarr; possible counts)",
+  "asks": "a possible green / others combination",
+  "stop_early": []
+ },
+ "35": {
+  "topic": "Comparing Areas",
+  "tier": "Hard",
+  "focus": "true",
+  "built_on": "Lower 2 QR #38 (41.1%) (her x)",
+  "vs_latest": "Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements)",
+  "asks": "the TRUE comparison",
+  "stop_early": []
+ },
+ "36": {
+  "topic": "Estimating Multiplication & Division",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "Lower 6 QR #36 (50.1%) (her x 4 times (did 13 &times; 152 first; MA5 x3, MA8 #25, retest #6))",
+  "vs_latest": "Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)",
+  "asks": "the estimate, LEFT TO RIGHT",
+  "stop_early": []
+ },
+ "37": {
+  "topic": "Solving Problems with Geometric Formulas",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #34 (52.3%) (her x (7 s, a guess when time ran out))",
+  "vs_latest": "Same as the real one (ring area); new radii",
+  "asks": "area that is LEFT",
+  "stop_early": [
+   "A",
+   "C"
+  ]
+ },
+ "38": {
+  "topic": "Numerical Patterns",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #38 (50%) (her blank (time ran out))",
+  "vs_latest": "Same as the real one (add-the-two-before pattern); different start numbers, asks for the 12th",
+  "asks": "the TWELFTH number",
+  "stop_early": [
+   "B"
+  ]
+ }
+}
