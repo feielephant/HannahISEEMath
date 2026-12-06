@@ -190,7 +190,7 @@ add('Easy', 'Equivalent Fractions Decimals and Percents', 'true', 'Lower 1 QR #1
     'Exactly the real one\'s build (the 2 x 2 grid: 40/100 or 1/40, then 0.40 or 4.00, like 25/100 or 1/25, then 0.25 or 2.50); 40% instead of 25%')
 
 # =============================== MEDIUM THIRD (#14-26) ===============================
-add('Medium', 'Algebraic Equations with Symbol Variables', 'story', 'Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%)', 'o but 120 s on Official #21 (others 28 s)',
+add('Medium', 'Algebraic Equations with Symbol Variables', 'story', 'Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%)', 'o (Official #21: 20 s first pass)',
     f'Leo needs {CI} stamps to fill a page of his album. He has already put {TR} stamps on the page. Which equation will determine {SQ}, the number of stamps Leo still needs to put on the page?',
     [f'{CI} &minus; {TR} = {SQ}', f'{TR} &minus; {CI} = {SQ}', f'{SQ} &minus; {TR} = {CI}', f'{CI} &minus; {SQ} = {SQ}'], f'{CI} &minus; {TR} = {SQ}',
     {f'{TR} &minus; {CI} = {SQ}': 'Subtracted backward: what he HAS minus what he NEEDS', f'{SQ} &minus; {TR} = {CI}': 'Mixed up which symbol is the total',
@@ -242,7 +242,7 @@ add('Medium', 'Matching Stories to Equations', 'story', '12/6 practice test QR #
     'Apples: 180. Pears: 45 fewer than apples, 180 &minus; 45. Total: 180 + (180 &minus; 45) = 180 + 180 &minus; 45.',
     'Same type as the real ones ("fewer/more than", then the total of both)')
 
-add('Medium', 'Interpreting Linear Equations from Word Problems', 'story', '12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35', 'x on 12/6 #21 (120 s, picked "divide 8 by 2, then multiply")',
+add('Medium', 'Interpreting Linear Equations from Word Problems', 'story', '12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35', 'x on 12/6 #21 (120 s first pass, picked "divide 8 by 2, then multiply")',
     'Coach Rivera wants to have 3 water bottles for each player on her team. Water bottles come in packs of 6. How can Coach Rivera figure out how many packs of water bottles to buy?',
     ['multiply the number of players by 3, then divide by 6', 'multiply 3 by 6, then divide by the number of players', 'divide 6 by 3, then multiply by the number of players', 'multiply the number of players by 6, then divide by 3'],
     'multiply the number of players by 3, then divide by 6',
@@ -322,7 +322,7 @@ def transf():
     b += '<line x1="190" y1="20" x2="190" y2="170" stroke="currentColor" stroke-width="2" stroke-dasharray="7 5"/>'
     b += txt(75, 30, 'Figure A', 15) + txt(275, 30, 'Figure B', 15)
     return svg(360, 180, b)
-add('Medium', 'Shape Construction & Symmetry in 2-D Figures', 'true', '12/6 practice test QR #24 (55%) / Official Lower QR #27 / Lower 6 QR #35', 'o, but 185 s on Official #27',
+add('Medium', 'Shape Construction & Symmetry in 2-D Figures', 'true', '12/6 practice test QR #24 (55%) / Official Lower QR #27 / Lower 6 QR #35', 'o (Official #27: 31 s first pass)',
     'Jada wants to prove that Figure A and Figure B are the same shape and size. What must she do?',
     ['Turn Figure A counterclockwise a quarter of a turn.', 'Flip Figure A over the vertical line and turn it clockwise a quarter of a turn.',
      'Slide Figure A across the vertical line and turn it clockwise a half of a turn.', 'Flip Figure A over the vertical line and turn it counterclockwise a quarter of a turn.'],
