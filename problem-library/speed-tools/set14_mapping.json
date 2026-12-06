@@ -267,9 +267,9 @@
   "topic": "Remaining Amount after Reducing by Fractions",
   "tier": "Hard",
   "focus": "story",
-  "built_on": "12/6 practice test QR #32 (42.9%) (her x (173 s, picked the amount left after the FIRST step))",
+  "built_on": "12/6 practice test QR #32 (42.9%); same build as our QR9 #38 (x), QR11 #36 (o), MA6 #22 (o), all untimed on paper (her x (173 s, picked the amount left after the FIRST step))",
   "vs_latest": "Same as her 12/6 #32 miss (fraction, then a fraction of the rest)",
-  "asks": "books NOT shelved at the END of Tuesday",
+  "asks": "cranes LEFT at the END of Tuesday",
   "stop_early": [
    "B"
   ]

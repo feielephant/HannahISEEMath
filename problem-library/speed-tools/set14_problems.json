@@ -675,24 +675,24 @@
   "n": 29,
   "tier": "Hard",
   "topic": "Remaining Amount after Reducing by Fractions",
-  "q": "A library got 96 new books. On Monday, the librarians shelved <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> of the books. On Tuesday, they shelved <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> of the books that were left after Monday. How many of the new books were still not shelved at the end of Tuesday?",
+  "q": "A class folded 84 paper cranes. On Monday, they gave away <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> of the cranes. On Tuesday, they gave away <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> of the cranes that were left after Monday. How many cranes did the class still have at the end of Tuesday?",
   "choices": {
-   "A": "8",
-   "B": "16",
-   "C": "24",
-   "D": "32"
+   "A": "7",
+   "B": "14",
+   "C": "21",
+   "D": "28"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: books NOT shelved at the END of Tuesday.</i> Monday: 3/4 of 96 = 72 shelved, 96 &minus; 72 = 24 left. Tuesday: 2/3 of 24 = 16 shelved, 24 &minus; 16 = 8 still not shelved. <br>Wrong choices: <b>B</b>: Stopped early: that is how many were shelved on Tuesday &middot; <b>C</b>: Her 12/6 pick type: stopped after Monday &middot; <b>D</b>: Took 2/3 of 96 off the start",
-  "ref": "Hard &middot; Focus: story &rarr; equation / steps &middot; Topic: Remaining Amount after Reducing by Fractions &middot; Built on: 12/6 practice test QR #32 (42.9%) (her result: x (173 s, picked the amount left after the FIRST step)) &middot; Compared with the real one: Same as her 12/6 #32 miss (fraction, then a fraction of the rest)",
+  "key": "<b>Answer: A.</b> <i>The question asks for: cranes LEFT at the END of Tuesday.</i> Monday: 3/4 of 84 = 63 given away, 84 &minus; 63 = 21 left. Tuesday: 2/3 of 21 = 14 given away, 21 &minus; 14 = 7 left. <br>Wrong choices: <b>B</b>: Stopped early: that is how many were given away on Tuesday &middot; <b>C</b>: Her 12/6 pick type: stopped after Monday &middot; <b>D</b>: Took 1/3 of 84 (mixed up which part is left)",
+  "ref": "Hard &middot; Focus: story &rarr; equation / steps &middot; Topic: Remaining Amount after Reducing by Fractions &middot; Built on: 12/6 practice test QR #32 (42.9%); same build as our QR9 #38 (x), QR11 #36 (o), MA6 #22 (o), all untimed on paper (her result: x (173 s, picked the amount left after the FIRST step)) &middot; Compared with the real one: Same as her 12/6 #32 miss (fraction, then a fraction of the rest)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "B": "Stopped early: that is how many were shelved on Tuesday",
+   "B": "Stopped early: that is how many were given away on Tuesday",
    "C": "Her 12/6 pick type: stopped after Monday",
-   "D": "Took 2/3 of 96 off the start"
+   "D": "Took 1/3 of 84 (mixed up which part is left)"
   }
  },
  {

@@ -391,14 +391,14 @@ add('Hard', 'Area of Square Perimeter', '', '12/6 practice test QR #28 (37.7%)',
     'Side: 12 &divide; 4 = 3 feet = 36 inches. Area: 36 &times; 36 = 1,296 square inches. (Or 9 square feet &times; 144.)',
     'Same as her 12/6 #28 miss (perimeter &rarr; side &rarr; change units &rarr; area); feet to inches instead of yards')
 
-left1 = 96 - F(3, 4) * 96; sold2 = F(2, 3) * left1
-assert left1 == 24 and sold2 == 16 and left1 - sold2 == 8
-add('Hard', 'Remaining Amount after Reducing by Fractions', 'story', '12/6 practice test QR #32 (42.9%)', 'x (173 s, picked the amount left after the FIRST step)',
-    'A library got 96 new books. On Monday, the librarians shelved ' + frac(3, 4) + ' of the books. On Tuesday, they shelved ' + frac(2, 3) + ' of the books that were left after Monday. How many of the new books were still not shelved at the end of Tuesday?',
-    ['8', '16', '24', '32'], '8',
-    {'16': 'Stopped early: that is how many were shelved on Tuesday', '24': 'Her 12/6 pick type: stopped after Monday', '32': 'Took 2/3 of 96 off the start'},
-    'books NOT shelved at the END of Tuesday',
-    'Monday: 3/4 of 96 = 72 shelved, 96 &minus; 72 = 24 left. Tuesday: 2/3 of 24 = 16 shelved, 24 &minus; 16 = 8 still not shelved.',
+left1 = 84 - F(3, 4) * 84; sold2 = F(2, 3) * left1
+assert left1 == 21 and sold2 == 14 and left1 - sold2 == 7 and F(1, 3) * 84 == 28
+add('Hard', 'Remaining Amount after Reducing by Fractions', 'story', '12/6 practice test QR #32 (42.9%); same build as our QR9 #38 (x), QR11 #36 (o), MA6 #22 (o), all untimed on paper', 'x (173 s, picked the amount left after the FIRST step)',
+    'A class folded 84 paper cranes. On Monday, they gave away ' + frac(3, 4) + ' of the cranes. On Tuesday, they gave away ' + frac(2, 3) + ' of the cranes that were left after Monday. How many cranes did the class still have at the end of Tuesday?',
+    ['7', '14', '21', '28'], '7',
+    {'14': 'Stopped early: that is how many were given away on Tuesday', '21': 'Her 12/6 pick type: stopped after Monday', '28': 'Took 1/3 of 84 (mixed up which part is left)'},
+    'cranes LEFT at the END of Tuesday',
+    'Monday: 3/4 of 84 = 63 given away, 84 &minus; 63 = 21 left. Tuesday: 2/3 of 21 = 14 given away, 21 &minus; 14 = 7 left.',
     'Same as her 12/6 #32 miss (fraction, then a fraction of the rest)')
 
 base = [3, 3, 4, 5, 6, 8, 9, 9, 9, 11]
