@@ -27,24 +27,24 @@
   "n": 2,
   "tier": "Easy",
   "topic": "Numerical Patterns",
-  "q": "The third number in a pattern is 31, the fourth number is 40, and the fifth number is 49. What is the first number in the pattern?",
+  "q": "The second number in a pattern is 22, the third number in the pattern is 31, and the fourth number in the pattern is 40. What is the first number in the pattern?",
   "choices": {
    "A": "9",
    "B": "13",
-   "C": "22",
+   "C": "49",
    "D": "58"
   },
   "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: the FIRST number.</i> Each number is 9 more than the one before. Go backward by subtracting 9: third 31, second 31 &minus; 9 = 22, first 22 &minus; 9 = 13. <br>Wrong choices: <b>A</b>: That is the amount added each time, not a number in the pattern &middot; <b>C</b>: Stopped early: that is the SECOND number &middot; <b>D</b>: Went forward: that is the sixth number",
-  "ref": "Easy &middot; Real-test mix &middot; Topic: Numerical Patterns &middot; Built on: 12/6 practice test QR #6 (95.5%) (her result: o but 154 s (others 26 s)) &middot; Compared with the real one: Same as the 12/6 #6 she was slow on (go backward in an add pattern); she must go back TWO steps this time, not one",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the FIRST number.</i> Each number is 9 more than the one before. Go backward one step: 22 &minus; 9 = 13. <br>Wrong choices: <b>A</b>: That is the amount added each time, not a number in the pattern &middot; <b>C</b>: Went forward: that is the fifth number &middot; <b>D</b>: Went forward two: that is the sixth number",
+  "ref": "Easy &middot; Real-test mix &middot; Topic: Numerical Patterns &middot; Built on: 12/6 practice test QR #6 (95.5%) (her result: o but 154 s (others 26 s)) &middot; Compared with the real one: Same as the real 12/6 #6 (given the 2nd, 3rd and 4th numbers, go back ONE step; same traps: the difference, the next numbers); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "",
   "tags": {
    "A": "That is the amount added each time, not a number in the pattern",
-   "C": "Stopped early: that is the SECOND number",
-   "D": "Went forward: that is the sixth number"
+   "C": "Went forward: that is the fifth number",
+   "D": "Went forward two: that is the sixth number"
   }
  },
  {
@@ -101,22 +101,22 @@
   "topic": "Input Output Tables",
   "q": "Kira used a number machine. Each number she put into the machine came out as a different number by following a rule. Some examples are shown.",
   "choices": {
-   "A": "The number that came out of the machine was 4 more than the number she put into it.",
-   "B": "The number that came out of the machine was 5 less than the number she put into it.",
-   "C": "The number that came out of the machine was 2 times the number she put into it.",
-   "D": "The number that came out of the machine was 4 less than the number she put into it."
+   "A": "The number that came out of the machine was 4 less than the number she put into it.",
+   "B": "The number that came out of the machine was 4 more than the number she put into it.",
+   "C": "The number that came out of the machine was 5 less than the number she put into it.",
+   "D": "The number that came out of the machine was 2 times the number she put into it."
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the rule from IN to OUT.</i> 9 &rarr; 5, 14 &rarr; 10, 22 &rarr; 18, 30 &rarr; 26: each time the number goes DOWN by 4. Check every row before choosing. <br>Wrong choices: <b>A</b>: Read the table backward (out &rarr; in) &middot; <b>B</b>: Checked one row wrong (9 &minus; 5 is 4, not 5) &middot; <b>C</b>: Did not check the rule on every row",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the rule from IN to OUT.</i> 9 &rarr; 5, 14 &rarr; 10, 22 &rarr; 18, 30 &rarr; 26: each time the number goes DOWN by 4. Check every row before choosing. <br>Wrong choices: <b>B</b>: Read the table backward (out &rarr; in) &middot; <b>C</b>: Checked one row wrong (9 &minus; 5 is 4, not 5) &middot; <b>D</b>: Did not check the rule on every row",
   "ref": "Easy &middot; Focus: pick the true sentence &middot; Topic: Input Output Tables &middot; Built on: Lower 1 QR #1 (96.7%) / Lower 5 QR #6 (96.2%) (her result: o) &middot; Compared with the real one: Same type as the real one (number machine, pick the sentence that states the rule)",
   "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">NUMBER MACHINE</div><table class=\"data\"><tr><th>Number put in</th><th>Number that came out</th></tr><tr><td>9</td><td>5</td></tr><tr><td>14</td><td>10</td></tr><tr><td>22</td><td>18</td></tr><tr><td>30</td><td>26</td></tr></table><p style=\"margin-top:6px\">Which statement describes the relationship between the number Kira put into the machine and the number that came out of it?</p>",
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Read the table backward (out &rarr; in)",
-   "B": "Checked one row wrong (9 &minus; 5 is 4, not 5)",
-   "C": "Did not check the rule on every row"
+   "B": "Read the table backward (out &rarr; in)",
+   "C": "Checked one row wrong (9 &minus; 5 is 4, not 5)",
+   "D": "Did not check the rule on every row"
   }
  },
  {
@@ -149,22 +149,22 @@
   "topic": "Interpreting Linear Equations from Word Problems",
   "q": "A camp director is putting all of the campers into teams. She knows how many campers there are, and she knows how many campers will be on each team. How would she figure out how many teams (<i>t</i>) to make?",
   "choices": {
-   "A": "<i>t</i> = the number of campers &minus; the number of campers on each team",
-   "B": "<i>t</i> = the number of campers &times; the number of campers on each team",
-   "C": "<i>t</i> = the number of campers &divide; the number of campers on each team",
-   "D": "<i>t</i> = the number of teams + the number of campers on each team"
+   "A": "<i>t</i> = the number of teams + the number of campers on each team",
+   "B": "<i>t</i> = the number of campers &minus; the number of campers on each team",
+   "C": "<i>t</i> = the number of campers &times; the number of campers on each team",
+   "D": "<i>t</i> = the number of campers &divide; the number of campers on each team"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the number of TEAMS.</i> Try numbers: 40 campers, 8 on each team. 40 &divide; 8 = 5 teams. So t = campers &divide; campers on each team. <br>Wrong choices: <b>A</b>: Subtracting takes away ONE team, not all of them &middot; <b>B</b>: Multiplying makes the number bigger than the campers &middot; <b>D</b>: Uses t to find t",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the number of TEAMS.</i> Try numbers: 40 campers, 8 on each team. 40 &divide; 8 = 5 teams. So t = campers &divide; campers on each team. <br>Wrong choices: <b>B</b>: Subtracting takes away ONE team, not all of them &middot; <b>C</b>: Multiplying makes the number bigger than the campers &middot; <b>A</b>: Uses t to find t",
   "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Interpreting Linear Equations from Word Problems &middot; Built on: Official Lower QR #3 (73.1%) / Lower 1 QR #18 (78.5%) (her result: o) &middot; Compared with the real one: Same type as the real ones (word equation: which operation); tip: try numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "A": "Subtracting takes away ONE team, not all of them",
-   "B": "Multiplying makes the number bigger than the campers",
-   "D": "Uses t to find t"
+   "B": "Subtracting takes away ONE team, not all of them",
+   "C": "Multiplying makes the number bigger than the campers",
+   "A": "Uses t to find t"
   }
  },
  {
@@ -218,25 +218,25 @@
  {
   "n": 10,
   "tier": "Easy",
-  "topic": "Dividing Equally From a Total",
-  "q": "Mr. Ortiz has 8 girls and 16 boys in his class. He divided 32 red stickers equally among the girls and divided 32 blue stickers equally among the boys. Which statement is true about how many stickers the students received?",
+  "topic": "Solving for Remaining Value, given Total & All Other Values",
+  "q": "The table shows how many cans a school collected in the first three weeks of a food drive. The number of cans collected in week 4 is <i>n</i>. The school collected 9,000 cans in all. Which equation represents the situation?",
   "choices": {
-   "A": "Each girl received twice as many stickers as each boy.",
-   "B": "Each girl and each boy received the same number of stickers.",
-   "C": "Each girl received fewer stickers than each boy.",
-   "D": "Each boy received twice as many stickers as each girl."
+   "A": "9,000 = (2,400 + 3,150 + 1,800) + <i>n</i>",
+   "B": "9,000 = (2,400 + 3,150 + 1,800) &minus; <i>n</i>",
+   "C": "9,000 = (2,400 + 3,150 + 1,800) &times; <i>n</i>",
+   "D": "9,000 = (2,400 + 3,150 + 1,800) &divide; <i>n</i>"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: who got more, and how many times more.</i> Each girl: 32 &divide; 8 = 4. Each boy: 32 &divide; 16 = 2. 4 is twice 2, so each girl got twice as many as each boy. <br>Wrong choices: <b>B</b>: Same 32 stickers, but more boys share them &middot; <b>C</b>: Thought more students means more each &middot; <b>D</b>: Right numbers, people swapped",
-  "ref": "Easy &middot; Focus: pick the true sentence &middot; Topic: Dividing Equally From a Total &middot; Built on: Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her result: o) &middot; Compared with the real one: Same type as the real one (divide equally, pick the true sentence)",
-  "diagram": null,
+  "key": "<b>Answer: A.</b> <i>The question asks for: the equation for the total.</i> All four weeks add up to the total: week 1 + week 2 + week 3 + week 4 = 9,000. <br>Wrong choices: <b>B</b>: Week 4 ADDS to the total &middot; <b>C</b>: Weeks are added, not multiplied &middot; <b>D</b>: Weeks are added, not divided",
+  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Solving for Remaining Value, given Total & All Other Values &middot; Built on: Lower 2 QR #11 (88.9%) (her result: o) &middot; Compared with the real one: Same as the real one; new numbers",
+  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">FOOD DRIVE</div><table class=\"data\"><tr><th>Week</th><th>Cans collected</th></tr><tr><td>1</td><td>2,400</td></tr><tr><td>2</td><td>3,150</td></tr><tr><td>3</td><td>1,800</td></tr></table>",
   "gid": null,
   "ma_idx": null,
-  "focus": "true",
+  "focus": "story",
   "tags": {
-   "B": "Same 32 stickers, but more boys share them",
-   "C": "Thought more students means more each",
-   "D": "Right numbers, people swapped"
+   "B": "Week 4 ADDS to the total",
+   "C": "Weeks are added, not multiplied",
+   "D": "Weeks are added, not divided"
   }
  },
  {
@@ -266,25 +266,25 @@
  {
   "n": 12,
   "tier": "Easy",
-  "topic": "Adding and Subtracting Fractions",
-  "q": "Ivy had 7 <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> yards of fabric. She used 4 <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span> yards to make a costume. How many yards of fabric does she have left?",
+  "topic": "Divisibility / number constraints (Serena/Who am I style)",
+  "q": "Marco picked a number greater than 70 but less than 80. If the number is an odd number that is divisible by 3, what number did Marco pick?",
   "choices": {
-   "A": "2 <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span>",
-   "B": "2 <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>",
-   "C": "3 <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span>",
-   "D": "3 <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>"
+   "A": "73",
+   "B": "75",
+   "C": "78",
+   "D": "79"
   },
   "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: fabric LEFT.</i> 7 1/4 = 7 2/8. 2/8 is less than 5/8, so borrow 1 whole = 8/8: 6 10/8. Then 6 10/8 &minus; 4 5/8 = 2 5/8. <br>Wrong choices: <b>A</b>: Borrowed 1 but then subtracted the small fraction from the big one (5/8 &minus; 2/8) &middot; <b>C</b>: Did not borrow: 7 &minus; 4 and 5/8 &minus; 2/8 (backward) &middot; <b>D</b>: Borrowed for the fraction but did not take 1 from the 7",
-  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Adding and Subtracting Fractions &middot; Built on: What to Expect MA #25 (62.0%, Terry: 5 5/8 &minus; 3 3/4, must borrow; same source as MA8 #17 and retest #4/#10) (her result: o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10) &middot; Compared with the real one: Same as the real one (a length minus a length used, mixed numbers, must borrow), eighths and fourths like Terry; Lower 4 MA #23 and Lower 6 MA #20 are the same story but need no borrow",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the number that is BOTH odd AND divisible by 3.</i> Check both rules for each choice. 75: odd, and 7 + 5 = 12 so it is divisible by 3. 78 is divisible by 3 but even. <br>Wrong choices: <b>A</b>: Odd, but 73 is not divisible by 3 (7 + 3 = 10) &middot; <b>C</b>: Divisible by 3, but 78 is EVEN (her Lower 3 #11 pick type) &middot; <b>D</b>: Odd, but not divisible by 3",
+  "ref": "Easy &middot; Real-test mix &middot; Topic: Divisibility / number constraints (Serena/Who am I style) &middot; Built on: Lower 3 QR #11 (85.9%) (her result: x (picked 48: divisible by 3 but even)) &middot; Compared with the real one: Same as her Lower 3 #11 miss (a range, odd, divisible by 3; one choice passes only one rule); new range",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "story",
+  "focus": "",
   "tags": {
-   "A": "Borrowed 1 but then subtracted the small fraction from the big one (5/8 &minus; 2/8)",
-   "C": "Did not borrow: 7 &minus; 4 and 5/8 &minus; 2/8 (backward)",
-   "D": "Borrowed for the fraction but did not take 1 from the 7"
+   "A": "Odd, but 73 is not divisible by 3 (7 + 3 = 10)",
+   "C": "Divisible by 3, but 78 is EVEN (her Lower 3 #11 pick type)",
+   "D": "Odd, but not divisible by 3"
   }
  },
  {
@@ -317,46 +317,46 @@
   "topic": "Algebraic Equations with Symbol Variables",
   "q": "Leo needs &#9675; stamps to fill a page of his album. He has already put &#9651; stamps on the page. Which equation will determine &#9633;, the number of stamps Leo still needs to put on the page?",
   "choices": {
-   "A": "&#9675; &minus; &#9651; = &#9633;",
-   "B": "&#9651; &minus; &#9675; = &#9633;",
-   "C": "&#9633; &minus; &#9651; = &#9675;",
-   "D": "&#9675; &minus; &#9633; = &#9633;"
+   "A": "&#9651; &minus; &#9633; = &#9675;",
+   "B": "&#9675; &minus; &#9651; = &#9633;",
+   "C": "&#9651; &minus; &#9675; = &#9633;",
+   "D": "&#9633; &minus; &#9651; = &#9675;"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: stamps he STILL needs.</i> Needed in all (&#9675;) minus already on the page (&#9651;) = still needed (&#9633;). Try numbers: needs 20, has 15, still needs 20 &minus; 15 = 5. <br>Wrong choices: <b>B</b>: Subtracted backward: what he HAS minus what he NEEDS &middot; <b>C</b>: Mixed up which symbol is the total &middot; <b>D</b>: Used the unknown twice",
-  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Algebraic Equations with Symbol Variables &middot; Built on: Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her result: o (Official #21: 20 s first pass)) &middot; Compared with the real one: Same type as the real ones (symbol story, \"how many more\"); tip: put in small numbers to check",
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: stamps he STILL needs.</i> Needed in all (&#9675;) minus already on the page (&#9651;) = still needed (&#9633;). Try numbers: needs 20, has 15, still needs 20 &minus; 15 = 5. <br>Wrong choices: <b>C</b>: Subtracted backward: what he HAS minus what he NEEDS &middot; <b>D</b>: Mixed up which symbol is the total &middot; <b>A</b>: Started from what he has; the total must come first",
+  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Algebraic Equations with Symbol Variables &middot; Built on: Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her result: o (Official #21: 20 s first pass)) &middot; Compared with the real one: Same as the real Official #21 (symbol story, \"how many more\"; same 4-equation build); tip: put in small numbers to check",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "B": "Subtracted backward: what he HAS minus what he NEEDS",
-   "C": "Mixed up which symbol is the total",
-   "D": "Used the unknown twice"
+   "C": "Subtracted backward: what he HAS minus what he NEEDS",
+   "D": "Mixed up which symbol is the total",
+   "A": "Started from what he has; the total must come first"
   }
  },
  {
   "n": 15,
   "tier": "Medium",
-  "topic": "Translating Math Expressions",
-  "q": "Which phrase is represented by the expression (63 &minus; 27) &divide; 3?",
+  "topic": "Finding Median, given Sets of Numbers",
+  "q": "Use the set of numbers shown to answer the question.<div style=\"text-align:center;margin:6px 0\">3, 3, 4, 5, 6, 8, 9, 9, 9, 11</div>One number is removed and replaced with a 2. After the change, the median becomes 6.5. Which number was removed?",
   "choices": {
-   "A": "three times the difference of 63 and 27",
-   "B": "63 more than the quotient of 27 and 3",
-   "C": "27 less than the quotient of 63 and 3",
-   "D": "one third of the difference of 63 and 27"
+   "A": "4",
+   "B": "6",
+   "C": "8",
+   "D": "9"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 63 and 27. Then divide by 3: one third of it. <br>Wrong choices: <b>C</b>: That is 63 &divide; 3 &minus; 27 (brackets ignored) &middot; <b>A</b>: Multiplied instead of divided &middot; <b>B</b>: Numbers mixed up",
-  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (72.4%) (her result: o) &middot; Compared with the real one: Same as the real one (expression with brackets to words); thirds instead of half",
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: which number was REMOVED.</i> Now the middle pair is 6 and 8, median 7. Adding a 2 pushes everything right by one place. Remove 6: 2, 3, 3, 4, 5, 8, 9, 9, 9, 11, middle pair 5 and 8, median 6.5. Check each choice the same way. <br>Wrong choices: <b>A</b>: Removing 4 leaves the middle pair 6 and 8: median stays 7 &middot; <b>C</b>: Her 12/6 pick type (a number above the middle): the middle pair becomes 5 and 6, median 5.5 &middot; <b>D</b>: The middle pair becomes 5 and 6: median 5.5",
+  "ref": "Medium &middot; Real-test mix &middot; Topic: Finding Median, given Sets of Numbers &middot; Built on: 12/6 practice test QR #25 (51.8%) (her result: x (picked 7, a number above the middle)) &middot; Compared with the real one: Same as her 12/6 #25 miss (replace a number, find which one, even-size list)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "story",
+  "focus": "",
   "tags": {
-   "C": "That is 63 &divide; 3 &minus; 27 (brackets ignored)",
-   "A": "Multiplied instead of divided",
-   "B": "Numbers mixed up"
+   "A": "Removing 4 leaves the middle pair 6 and 8: median stays 7",
+   "C": "Her 12/6 pick type (a number above the middle): the middle pair becomes 5 and 6, median 5.5",
+   "D": "The middle pair becomes 5 and 6: median 5.5"
   }
  },
  {
@@ -365,22 +365,22 @@
   "topic": "Word Problems with Ratios",
   "q": "Kai can pack 6 boxes in a third of an hour. Rosa can pack 24 boxes in 80 minutes. Which of the following is true?",
   "choices": {
-   "A": "They pack at the same rate.",
-   "B": "Rosa packs twice as fast as Kai.",
-   "C": "Rosa packs four times as fast as Kai.",
-   "D": "Kai packs four times as fast as Rosa."
+   "A": "Rosa packs twice as fast as Kai.",
+   "B": "Rosa packs four times as fast as Kai.",
+   "C": "Kai packs four times as fast as Rosa.",
+   "D": "They pack at the same rate."
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: compare the RATES (same amount of time).</i> A third of an hour = 60 &divide; 3 = 20 minutes. 80 minutes is 4 times 20 minutes. Kai in 80 minutes: 6 &times; 4 = 24 boxes, the same as Rosa. Same rate. <br>Wrong choices: <b>B</b>: Her 12/6 pick type: compared without making the times the same &middot; <b>C</b>: Compared 24 with 6 and forgot the time &middot; <b>D</b>: People swapped and forgot the time",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: compare the RATES (same amount of time).</i> A third of an hour = 60 &divide; 3 = 20 minutes. 80 minutes is 4 times 20 minutes. Kai in 80 minutes: 6 &times; 4 = 24 boxes, the same as Rosa. Same rate. <br>Wrong choices: <b>A</b>: Her 12/6 pick type: compared without making the times the same &middot; <b>B</b>: Compared 24 with 6 and forgot the time &middot; <b>C</b>: People swapped and forgot the time",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Word Problems with Ratios &middot; Built on: 12/6 practice test QR #16 (83.2%) (her result: x (picked \"twice as fast\")) &middot; Compared with the real one: Same as her 12/6 #16 miss (a fraction of an hour vs minutes, wordy choices)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "B": "Her 12/6 pick type: compared without making the times the same",
-   "C": "Compared 24 with 6 and forgot the time",
-   "D": "People swapped and forgot the time"
+   "A": "Her 12/6 pick type: compared without making the times the same",
+   "B": "Compared 24 with 6 and forgot the time",
+   "C": "People swapped and forgot the time"
   }
  },
  {
@@ -389,22 +389,22 @@
   "topic": "Percent Word Problems",
   "q": "The cost of a lamp is 40% of the cost of a sofa. The cost of a rug is 20% of the cost of the same sofa. Which of the following statements is true?",
   "choices": {
-   "A": "The cost of the lamp is half the cost of the rug.",
-   "B": "The cost of the sofa is twice the cost of the rug.",
-   "C": "The cost of the lamp is twice the cost of the sofa.",
-   "D": "The cost of the rug is half the cost of the lamp."
+   "A": "The cost of the rug is half the cost of the lamp.",
+   "B": "The cost of the lamp is half the cost of the rug.",
+   "C": "The cost of the sofa is twice the cost of the rug.",
+   "D": "The cost of the lamp is twice the cost of the sofa."
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the TRUE statement.</i> Make up a price: sofa = $100. Lamp = 40% = $40. Rug = 20% = $20. $20 is half of $40, so the rug is half the lamp. (The sofa is 5 times the rug.) <br>Wrong choices: <b>A</b>: Right numbers, items swapped &middot; <b>B</b>: Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice &middot; <b>C</b>: The lamp is only 40% of the sofa",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the TRUE statement.</i> Make up a price: sofa = $100. Lamp = 40% = $40. Rug = 20% = $20. $20 is half of $40, so the rug is half the lamp. (The sofa is 5 times the rug.) <br>Wrong choices: <b>B</b>: Right numbers, items swapped &middot; <b>C</b>: Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice &middot; <b>D</b>: The lamp is only 40% of the sofa",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Percent Word Problems &middot; Built on: 12/6 practice test QR #19 (81.1%) (her result: x (picked \"the jacket is twice the hat\")) &middot; Compared with the real one: Same as her 12/6 #19 miss (two percents of the same whole, wordy choices); tip: pick $100",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Right numbers, items swapped",
-   "B": "Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice",
-   "C": "The lamp is only 40% of the sofa"
+   "B": "Right numbers, items swapped",
+   "C": "Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice",
+   "D": "The lamp is only 40% of the sofa"
   }
  },
  {
@@ -437,46 +437,46 @@
   "topic": "Interpreting Linear Equations from Word Problems",
   "q": "Coach Rivera wants to have 3 water bottles for each player on her team. Water bottles come in packs of 6. How can Coach Rivera figure out how many packs of water bottles to buy?",
   "choices": {
-   "A": "divide 6 by 3, then multiply by the number of players",
-   "B": "multiply the number of players by 6, then divide by 3",
-   "C": "multiply the number of players by 3, then divide by 6",
-   "D": "multiply 3 by 6, then divide by the number of players"
+   "A": "multiply 3 by 6, then divide by the number of players",
+   "B": "divide 6 by 3, then multiply by the number of players",
+   "C": "multiply the number of players by 6, then divide by 3",
+   "D": "multiply the number of players by 3, then divide by 6"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the STEPS to get the number of packs.</i> Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6. <br>Wrong choices: <b>D</b>: Multiplied the two given numbers first &middot; <b>A</b>: Her 12/6 #21 pick type: split the pack by bottles per player &middot; <b>B</b>: Swapped the 3 and the 6",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the STEPS to get the number of packs.</i> Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6. <br>Wrong choices: <b>A</b>: Multiplied the two given numbers first &middot; <b>B</b>: Her 12/6 #21 pick type: split the pack by bottles per player &middot; <b>C</b>: Swapped the 3 and the 6",
   "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Interpreting Linear Equations from Word Problems &middot; Built on: 12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35 (her result: x on 12/6 #21 (120 s first pass, picked \"divide 8 by 2, then multiply\")) &middot; Compared with the real one: Same as her 12/6 #21 miss (which steps find how many to buy); tip: try a number of players",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "D": "Multiplied the two given numbers first",
-   "A": "Her 12/6 #21 pick type: split the pack by bottles per player",
-   "B": "Swapped the 3 and the 6"
+   "A": "Multiplied the two given numbers first",
+   "B": "Her 12/6 #21 pick type: split the pack by bottles per player",
+   "C": "Swapped the 3 and the 6"
   }
  },
  {
   "n": 20,
   "tier": "Medium",
-  "topic": "Percent Increase Decrease basic",
-  "q": "The town pool had 350 visitors on Saturday. On Sunday, the number of visitors decreased by 30%. How many visitors did the pool have on Sunday?",
+  "topic": "Matching Stories to Equations",
+  "q": "Jonah has 3 spools of ribbon. Each spool has 48 inches of ribbon. Jonah uses 30 inches of ribbon to wrap a gift.<br>Which diagram shows a way to find <i>n</i>, the number of inches of ribbon Jonah has left?",
   "choices": {
-   "A": "105",
-   "B": "245",
-   "C": "320",
-   "D": "455"
+   "A": "<svg viewBox=\"0 0 140 76\" width=\"140\" height=\"76\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"50\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"60\" y=\"10\" width=\"70\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"35\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\"><tspan font-style=\"italic\">n</tspan></text><text x=\"95\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">30</text><line x1=\"10\" y1=\"62\" x2=\"130\" y2=\"62\" stroke=\"currentColor\"/><line x1=\"10\" y1=\"56\" x2=\"10\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"130\" y1=\"56\" x2=\"130\" y2=\"68\" stroke=\"currentColor\"/><rect x=\"56\" y=\"54\" width=\"28\" height=\"16\" fill=\"var(--surface-alt,#fff)\"/><text x=\"70\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text></svg>",
+   "B": "<svg viewBox=\"0 0 204 76\" width=\"204\" height=\"76\" role=\"img\"><text x=\"14\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">3</text><line x1=\"22\" y1=\"31\" x2=\"36\" y2=\"31\" stroke=\"currentColor\"/><polygon points=\"36,27 42,31 36,35\" fill=\"currentColor\"/><rect x=\"44\" y=\"10\" width=\"90\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"134\" y=\"10\" width=\"60\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"89\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text><text x=\"164\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">30</text><line x1=\"44\" y1=\"62\" x2=\"194\" y2=\"62\" stroke=\"currentColor\"/><line x1=\"44\" y1=\"56\" x2=\"44\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"194\" y1=\"56\" x2=\"194\" y2=\"68\" stroke=\"currentColor\"/><rect x=\"111\" y=\"54\" width=\"16\" height=\"16\" fill=\"var(--surface-alt,#fff)\"/><text x=\"119\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\"><tspan font-style=\"italic\">n</tspan></text></svg>",
+   "C": "<svg viewBox=\"0 0 260 76\" width=\"260\" height=\"76\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"50\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text><rect x=\"90\" y=\"10\" width=\"80\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"130\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text><rect x=\"170\" y=\"10\" width=\"80\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"210\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text><line x1=\"10\" y1=\"62\" x2=\"200\" y2=\"62\" stroke=\"currentColor\"/><line x1=\"10\" y1=\"56\" x2=\"10\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"200\" y1=\"56\" x2=\"200\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"250\" y1=\"56\" x2=\"250\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"200\" y1=\"62\" x2=\"250\" y2=\"62\" stroke=\"currentColor\"/><rect x=\"97\" y=\"54\" width=\"16\" height=\"16\" fill=\"var(--surface-alt,#fff)\"/><text x=\"105\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\"><tspan font-style=\"italic\">n</tspan></text><rect x=\"213\" y=\"54\" width=\"24\" height=\"16\" fill=\"var(--surface-alt,#fff)\"/><text x=\"225\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">30</text></svg>",
+   "D": "<svg viewBox=\"0 0 260 76\" width=\"260\" height=\"76\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"50\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text><rect x=\"90\" y=\"10\" width=\"80\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"130\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text><rect x=\"170\" y=\"10\" width=\"80\" height=\"40\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"210\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">48</text><line x1=\"10\" y1=\"62\" x2=\"250\" y2=\"62\" stroke=\"currentColor\"/><line x1=\"10\" y1=\"56\" x2=\"10\" y2=\"68\" stroke=\"currentColor\"/><line x1=\"250\" y1=\"56\" x2=\"250\" y2=\"68\" stroke=\"currentColor\"/><rect x=\"122\" y=\"54\" width=\"16\" height=\"16\" fill=\"var(--surface-alt,#fff)\"/><text x=\"130\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\"><tspan font-style=\"italic\">n</tspan></text></svg>"
   },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: visitors on SUNDAY.</i> 10% of 350 = 35, so 30% = 3 &times; 35 = 105. Decreased by 105: 350 &minus; 105 = 245. <br>Wrong choices: <b>A</b>: Stopped early: that is the DECREASE (30% of 350) &middot; <b>C</b>: Her \"decreased by X%\" slip: subtracted 30, not 30% of 350 &middot; <b>D</b>: Increased instead of decreased",
-  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Percent Increase Decrease basic &middot; Built on: Lower 6 MA #28 (74.6%) / Lower 4 QR #38 (40.6%) (her result: x on both; \"decreased by X%\" read as \"subtract X\" (QR8, MA3)) &middot; Compared with the real one: Same idea as the real ones (percent change of an amount); \"decreased by 30%\" wording she misreads (30% is one of the percents she misses)",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the diagram for the ribbon LEFT.</i> All the ribbon: 3 spools of 48 = 144 inches. Used: 30. Left: n = 144 &minus; 30. The right diagram shows all 3 spools, with 30 marked off at the end and n as the rest. <br>Wrong choices: <b>A</b>: Her Lower 4 #25 pick type: shows only ONE spool of 48, not all 3 &middot; <b>B</b>: Puts the 30 next to one spool instead of taking it out of all 3 spools &middot; <b>D</b>: Here n is all the ribbon (3 &times; 48): the 30 inches used is not taken out",
+  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Matching Stories to Equations &middot; Built on: Lower 4 QR #25 (70.9%) (her result: x (picked the one-bar diagram: n and 42 inside one roll of 63)) &middot; Compared with the real one: Same as her Lower 4 #25 miss (rolls of a length, some used, pick the diagram; same 4 diagram builds); 3 spools of 48 instead of 4 rolls of 63",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "A": "Stopped early: that is the DECREASE (30% of 350)",
-   "C": "Her \"decreased by X%\" slip: subtracted 30, not 30% of 350",
-   "D": "Increased instead of decreased"
+   "A": "Her Lower 4 #25 pick type: shows only ONE spool of 48, not all 3",
+   "B": "Puts the 30 next to one spool instead of taking it out of all 3 spools",
+   "D": "Here n is all the ribbon (3 &times; 48): the 30 inches used is not taken out"
   }
  },
  {
@@ -485,70 +485,70 @@
   "topic": "English Unit Conversions",
   "q": "A spool has 12 yards of wire. There are 3 feet in 1 yard. Omar needs 40 feet of wire for a science project. Which statement best explains how Omar can tell if he has enough wire?",
   "choices": {
-   "A": "Since 12 multiplied by 3 is less than 40, Omar does not have enough wire.",
-   "B": "Since 12 multiplied by 3 is less than 40, Omar does have enough wire.",
-   "C": "Since 12 divided by 3 is less than 40, Omar does not have enough wire.",
-   "D": "Since 12 divided by 3 is less than 40, Omar does have enough wire."
+   "A": "Since 12 divided by 3 is less than 40, Omar does not have enough wire.",
+   "B": "Since 12 divided by 3 is less than 40, Omar does have enough wire.",
+   "C": "Since 12 multiplied by 3 is less than 40, Omar does not have enough wire.",
+   "D": "Since 12 multiplied by 3 is less than 40, Omar does have enough wire."
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the statement with the right math AND the right conclusion.</i> 12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence. <br>Wrong choices: <b>B</b>: Right math, wrong conclusion &middot; <b>C</b>: Yards to feet is TIMES 3, not divide &middot; <b>D</b>: Wrong operation and wrong conclusion",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the statement with the right math AND the right conclusion.</i> 12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence. <br>Wrong choices: <b>D</b>: Right math, wrong conclusion &middot; <b>A</b>: Yards to feet is TIMES 3, not divide &middot; <b>B</b>: Wrong operation and wrong conclusion",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: English Unit Conversions &middot; Built on: Lower 6 QR #25 (83.5%) (her result: x (110 s)) &middot; Compared with the real one: Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "B": "Right math, wrong conclusion",
-   "C": "Yards to feet is TIMES 3, not divide",
-   "D": "Wrong operation and wrong conclusion"
+   "D": "Right math, wrong conclusion",
+   "A": "Yards to feet is TIMES 3, not divide",
+   "B": "Wrong operation and wrong conclusion"
   }
  },
  {
   "n": 22,
   "tier": "Medium",
   "topic": "Comparing & Ordering Fractions & Decimals",
-  "q": "Tess rode her bike <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> of a mile. Kim rode her bike <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> of a mile. Which statement shows how to find the greater distance?",
+  "q": "Tess rode her bike <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> of a mile. Kim rode her bike <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> of a mile. Which statement shows how to find the lesser distance?",
   "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">28</span></span> and <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> = <span class=\"frac\"><span class=\"n\">20</span><span class=\"d\">28</span></span>, so <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> &lt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>",
-   "B": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">8</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">8</span></span> &lt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>",
-   "C": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> &gt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> because 7 is greater than 4",
-   "D": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">28</span></span> and <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> = <span class=\"frac\"><span class=\"n\">20</span><span class=\"d\">28</span></span>, so <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> &gt; <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span>"
+   "A": "<span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> = <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> and <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> &lt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> = <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> and <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> &gt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> &lt; <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span>",
+   "D": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> &gt; <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span>"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the statement with correct steps.</i> Common denominator 28: 3/4 = 21/28 (&times;7) and 5/7 = 20/28 (&times;4). 21/28 &gt; 20/28, so Tess rode farther. Check every part of each sentence. <br>Wrong choices: <b>A</b>: Right fractions, wrong sign &middot; <b>B</b>: 6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong &middot; <b>C</b>: A bigger bottom number does not make a bigger fraction",
-  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%) (her result: x on Lower 1 #22) &middot; Compared with the real one: Same type as the real ones (which statement shows the comparison); new fractions",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the statement with correct steps.</i> 6/10 = 3/5 (divide top and bottom by 2). Now both have top 3: 3/5 and 3/4. Fifths are smaller pieces than fourths, so 3/5 &lt; 3/4. Tess rode the lesser distance. <br>Wrong choices: <b>C</b>: 3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction &middot; <b>D</b>: 3/4 is NOT equal to 6/7 (same wrong step) &middot; <b>B</b>: Right first step, wrong sign: 3/5 is less than 3/4",
+  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 6 QR #29 (78.5%) / Lower 1 QR #22 (63.4%) (her result: x on Lower 1 #22) &middot; Compared with the real one: Same as the real Lower 6 #29 (simplify one fraction to get the same top number; two choices use a fake equivalent made by adding to top and bottom); new fractions",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Right fractions, wrong sign",
-   "B": "6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong",
-   "C": "A bigger bottom number does not make a bigger fraction"
+   "C": "3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction",
+   "D": "3/4 is NOT equal to 6/7 (same wrong step)",
+   "B": "Right first step, wrong sign: 3/5 is less than 3/4"
   }
  },
  {
   "n": 23,
   "tier": "Medium",
-  "topic": "Fractional Parts Word Problems",
-  "q": "Ella has 26 pennies, 18 nickels, and 16 dimes in a jar. Her brother takes 6 of the pennies and 4 of the nickels out of the jar. What fraction of the coins left in the jar are nickels?",
+  "topic": "Finding Median, given Sets of Numbers",
+  "q": "The table shows the spelling test scores of two students. Which statement about their median scores is true?",
   "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">14</span><span class=\"d\">60</span></span>",
-   "B": "<span class=\"frac\"><span class=\"n\">14</span><span class=\"d\">50</span></span>",
-   "C": "<span class=\"frac\"><span class=\"n\">18</span><span class=\"d\">50</span></span>",
-   "D": "<span class=\"frac\"><span class=\"n\">14</span><span class=\"d\">36</span></span>"
+   "A": "Gina's median score is the same as Dev's median score.",
+   "B": "Dev's median score is 5 points higher than Gina's median score.",
+   "C": "Gina's median score is 90.",
+   "D": "Gina's median score is 5 points higher than Dev's median score."
   },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: nickels out of ALL the coins LEFT.</i> Coins at first: 26 + 18 + 16 = 60. Removed: 6 + 4 = 10, so 50 are left. Nickels left: 18 &minus; 4 = 14. Fraction: 14/50. <br>Wrong choices: <b>A</b>: Forgot to take the 10 removed coins off the total &middot; <b>C</b>: Forgot to take the 4 nickels out &middot; <b>D</b>: Used the OTHER coins as the bottom number, not all the coins",
-  "ref": "Medium &middot; Real-test mix &middot; Topic: Fractional Parts Word Problems &middot; Built on: 12/6 practice test QR #29 (59.8%) / Lower 5 QR #14 (90.8%) / Official QR #11 (her result: o but 96 s on 12/6 #29 (64 s on Lower 5 #14)) &middot; Compared with the real one: Same as 12/6 #29 (coins, some removed, fraction of what is left)",
-  "diagram": null,
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the TRUE statement about the medians.</i> In order: Gina 64, 72, 85, 88, 90 &rarr; median 85. Dev 70, 75, 80, 85, 95 &rarr; median 80. 85 is 5 more than 80. <br>Wrong choices: <b>A</b>: Found the middle without putting the scores in order &middot; <b>B</b>: Names swapped &middot; <b>C</b>: Took the middle number of the list as written (not in order)",
+  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Finding Median, given Sets of Numbers &middot; Built on: Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her result: o) &middot; Compared with the real one: Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
+  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">SPELLING TEST SCORES</div><table class=\"data\"><tr><th>Student</th><th>Test 1</th><th>Test 2</th><th>Test 3</th><th>Test 4</th><th>Test 5</th></tr><tr><td>Gina</td><td>72</td><td>85</td><td>90</td><td>64</td><td>88</td></tr><tr><td>Dev</td><td>80</td><td>95</td><td>70</td><td>85</td><td>75</td></tr></table>",
   "gid": null,
   "ma_idx": null,
-  "focus": "",
+  "focus": "true",
   "tags": {
-   "A": "Forgot to take the 10 removed coins off the total",
-   "C": "Forgot to take the 4 nickels out",
-   "D": "Used the OTHER coins as the bottom number, not all the coins"
+   "A": "Found the middle without putting the scores in order",
+   "B": "Names swapped",
+   "C": "Took the middle number of the list as written (not in order)"
   }
  },
  {
@@ -602,25 +602,25 @@
  {
   "n": 26,
   "tier": "Medium",
-  "topic": "Solving for Remaining Value, given Total & All Other Values",
-  "q": "The table shows how many cans a school collected in the first three weeks of a food drive. The number of cans collected in week 4 is <i>n</i>. The school collected 9,000 cans in all. Which equation represents the situation?",
+  "topic": "Dividing Equally From a Total",
+  "q": "Mr. Ortiz has 8 girls and 16 boys in his class. He divided 32 red stickers equally among the girls and divided 32 blue stickers equally among the boys. Which statement is true about how many stickers the students received?",
   "choices": {
-   "A": "9,000 = (2,400 + 3,150 + 1,800) + <i>n</i>",
-   "B": "9,000 = (2,400 + 3,150 + 1,800) &minus; <i>n</i>",
-   "C": "9,000 = (2,400 + 3,150 + 1,800) &times; <i>n</i>",
-   "D": "9,000 = (2,400 + 3,150 + 1,800) &divide; <i>n</i>"
+   "A": "Each girl received twice as many stickers as each boy.",
+   "B": "Each girl and each boy received the same number of stickers.",
+   "C": "Each girl received fewer stickers than each boy.",
+   "D": "Each boy received twice as many stickers as each girl."
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the equation for the total.</i> All four weeks add up to the total: week 1 + week 2 + week 3 + week 4 = 9,000. <br>Wrong choices: <b>B</b>: Week 4 ADDS to the total &middot; <b>C</b>: Weeks are added, not multiplied &middot; <b>D</b>: Weeks are added, not divided",
-  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Solving for Remaining Value, given Total & All Other Values &middot; Built on: Lower 2 QR #11 (88.9%) (her result: o) &middot; Compared with the real one: Same as the real one; new numbers",
-  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">FOOD DRIVE</div><table class=\"data\"><tr><th>Week</th><th>Cans collected</th></tr><tr><td>1</td><td>2,400</td></tr><tr><td>2</td><td>3,150</td></tr><tr><td>3</td><td>1,800</td></tr></table>",
+  "key": "<b>Answer: A.</b> <i>The question asks for: who got more, and how many times more.</i> Each girl: 32 &divide; 8 = 4. Each boy: 32 &divide; 16 = 2. 4 is twice 2, so each girl got twice as many as each boy. <br>Wrong choices: <b>B</b>: Same 32 stickers, but more boys share them &middot; <b>C</b>: Thought more students means more each &middot; <b>D</b>: Right numbers, people swapped",
+  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Dividing Equally From a Total &middot; Built on: Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her result: o) &middot; Compared with the real one: Same type as the real one (divide equally, pick the true sentence)",
+  "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "story",
+  "focus": "true",
   "tags": {
-   "B": "Week 4 ADDS to the total",
-   "C": "Weeks are added, not multiplied",
-   "D": "Weeks are added, not divided"
+   "B": "Same 32 stickers, but more boys share them",
+   "C": "Thought more students means more each",
+   "D": "Right numbers, people swapped"
   }
  },
  {
@@ -651,24 +651,24 @@
   "n": 28,
   "tier": "Hard",
   "topic": "Area of Square Perimeter",
-  "q": "A square has a perimeter of 12 feet. In square inches, what is the area of the square? (1 foot = 12 inches)",
+  "q": "A square has a perimeter of 12 yards (yd). In square inches, what is the area of the square? (1 yd = 3 feet, 1 foot = 12 inches)",
   "choices": {
-   "A": "36",
-   "B": "108",
-   "C": "144",
-   "D": "1,296"
+   "A": "324",
+   "B": "1,296",
+   "C": "5,184",
+   "D": "11,664"
   },
   "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: AREA in square INCHES.</i> Side: 12 &divide; 4 = 3 feet = 36 inches. Area: 36 &times; 36 = 1,296 square inches. (Or 9 square feet &times; 144.) <br>Wrong choices: <b>A</b>: Stopped early: that is one side in inches &middot; <b>B</b>: Her 12/6 mistake type: 9 square feet &times; 12. A square foot is 12 &times; 12 = 144 square inches &middot; <b>C</b>: Squared the perimeter instead of a side, in feet",
-  "ref": "Hard &middot; Real-test mix &middot; Topic: Area of Square Perimeter &middot; Built on: 12/6 practice test QR #28 (37.7%) (her result: x (165 s, picked 144 = square yards &times; 36)) &middot; Compared with the real one: Same as her 12/6 #28 miss (perimeter &rarr; side &rarr; change units &rarr; area); feet to inches instead of yards",
+  "key": "<b>Answer: D.</b> <i>The question asks for: AREA in square INCHES.</i> Side: 12 &divide; 4 = 3 yd.<br>Change the SIDE to inches first: 3 yd = 9 feet = 108 inches.<br>Area: 108 &times; 108 = 11,664 square inches. <br>Wrong choices: <b>A</b>: Her 12/6 mistake: 9 square yards &times; 36. A square yard is 36 &times; 36 square inches &middot; <b>B</b>: 9 square yards &times; 144: changed only feet to inches &middot; <b>C</b>: 9 square yards &times; 576: still not a full square-yard change",
+  "ref": "Hard &middot; Real-test mix &middot; Topic: Area of Square Perimeter &middot; Built on: 12/6 practice test QR #28 (37.7%) (her result: x (165 s, picked 144 = square yards &times; 36)) &middot; Compared with the real one: Same as her 12/6 #28 miss (perimeter in yards &rarr; side &rarr; yards to feet to inches &rarr; area; same trap set); 12 yd instead of 8 yd",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "",
   "tags": {
-   "A": "Stopped early: that is one side in inches",
-   "B": "Her 12/6 mistake type: 9 square feet &times; 12. A square foot is 12 &times; 12 = 144 square inches",
-   "C": "Squared the perimeter instead of a side, in feet"
+   "A": "Her 12/6 mistake: 9 square yards &times; 36. A square yard is 36 &times; 36 square inches",
+   "B": "9 square yards &times; 144: changed only feet to inches",
+   "C": "9 square yards &times; 576: still not a full square-yard change"
   }
  },
  {
@@ -698,49 +698,49 @@
  {
   "n": 30,
   "tier": "Hard",
-  "topic": "Finding Median, given Sets of Numbers",
-  "q": "Use the set of numbers shown to answer the question.<div style=\"text-align:center;margin:6px 0\">3, 3, 4, 5, 6, 8, 9, 9, 9, 11</div>One number is removed and replaced with a 2. After the change, the median becomes 6.5. Which number was removed?",
+  "topic": "Translating Math Expressions",
+  "q": "Which phrase is represented by the expression (63 &minus; 27) &divide; 3?",
   "choices": {
-   "A": "4",
-   "B": "6",
-   "C": "8",
-   "D": "9"
+   "A": "63 more than the quotient of 27 and 3",
+   "B": "27 less than the quotient of 63 and 3",
+   "C": "one third of the difference of 63 and 27",
+   "D": "three times the difference of 63 and 27"
   },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: which number was REMOVED.</i> Now the middle pair is 6 and 8, median 7. Adding a 2 pushes everything right by one place. Remove 6: 2, 3, 3, 4, 5, 8, 9, 9, 9, 11, middle pair 5 and 8, median 6.5. Check each choice the same way. <br>Wrong choices: <b>A</b>: Removing 4 leaves the middle pair 6 and 8: median stays 7 &middot; <b>C</b>: Her 12/6 pick type (a number above the middle): the middle pair becomes 5 and 6, median 5.5 &middot; <b>D</b>: The middle pair becomes 5 and 6: median 5.5",
-  "ref": "Hard &middot; Real-test mix &middot; Topic: Finding Median, given Sets of Numbers &middot; Built on: 12/6 practice test QR #25 (51.8%) (her result: x (picked 7, a number above the middle)) &middot; Compared with the real one: Same as her 12/6 #25 miss (replace a number, find which one, even-size list)",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the matching phrase.</i> Inside the brackets first: the difference of 63 and 27. Then divide by 3: one third of it. <br>Wrong choices: <b>B</b>: That is 63 &divide; 3 &minus; 27 (brackets ignored) &middot; <b>D</b>: Multiplied instead of divided &middot; <b>A</b>: Numbers mixed up",
+  "ref": "Hard &middot; Focus: story &rarr; equation / steps &middot; Topic: Translating Math Expressions &middot; Built on: Lower 2 QR #28 (72.4%) (her result: o) &middot; Compared with the real one: Same as the real one (expression with brackets to words); thirds instead of half",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "",
+  "focus": "story",
   "tags": {
-   "A": "Removing 4 leaves the middle pair 6 and 8: median stays 7",
-   "C": "Her 12/6 pick type (a number above the middle): the middle pair becomes 5 and 6, median 5.5",
-   "D": "The middle pair becomes 5 and 6: median 5.5"
+   "B": "That is 63 &divide; 3 &minus; 27 (brackets ignored)",
+   "D": "Multiplied instead of divided",
+   "A": "Numbers mixed up"
   }
  },
  {
   "n": 31,
   "tier": "Hard",
-  "topic": "Finding Median, given Sets of Numbers",
-  "q": "The table shows the spelling test scores of two students. Which statement about their median scores is true?",
+  "topic": "Fractional Parts Word Problems",
+  "q": "Ella has 26 pennies, 18 nickels, and 16 dimes in a jar. Her brother takes 6 of the pennies and 4 of the nickels out of the jar. What fraction of the coins left in the jar are nickels?",
   "choices": {
-   "A": "Dev's median score is 5 points higher than Gina's median score.",
-   "B": "Gina's median score is 90.",
-   "C": "Gina's median score is 5 points higher than Dev's median score.",
-   "D": "Gina's median score is the same as Dev's median score."
+   "A": "<span class=\"frac\"><span class=\"n\">14</span><span class=\"d\">60</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">14</span><span class=\"d\">50</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">18</span><span class=\"d\">50</span></span>",
+   "D": "<span class=\"frac\"><span class=\"n\">14</span><span class=\"d\">36</span></span>"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the TRUE statement about the medians.</i> In order: Gina 64, 72, 85, 88, 90 &rarr; median 85. Dev 70, 75, 80, 85, 95 &rarr; median 80. 85 is 5 more than 80. <br>Wrong choices: <b>D</b>: Found the middle without putting the scores in order &middot; <b>A</b>: Names swapped &middot; <b>B</b>: Took the middle number of the list as written (not in order)",
-  "ref": "Hard &middot; Focus: pick the true sentence &middot; Topic: Finding Median, given Sets of Numbers &middot; Built on: Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her result: o) &middot; Compared with the real one: Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
-  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">SPELLING TEST SCORES</div><table class=\"data\"><tr><th>Student</th><th>Test 1</th><th>Test 2</th><th>Test 3</th><th>Test 4</th><th>Test 5</th></tr><tr><td>Gina</td><td>72</td><td>85</td><td>90</td><td>64</td><td>88</td></tr><tr><td>Dev</td><td>80</td><td>95</td><td>70</td><td>85</td><td>75</td></tr></table>",
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: nickels out of ALL the coins LEFT.</i> Coins at first: 26 + 18 + 16 = 60. Removed: 6 + 4 = 10, so 50 are left. Nickels left: 18 &minus; 4 = 14. Fraction: 14/50. <br>Wrong choices: <b>A</b>: Forgot to take the 10 removed coins off the total &middot; <b>C</b>: Forgot to take the 4 nickels out &middot; <b>D</b>: Used the OTHER coins as the bottom number, not all the coins",
+  "ref": "Hard &middot; Real-test mix &middot; Topic: Fractional Parts Word Problems &middot; Built on: 12/6 practice test QR #29 (59.8%) / Lower 5 QR #14 (90.8%) / Official QR #11 (her result: o but 96 s on 12/6 #29 (64 s on Lower 5 #14)) &middot; Compared with the real one: Same as 12/6 #29 (coins, some removed, fraction of what is left)",
+  "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "true",
+  "focus": "",
   "tags": {
-   "D": "Found the middle without putting the scores in order",
-   "A": "Names swapped",
-   "B": "Took the middle number of the list as written (not in order)"
+   "A": "Forgot to take the 10 removed coins off the total",
+   "C": "Forgot to take the 4 nickels out",
+   "D": "Used the OTHER coins as the bottom number, not all the coins"
   }
  },
  {

@@ -50,12 +50,12 @@ add('Easy', 'Matching Stories to Equations', 'story', 'Lower 2 QR #4 (95%) / Wha
 seq = [13, 22, 31, 40, 49]
 assert all(b - a == 9 for a, b in zip(seq, seq[1:]))
 add('Easy', 'Numerical Patterns', '', '12/6 practice test QR #6 (95.5%)', 'o but 154 s (others 26 s)',
-    'The third number in a pattern is 31, the fourth number is 40, and the fifth number is 49. What is the first number in the pattern?',
-    ['9', '13', '22', '58'], '13',
-    {'9': 'That is the amount added each time, not a number in the pattern', '22': 'Stopped early: that is the SECOND number', '58': 'Went forward: that is the sixth number'},
+    'The second number in a pattern is 22, the third number in the pattern is 31, and the fourth number in the pattern is 40. What is the first number in the pattern?',
+    ['9', '13', '49', '58'], '13',
+    {'9': 'That is the amount added each time, not a number in the pattern', '49': 'Went forward: that is the fifth number', '58': 'Went forward two: that is the sixth number'},
     'the FIRST number',
-    'Each number is 9 more than the one before. Go backward by subtracting 9: third 31, second 31 &minus; 9 = 22, first 22 &minus; 9 = 13.',
-    'Same as the 12/6 #6 she was slow on (go backward in an add pattern); she must go back TWO steps this time, not one')
+    'Each number is 9 more than the one before. Go backward one step: 22 &minus; 9 = 13.',
+    'Same as the real 12/6 #6 (given the 2nd, 3rd and 4th numbers, go back ONE step; same traps: the difference, the next numbers); new numbers')
 
 assert 14 * 9 == 126
 add('Easy', 'Matching Stories to Equations', 'story', '12/6 practice test QR #8 (97.2%)', 'o but 154 s (others 26 s)',
@@ -168,15 +168,15 @@ add('Easy', 'Probability of 1 Event, given a List of Items', 'true', '12/6 pract
     'Even numbers: 2, 4, 6, 8, 10, 12 = 6 of 12. Multiples of 3: 3, 6, 9, 12 = 4 of 12. 6 &gt; 4, so Owen.',
     'Same as the real one (two win rules, compare the counts); the answer is not "equal" this time')
 
-assert F(29, 4) - F(37, 8) == F(21, 8)
-add('Easy', 'Adding and Subtracting Fractions', 'story', 'What to Expect MA #25 (62.0%, Terry: 5 5/8 &minus; 3 3/4, must borrow; same source as MA8 #17 and retest #4/#10)', 'o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10',
-    'Ivy had 7 ' + frac(1, 4) + ' yards of fabric. She used 4 ' + frac(5, 8) + ' yards to make a costume. How many yards of fabric does she have left?',
-    ['2 ' + frac(3, 8), '2 ' + frac(5, 8), '3 ' + frac(3, 8), '3 ' + frac(5, 8)], '2 ' + frac(5, 8),
-    {'2 ' + frac(3, 8): 'Borrowed 1 but then subtracted the small fraction from the big one (5/8 &minus; 2/8)', '3 ' + frac(3, 8): 'Did not borrow: 7 &minus; 4 and 5/8 &minus; 2/8 (backward)',
-     '3 ' + frac(5, 8): 'Borrowed for the fraction but did not take 1 from the 7'},
-    'fabric LEFT',
-    '7 1/4 = 7 2/8. 2/8 is less than 5/8, so borrow 1 whole = 8/8: 6 10/8. Then 6 10/8 &minus; 4 5/8 = 2 5/8.',
-    'Same as the real one (a length minus a length used, mixed numbers, must borrow), eighths and fourths like Terry; Lower 4 MA #23 and Lower 6 MA #20 are the same story but need no borrow')
+cands12 = [k for k in range(71, 80) if k % 2 == 1 and k % 3 == 0]
+assert cands12 == [75] and 78 % 3 == 0 and 73 % 3 and 79 % 3
+add('Easy', 'Divisibility / number constraints (Serena/Who am I style)', '', 'Lower 3 QR #11 (85.9%)', 'x (picked 48: divisible by 3 but even)',
+    'Marco picked a number greater than 70 but less than 80. If the number is an odd number that is divisible by 3, what number did Marco pick?',
+    ['73', '75', '78', '79'], '75',
+    {'73': 'Odd, but 73 is not divisible by 3 (7 + 3 = 10)', '78': 'Divisible by 3, but 78 is EVEN (her Lower 3 #11 pick type)', '79': 'Odd, but not divisible by 3'},
+    'the number that is BOTH odd AND divisible by 3',
+    'Check both rules for each choice. 75: odd, and 7 + 5 = 12 so it is divisible by 3. 78 is divisible by 3 but even.',
+    'Same as her Lower 3 #11 miss (a range, odd, divisible by 3; one choice passes only one rule); new range')
 
 assert F(40, 100) == F(4, 10) and F(1, 40) != F(40, 100)
 c = lambda f_, d: '40% = ' + f_ + ' = ' + d
@@ -193,12 +193,12 @@ add('Easy', 'Equivalent Fractions Decimals and Percents', 'true', 'Lower 1 QR #1
 # =============================== MEDIUM THIRD (#14-26) ===============================
 add('Medium', 'Algebraic Equations with Symbol Variables', 'story', 'Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%)', 'o (Official #21: 20 s first pass)',
     f'Leo needs {CI} stamps to fill a page of his album. He has already put {TR} stamps on the page. Which equation will determine {SQ}, the number of stamps Leo still needs to put on the page?',
-    [f'{CI} &minus; {TR} = {SQ}', f'{TR} &minus; {CI} = {SQ}', f'{SQ} &minus; {TR} = {CI}', f'{CI} &minus; {SQ} = {SQ}'], f'{CI} &minus; {TR} = {SQ}',
+    [f'{TR} &minus; {SQ} = {CI}', f'{CI} &minus; {TR} = {SQ}', f'{TR} &minus; {CI} = {SQ}', f'{SQ} &minus; {TR} = {CI}'], f'{CI} &minus; {TR} = {SQ}',
     {f'{TR} &minus; {CI} = {SQ}': 'Subtracted backward: what he HAS minus what he NEEDS', f'{SQ} &minus; {TR} = {CI}': 'Mixed up which symbol is the total',
-     f'{CI} &minus; {SQ} = {SQ}': 'Used the unknown twice'},
+     f'{TR} &minus; {SQ} = {CI}': 'Started from what he has; the total must come first'},
     'stamps he STILL needs',
     f'Needed in all ({CI}) minus already on the page ({TR}) = still needed ({SQ}). Try numbers: needs 20, has 15, still needs 20 &minus; 15 = 5.',
-    'Same type as the real ones (symbol story, "how many more"); tip: put in small numbers to check')
+    'Same as the real Official #21 (symbol story, "how many more"; same 4-equation build); tip: put in small numbers to check')
 
 assert (63 - 27) / 3 == 12
 add('Medium', 'Translating Math Expressions', 'story', 'Lower 2 QR #28 (72.4%)', 'o',
@@ -253,14 +253,36 @@ add('Medium', 'Interpreting Linear Equations from Word Problems', 'story', '12/6
     'Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6.',
     'Same as her 12/6 #21 miss (which steps find how many to buy); tip: try a number of players', free=True)
 
-assert 350 * F(70, 100) == 245 and 350 * F(30, 100) == 105
-add('Medium', 'Percent Increase Decrease basic', 'story', 'Lower 6 MA #28 (74.6%) / Lower 4 QR #38 (40.6%)', 'x on both; "decreased by X%" read as "subtract X" (QR8, MA3)',
-    'The town pool had 350 visitors on Saturday. On Sunday, the number of visitors decreased by 30%. How many visitors did the pool have on Sunday?',
-    ['105', '245', '320', '455'], '245',
-    {'105': 'Stopped early: that is the DECREASE (30% of 350)', '320': 'Her "decreased by X%" slip: subtracted 30, not 30% of 350', '455': 'Increased instead of decreased'},
-    'visitors on SUNDAY',
-    '10% of 350 = 35, so 30% = 3 &times; 35 = 105. Decreased by 105: 350 &minus; 105 = 245.',
-    'Same idea as the real ones (percent change of an amount); "decreased by 30%" wording she misreads (30% is one of the percents she misses)')
+def tape(kind):
+    b = ''
+    if kind == 'one':
+        b += f'<rect x="10" y="10" width="50" height="40" {SW}/><rect x="60" y="10" width="70" height="40" {SW}/>' + txt(35, 36, '<tspan font-style="italic">n</tspan>') + txt(95, 36, '30')
+        b += f'<line x1="10" y1="62" x2="130" y2="62" stroke="currentColor"/><line x1="10" y1="56" x2="10" y2="68" stroke="currentColor"/><line x1="130" y1="56" x2="130" y2="68" stroke="currentColor"/>' + f'<rect x="56" y="54" width="28" height="16" fill="var(--surface-alt,#fff)"/>' + txt(70, 67, '48')
+        return svg(140, 76, b)
+    if kind == 'times':
+        b += txt(14, 36, '3', 14) + f'<line x1="22" y1="31" x2="36" y2="31" stroke="currentColor"/><polygon points="36,27 42,31 36,35" fill="currentColor"/>'
+        b += f'<rect x="44" y="10" width="90" height="40" {SW}/><rect x="134" y="10" width="60" height="40" {SW}/>' + txt(89, 36, '48') + txt(164, 36, '30')
+        b += f'<line x1="44" y1="62" x2="194" y2="62" stroke="currentColor"/><line x1="44" y1="56" x2="44" y2="68" stroke="currentColor"/><line x1="194" y1="56" x2="194" y2="68" stroke="currentColor"/>' + f'<rect x="111" y="54" width="16" height="16" fill="var(--surface-alt,#fff)"/>' + txt(119, 67, '<tspan font-style="italic">n</tspan>')
+        return svg(204, 76, b)
+    for i in range(3):
+        b += f'<rect x="{10 + 80*i}" y="10" width="80" height="40" {SW}/>' + txt(50 + 80*i, 36, '48')
+    if kind == 'right':
+        b += f'<line x1="10" y1="62" x2="200" y2="62" stroke="currentColor"/><line x1="10" y1="56" x2="10" y2="68" stroke="currentColor"/><line x1="200" y1="56" x2="200" y2="68" stroke="currentColor"/><line x1="250" y1="56" x2="250" y2="68" stroke="currentColor"/><line x1="200" y1="62" x2="250" y2="62" stroke="currentColor"/>'
+        b += f'<rect x="97" y="54" width="16" height="16" fill="var(--surface-alt,#fff)"/>' + txt(105, 67, '<tspan font-style="italic">n</tspan>') + f'<rect x="213" y="54" width="24" height="16" fill="var(--surface-alt,#fff)"/>' + txt(225, 67, '30')
+    else:
+        b += f'<line x1="10" y1="62" x2="250" y2="62" stroke="currentColor"/><line x1="10" y1="56" x2="10" y2="68" stroke="currentColor"/><line x1="250" y1="56" x2="250" y2="68" stroke="currentColor"/>'
+        b += f'<rect x="122" y="54" width="16" height="16" fill="var(--surface-alt,#fff)"/>' + txt(130, 67, '<tspan font-style="italic">n</tspan>')
+    return svg(260, 76, b)
+assert 3 * 48 - 30 == 114 and 30 < 48
+t_one, t_times, t_right, t_all = tape('one'), tape('times'), tape('right'), tape('all')
+add('Medium', 'Matching Stories to Equations', 'story', 'Lower 4 QR #25 (70.9%)', 'x (picked the one-bar diagram: n and 42 inside one roll of 63)',
+    'Jonah has 3 spools of ribbon. Each spool has 48 inches of ribbon. Jonah uses 30 inches of ribbon to wrap a gift.<br>Which diagram shows a way to find <i>n</i>, the number of inches of ribbon Jonah has left?',
+    [t_one, t_times, t_right, t_all], t_right,
+    {t_one: 'Her Lower 4 #25 pick type: shows only ONE spool of 48, not all 3', t_times: 'Puts the 30 next to one spool instead of taking it out of all 3 spools',
+     t_all: 'Here n is all the ribbon (3 &times; 48): the 30 inches used is not taken out'},
+    'the diagram for the ribbon LEFT',
+    'All the ribbon: 3 spools of 48 = 144 inches. Used: 30. Left: n = 144 &minus; 30. The right diagram shows all 3 spools, with 30 marked off at the end and n as the rest.',
+    'Same as her Lower 4 #25 miss (rolls of a length, some used, pick the diagram; same 4 diagram builds); 3 spools of 48 instead of 4 rolls of 63')
 
 assert 12 * 3 == 36 < 40
 add('Medium', 'English Unit Conversions', 'true', 'Lower 6 QR #25 (83.5%)', 'x (110 s)',
@@ -274,19 +296,20 @@ add('Medium', 'English Unit Conversions', 'true', 'Lower 6 QR #25 (83.5%)', 'x (
     '12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence.',
     'Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)', free=True)
 
-assert F(3, 4) == F(21, 28) and F(5, 7) == F(20, 28) and F(3, 4) > F(5, 7) and F(6, 8) > F(5, 7)
-fa, fb = frac(3, 4), frac(5, 7)
-c22 = [fa + ' = ' + frac(21, 28) + ' and ' + fb + ' = ' + frac(20, 28) + ', so ' + fa + ' &gt; ' + fb,
-       fa + ' = ' + frac(21, 28) + ' and ' + fb + ' = ' + frac(20, 28) + ', so ' + fa + ' &lt; ' + fb,
-       fa + ' = ' + frac(6, 8) + ' and ' + frac(6, 8) + ' &lt; ' + fb,
-       fb + ' &gt; ' + fa + ' because 7 is greater than 4']
-add('Medium', 'Comparing & Ordering Fractions & Decimals', 'true', 'Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%)', 'x on Lower 1 #22',
-    'Tess rode her bike ' + fa + ' of a mile. Kim rode her bike ' + fb + ' of a mile. Which statement shows how to find the greater distance?',
-    c22, c22[0],
-    {c22[1]: 'Right fractions, wrong sign', c22[2]: '6/8 = 0.75 is MORE than 5/7 (about 0.71): the sign is wrong', c22[3]: 'A bigger bottom number does not make a bigger fraction'},
+assert F(6, 10) == F(3, 5) and F(3, 5) < F(3, 4) and F(3 + 3, 4 + 3) != F(3, 4)
+fa, fb = frac(6, 10), frac(3, 4)
+c22 = [fb + ' = ' + frac(6, 7) + ' and ' + frac(6, 7) + ' &lt; ' + fa,
+       fb + ' = ' + frac(6, 7) + ' and ' + frac(6, 7) + ' &gt; ' + fa,
+       fa + ' = ' + frac(3, 5) + ' and ' + frac(3, 5) + ' &lt; ' + fb,
+       fa + ' = ' + frac(3, 5) + ' and ' + frac(3, 5) + ' &gt; ' + fb]
+add('Medium', 'Comparing & Ordering Fractions & Decimals', 'true', 'Lower 6 QR #29 (78.5%) / Lower 1 QR #22 (63.4%)', 'x on Lower 1 #22',
+    'Tess rode her bike ' + fa + ' of a mile. Kim rode her bike ' + fb + ' of a mile. Which statement shows how to find the lesser distance?',
+    c22, c22[2],
+    {c22[0]: '3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction', c22[1]: '3/4 is NOT equal to 6/7 (same wrong step)',
+     c22[3]: 'Right first step, wrong sign: 3/5 is less than 3/4'},
     'the statement with correct steps',
-    'Common denominator 28: 3/4 = 21/28 (&times;7) and 5/7 = 20/28 (&times;4). 21/28 &gt; 20/28, so Tess rode farther. Check every part of each sentence.',
-    'Same type as the real ones (which statement shows the comparison); new fractions', free=True)
+    '6/10 = 3/5 (divide top and bottom by 2). Now both have top 3: 3/5 and 3/4. Fifths are smaller pieces than fourths, so 3/5 &lt; 3/4. Tess rode the lesser distance.',
+    'Same as the real Lower 6 #29 (simplify one fraction to get the same top number; two choices use a fake equivalent made by adding to top and bottom); new fractions', free=True)
 
 pen, nic, dim = 26, 18, 16
 tot = pen + nic + dim; left = tot - 6 - 4; nleft = nic - 4
@@ -364,16 +387,16 @@ add('Hard', 'Algebraic Equations with Symbol Variables', 'story', 'Lower 1 QR #3
     f'All the trays: {SQ} + {CI}. Each tray holds {TR}, so multiply: ({SQ} + {CI}) &times; {TR}. Try numbers: 2 + 3 = 5 trays of 10 = 50 pieces.',
     'Same as her Lower 1 #33 miss (symbol story to expression)')
 
-side_in = 12 // 4 * 12
-assert side_in == 36 and side_in ** 2 == 1296 and (12 // 4) ** 2 * 12 == 108
+side_in = 12 // 4 * 3 * 12
+assert side_in == 108 and side_in ** 2 == 11664 and 9 * 36 == 324 and 9 * 144 == 1296 and 9 * 576 == 5184
 add('Hard', 'Area of Square Perimeter', '', '12/6 practice test QR #28 (37.7%)', 'x (165 s, picked 144 = square yards &times; 36)',
-    'A square has a perimeter of 12 feet. In square inches, what is the area of the square? (1 foot = 12 inches)',
-    ['36', '108', '144', '1,296'], '1,296',
-    {'36': 'Stopped early: that is one side in inches', '108': 'Her 12/6 mistake type: 9 square feet &times; 12. A square foot is 12 &times; 12 = 144 square inches',
-     '144': 'Squared the perimeter instead of a side, in feet'},
+    'A square has a perimeter of 12 yards (yd). In square inches, what is the area of the square? (1 yd = 3 feet, 1 foot = 12 inches)',
+    ['324', '1,296', '5,184', '11,664'], '11,664',
+    {'324': 'Her 12/6 mistake: 9 square yards &times; 36. A square yard is 36 &times; 36 square inches', '1,296': '9 square yards &times; 144: changed only feet to inches',
+     '5,184': '9 square yards &times; 576: still not a full square-yard change'},
     'AREA in square INCHES',
-    'Side: 12 &divide; 4 = 3 feet = 36 inches. Area: 36 &times; 36 = 1,296 square inches. (Or 9 square feet &times; 144.)',
-    'Same as her 12/6 #28 miss (perimeter &rarr; side &rarr; change units &rarr; area); feet to inches instead of yards')
+    'Side: 12 &divide; 4 = 3 yd.<br>Change the SIDE to inches first: 3 yd = 9 feet = 108 inches.<br>Area: 108 &times; 108 = 11,664 square inches.',
+    'Same as her 12/6 #28 miss (perimeter in yards &rarr; side &rarr; yards to feet to inches &rarr; area; same trap set); 12 yd instead of 8 yd')
 
 left1 = 84 - F(3, 4) * 84; sold2 = F(2, 3) * left1
 assert left1 == 21 and sold2 == 14 and left1 - sold2 == 7 and F(1, 3) * 84 == 28
@@ -508,6 +531,11 @@ add('Hard', 'Numerical Patterns', '', '12/6 practice test QR #38 (50%, others 73
 
 # ------------------------------------------------------------------
 assert len(P) == 38, len(P)
+# audit 12/7: each problem sits in the third where its real source sits
+for a, b in [(10, 26), (15, 30), (23, 31)]:
+    P[a-1], P[b-1] = P[b-1], P[a-1]
+for i, p in enumerate(P):
+    p['tier'] = 'Easy' if i < 13 else 'Medium' if i < 26 else 'Hard'
 tiers = [p['tier'] for p in P]
 assert tiers == ['Easy'] * 13 + ['Medium'] * 13 + ['Hard'] * 12, tiers
 fc = Counter(p['focus'] for p in P)

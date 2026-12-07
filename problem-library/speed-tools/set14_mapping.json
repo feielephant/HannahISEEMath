@@ -13,11 +13,9 @@
   "tier": "Easy",
   "focus": "",
   "built_on": "12/6 practice test QR #6 (95.5%) (her o but 154 s (others 26 s))",
-  "vs_latest": "Same as the 12/6 #6 she was slow on (go backward in an add pattern); she must go back TWO steps this time, not one",
+  "vs_latest": "Same as the real 12/6 #6 (given the 2nd, 3rd and 4th numbers, go back ONE step; same traps: the difference, the next numbers); new numbers",
   "asks": "the FIRST number",
-  "stop_early": [
-   "C"
-  ]
+  "stop_early": []
  },
  "3": {
   "topic": "Matching Stories to Equations",
@@ -86,12 +84,12 @@
   "stop_early": []
  },
  "10": {
-  "topic": "Dividing Equally From a Total",
+  "topic": "Solving for Remaining Value, given Total & All Other Values",
   "tier": "Easy",
-  "focus": "true",
-  "built_on": "Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her o)",
-  "vs_latest": "Same type as the real one (divide equally, pick the true sentence)",
-  "asks": "who got more, and how many times more",
+  "focus": "story",
+  "built_on": "Lower 2 QR #11 (88.9%) (her o)",
+  "vs_latest": "Same as the real one; new numbers",
+  "asks": "the equation for the total",
   "stop_early": []
  },
  "11": {
@@ -104,12 +102,12 @@
   "stop_early": []
  },
  "12": {
-  "topic": "Adding and Subtracting Fractions",
+  "topic": "Divisibility / number constraints (Serena/Who am I style)",
   "tier": "Easy",
-  "focus": "story",
-  "built_on": "What to Expect MA #25 (62.0%, Terry: 5 5/8 &minus; 3 3/4, must borrow; same source as MA8 #17 and retest #4/#10) (her o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10)",
-  "vs_latest": "Same as the real one (a length minus a length used, mixed numbers, must borrow), eighths and fourths like Terry; Lower 4 MA #23 and Lower 6 MA #20 are the same story but need no borrow",
-  "asks": "fabric LEFT",
+  "focus": "",
+  "built_on": "Lower 3 QR #11 (85.9%) (her x (picked 48: divisible by 3 but even))",
+  "vs_latest": "Same as her Lower 3 #11 miss (a range, odd, divisible by 3; one choice passes only one rule); new range",
+  "asks": "the number that is BOTH odd AND divisible by 3",
   "stop_early": []
  },
  "13": {
@@ -126,17 +124,17 @@
   "tier": "Medium",
   "focus": "story",
   "built_on": "Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her o (Official #21: 20 s first pass))",
-  "vs_latest": "Same type as the real ones (symbol story, \"how many more\"); tip: put in small numbers to check",
+  "vs_latest": "Same as the real Official #21 (symbol story, \"how many more\"; same 4-equation build); tip: put in small numbers to check",
   "asks": "stamps he STILL needs",
   "stop_early": []
  },
  "15": {
-  "topic": "Translating Math Expressions",
+  "topic": "Finding Median, given Sets of Numbers",
   "tier": "Medium",
-  "focus": "story",
-  "built_on": "Lower 2 QR #28 (72.4%) (her o)",
-  "vs_latest": "Same as the real one (expression with brackets to words); thirds instead of half",
-  "asks": "the matching phrase",
+  "focus": "",
+  "built_on": "12/6 practice test QR #25 (51.8%) (her x (picked 7, a number above the middle))",
+  "vs_latest": "Same as her 12/6 #25 miss (replace a number, find which one, even-size list)",
+  "asks": "which number was REMOVED",
   "stop_early": []
  },
  "16": {
@@ -179,15 +177,13 @@
   "stop_early": []
  },
  "20": {
-  "topic": "Percent Increase Decrease basic",
+  "topic": "Matching Stories to Equations",
   "tier": "Medium",
   "focus": "story",
-  "built_on": "Lower 6 MA #28 (74.6%) / Lower 4 QR #38 (40.6%) (her x on both; \"decreased by X%\" read as \"subtract X\" (QR8, MA3))",
-  "vs_latest": "Same idea as the real ones (percent change of an amount); \"decreased by 30%\" wording she misreads (30% is one of the percents she misses)",
-  "asks": "visitors on SUNDAY",
-  "stop_early": [
-   "A"
-  ]
+  "built_on": "Lower 4 QR #25 (70.9%) (her x (picked the one-bar diagram: n and 42 inside one roll of 63))",
+  "vs_latest": "Same as her Lower 4 #25 miss (rolls of a length, some used, pick the diagram; same 4 diagram builds); 3 spools of 48 instead of 4 rolls of 63",
+  "asks": "the diagram for the ribbon LEFT",
+  "stop_early": []
  },
  "21": {
   "topic": "English Unit Conversions",
@@ -202,18 +198,18 @@
   "topic": "Comparing & Ordering Fractions & Decimals",
   "tier": "Medium",
   "focus": "true",
-  "built_on": "Lower 1 QR #22 (63.4%) / Lower 6 QR #29 (78.5%) (her x on Lower 1 #22)",
-  "vs_latest": "Same type as the real ones (which statement shows the comparison); new fractions",
+  "built_on": "Lower 6 QR #29 (78.5%) / Lower 1 QR #22 (63.4%) (her x on Lower 1 #22)",
+  "vs_latest": "Same as the real Lower 6 #29 (simplify one fraction to get the same top number; two choices use a fake equivalent made by adding to top and bottom); new fractions",
   "asks": "the statement with correct steps",
   "stop_early": []
  },
  "23": {
-  "topic": "Fractional Parts Word Problems",
+  "topic": "Finding Median, given Sets of Numbers",
   "tier": "Medium",
-  "focus": "",
-  "built_on": "12/6 practice test QR #29 (59.8%) / Lower 5 QR #14 (90.8%) / Official QR #11 (her o but 96 s on 12/6 #29 (64 s on Lower 5 #14))",
-  "vs_latest": "Same as 12/6 #29 (coins, some removed, fraction of what is left)",
-  "asks": "nickels out of ALL the coins LEFT",
+  "focus": "true",
+  "built_on": "Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her o)",
+  "vs_latest": "Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
+  "asks": "the TRUE statement about the medians",
   "stop_early": []
  },
  "24": {
@@ -235,12 +231,12 @@
   "stop_early": []
  },
  "26": {
-  "topic": "Solving for Remaining Value, given Total & All Other Values",
+  "topic": "Dividing Equally From a Total",
   "tier": "Medium",
-  "focus": "story",
-  "built_on": "Lower 2 QR #11 (88.9%) (her o)",
-  "vs_latest": "Same as the real one; new numbers",
-  "asks": "the equation for the total",
+  "focus": "true",
+  "built_on": "Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her o)",
+  "vs_latest": "Same type as the real one (divide equally, pick the true sentence)",
+  "asks": "who got more, and how many times more",
   "stop_early": []
  },
  "27": {
@@ -257,11 +253,9 @@
   "tier": "Hard",
   "focus": "",
   "built_on": "12/6 practice test QR #28 (37.7%) (her x (165 s, picked 144 = square yards &times; 36))",
-  "vs_latest": "Same as her 12/6 #28 miss (perimeter &rarr; side &rarr; change units &rarr; area); feet to inches instead of yards",
+  "vs_latest": "Same as her 12/6 #28 miss (perimeter in yards &rarr; side &rarr; yards to feet to inches &rarr; area; same trap set); 12 yd instead of 8 yd",
   "asks": "AREA in square INCHES",
-  "stop_early": [
-   "A"
-  ]
+  "stop_early": []
  },
  "29": {
   "topic": "Remaining Amount after Reducing by Fractions",
@@ -275,21 +269,21 @@
   ]
  },
  "30": {
-  "topic": "Finding Median, given Sets of Numbers",
+  "topic": "Translating Math Expressions",
   "tier": "Hard",
-  "focus": "",
-  "built_on": "12/6 practice test QR #25 (51.8%) (her x (picked 7, a number above the middle))",
-  "vs_latest": "Same as her 12/6 #25 miss (replace a number, find which one, even-size list)",
-  "asks": "which number was REMOVED",
+  "focus": "story",
+  "built_on": "Lower 2 QR #28 (72.4%) (her o)",
+  "vs_latest": "Same as the real one (expression with brackets to words); thirds instead of half",
+  "asks": "the matching phrase",
   "stop_early": []
  },
  "31": {
-  "topic": "Finding Median, given Sets of Numbers",
+  "topic": "Fractional Parts Word Problems",
   "tier": "Hard",
-  "focus": "true",
-  "built_on": "Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her o)",
-  "vs_latest": "Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
-  "asks": "the TRUE statement about the medians",
+  "focus": "",
+  "built_on": "12/6 practice test QR #29 (59.8%) / Lower 5 QR #14 (90.8%) / Official QR #11 (her o but 96 s on 12/6 #29 (64 s on Lower 5 #14))",
+  "vs_latest": "Same as 12/6 #29 (coins, some removed, fraction of what is left)",
+  "asks": "nickels out of ALL the coins LEFT",
   "stop_early": []
  },
  "32": {
