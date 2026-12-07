@@ -66,12 +66,12 @@
   "stop_early": []
  },
  "8": {
-  "topic": "Matching Stories to Equations",
+  "topic": "Estimating Multiplication & Division",
   "tier": "Easy",
   "focus": "story",
-  "built_on": "Lower 5 QR #10 (94.9%) / Lower 2 QR #18 (80.8%) (her o (68 s, others 37 s on #10))",
-  "vs_latest": "Same type as the real one (two-step story to equation); her slow one on Lower 5",
-  "asks": "stickers LEFT",
+  "built_on": "Lower 3 QR #7 (95.5%) / Lower 2 QR #7 (92.1%) (her o on both; but estimating is 11 wrong of 43 overall and 12/6 MA #15 took 259 s)",
+  "vs_latest": "Same as the real Lower 3 #7 (count &times; average, pick the rounded expression; same traps: dropped digit, rounded the wrong way); new numbers",
+  "asks": "the BEST estimate of the total",
   "stop_early": []
  },
  "9": {
@@ -120,12 +120,12 @@
   "stop_early": []
  },
  "14": {
-  "topic": "Algebraic Equations with Symbol Variables",
+  "topic": "Comparing & Ordering Fractions & Decimals",
   "tier": "Medium",
-  "focus": "story",
-  "built_on": "Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her o (Official #21: 20 s first pass))",
-  "vs_latest": "Same as the real Official #21 (symbol story, \"how many more\"; same 4-equation build); tip: put in small numbers to check",
-  "asks": "stamps he STILL needs",
+  "focus": "",
+  "built_on": "Lower 3 QR #20 (77.0%) (her x (picked the list from GREATEST to least); ordering 3 wrong in her last 5)",
+  "vs_latest": "Same as her Lower 3 #20 miss (fraction bars for 1, thirds, fourths, fifths, sixths; four fractions to order; same traps: reversed, as listed, two swapped); new fractions",
+  "asks": "LEAST to greatest",
   "stop_early": []
  },
  "15": {

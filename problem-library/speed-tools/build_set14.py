@@ -125,16 +125,15 @@ add('Easy', 'Interpreting Linear Equations from Word Problems', 'story', 'Offici
     'Try numbers: 40 campers, 8 on each team. 40 &divide; 8 = 5 teams. So t = campers &divide; campers on each team.',
     'Same type as the real ones (word equation: which operation); tip: try numbers', free=True)
 
-assert 18 * 12 - 15 == 201
-add('Easy', 'Matching Stories to Equations', 'story', 'Lower 5 QR #10 (94.9%) / Lower 2 QR #18 (80.8%)', 'o (68 s, others 37 s on #10)',
-    'Mia bought 18 packs of stickers. Each pack had 12 stickers. She gave 15 of the stickers to her sister. Which equation can be used to find <i>s</i>, the number of stickers Mia has left?',
-    ['<i>s</i> = (18 + 12) &minus; 15', '<i>s</i> = (18 &times; 12) &minus; 15', '<i>s</i> = (18 &minus; 12) + 15', '<i>s</i> = (18 &times; 12) + 15'],
-    '<i>s</i> = (18 &times; 12) &minus; 15',
-    {'<i>s</i> = (18 + 12) &minus; 15': 'Added the packs and the stickers per pack', '<i>s</i> = (18 &minus; 12) + 15': 'Every operation backward',
-     '<i>s</i> = (18 &times; 12) + 15': 'She GAVE AWAY 15, so subtract'},
-    'stickers LEFT',
-    '18 packs with 12 in each: 18 &times; 12 stickers. She gave 15 away, so take 15 away: s = (18 &times; 12) &minus; 15.',
-    'Same type as the real one (two-step story to equation); her slow one on Lower 5')
+assert round(52, -1) == 50 and round(286, -2) == 300 and abs(52 * 286 - 50 * 300) < abs(52 * 286 - 50 * 200)
+add('Easy', 'Estimating Multiplication & Division', 'story', 'Lower 3 QR #7 (95.5%) / Lower 2 QR #7 (92.1%)', 'o on both; but estimating is 11 wrong of 43 overall and 12/6 MA #15 took 259 s',
+    'In Mateo\'s town, there are 52 apartment buildings with an average of 286 people in each building. Which expression gives the best estimate of the total number of people in the buildings?',
+    ['20 &times; 50', '50 &times; 28', '50 &times; 300', '50 &times; 200'], '50 &times; 300',
+    {'20 &times; 50': 'Mixed up the numbers: neither 52 nor 286 rounds to 20', '50 &times; 28': 'Dropped the last digit of 286 instead of rounding it',
+     '50 &times; 200': 'Rounded 286 DOWN: 286 is closer to 300'},
+    'the BEST estimate of the total',
+    'Total = buildings &times; people in each, so multiply.<br>52 rounds to 50. 286 rounds to 300 (86 is more than 50).<br>Best estimate: 50 &times; 300.',
+    'Same as the real Lower 3 #7 (count &times; average, pick the rounded expression; same traps: dropped digit, rounded the wrong way); new numbers', free=True)
 
 assert 4 * (7 + 2) - 5 == 31 and 4 * 7 + 2 - 5 == 25 and 4 * (7 + 2 - 5) == 16
 add('Easy', 'Order of Operations and Equivalence', 'true', '12/6 practice test QR #7 (98.1%)', 'o (50 s, others 31 s)',
@@ -191,14 +190,25 @@ add('Easy', 'Equivalent Fractions Decimals and Percents', 'true', 'Lower 1 QR #1
     'Exactly the real one\'s build (the 2 x 2 grid: 40/100 or 1/40, then 0.40 or 4.00, like 25/100 or 1/25, then 0.25 or 2.50); 40% instead of 25%')
 
 # =============================== MEDIUM THIRD (#14-26) ===============================
-add('Medium', 'Algebraic Equations with Symbol Variables', 'story', 'Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%)', 'o (Official #21: 20 s first pass)',
-    f'Leo needs {CI} stamps to fill a page of his album. He has already put {TR} stamps on the page. Which equation will determine {SQ}, the number of stamps Leo still needs to put on the page?',
-    [f'{TR} &minus; {SQ} = {CI}', f'{CI} &minus; {TR} = {SQ}', f'{TR} &minus; {CI} = {SQ}', f'{SQ} &minus; {TR} = {CI}'], f'{CI} &minus; {TR} = {SQ}',
-    {f'{TR} &minus; {CI} = {SQ}': 'Subtracted backward: what he HAS minus what he NEEDS', f'{SQ} &minus; {TR} = {CI}': 'Mixed up which symbol is the total',
-     f'{TR} &minus; {SQ} = {CI}': 'Started from what he has; the total must come first'},
-    'stamps he STILL needs',
-    f'Needed in all ({CI}) minus already on the page ({TR}) = still needed ({SQ}). Try numbers: needs 20, has 15, still needs 20 &minus; 15 = 5.',
-    'Same as the real Official #21 (symbol story, "how many more"; same 4-equation build); tip: put in small numbers to check')
+fr14 = {'2/3': F(2, 3), '1/4': F(1, 4), '4/5': F(4, 5), '3/6': F(3, 6)}
+right14 = sorted(fr14, key=fr14.get)
+assert right14 == ['1/4', '3/6', '2/3', '4/5'] and sorted(fr14, key=lambda k: int(k[2])) != right14
+def fbars():
+    b = ''; W = 300; x0 = 40
+    for r, n in enumerate([1, 3, 4, 5, 6]):
+        y = 8 + r * 30
+        for k in range(n):
+            b += f'<rect x="{x0 + W*k/n:.1f}" y="{y}" width="{W/n:.1f}" height="24" {SW}/>' + txt(x0 + W*(k+0.5)/n, y + 17, '1' if n == 1 else f'1/{n}', 12)
+    return svg(360, 162, b)
+lst = lambda ks: ', '.join(frac(int(k[0]), int(k[2])) for k in ks)
+o_right, o_rev, o_den, o_mid = lst(right14), lst(right14[::-1]), lst(['2/3', '1/4', '4/5', '3/6']), lst(['1/4', '2/3', '3/6', '4/5'])
+add('Medium', 'Comparing & Ordering Fractions & Decimals', '', 'Lower 3 QR #20 (77.0%)', 'x (picked the list from GREATEST to least); ordering 3 wrong in her last 5',
+    'A group of fraction bars is shown. Which list shows the fractions ' + lst(['2/3', '1/4', '4/5', '3/6']) + ' in order from least to greatest?',
+    [o_den, o_right, o_mid, o_rev], o_right,
+    {o_rev: 'Her Lower 3 #20 pick type: this is GREATEST to least', o_den: 'Just the order they were listed, not by size', o_mid: '3/6 (one half) is less than 2/3: those two are swapped'},
+    'LEAST to greatest',
+    'Use the bars: 1/4 is one small piece; 3/6 is half the bar; 2/3 is more than half; 4/5 is almost the whole bar.<br>Least to greatest: 1/4, 3/6, 2/3, 4/5. Check the words: LEAST first.',
+    'Same as her Lower 3 #20 miss (fraction bars for 1, thirds, fourths, fifths, sixths; four fractions to order; same traps: reversed, as listed, two swapped); new fractions', diagram=fbars())
 
 assert (63 - 27) / 3 == 12
 add('Medium', 'Translating Math Expressions', 'story', 'Lower 2 QR #28 (72.4%)', 'o',

@@ -2993,13 +2993,13 @@
     "Input Output Tables",
     "Determining Points on Number Lines",
     "Interpreting Linear Equations from Word Problems",
-    "Matching Stories to Equations",
+    "Estimating Multiplication & Division",
     "Order of Operations and Equivalence",
     "Solving for Remaining Value, given Total & All Other Values",
     "Probability of 1 Event, given a List of Items",
     "Divisibility / number constraints (Serena/Who am I style)",
     "Equivalent Fractions Decimals and Percents",
-    "Algebraic Equations with Symbol Variables",
+    "Comparing & Ordering Fractions & Decimals",
     "Finding Median, given Sets of Numbers",
     "Word Problems with Ratios",
     "Percent Word Problems",
@@ -3025,7 +3025,7 @@
     "Solving Problems with Geometric Formulas",
     "Numerical Patterns"
    ],
-   "answers": "DBBCACDBBAABABBDCCACDCADCADDACBADBCCBD",
+   "answers": "DBBCACDCBAABABBDACDCCADCDACDAABDCBACBD",
    "built_with": "Parent 12/6 after the 12/6 practice test (QR 29/38, ran out of time: #34-38 guessed): real-test mix again (#1-13 easy, #14-26 medium, #27-38 hard) so she practices finishing; focus on long story -> equation/expression/steps and picking the true sentence from wordy choices; every problem built on a real practice-test problem of exactly the same type; parent added mid-build: still cover her weaknesses (mixed-number borrow, decreased-by-X%, composite perimeter, a/b*c estimate, squared units, stop-early, median replace).",
    "tiers": {
     "1": "Easy",
@@ -3081,7 +3081,7 @@
     "11": "true",
     "12": "",
     "13": "true",
-    "14": "story",
+    "14": "",
     "15": "",
     "16": "true",
     "17": "true",
@@ -3115,13 +3115,13 @@
     "5": "Lower 1 QR #1 (96.7%) / Lower 5 QR #6 (96.2%) (her o)",
     "6": "12/6 practice test QR #9 (97.3%) (her o (39 s, others 21 s))",
     "7": "Official Lower QR #3 (73.1%) / Lower 1 QR #18 (78.5%) (her o)",
-    "8": "Lower 5 QR #10 (94.9%) / Lower 2 QR #18 (80.8%) (her o (68 s, others 37 s on #10))",
+    "8": "Lower 3 QR #7 (95.5%) / Lower 2 QR #7 (92.1%) (her o on both; but estimating is 11 wrong of 43 overall and 12/6 MA #15 took 259 s)",
     "9": "12/6 practice test QR #7 (98.1%) (her o (50 s, others 31 s))",
     "10": "Lower 2 QR #11 (88.9%) (her o)",
     "11": "12/6 practice test QR #11 (59.5%) (her o (74 s, others 51 s))",
     "12": "Lower 3 QR #11 (85.9%) (her x (picked 48: divisible by 3 but even))",
     "13": "Lower 1 QR #12 (89.9%) (her o)",
-    "14": "Official Lower QR #21 (80.5%) / Lower 6 QR #19 (82.9%) (her o (Official #21: 20 s first pass))",
+    "14": "Lower 3 QR #20 (77.0%) (her x (picked the list from GREATEST to least); ordering 3 wrong in her last 5)",
     "15": "12/6 practice test QR #25 (51.8%) (her x (picked 7, a number above the middle))",
     "16": "12/6 practice test QR #16 (83.2%) (her x (picked \"twice as fast\"))",
     "17": "12/6 practice test QR #19 (81.1%) (her x (picked \"the jacket is twice the hat\"))",
@@ -3155,13 +3155,13 @@
     "5": "Same type as the real one (number machine, pick the sentence that states the rule)",
     "6": "Same as the real one; jumps of 6 instead of 5",
     "7": "Same type as the real ones (word equation: which operation); tip: try numbers",
-    "8": "Same type as the real one (two-step story to equation); her slow one on Lower 5",
+    "8": "Same as the real Lower 3 #7 (count &times; average, pick the rounded expression; same traps: dropped digit, rounded the wrong way); new numbers",
     "9": "Same as the real one; new numbers",
     "10": "Same as the real one; new numbers",
     "11": "Same as the real one (two win rules, compare the counts); the answer is not \"equal\" this time",
     "12": "Same as her Lower 3 #11 miss (a range, odd, divisible by 3; one choice passes only one rule); new range",
     "13": "Exactly the real one's build (the 2 x 2 grid: 40/100 or 1/40, then 0.40 or 4.00, like 25/100 or 1/25, then 0.25 or 2.50); 40% instead of 25%",
-    "14": "Same as the real Official #21 (symbol story, \"how many more\"; same 4-equation build); tip: put in small numbers to check",
+    "14": "Same as her Lower 3 #20 miss (fraction bars for 1, thirds, fourths, fifths, sixths; four fractions to order; same traps: reversed, as listed, two swapped); new fractions",
     "15": "Same as her 12/6 #25 miss (replace a number, find which one, even-size list)",
     "16": "Same as her 12/6 #16 miss (a fraction of an hour vs minutes, wordy choices)",
     "17": "Same as her 12/6 #19 miss (two percents of the same whole, wordy choices); tip: pick $100",
@@ -3224,9 +3224,9 @@
      "A": "Uses t to find t"
     },
     "8": {
-     "A": "Added the packs and the stickers per pack",
-     "C": "Every operation backward",
-     "D": "She GAVE AWAY 15, so subtract"
+     "A": "Mixed up the numbers: neither 52 nor 286 rounds to 20",
+     "B": "Dropped the last digit of 286 instead of rounding it",
+     "D": "Rounded 286 DOWN: 286 is closer to 300"
     },
     "9": {
      "A": "Skipped the brackets: 4 &times; 7 + 2 &minus; 5",
@@ -3254,9 +3254,9 @@
      "D": "Both parts wrong"
     },
     "14": {
-     "C": "Subtracted backward: what he HAS minus what he NEEDS",
-     "D": "Mixed up which symbol is the total",
-     "A": "Started from what he has; the total must come first"
+     "D": "Her Lower 3 #20 pick type: this is GREATEST to least",
+     "A": "Just the order they were listed, not by size",
+     "C": "3/6 (one half) is less than 2/3: those two are swapped"
     },
     "15": {
      "A": "Removing 4 leaves the middle pair 6 and 8: median stays 7",
@@ -3269,9 +3269,9 @@
      "C": "People swapped and forgot the time"
     },
     "17": {
-     "D": "Right numbers, items swapped",
-     "A": "Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice",
-     "B": "The lamp is only 40% of the sofa"
+     "B": "Right numbers, items swapped",
+     "C": "Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice",
+     "D": "The lamp is only 40% of the sofa"
     },
     "18": {
      "A": "\"Fewer\" means subtract",
@@ -3279,9 +3279,9 @@
      "D": "Stopped early: that is the PEARS only"
     },
     "19": {
-     "B": "Multiplied the two given numbers first",
-     "C": "Her 12/6 #21 pick type: split the pack by bottles per player",
-     "D": "Swapped the 3 and the 6"
+     "A": "Multiplied the two given numbers first",
+     "B": "Her 12/6 #21 pick type: split the pack by bottles per player",
+     "C": "Swapped the 3 and the 6"
     },
     "20": {
      "A": "Her Lower 4 #25 pick type: shows only ONE spool of 48, not all 3",
@@ -3289,29 +3289,29 @@
      "D": "Here n is all the ribbon (3 &times; 48): the 30 inches used is not taken out"
     },
     "21": {
-     "A": "Right math, wrong conclusion",
-     "B": "Yards to feet is TIMES 3, not divide",
-     "C": "Wrong operation and wrong conclusion"
+     "D": "Right math, wrong conclusion",
+     "A": "Yards to feet is TIMES 3, not divide",
+     "B": "Wrong operation and wrong conclusion"
     },
     "22": {
-     "A": "3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction",
-     "B": "3/4 is NOT equal to 6/7 (same wrong step)",
-     "D": "Right first step, wrong sign: 3/5 is less than 3/4"
+     "C": "3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction",
+     "D": "3/4 is NOT equal to 6/7 (same wrong step)",
+     "B": "Right first step, wrong sign: 3/5 is less than 3/4"
     },
     "23": {
-     "B": "Found the middle without putting the scores in order",
-     "C": "Names swapped",
-     "D": "Took the middle number of the list as written (not in order)"
+     "A": "Found the middle without putting the scores in order",
+     "B": "Names swapped",
+     "C": "Took the middle number of the list as written (not in order)"
     },
     "24": {
-     "C": "A turn alone cannot make the mirror image",
-     "A": "A slide and a half turn give a different picture",
-     "B": "Right flip, wrong turn direction"
+     "B": "A turn alone cannot make the mirror image",
+     "D": "A slide and a half turn give a different picture",
+     "A": "Right flip, wrong turn direction"
     },
     "25": {
-     "B": "Moved UP: changed the second number (her 12/6 mistake)",
-     "D": "Moved LEFT: subtracted 7 from the first number",
-     "A": "Moved DOWN: subtracted 7 from the second number"
+     "C": "Moved UP: changed the second number (her 12/6 mistake)",
+     "A": "Moved LEFT: subtracted 7 from the first number",
+     "B": "Moved DOWN: subtracted 7 from the second number"
     },
     "26": {
      "B": "Same 32 stickers, but more boys share them",
@@ -3319,9 +3319,9 @@
      "D": "Right numbers, people swapped"
     },
     "27": {
-     "C": "Only looked at the last change",
-     "A": "Right size, wrong direction",
-     "B": "Only looked at the first change"
+     "B": "Only looked at the last change",
+     "D": "Right size, wrong direction",
+     "A": "Only looked at the first change"
     },
     "28": {
      "A": "Her 12/6 mistake: 9 square yards &times; 36. A square yard is 36 &times; 36 square inches",
@@ -3334,9 +3334,9 @@
      "D": "Took 1/3 of 84 (mixed up which part is left)"
     },
     "30": {
-     "B": "That is 63 &divide; 3 &minus; 27 (brackets ignored)",
-     "D": "Multiplied instead of divided",
-     "A": "Numbers mixed up"
+     "D": "That is 63 &divide; 3 &minus; 27 (brackets ignored)",
+     "B": "Multiplied instead of divided",
+     "C": "Numbers mixed up"
     },
     "31": {
      "A": "Forgot to take the 10 removed coins off the total",
@@ -3344,14 +3344,14 @@
      "D": "Used the OTHER coins as the bottom number, not all the coins"
     },
     "32": {
-     "D": "Subtracted the tile sizes (her Lower 2 pick type)",
-     "B": "Squared the tile sides and subtracted",
-     "C": "Squared the tile sides before dividing"
+     "C": "Subtracted the tile sizes (her Lower 2 pick type)",
+     "A": "Squared the tile sides and subtracted",
+     "B": "Squared the tile sides before dividing"
     },
     "33": {
-     "C": "1/6 + 2/6 = 3/6, EXACTLY 1/2",
-     "A": "3/6 + 2/6 = 5/6, fits",
-     "B": "4/6 + 2/6 = 6/6, exactly one full jar: it fits"
+     "B": "1/6 + 2/6 = 3/6, EXACTLY 1/2",
+     "D": "3/6 + 2/6 = 5/6, fits",
+     "A": "4/6 + 2/6 = 6/6, exactly one full jar: it fits"
     },
     "34": {
      "A": "Counted the line segments you can draw (9 &minus; 3 = 6), not the triangles",
@@ -3359,9 +3359,9 @@
      "D": "Used the number of sides"
     },
     "35": {
-     "D": "Borrowed 1 but then subtracted the small fraction from the big one (7/8 &minus; 2/8)",
-     "B": "Did not borrow: 8 &minus; 3 and 7/8 &minus; 2/8 (backward)",
-     "A": "Borrowed for the fraction but did not take 1 from the 8"
+     "B": "Borrowed 1 but then subtracted the small fraction from the big one (7/8 &minus; 2/8)",
+     "D": "Did not borrow: 8 &minus; 3 and 7/8 &minus; 2/8 (backward)",
+     "C": "Borrowed for the fraction but did not take 1 from the 8"
     },
     "36": {
      "A": "Stopped early: 33 &divide; 15 = 2.2 is only how many times bigger",
@@ -3380,7 +3380,7 @@
     }
    },
    "published_commit": "a38c723d341fbb1fc548032b96841bc940f2f876",
-   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books); #23 (medians table, 0/6 wrong) -> coins fraction after removal (12/6 #29 type); #34 (probability combination, 1/9) -> triangles from one vertex of a 9-sided figure (12/6 #27 type), per parent: cover all 12/6 slow types; #31 L-shape perimeter removed (secure: 6 right in a row incl. QR12 #5 28 s and QR13 #6 35 s, same type) and replaced by the old #23 median-table problem (parent liked it); #36 a/b*c estimate (1 of 8 real tests, she was 3/9 at 97-181 s, not fixable by Thursday) replaced by the probability-combination problem (buttons, 3 out of 8) per parent: 4/4 on real tests, fast, re-checks her QR12 #27 miss; #38 rebuilt to match the real 12/6 #38 exactly (rule NOT stated, 11 terms shown, asks 15th; before it stated the rule) per parent: same hardness as real, not harder (letter rotation moved #7 from D to C); 12/7 final: #25 bar graph (secure, 1 wrong in 10) -> coordinates move-right (12/6 MA #17 miss); #36 buttons probability -> decimal map scale whose target is NOT a multiple of the block (12/6 QR #35 guess, MA #26 miss); instruction box adds the 60-second pacing rule and the #14-by-8-minutes checkpoint; 12/7 audit (parent: each third must map to the same third of the real source, no easier/harder in traps, steps, wording): moved #10<->#26, #15<->#30, #23<->#31 so every source sits in its own third; #2 back to ONE step like 12/6 #6 (was two); #14 choices = Official #21 build; #22 rebuilt on Lower 6 #29 (simplify, same top; fake add-to-top-and-bottom equivalents) instead of a common-denominator-28 step real items do not use; #28 yards->feet->inches like 12/6 #28 (was feet only); #12 borrow (an MA hard-third type in an easy slot) -> Lower 3 QR #11 who-am-I; #20 invented \"decreased by 30%\" (no real build) -> Lower 4 QR #25 tape diagram (her miss); 12/7 parent: keep borrow and \"decreased by X%\" (tested weak) -> both put back in HARD slots, matching their hard-third real sources: #27 (was symbol expression, already covered by #4/#14) = Lower 4 QR #38 up 30% then down 30%; #35 (was comparing areas, 0 wrong in last 5) = What to Expect MA #25 borrow 8 1/4 - 3 7/8"
+   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books); #23 (medians table, 0/6 wrong) -> coins fraction after removal (12/6 #29 type); #34 (probability combination, 1/9) -> triangles from one vertex of a 9-sided figure (12/6 #27 type), per parent: cover all 12/6 slow types; #31 L-shape perimeter removed (secure: 6 right in a row incl. QR12 #5 28 s and QR13 #6 35 s, same type) and replaced by the old #23 median-table problem (parent liked it); #36 a/b*c estimate (1 of 8 real tests, she was 3/9 at 97-181 s, not fixable by Thursday) replaced by the probability-combination problem (buttons, 3 out of 8) per parent: 4/4 on real tests, fast, re-checks her QR12 #27 miss; #38 rebuilt to match the real 12/6 #38 exactly (rule NOT stated, 11 terms shown, asks 15th; before it stated the rule) per parent: same hardness as real, not harder (letter rotation moved #7 from D to C); 12/7 final: #25 bar graph (secure, 1 wrong in 10) -> coordinates move-right (12/6 MA #17 miss); #36 buttons probability -> decimal map scale whose target is NOT a multiple of the block (12/6 QR #35 guess, MA #26 miss); instruction box adds the 60-second pacing rule and the #14-by-8-minutes checkpoint; 12/7 audit (parent: each third must map to the same third of the real source, no easier/harder in traps, steps, wording): moved #10<->#26, #15<->#30, #23<->#31 so every source sits in its own third; #2 back to ONE step like 12/6 #6 (was two); #14 choices = Official #21 build; #22 rebuilt on Lower 6 #29 (simplify, same top; fake add-to-top-and-bottom equivalents) instead of a common-denominator-28 step real items do not use; #28 yards->feet->inches like 12/6 #28 (was feet only); #12 borrow (an MA hard-third type in an easy slot) -> Lower 3 QR #11 who-am-I; #20 invented \"decreased by 30%\" (no real build) -> Lower 4 QR #25 tape diagram (her miss); 12/7 parent: keep borrow and \"decreased by X%\" (tested weak) -> both put back in HARD slots, matching their hard-third real sources: #27 (was symbol expression, already covered by #4/#14) = Lower 4 QR #38 up 30% then down 30%; #35 (was comparing areas, 0 wrong in last 5) = What to Expect MA #25 borrow 8 1/4 - 3 7/8; 12/7 in-set duplicate audit: #8 (two-step \"each pack has X\" story equation, same skill as #3 plus a step) -> Lower 3 QR #7 best-estimate expression (estimating: 11 wrong of 43, 12/6 MA #15 259 s); #14 (symbol \"how many more\", same skill as #10 food-drive remaining) -> Lower 3 QR #20 order four fractions with fraction bars (her miss: picked greatest-to-least; ordering 3 wrong in last 5)"
   }
  ],
  "rotation_notes": {
