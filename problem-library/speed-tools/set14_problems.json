@@ -842,25 +842,25 @@
  {
   "n": 36,
   "tier": "Hard",
-  "topic": "Estimating Multiplication & Division",
-  "q": "Lily did the problem 95 &divide; 13 &times; 106. Approximately what was her answer?",
+  "topic": "Finding Ratios given Probability",
+  "q": "A jar holds buttons of four colors: red, white, black, and gold. The probability of choosing a red button is exactly 3 out of 8. Which combination of buttons is possible?",
   "choices": {
-   "A": "between 300 and 600",
-   "B": "between 600 and 900",
-   "C": "between 900 and 1,200",
-   "D": "between 1,200 and 1,500"
+   "A": "9 red and 15 others",
+   "B": "12 red and 32 others",
+   "C": "6 red and 15 others",
+   "D": "3 red and 8 others"
   },
-  "correct": "B",
-  "key": "<b>Answer: B.</b> <i>The question asks for: the estimate, LEFT TO RIGHT.</i> Left to right: 95 &divide; 13 first. 91 &divide; 13 = 7, so 95 &divide; 13 is a little more than 7 (about 7.3). Then 7.3 &times; 106 &asymp; 7 &times; 106 = 742, plus a bit: about 775. Between 600 and 900. (13 &times; 106 first would be wrong: never multiply the last two first.) <br>Wrong choices: <b>A</b>: Rounded 13 up to 20 (too far): 95 &divide; 20 &times; 106 &asymp; 500 &middot; <b>C</b>: Rounded 13 down to 10 (too far): 9.5 &times; 106 &asymp; 1,010 &middot; <b>D</b>: Rounded 95 up and 13 down",
-  "ref": "Hard &middot; Real-test mix &middot; Topic: Estimating Multiplication & Division &middot; Built on: Lower 6 QR #36 (50.1%) (her result: x 4 times (did 13 &times; 152 first; MA5 x3, MA8 #25, retest #6)) &middot; Compared with the real one: Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: a possible red / others combination.</i> 3 out of 8 means 3 red in every 8 buttons, so 5 others in every 8. 9 red and 15 others: 9 out of 24 = 3 out of 8 (times 3). <br>Wrong choices: <b>D</b>: Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11) &middot; <b>B</b>: Same mistake, times 4 (12 out of 44) &middot; <b>C</b>: 6 out of 21 is not 3 out of 8",
+  "ref": "Hard &middot; Focus: pick the true sentence &middot; Topic: Finding Ratios given Probability &middot; Built on: What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her result: o on all 4 real tests; x on QR12 #27 (2 out of 7: took 7 as the others)) &middot; Compared with the real one: Same as the real ones (probability to possible counts) and her QR12 #27 miss; 3 out of 8 with buttons this time",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "",
+  "focus": "true",
   "tags": {
-   "A": "Rounded 13 up to 20 (too far): 95 &divide; 20 &times; 106 &asymp; 500",
-   "C": "Rounded 13 down to 10 (too far): 9.5 &times; 106 &asymp; 1,010",
-   "D": "Rounded 95 up and 13 down"
+   "D": "Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)",
+   "B": "Same mistake, times 4 (12 out of 44)",
+   "C": "6 out of 21 is not 3 out of 8"
   }
  },
  {

@@ -481,16 +481,16 @@ add('Hard', 'Comparing Areas', 'true', 'Lower 2 QR #38 (41.1%)', 'x',
     "Kitchen: side 12 (12 &times; 12 = 144), perimeter 48. Hallway: area 8 &times; 18 = 144, perimeter 2 &times; (8 + 18) = 52. Areas equal; the kitchen's perimeter is less.",
     'Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers', free=True)
 
-v = F(95, 13) * 106
-assert 600 < v < 900 and 300 < F(95, 20) * 106 < 600 and 900 < F(95, 10) * 106 < 1200 and F(95, 13 * 106) < 1
-add('Hard', 'Estimating Multiplication & Division', '', 'Lower 6 QR #36 (50.1%)', 'x 4 times (did 13 &times; 152 first; MA5 x3, MA8 #25, retest #6)',
-    'Lily did the problem 95 &divide; 13 &times; 106. Approximately what was her answer?',
-    ['between 300 and 600', 'between 600 and 900', 'between 900 and 1,200', 'between 1,200 and 1,500'], 'between 600 and 900',
-    {'between 300 and 600': 'Rounded 13 up to 20 (too far): 95 &divide; 20 &times; 106 &asymp; 500', 'between 900 and 1,200': 'Rounded 13 down to 10 (too far): 9.5 &times; 106 &asymp; 1,010',
-     'between 1,200 and 1,500': 'Rounded 95 up and 13 down'},
-    'the estimate, LEFT TO RIGHT',
-    'Left to right: 95 &divide; 13 first. 91 &divide; 13 = 7, so 95 &divide; 13 is a little more than 7 (about 7.3). Then 7.3 &times; 106 &asymp; 7 &times; 106 = 742, plus a bit: about 775. Between 600 and 900. (13 &times; 106 first would be wrong: never multiply the last two first.)',
-    'Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)')
+combos = {'3 red and 8 others': (3, 8), '9 red and 15 others': (9, 15), '12 red and 32 others': (12, 32), '6 red and 15 others': (6, 15)}
+assert [k for k, (g, o) in combos.items() if F(g, g + o) == F(3, 8)] == ['9 red and 15 others']
+add('Hard', 'Finding Ratios given Probability', 'true', 'What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%)', 'o on all 4 real tests; x on QR12 #27 (2 out of 7: took 7 as the others)',
+    'A jar holds buttons of four colors: red, white, black, and gold. The probability of choosing a red button is exactly 3 out of 8. Which combination of buttons is possible?',
+    list(combos), '9 red and 15 others',
+    {'3 red and 8 others': 'Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)', '12 red and 32 others': 'Same mistake, times 4 (12 out of 44)',
+     '6 red and 15 others': '6 out of 21 is not 3 out of 8'},
+    'a possible red / others combination',
+    '3 out of 8 means 3 red in every 8 buttons, so 5 others in every 8. 9 red and 15 others: 9 out of 24 = 3 out of 8 (times 3).',
+    'Same as the real ones (probability to possible counts) and her QR12 #27 miss; 3 out of 8 with buttons this time', free=True)
 
 assert 6 ** 2 - 3 ** 2 == 27
 def ring():

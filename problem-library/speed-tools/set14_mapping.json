@@ -329,12 +329,12 @@
   "stop_early": []
  },
  "36": {
-  "topic": "Estimating Multiplication & Division",
+  "topic": "Finding Ratios given Probability",
   "tier": "Hard",
-  "focus": "",
-  "built_on": "Lower 6 QR #36 (50.1%) (her x 4 times (did 13 &times; 152 first; MA5 x3, MA8 #25, retest #6))",
-  "vs_latest": "Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)",
-  "asks": "the estimate, LEFT TO RIGHT",
+  "focus": "true",
+  "built_on": "What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her o on all 4 real tests; x on QR12 #27 (2 out of 7: took 7 as the others))",
+  "vs_latest": "Same as the real ones (probability to possible counts) and her QR12 #27 miss; 3 out of 8 with buttons this time",
+  "asks": "a possible red / others combination",
   "stop_early": []
  },
  "37": {
