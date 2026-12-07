@@ -3025,7 +3025,7 @@
     "Solving Problems with Geometric Formulas",
     "Numerical Patterns"
    ],
-   "answers": "DBBCDCDBBAABAADADCCBADBCDACDABCADBCABC",
+   "answers": "DBBCDCCBBAABAADADCCBADBCDACDABCADBCABD",
    "built_with": "Parent 12/6 after the 12/6 practice test (QR 29/38, ran out of time: #34-38 guessed): real-test mix again (#1-13 easy, #14-26 medium, #27-38 hard) so she practices finishing; focus on long story -> equation/expression/steps and picking the true sentence from wordy choices; every problem built on a real practice-test problem of exactly the same type; parent added mid-build: still cover her weaknesses (mixed-number borrow, decreased-by-X%, composite perimeter, a/b*c estimate, squared units, stop-early, median replace).",
    "tiers": {
     "1": "Easy",
@@ -3145,7 +3145,9 @@
     "35": "What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her o on all 4 real tests; x on QR12 #27 (2 out of 7: took 7 as the others))",
     "36": "Lower 6 QR #36 (50.1%) (her x 4 times (did 13 &times; 152 first; MA5 x3, MA8 #25, retest #6))",
     "37": "12/6 practice test QR #34 (52.3%) (her x (7 s, a guess when time ran out))",
-    "38": "12/6 practice test QR #38 (50%) (her blank (time ran out))"
+    "38": "12/6 practice test QR #38 (50%) (her blank (time ran out))",
+    "6": "Official Lower QR #3 (73.1%) / Lower 1 QR #18 (78.5%) (her o)",
+    "37": "12/6 practice test QR #38 (50%, others 73 s) (her blank (time ran out))"
    },
    "difficulty_vs_original": {
     "1": "Same type as the real one (story that fits a division equation); long story choices",
@@ -3185,7 +3187,9 @@
     "35": "Same as the real ones (probability to possible counts) and her QR12 #27 miss; 3 out of 8 with buttons this time",
     "36": "Same as her Lower 6 #36 miss (a &divide; b &times; c, close bands so rounding 12 to 10 lands in the wrong band)",
     "37": "Same as the real one (ring area); new radii",
-    "38": "Same as the real one (add-the-two-before pattern); different start numbers, asks for the 12th"
+    "38": "Same as the real one (add-the-two-before pattern); different start numbers, asks for the 12th",
+    "6": "Same type as the real ones (word equation: which operation); tip: try numbers",
+    "37": "Same as the real one: the rule is NOT given, 11 terms shown, asks for the 15th, same trap set (12th term, doubled last term, 14th term); new start numbers"
    },
    "choice_tags": {
     "1": {
@@ -3377,10 +3381,20 @@
      "A": "Counted the list wrong: that is the 10th number",
      "B": "Stopped early: that is the 11th number",
      "D": "Went one too far: that is the 13th number"
+    },
+    "6": {
+     "A": "Subtracting takes away ONE team, not all of them",
+     "B": "Multiplying makes the number bigger than the campers",
+     "D": "Uses t to find t"
+    },
+    "37": {
+     "A": "Stopped early: that is only the 12th term",
+     "B": "Wrong rule: doubled the last term (110 &times; 2)",
+     "C": "Stopped one early: that is the 14th term"
     }
    },
    "published_commit": "a38c723d341fbb1fc548032b96841bc940f2f876",
-   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books); #23 (medians table, 0/6 wrong) -> coins fraction after removal (12/6 #29 type); #34 (probability combination, 1/9) -> triangles from one vertex of a 9-sided figure (12/6 #27 type), per parent: cover all 12/6 slow types; #31 L-shape perimeter removed (secure: 6 right in a row incl. QR12 #5 28 s and QR13 #6 35 s, same type) and replaced by the old #23 median-table problem (parent liked it); #36 a/b*c estimate (1 of 8 real tests, she was 3/9 at 97-181 s, not fixable by Thursday) replaced by the probability-combination problem (buttons, 3 out of 8) per parent: 4/4 on real tests, fast, re-checks her QR12 #27 miss"
+   "revised_2026-12-06": "#12 source corrected to What to Expect MA #25 (the real borrow problem); problem text and answers unchanged; #13 choices changed to the real Lower 1 QR #12 2 x 2 build (40/100 or 1/40, then 0.40 or 4.00); new numbers/stories for #20, #21, #22, #25, #31, #34, #35, #36 (they repeated numbers or builds from QR11 #2/#9/#26, QR12 #27, QR13 #6/#21, MA8 #6, MA8 retest #6); #29 rewritten (84 paper cranes): it repeated QR11 #36 (96 library books); #23 (medians table, 0/6 wrong) -> coins fraction after removal (12/6 #29 type); #34 (probability combination, 1/9) -> triangles from one vertex of a 9-sided figure (12/6 #27 type), per parent: cover all 12/6 slow types; #31 L-shape perimeter removed (secure: 6 right in a row incl. QR12 #5 28 s and QR13 #6 35 s, same type) and replaced by the old #23 median-table problem (parent liked it); #36 a/b*c estimate (1 of 8 real tests, she was 3/9 at 97-181 s, not fixable by Thursday) replaced by the probability-combination problem (buttons, 3 out of 8) per parent: 4/4 on real tests, fast, re-checks her QR12 #27 miss; #38 rebuilt to match the real 12/6 #38 exactly (rule NOT stated, 11 terms shown, asks 15th; before it stated the rule) per parent: same hardness as real, not harder (letter rotation moved #7 from D to C)"
   }
  ],
  "rotation_notes": {

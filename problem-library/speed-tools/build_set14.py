@@ -508,16 +508,17 @@ add('Hard', 'Solving Problems with Geometric Formulas', '', '12/6 practice test 
     'Big circle: &pi; &times; 6 &times; 6 = 36&pi;. Small circle: &pi; &times; 3 &times; 3 = 9&pi;. Left: 36&pi; &minus; 9&pi; = 27&pi;.',
     'Same as the real one (ring area); new radii', diagram=ring())
 
-fib = [1, 4]
-while len(fib) < 13: fib.append(fib[-1] + fib[-2])
-assert fib[:6] == [1, 4, 5, 9, 14, 23] and fib[11] == 411 and fib[10] == 254 and fib[9] == 157 and fib[12] == 665
-add('Hard', 'Numerical Patterns', '', '12/6 practice test QR #38 (50%)', 'blank (time ran out)',
-    'In this sequence, each number after the second is the sum of the two numbers just before it. What is the twelfth number in the sequence?<div style="text-align:center;margin:6px 0">1, &nbsp;4, &nbsp;5, &nbsp;9, &nbsp;14, &nbsp;23, &nbsp;37, ...</div>',
-    ['157', '254', '411', '665'], '411',
-    {'157': 'Counted the list wrong: that is the 10th number', '254': 'Stopped early: that is the 11th number', '665': 'Went one too far: that is the 13th number'},
-    'the TWELFTH number',
-    'Keep adding the last two: 1, 4, 5, 9, 14, 23, 37, 60, 97, 157, 254, 411. Count carefully: 411 is the 12th.',
-    'Same as the real one (add-the-two-before pattern); different start numbers, asks for the 12th')
+fib = [0, 2]
+while len(fib) < 15: fib.append(fib[-1] + fib[-2])
+assert fib[:11] == [0, 2, 2, 4, 6, 10, 16, 26, 42, 68, 110] and fib[11] == 178 and fib[13] == 466 and fib[14] == 754 and 2 * fib[10] == 220
+assert 220 not in fib and len(set([178, 220, 466, 754])) == 4
+add('Hard', 'Numerical Patterns', '', '12/6 practice test QR #38 (50%, others 73 s)', 'blank (time ran out)',
+    'What is the fifteenth term of this sequence?<div style="text-align:center;margin:6px 0">0, &nbsp;2, &nbsp;2, &nbsp;4, &nbsp;6, &nbsp;10, &nbsp;16, &nbsp;26, &nbsp;42, &nbsp;68, &nbsp;110, ...</div>',
+    ['178', '220', '466', '754'], '754',
+    {'178': 'Stopped early: that is only the 12th term', '220': 'Wrong rule: doubled the last term (110 &times; 2)', '466': 'Stopped one early: that is the 14th term'},
+    'the FIFTEENTH term',
+    'Find the rule first: each term is the sum of the two terms just before it (0 + 2 = 2, 2 + 2 = 4, 2 + 4 = 6 ...). 11 terms are shown, so keep going 4 more: 12th 68 + 110 = 178, 13th 110 + 178 = 288, 14th 178 + 288 = 466, 15th 288 + 466 = 754. Count the terms on your fingers.',
+    'Same as the real one: the rule is NOT given, 11 terms shown, asks for the 15th, same trap set (12th term, doubled last term, 14th term); new start numbers')
 
 # ------------------------------------------------------------------
 assert len(P) == 38, len(P)

@@ -353,11 +353,11 @@
   "topic": "Numerical Patterns",
   "tier": "Hard",
   "focus": "",
-  "built_on": "12/6 practice test QR #38 (50%) (her blank (time ran out))",
-  "vs_latest": "Same as the real one (add-the-two-before pattern); different start numbers, asks for the 12th",
-  "asks": "the TWELFTH number",
+  "built_on": "12/6 practice test QR #38 (50%, others 73 s) (her blank (time ran out))",
+  "vs_latest": "Same as the real one: the rule is NOT given, 11 terms shown, asks for the 15th, same trap set (12th term, doubled last term, 14th term); new start numbers",
+  "asks": "the FIFTEENTH term",
   "stop_early": [
-   "B"
+   "A"
   ]
  }
 }

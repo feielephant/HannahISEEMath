@@ -149,22 +149,22 @@
   "topic": "Interpreting Linear Equations from Word Problems",
   "q": "A camp director is putting all of the campers into teams. She knows how many campers there are, and she knows how many campers will be on each team. How would she figure out how many teams (<i>t</i>) to make?",
   "choices": {
-   "A": "<i>t</i> = the number of teams + the number of campers on each team",
-   "B": "<i>t</i> = the number of campers &minus; the number of campers on each team",
-   "C": "<i>t</i> = the number of campers &times; the number of campers on each team",
-   "D": "<i>t</i> = the number of campers &divide; the number of campers on each team"
+   "A": "<i>t</i> = the number of campers &minus; the number of campers on each team",
+   "B": "<i>t</i> = the number of campers &times; the number of campers on each team",
+   "C": "<i>t</i> = the number of campers &divide; the number of campers on each team",
+   "D": "<i>t</i> = the number of teams + the number of campers on each team"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the number of TEAMS.</i> Try numbers: 40 campers, 8 on each team. 40 &divide; 8 = 5 teams. So t = campers &divide; campers on each team. <br>Wrong choices: <b>B</b>: Subtracting takes away ONE team, not all of them &middot; <b>C</b>: Multiplying makes the number bigger than the campers &middot; <b>A</b>: Uses t to find t",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the number of TEAMS.</i> Try numbers: 40 campers, 8 on each team. 40 &divide; 8 = 5 teams. So t = campers &divide; campers on each team. <br>Wrong choices: <b>A</b>: Subtracting takes away ONE team, not all of them &middot; <b>B</b>: Multiplying makes the number bigger than the campers &middot; <b>D</b>: Uses t to find t",
   "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Interpreting Linear Equations from Word Problems &middot; Built on: Official Lower QR #3 (73.1%) / Lower 1 QR #18 (78.5%) (her result: o) &middot; Compared with the real one: Same type as the real ones (word equation: which operation); tip: try numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "B": "Subtracting takes away ONE team, not all of them",
-   "C": "Multiplying makes the number bigger than the campers",
-   "A": "Uses t to find t"
+   "A": "Subtracting takes away ONE team, not all of them",
+   "B": "Multiplying makes the number bigger than the campers",
+   "D": "Uses t to find t"
   }
  },
  {
@@ -891,24 +891,24 @@
   "n": 38,
   "tier": "Hard",
   "topic": "Numerical Patterns",
-  "q": "In this sequence, each number after the second is the sum of the two numbers just before it. What is the twelfth number in the sequence?<div style=\"text-align:center;margin:6px 0\">1, &nbsp;4, &nbsp;5, &nbsp;9, &nbsp;14, &nbsp;23, &nbsp;37, ...</div>",
+  "q": "What is the fifteenth term of this sequence?<div style=\"text-align:center;margin:6px 0\">0, &nbsp;2, &nbsp;2, &nbsp;4, &nbsp;6, &nbsp;10, &nbsp;16, &nbsp;26, &nbsp;42, &nbsp;68, &nbsp;110, ...</div>",
   "choices": {
-   "A": "157",
-   "B": "254",
-   "C": "411",
-   "D": "665"
+   "A": "178",
+   "B": "220",
+   "C": "466",
+   "D": "754"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the TWELFTH number.</i> Keep adding the last two: 1, 4, 5, 9, 14, 23, 37, 60, 97, 157, 254, 411. Count carefully: 411 is the 12th. <br>Wrong choices: <b>A</b>: Counted the list wrong: that is the 10th number &middot; <b>B</b>: Stopped early: that is the 11th number &middot; <b>D</b>: Went one too far: that is the 13th number",
-  "ref": "Hard &middot; Real-test mix &middot; Topic: Numerical Patterns &middot; Built on: 12/6 practice test QR #38 (50%) (her result: blank (time ran out)) &middot; Compared with the real one: Same as the real one (add-the-two-before pattern); different start numbers, asks for the 12th",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the FIFTEENTH term.</i> Find the rule first: each term is the sum of the two terms just before it (0 + 2 = 2, 2 + 2 = 4, 2 + 4 = 6 ...). 11 terms are shown, so keep going 4 more: 12th 68 + 110 = 178, 13th 110 + 178 = 288, 14th 178 + 288 = 466, 15th 288 + 466 = 754. Count the terms on your fingers. <br>Wrong choices: <b>A</b>: Stopped early: that is only the 12th term &middot; <b>B</b>: Wrong rule: doubled the last term (110 &times; 2) &middot; <b>C</b>: Stopped one early: that is the 14th term",
+  "ref": "Hard &middot; Real-test mix &middot; Topic: Numerical Patterns &middot; Built on: 12/6 practice test QR #38 (50%, others 73 s) (her result: blank (time ran out)) &middot; Compared with the real one: Same as the real one: the rule is NOT given, 11 terms shown, asks for the 15th, same trap set (12th term, doubled last term, 14th term); new start numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "",
   "tags": {
-   "A": "Counted the list wrong: that is the 10th number",
-   "B": "Stopped early: that is the 11th number",
-   "D": "Went one too far: that is the 13th number"
+   "A": "Stopped early: that is only the 12th term",
+   "B": "Wrong rule: doubled the last term (110 &times; 2)",
+   "C": "Stopped one early: that is the 14th term"
   }
  }
 ]
