@@ -578,25 +578,25 @@
  {
   "n": 25,
   "tier": "Medium",
-  "topic": "Identifying Correct Conclusions from Bar Graph Data Table",
-  "q": "Four students recorded how many minutes they spent drawing one afternoon, as shown in the graph. Based on this graph, which conclusion is true?",
+  "topic": "Identifying Points on a Coordinate Plane",
+  "q": "On a coordinate plane, which point is 7 units to the right of the point (&minus;5, &minus;3)?",
   "choices": {
-   "A": "The mean is between 21 and 23 minutes.",
-   "B": "Gus spent more minutes drawing than Eli.",
-   "C": "The range is greater than the number of minutes Eli spent drawing.",
-   "D": "Hal spent the same number of minutes as Gus and Eli combined."
+   "A": "(&minus;12, &minus;3)",
+   "B": "(&minus;5, &minus;10)",
+   "C": "(&minus;5, 4)",
+   "D": "(2, &minus;3)"
   },
   "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the TRUE conclusion.</i> Read the bars: Eli 16, Fay 24, Gus 12, Hal 28. Mean 80 &divide; 4 = 20. Range 28 &minus; 12 = 16. Gus + Eli = 12 + 16 = 28 = Hal: true. <br>Wrong choices: <b>A</b>: The mean is 80 &divide; 4 = 20 &middot; <b>B</b>: Misread the bars (12 vs 16) &middot; <b>C</b>: The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater",
-  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Identifying Correct Conclusions from Bar Graph Data Table &middot; Built on: What to Expect QR #29 (57.4%) / Lower 1 QR #5 (her result: o) &middot; Compared with the real one: Same build as the real What to Expect #29 (a mean range, a comparison, range vs one person, a \"combined\" statement)",
-  "diagram": "<svg viewBox=\"0 0 370 230\" width=\"370\" height=\"230\" role=\"img\"><line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"42\" y=\"205\" font-size=\"12\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">0</text><line x1=\"50\" y1=\"170\" x2=\"350\" y2=\"170\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"42\" y=\"175\" font-size=\"12\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">5</text><line x1=\"50\" y1=\"140\" x2=\"350\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"42\" y=\"145\" font-size=\"12\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">10</text><line x1=\"50\" y1=\"110\" x2=\"350\" y2=\"110\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"42\" y=\"115\" font-size=\"12\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">15</text><line x1=\"50\" y1=\"80\" x2=\"350\" y2=\"80\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"42\" y=\"85\" font-size=\"12\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">20</text><line x1=\"50\" y1=\"50\" x2=\"350\" y2=\"50\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"42\" y=\"55\" font-size=\"12\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">25</text><line x1=\"50\" y1=\"20\" x2=\"350\" y2=\"20\" stroke=\"currentColor\" stroke-opacity=\"0.25\"/><text x=\"42\" y=\"25\" font-size=\"12\" text-anchor=\"end\" font-weight=\"normal\" fill=\"currentColor\">30</text><rect x=\"70\" y=\"104\" width=\"44\" height=\"96\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><text x=\"92\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Eli</text><rect x=\"142\" y=\"56\" width=\"44\" height=\"144\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><text x=\"164\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Fay</text><rect x=\"214\" y=\"128\" width=\"44\" height=\"72\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><text x=\"236\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Gus</text><rect x=\"286\" y=\"32\" width=\"44\" height=\"168\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\"/><text x=\"308\" y=\"218\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Hal</text><line x1=\"50\" y1=\"200\" x2=\"350\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"-4\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"200\" y=\"14\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">MINUTES SPENT DRAWING</text><text x=\"14\" y=\"110\" font-size=\"12\" fill=\"currentColor\" transform=\"rotate(-90 14 110)\" text-anchor=\"middle\">Minutes</text></svg>",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the point to the RIGHT.</i> Right or left changes ONLY the first number (x). Up or down changes only the second number (y).<br>Right means add: &minus;5 + 7 = 2.<br>The second number stays &minus;3. Answer: (2, &minus;3). <br>Wrong choices: <b>C</b>: Moved UP: changed the second number (her 12/6 mistake) &middot; <b>A</b>: Moved LEFT: subtracted 7 from the first number &middot; <b>B</b>: Moved DOWN: subtracted 7 from the second number",
+  "ref": "Medium &middot; Real-test mix &middot; Topic: Identifying Points on a Coordinate Plane &middot; Built on: 12/6 practice test MA #17 (53.4%, others 70 s) (her result: x (picked the point 6 units UP, 79 s)) &middot; Compared with the real one: Same as the real one (move a point left/right, same 3 traps: up, left, down); new point and distance",
+  "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "true",
+  "focus": "",
   "tags": {
-   "A": "The mean is 80 &divide; 4 = 20",
-   "B": "Misread the bars (12 vs 16)",
-   "C": "The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater"
+   "C": "Moved UP: changed the second number (her 12/6 mistake)",
+   "A": "Moved LEFT: subtracted 7 from the first number",
+   "B": "Moved DOWN: subtracted 7 from the second number"
   }
  },
  {
@@ -842,25 +842,25 @@
  {
   "n": 36,
   "tier": "Hard",
-  "topic": "Finding Ratios given Probability",
-  "q": "A jar holds buttons of four colors: red, white, black, and gold. The probability of choosing a red button is exactly 3 out of 8. Which combination of buttons is possible?",
+  "topic": "Word Problems with Ratios",
+  "q": "The scale on a map shows that 1.2 centimeters (cm) represents 15 kilometers (km). How many cm on the map would represent 33 km?",
   "choices": {
-   "A": "9 red and 15 others",
-   "B": "12 red and 32 others",
-   "C": "6 red and 15 others",
-   "D": "3 red and 8 others"
+   "A": "2.20",
+   "B": "2.40",
+   "C": "2.64",
+   "D": "3.00"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: a possible red / others combination.</i> 3 out of 8 means 3 red in every 8 buttons, so 5 others in every 8. 9 red and 15 others: 9 out of 24 = 3 out of 8 (times 3). <br>Wrong choices: <b>D</b>: Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11) &middot; <b>B</b>: Same mistake, times 4 (12 out of 44) &middot; <b>C</b>: 6 out of 21 is not 3 out of 8",
-  "ref": "Hard &middot; Focus: pick the true sentence &middot; Topic: Finding Ratios given Probability &middot; Built on: What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her result: o on all 4 real tests; x on QR12 #27 (2 out of 7: took 7 as the others)) &middot; Compared with the real one: Same as the real ones (probability to possible counts) and her QR12 #27 miss; 3 out of 8 with buttons this time",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: cm on the MAP for 33 km.</i> Blocks: 1.2 cm : 15 km = 0.4 cm : 5 km. But 33 is NOT a multiple of 5, so the block does not reach 33.<br>Go down to 1 km instead: 1.2 &divide; 15 = 0.08 cm for each km.<br>0.08 &times; 33 = 2.64 cm.<br>Check: 30 km would be 6 blocks = 2.4 cm, and 33 km is a little more, so 2.64 makes sense. <br>Wrong choices: <b>A</b>: Stopped early: 33 &divide; 15 = 2.2 is only how many times bigger &middot; <b>B</b>: Rounded 33 km to 30 km so the 0.4 cm : 5 km block works &middot; <b>D</b>: Rounded the factor up to 2.5: 1.2 &times; 2.5",
+  "ref": "Hard &middot; Real-test mix &middot; Topic: Word Problems with Ratios &middot; Built on: 12/6 practice test QR #35 (50%, others 48 s) / 12/6 MA #26 (her result: QR #35 right only by a 6 s guess; MA #26 x (180 cm); Elevate proportion sets: misses only when the target is not a multiple of the block) &middot; Compared with the real one: Same as the real QR #35 (decimal map scale, the new distance is NOT a whole-number multiple); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "true",
+  "focus": "",
   "tags": {
-   "D": "Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)",
-   "B": "Same mistake, times 4 (12 out of 44)",
-   "C": "6 out of 21 is not 3 out of 8"
+   "A": "Stopped early: 33 &divide; 15 = 2.2 is only how many times bigger",
+   "B": "Rounded 33 km to 30 km so the 0.4 cm : 5 km block works",
+   "D": "Rounded the factor up to 2.5: 1.2 &times; 2.5"
   }
  },
  {

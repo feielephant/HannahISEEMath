@@ -330,30 +330,17 @@ add('Medium', 'Shape Construction & Symmetry in 2-D Figures', 'true', '12/6 prac
     'Figure B is a mirror image of A, so there must be a flip (a turn or slide alone cannot make a mirror image). Flip A over the dashed line: the long top bar now points left. Turn that a quarter turn clockwise (like a clock hand from 9 to 12): the long bar now points up on the right, exactly like Figure B. Turning counterclockwise instead would point it down.',
     'Same type as the real ones (flip and turn, wordy choices); the turn is clockwise this time', diagram=transf(), free=True)
 
-mins = {'Eli': 16, 'Fay': 24, 'Gus': 12, 'Hal': 28}
-mean = F(sum(mins.values()), 4)
-assert mean == 20 and not (21 <= mean <= 23) and mins['Gus'] < mins['Eli'] and (max(mins.values()) - min(mins.values())) == mins['Eli'] and mins['Hal'] == mins['Gus'] + mins['Eli']
-def bars():
-    b = ''
-    x0, y0, h = 50, 200, 6
-    for v in range(0, 35, 5):
-        y = y0 - v * h
-        b += f'<line x1="{x0}" y1="{y}" x2="{x0 + 300}" y2="{y}" stroke="currentColor" stroke-opacity="0.25"/>' + txt(x0 - 8, y + 5, str(v), 12, 'end')
-    for i, (k, v) in enumerate(mins.items()):
-        x = x0 + 20 + i * 72
-        b += f'<rect x="{x}" y="{y0 - v*h}" width="44" height="{v*h}" fill="currentColor" fill-opacity="0.35" stroke="currentColor"/>' + txt(x + 22, y0 + 18, k, 13)
-    b += f'<line x1="{x0}" y1="{y0}" x2="{x0+300}" y2="{y0}" stroke="currentColor" stroke-width="2"/><line x1="{x0}" y1="{y0}" x2="{x0}" y2="{y0-34*h}" stroke="currentColor" stroke-width="2"/>'
-    b += txt(200, 14, 'MINUTES SPENT DRAWING', 13, weight='bold') + f'<text x="14" y="110" font-size="12" fill="currentColor" transform="rotate(-90 14 110)" text-anchor="middle">Minutes</text>'
-    return svg(370, 230, b)
-add('Medium', 'Identifying Correct Conclusions from Bar Graph Data Table', 'true', 'What to Expect QR #29 (57.4%) / Lower 1 QR #5', 'o',
-    'Four students recorded how many minutes they spent drawing one afternoon, as shown in the graph. Based on this graph, which conclusion is true?',
-    ['The mean is between 21 and 23 minutes.', 'Gus spent more minutes drawing than Eli.', 'The range is greater than the number of minutes Eli spent drawing.', 'Hal spent the same number of minutes as Gus and Eli combined.'],
-    'Hal spent the same number of minutes as Gus and Eli combined.',
-    {'The mean is between 21 and 23 minutes.': 'The mean is 80 &divide; 4 = 20', 'Gus spent more minutes drawing than Eli.': 'Misread the bars (12 vs 16)',
-     'The range is greater than the number of minutes Eli spent drawing.': "The range (28 &minus; 12 = 16) is EQUAL to Eli's 16, not greater"},
-    'the TRUE conclusion',
-    'Read the bars: Eli 16, Fay 24, Gus 12, Hal 28. Mean 80 &divide; 4 = 20. Range 28 &minus; 12 = 16. Gus + Eli = 12 + 16 = 28 = Hal: true.',
-    'Same build as the real What to Expect #29 (a mean range, a comparison, range vs one person, a "combined" statement)', diagram=bars(), free=True)
+pt = (-5, -3)
+right7, left7, up7, down7 = (pt[0] + 7, pt[1]), (pt[0] - 7, pt[1]), (pt[0], pt[1] + 7), (pt[0], pt[1] - 7)
+assert right7 == (2, -3) and len({right7, left7, up7, down7}) == 4
+pf = lambda p: '(' + ', '.join(('&minus;' + str(-v)) if v < 0 else str(v) for v in p) + ')'
+add('Medium', 'Identifying Points on a Coordinate Plane', '', '12/6 practice test MA #17 (53.4%, others 70 s)', 'x (picked the point 6 units UP, 79 s)',
+    'On a coordinate plane, which point is 7 units to the right of the point ' + pf(pt) + '?',
+    [pf(left7), pf(down7), pf(up7), pf(right7)], pf(right7),
+    {pf(up7): 'Moved UP: changed the second number (her 12/6 mistake)', pf(left7): 'Moved LEFT: subtracted 7 from the first number', pf(down7): 'Moved DOWN: subtracted 7 from the second number'},
+    'the point to the RIGHT',
+    'Right or left changes ONLY the first number (x). Up or down changes only the second number (y).<br>Right means add: &minus;5 + 7 = 2.<br>The second number stays &minus;3. Answer: (2, &minus;3).',
+    'Same as the real one (move a point left/right, same 3 traps: up, left, down); new point and distance', free=True)
 
 assert 2400 + 3150 + 1800 == 7350 and 9000 - 7350 == 1650
 add('Medium', 'Solving for Remaining Value, given Total & All Other Values', 'story', 'Lower 2 QR #11 (88.9%)', 'o',
@@ -481,16 +468,15 @@ add('Hard', 'Comparing Areas', 'true', 'Lower 2 QR #38 (41.1%)', 'x',
     "Kitchen: side 12 (12 &times; 12 = 144), perimeter 48. Hallway: area 8 &times; 18 = 144, perimeter 2 &times; (8 + 18) = 52. Areas equal; the kitchen's perimeter is less.",
     'Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers', free=True)
 
-combos = {'3 red and 8 others': (3, 8), '9 red and 15 others': (9, 15), '12 red and 32 others': (12, 32), '6 red and 15 others': (6, 15)}
-assert [k for k, (g, o) in combos.items() if F(g, g + o) == F(3, 8)] == ['9 red and 15 others']
-add('Hard', 'Finding Ratios given Probability', 'true', 'What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%)', 'o on all 4 real tests; x on QR12 #27 (2 out of 7: took 7 as the others)',
-    'A jar holds buttons of four colors: red, white, black, and gold. The probability of choosing a red button is exactly 3 out of 8. Which combination of buttons is possible?',
-    list(combos), '9 red and 15 others',
-    {'3 red and 8 others': 'Used 8 as the OTHERS; 8 must be the TOTAL (3 + 8 = 11)', '12 red and 32 others': 'Same mistake, times 4 (12 out of 44)',
-     '6 red and 15 others': '6 out of 21 is not 3 out of 8'},
-    'a possible red / others combination',
-    '3 out of 8 means 3 red in every 8 buttons, so 5 others in every 8. 9 red and 15 others: 9 out of 24 = 3 out of 8 (times 3).',
-    'Same as the real ones (probability to possible counts) and her QR12 #27 miss; 3 out of 8 with buttons this time', free=True)
+assert F(12, 10) / 15 == F(8, 100) and F(8, 100) * 33 == F(264, 100) and 33 % 5 != 0 and F(4, 10) * 6 == F(24, 10)
+add('Hard', 'Word Problems with Ratios', '', '12/6 practice test QR #35 (50%, others 48 s) / 12/6 MA #26', 'QR #35 right only by a 6 s guess; MA #26 x (180 cm); Elevate proportion sets: misses only when the target is not a multiple of the block',
+    'The scale on a map shows that 1.2 centimeters (cm) represents 15 kilometers (km). How many cm on the map would represent 33 km?',
+    ['2.20', '2.40', '2.64', '3.00'], '2.64',
+    {'2.20': 'Stopped early: 33 &divide; 15 = 2.2 is only how many times bigger', '2.40': 'Rounded 33 km to 30 km so the 0.4 cm : 5 km block works',
+     '3.00': 'Rounded the factor up to 2.5: 1.2 &times; 2.5'},
+    'cm on the MAP for 33 km',
+    'Blocks: 1.2 cm : 15 km = 0.4 cm : 5 km. But 33 is NOT a multiple of 5, so the block does not reach 33.<br>Go down to 1 km instead: 1.2 &divide; 15 = 0.08 cm for each km.<br>0.08 &times; 33 = 2.64 cm.<br>Check: 30 km would be 6 blocks = 2.4 cm, and 33 km is a little more, so 2.64 makes sense.',
+    'Same as the real QR #35 (decimal map scale, the new distance is NOT a whole-number multiple); new numbers', free=True)
 
 assert 6 ** 2 - 3 ** 2 == 27
 def ring():

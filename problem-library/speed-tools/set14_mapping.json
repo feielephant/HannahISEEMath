@@ -226,12 +226,12 @@
   "stop_early": []
  },
  "25": {
-  "topic": "Identifying Correct Conclusions from Bar Graph Data Table",
+  "topic": "Identifying Points on a Coordinate Plane",
   "tier": "Medium",
-  "focus": "true",
-  "built_on": "What to Expect QR #29 (57.4%) / Lower 1 QR #5 (her o)",
-  "vs_latest": "Same build as the real What to Expect #29 (a mean range, a comparison, range vs one person, a \"combined\" statement)",
-  "asks": "the TRUE conclusion",
+  "focus": "",
+  "built_on": "12/6 practice test MA #17 (53.4%, others 70 s) (her x (picked the point 6 units UP, 79 s))",
+  "vs_latest": "Same as the real one (move a point left/right, same 3 traps: up, left, down); new point and distance",
+  "asks": "the point to the RIGHT",
   "stop_early": []
  },
  "26": {
@@ -329,13 +329,15 @@
   "stop_early": []
  },
  "36": {
-  "topic": "Finding Ratios given Probability",
+  "topic": "Word Problems with Ratios",
   "tier": "Hard",
-  "focus": "true",
-  "built_on": "What to Expect QR #32 (25.4%) / 12/6 practice test QR #30 (49.5%) (her o on all 4 real tests; x on QR12 #27 (2 out of 7: took 7 as the others))",
-  "vs_latest": "Same as the real ones (probability to possible counts) and her QR12 #27 miss; 3 out of 8 with buttons this time",
-  "asks": "a possible red / others combination",
-  "stop_early": []
+  "focus": "",
+  "built_on": "12/6 practice test QR #35 (50%, others 48 s) / 12/6 MA #26 (her QR #35 right only by a 6 s guess; MA #26 x (180 cm); Elevate proportion sets: misses only when the target is not a multiple of the block)",
+  "vs_latest": "Same as the real QR #35 (decimal map scale, the new distance is NOT a whole-number multiple); new numbers",
+  "asks": "cm on the MAP for 33 km",
+  "stop_early": [
+   "A"
+  ]
  },
  "37": {
   "topic": "Solving Problems with Geometric Formulas",
