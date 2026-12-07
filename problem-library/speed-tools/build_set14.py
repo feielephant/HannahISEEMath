@@ -378,14 +378,16 @@ add('Medium', 'Solving for Remaining Value, given Total & All Other Values', 'st
     diagram=table(['Week', 'Cans collected'], [[1, '2,400'], [2, '3,150'], [3, '1,800']], 'FOOD DRIVE'))
 
 # =============================== HARD THIRD (#27-38) ===============================
-add('Hard', 'Algebraic Equations with Symbol Variables', 'story', 'Lower 1 QR #33 (54.4%)', 'x',
-    f'A baker made {SQ} trays of muffins and {CI} trays of rolls on Saturday. Each tray holds {TR} pieces. Which expression represents the total number of pieces the baker made?',
-    [f'({SQ} + {CI}) &divide; {TR}', f'({SQ} + {CI}) + {TR}', f'({SQ} + {CI}) &times; {TR}', f'({SQ} &times; {CI}) + {TR}'], f'({SQ} + {CI}) &times; {TR}',
-    {f'({SQ} + {CI}) &divide; {TR}': 'Each tray HOLDS that many: multiply, not divide', f'({SQ} + {CI}) + {TR}': 'Added the pieces per tray once',
-     f'({SQ} &times; {CI}) + {TR}': 'Multiplied the two kinds of trays'},
-    'total pieces',
-    f'All the trays: {SQ} + {CI}. Each tray holds {TR}, so multiply: ({SQ} + {CI}) &times; {TR}. Try numbers: 2 + 3 = 5 trays of 10 = 50 pieces.',
-    'Same as her Lower 1 #33 miss (symbol story to expression)')
+v = F(13, 10) * F(7, 10)
+assert v == F(91, 100) and 1 - v == F(9, 100)
+add('Hard', 'Percent Increase Decrease basic', 'true', 'Lower 4 QR #38 (40.6%)', 'x on Lower 4 #38; "decreased by X%" also missed on QR8 and MA3',
+    'The price of a bike is increased by 30% followed by a 30% decrease. What is the percent increase or percent decrease of the price?',
+    ['percent decrease by 30%', 'percent decrease by 9%', 'percent increase by 9%', 'percent increase by 30%'], 'percent decrease by 9%',
+    {'percent decrease by 30%': 'Only looked at the last change', 'percent increase by 9%': 'Right size, wrong direction',
+     'percent increase by 30%': 'Only looked at the first change'},
+    'the overall percent change',
+    'Try a price of $100.<br>Increased by 30%: 100 + 30 = $130.<br>Decreased by 30% OF 130: 30% of 130 = 39, so 130 &minus; 39 = $91.<br>$100 became $91: a 9% decrease. (The 30% decrease is 30% of the NEW price, not 30 dollars.)',
+    'Same as the real Lower 4 #38 (up X% then down X%, same 4-choice build); 30% instead of 20%', free=True)
 
 side_in = 12 // 4 * 3 * 12
 assert side_in == 108 and side_in ** 2 == 11664 and 9 * 36 == 324 and 9 * 144 == 1296 and 9 * 576 == 5184
@@ -479,17 +481,15 @@ add('Hard', 'Number of Unique Paths Diagonals', '', '12/6 practice test QR #27 (
     'From X you can draw segments to every vertex except X and its two neighbors: 9 &minus; 3 = 6 segments. 6 segments split the shape into 7 triangles. Rule: triangles = sides &minus; 2 = 7.',
     'Same as 12/6 #27 (decagon, 8) and our QR13 #37 (octagon, 6); 9 sides this time', diagram=nonagon())
 
-assert 12 * 12 == 144 == 8 * 18 and 4 * 12 == 48 < 2 * (8 + 18) == 52
-add('Hard', 'Comparing Areas', 'true', 'Lower 2 QR #38 (41.1%)', 'x',
-    'The floor of a kitchen is a square with an area of 144 square feet. The floor of a hallway is a rectangle 8 feet wide and 18 feet long. Which statement correctly compares the two floors?',
-    ['The area of the kitchen floor is greater than the area of the hallway floor.', 'The perimeter of the kitchen floor is less than the perimeter of the hallway floor.',
-     'The perimeter of the kitchen floor is equal to the perimeter of the hallway floor.', 'The area of the kitchen floor is less than the area of the hallway floor.'],
-    'The perimeter of the kitchen floor is less than the perimeter of the hallway floor.',
-    {'The area of the kitchen floor is greater than the area of the hallway floor.': 'Both areas are 144', 'The perimeter of the kitchen floor is equal to the perimeter of the hallway floor.': 'Same area does not mean same perimeter',
-     'The area of the kitchen floor is less than the area of the hallway floor.': 'Both areas are 144'},
-    'the TRUE comparison',
-    "Kitchen: side 12 (12 &times; 12 = 144), perimeter 48. Hallway: area 8 &times; 18 = 144, perimeter 2 &times; (8 + 18) = 52. Areas equal; the kitchen's perimeter is less.",
-    'Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers', free=True)
+assert F(33, 4) - F(31, 8) == F(35, 8)
+add('Hard', 'Adding and Subtracting Fractions', 'story', 'What to Expect MA #25 (62.0%, hard third; Terry: 5 5/8 &minus; 3 3/4, must borrow)', 'o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10',
+    'Ivy had 8 ' + frac(1, 4) + ' yards of fabric. She used 3 ' + frac(7, 8) + ' yards of the fabric to make a costume. How many yards does she have left?',
+    ['4 ' + frac(3, 8), '4 ' + frac(5, 8), '5 ' + frac(3, 8), '5 ' + frac(5, 8)], '4 ' + frac(3, 8),
+    {'4 ' + frac(5, 8): 'Borrowed 1 but then subtracted the small fraction from the big one (7/8 &minus; 2/8)', '5 ' + frac(5, 8): 'Did not borrow: 8 &minus; 3 and 7/8 &minus; 2/8 (backward)',
+     '5 ' + frac(3, 8): 'Borrowed for the fraction but did not take 1 from the 8'},
+    'yards LEFT',
+    '8 1/4 = 8 2/8.<br>2/8 is less than 7/8, so borrow 1 whole = 8/8: 7 10/8.<br>7 10/8 &minus; 3 7/8 = 4 3/8.',
+    'Same as the real What to Expect MA #25 (a length minus a length used, fourths and eighths, must borrow); new numbers', free=True)
 
 assert F(12, 10) / 15 == F(8, 100) and F(8, 100) * 33 == F(264, 100) and 33 % 5 != 0 and F(4, 10) * 6 == F(24, 10)
 add('Hard', 'Word Problems with Ratios', '', '12/6 practice test QR #35 (50%, others 48 s) / 12/6 MA #26', 'QR #35 right only by a 6 s guess; MA #26 x (180 cm); Elevate proportion sets: misses only when the target is not a multiple of the block',

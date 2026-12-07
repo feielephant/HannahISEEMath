@@ -240,12 +240,12 @@
   "stop_early": []
  },
  "27": {
-  "topic": "Algebraic Equations with Symbol Variables",
+  "topic": "Percent Increase Decrease basic",
   "tier": "Hard",
-  "focus": "story",
-  "built_on": "Lower 1 QR #33 (54.4%) (her x)",
-  "vs_latest": "Same as her Lower 1 #33 miss (symbol story to expression)",
-  "asks": "total pieces",
+  "focus": "true",
+  "built_on": "Lower 4 QR #38 (40.6%) (her x on Lower 4 #38; \"decreased by X%\" also missed on QR8 and MA3)",
+  "vs_latest": "Same as the real Lower 4 #38 (up X% then down X%, same 4-choice build); 30% instead of 20%",
+  "asks": "the overall percent change",
   "stop_early": []
  },
  "28": {
@@ -314,12 +314,12 @@
   "stop_early": []
  },
  "35": {
-  "topic": "Comparing Areas",
+  "topic": "Adding and Subtracting Fractions",
   "tier": "Hard",
-  "focus": "true",
-  "built_on": "Lower 2 QR #38 (41.1%) (her x)",
-  "vs_latest": "Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers",
-  "asks": "the TRUE comparison",
+  "focus": "story",
+  "built_on": "What to Expect MA #25 (62.0%, hard third; Terry: 5 5/8 &minus; 3 3/4, must borrow) (her o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10)",
+  "vs_latest": "Same as the real What to Expect MA #25 (a length minus a length used, fourths and eighths, must borrow); new numbers",
+  "asks": "yards LEFT",
   "stop_early": []
  },
  "36": {

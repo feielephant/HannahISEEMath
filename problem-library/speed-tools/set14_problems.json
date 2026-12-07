@@ -389,22 +389,22 @@
   "topic": "Percent Word Problems",
   "q": "The cost of a lamp is 40% of the cost of a sofa. The cost of a rug is 20% of the cost of the same sofa. Which of the following statements is true?",
   "choices": {
-   "A": "The cost of the rug is half the cost of the lamp.",
-   "B": "The cost of the lamp is half the cost of the rug.",
-   "C": "The cost of the sofa is twice the cost of the rug.",
-   "D": "The cost of the lamp is twice the cost of the sofa."
+   "A": "The cost of the sofa is twice the cost of the rug.",
+   "B": "The cost of the lamp is twice the cost of the sofa.",
+   "C": "The cost of the rug is half the cost of the lamp.",
+   "D": "The cost of the lamp is half the cost of the rug."
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the TRUE statement.</i> Make up a price: sofa = $100. Lamp = 40% = $40. Rug = 20% = $20. $20 is half of $40, so the rug is half the lamp. (The sofa is 5 times the rug.) <br>Wrong choices: <b>B</b>: Right numbers, items swapped &middot; <b>C</b>: Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice &middot; <b>D</b>: The lamp is only 40% of the sofa",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the TRUE statement.</i> Make up a price: sofa = $100. Lamp = 40% = $40. Rug = 20% = $20. $20 is half of $40, so the rug is half the lamp. (The sofa is 5 times the rug.) <br>Wrong choices: <b>D</b>: Right numbers, items swapped &middot; <b>A</b>: Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice &middot; <b>B</b>: The lamp is only 40% of the sofa",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Percent Word Problems &middot; Built on: 12/6 practice test QR #19 (81.1%) (her result: x (picked \"the jacket is twice the hat\")) &middot; Compared with the real one: Same as her 12/6 #19 miss (two percents of the same whole, wordy choices); tip: pick $100",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "B": "Right numbers, items swapped",
-   "C": "Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice",
-   "D": "The lamp is only 40% of the sofa"
+   "D": "Right numbers, items swapped",
+   "A": "Her 12/6 pick type: the sofa is 5 times the rug (100% vs 20%), not twice",
+   "B": "The lamp is only 40% of the sofa"
   }
  },
  {
@@ -437,22 +437,22 @@
   "topic": "Interpreting Linear Equations from Word Problems",
   "q": "Coach Rivera wants to have 3 water bottles for each player on her team. Water bottles come in packs of 6. How can Coach Rivera figure out how many packs of water bottles to buy?",
   "choices": {
-   "A": "multiply 3 by 6, then divide by the number of players",
-   "B": "divide 6 by 3, then multiply by the number of players",
-   "C": "multiply the number of players by 6, then divide by 3",
-   "D": "multiply the number of players by 3, then divide by 6"
+   "A": "multiply the number of players by 3, then divide by 6",
+   "B": "multiply 3 by 6, then divide by the number of players",
+   "C": "divide 6 by 3, then multiply by the number of players",
+   "D": "multiply the number of players by 6, then divide by 3"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the STEPS to get the number of packs.</i> Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6. <br>Wrong choices: <b>A</b>: Multiplied the two given numbers first &middot; <b>B</b>: Her 12/6 #21 pick type: split the pack by bottles per player &middot; <b>C</b>: Swapped the 3 and the 6",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the STEPS to get the number of packs.</i> Try numbers: 10 players. Bottles needed: 10 &times; 3 = 30. Packs: 30 &divide; 6 = 5. So: players &times; 3, then &divide; 6. <br>Wrong choices: <b>B</b>: Multiplied the two given numbers first &middot; <b>C</b>: Her 12/6 #21 pick type: split the pack by bottles per player &middot; <b>D</b>: Swapped the 3 and the 6",
   "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Interpreting Linear Equations from Word Problems &middot; Built on: 12/6 practice test QR #21 (72.7%) / Lower 4 QR #33 / Official QR #35 (her result: x on 12/6 #21 (120 s first pass, picked \"divide 8 by 2, then multiply\")) &middot; Compared with the real one: Same as her 12/6 #21 miss (which steps find how many to buy); tip: try a number of players",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "A": "Multiplied the two given numbers first",
-   "B": "Her 12/6 #21 pick type: split the pack by bottles per player",
-   "C": "Swapped the 3 and the 6"
+   "B": "Multiplied the two given numbers first",
+   "C": "Her 12/6 #21 pick type: split the pack by bottles per player",
+   "D": "Swapped the 3 and the 6"
   }
  },
  {
@@ -485,22 +485,22 @@
   "topic": "English Unit Conversions",
   "q": "A spool has 12 yards of wire. There are 3 feet in 1 yard. Omar needs 40 feet of wire for a science project. Which statement best explains how Omar can tell if he has enough wire?",
   "choices": {
-   "A": "Since 12 divided by 3 is less than 40, Omar does not have enough wire.",
-   "B": "Since 12 divided by 3 is less than 40, Omar does have enough wire.",
-   "C": "Since 12 multiplied by 3 is less than 40, Omar does not have enough wire.",
-   "D": "Since 12 multiplied by 3 is less than 40, Omar does have enough wire."
+   "A": "Since 12 multiplied by 3 is less than 40, Omar does have enough wire.",
+   "B": "Since 12 divided by 3 is less than 40, Omar does not have enough wire.",
+   "C": "Since 12 divided by 3 is less than 40, Omar does have enough wire.",
+   "D": "Since 12 multiplied by 3 is less than 40, Omar does not have enough wire."
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the statement with the right math AND the right conclusion.</i> 12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence. <br>Wrong choices: <b>D</b>: Right math, wrong conclusion &middot; <b>A</b>: Yards to feet is TIMES 3, not divide &middot; <b>B</b>: Wrong operation and wrong conclusion",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the statement with the right math AND the right conclusion.</i> 12 yards &times; 3 = 36 feet. 36 is less than 40, so he does NOT have enough. Check both halves of each sentence. <br>Wrong choices: <b>A</b>: Right math, wrong conclusion &middot; <b>B</b>: Yards to feet is TIMES 3, not divide &middot; <b>C</b>: Wrong operation and wrong conclusion",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: English Unit Conversions &middot; Built on: Lower 6 QR #25 (83.5%) (her result: x (110 s)) &middot; Compared with the real one: Same as her Lower 6 #25 miss (a spool of wire, yards to feet, the same 4-statement build: multiply/divide and does/does not)",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "D": "Right math, wrong conclusion",
-   "A": "Yards to feet is TIMES 3, not divide",
-   "B": "Wrong operation and wrong conclusion"
+   "A": "Right math, wrong conclusion",
+   "B": "Yards to feet is TIMES 3, not divide",
+   "C": "Wrong operation and wrong conclusion"
   }
  },
  {
@@ -509,22 +509,22 @@
   "topic": "Comparing & Ordering Fractions & Decimals",
   "q": "Tess rode her bike <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> of a mile. Kim rode her bike <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> of a mile. Which statement shows how to find the lesser distance?",
   "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> = <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> and <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> &lt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span>",
-   "B": "<span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> = <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> and <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> &gt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span>",
-   "C": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> &lt; <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span>",
-   "D": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> &gt; <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span>"
+   "A": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> &lt; <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> = <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> and <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">7</span></span> &gt; <span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> = <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> and <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> &lt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span>",
+   "D": "<span class=\"frac\"><span class=\"n\">6</span><span class=\"d\">10</span></span> = <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> and <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> &gt; <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span>"
   },
-  "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the statement with correct steps.</i> 6/10 = 3/5 (divide top and bottom by 2). Now both have top 3: 3/5 and 3/4. Fifths are smaller pieces than fourths, so 3/5 &lt; 3/4. Tess rode the lesser distance. <br>Wrong choices: <b>C</b>: 3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction &middot; <b>D</b>: 3/4 is NOT equal to 6/7 (same wrong step) &middot; <b>B</b>: Right first step, wrong sign: 3/5 is less than 3/4",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the statement with correct steps.</i> 6/10 = 3/5 (divide top and bottom by 2). Now both have top 3: 3/5 and 3/4. Fifths are smaller pieces than fourths, so 3/5 &lt; 3/4. Tess rode the lesser distance. <br>Wrong choices: <b>A</b>: 3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction &middot; <b>B</b>: 3/4 is NOT equal to 6/7 (same wrong step) &middot; <b>D</b>: Right first step, wrong sign: 3/5 is less than 3/4",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 6 QR #29 (78.5%) / Lower 1 QR #22 (63.4%) (her result: x on Lower 1 #22) &middot; Compared with the real one: Same as the real Lower 6 #29 (simplify one fraction to get the same top number; two choices use a fake equivalent made by adding to top and bottom); new fractions",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "C": "3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction",
-   "D": "3/4 is NOT equal to 6/7 (same wrong step)",
-   "B": "Right first step, wrong sign: 3/5 is less than 3/4"
+   "A": "3/4 is NOT equal to 6/7: adding 3 to the top and bottom changes the fraction",
+   "B": "3/4 is NOT equal to 6/7 (same wrong step)",
+   "D": "Right first step, wrong sign: 3/5 is less than 3/4"
   }
  },
  {
@@ -533,22 +533,22 @@
   "topic": "Finding Median, given Sets of Numbers",
   "q": "The table shows the spelling test scores of two students. Which statement about their median scores is true?",
   "choices": {
-   "A": "Gina's median score is the same as Dev's median score.",
-   "B": "Dev's median score is 5 points higher than Gina's median score.",
-   "C": "Gina's median score is 90.",
-   "D": "Gina's median score is 5 points higher than Dev's median score."
+   "A": "Gina's median score is 5 points higher than Dev's median score.",
+   "B": "Gina's median score is the same as Dev's median score.",
+   "C": "Dev's median score is 5 points higher than Gina's median score.",
+   "D": "Gina's median score is 90."
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the TRUE statement about the medians.</i> In order: Gina 64, 72, 85, 88, 90 &rarr; median 85. Dev 70, 75, 80, 85, 95 &rarr; median 80. 85 is 5 more than 80. <br>Wrong choices: <b>A</b>: Found the middle without putting the scores in order &middot; <b>B</b>: Names swapped &middot; <b>C</b>: Took the middle number of the list as written (not in order)",
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the TRUE statement about the medians.</i> In order: Gina 64, 72, 85, 88, 90 &rarr; median 85. Dev 70, 75, 80, 85, 95 &rarr; median 80. 85 is 5 more than 80. <br>Wrong choices: <b>B</b>: Found the middle without putting the scores in order &middot; <b>C</b>: Names swapped &middot; <b>D</b>: Took the middle number of the list as written (not in order)",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Finding Median, given Sets of Numbers &middot; Built on: Lower 3 QR #23 (71.7%) / 12/6 practice test QR #23 (her result: o) &middot; Compared with the real one: Same type as the real one (compare medians from a table, statement choices); parent asked to keep it (12/6)",
   "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">SPELLING TEST SCORES</div><table class=\"data\"><tr><th>Student</th><th>Test 1</th><th>Test 2</th><th>Test 3</th><th>Test 4</th><th>Test 5</th></tr><tr><td>Gina</td><td>72</td><td>85</td><td>90</td><td>64</td><td>88</td></tr><tr><td>Dev</td><td>80</td><td>95</td><td>70</td><td>85</td><td>75</td></tr></table>",
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Found the middle without putting the scores in order",
-   "B": "Names swapped",
-   "C": "Took the middle number of the list as written (not in order)"
+   "B": "Found the middle without putting the scores in order",
+   "C": "Names swapped",
+   "D": "Took the middle number of the list as written (not in order)"
   }
  },
  {
@@ -557,22 +557,22 @@
   "topic": "Shape Construction & Symmetry in 2-D Figures",
   "q": "Jada wants to prove that Figure A and Figure B are the same shape and size. What must she do?",
   "choices": {
-   "A": "Flip Figure A over the vertical line and turn it counterclockwise a quarter of a turn.",
-   "B": "Turn Figure A counterclockwise a quarter of a turn.",
-   "C": "Flip Figure A over the vertical line and turn it clockwise a quarter of a turn.",
-   "D": "Slide Figure A across the vertical line and turn it clockwise a half of a turn."
+   "A": "Slide Figure A across the vertical line and turn it clockwise a half of a turn.",
+   "B": "Flip Figure A over the vertical line and turn it counterclockwise a quarter of a turn.",
+   "C": "Turn Figure A counterclockwise a quarter of a turn.",
+   "D": "Flip Figure A over the vertical line and turn it clockwise a quarter of a turn."
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: flip / turn / slide steps.</i> Figure B is a mirror image of A, so there must be a flip (a turn or slide alone cannot make a mirror image). Flip A over the dashed line: the long top bar now points left. Turn that a quarter turn clockwise (like a clock hand from 9 to 12): the long bar now points up on the right, exactly like Figure B. Turning counterclockwise instead would point it down. <br>Wrong choices: <b>B</b>: A turn alone cannot make the mirror image &middot; <b>D</b>: A slide and a half turn give a different picture &middot; <b>A</b>: Right flip, wrong turn direction",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: flip / turn / slide steps.</i> Figure B is a mirror image of A, so there must be a flip (a turn or slide alone cannot make a mirror image). Flip A over the dashed line: the long top bar now points left. Turn that a quarter turn clockwise (like a clock hand from 9 to 12): the long bar now points up on the right, exactly like Figure B. Turning counterclockwise instead would point it down. <br>Wrong choices: <b>C</b>: A turn alone cannot make the mirror image &middot; <b>A</b>: A slide and a half turn give a different picture &middot; <b>B</b>: Right flip, wrong turn direction",
   "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Shape Construction & Symmetry in 2-D Figures &middot; Built on: 12/6 practice test QR #24 (55%) / Official Lower QR #27 / Lower 6 QR #35 (her result: o (Official #27: 31 s first pass)) &middot; Compared with the real one: Same type as the real ones (flip and turn, wordy choices); the turn is clockwise this time",
   "diagram": "<svg viewBox=\"0 0 360 180\" width=\"360\" height=\"180\" role=\"img\"><polygon points=\"40,50 110,50 110,75 80,75 65,135 40,135\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"315,130 315,60 290,60 290,90 230,105 230,130\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><text x=\"75\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Figure A</text><text x=\"275\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">Figure B</text></svg>",
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "B": "A turn alone cannot make the mirror image",
-   "D": "A slide and a half turn give a different picture",
-   "A": "Right flip, wrong turn direction"
+   "C": "A turn alone cannot make the mirror image",
+   "A": "A slide and a half turn give a different picture",
+   "B": "Right flip, wrong turn direction"
   }
  },
  {
@@ -581,22 +581,22 @@
   "topic": "Identifying Points on a Coordinate Plane",
   "q": "On a coordinate plane, which point is 7 units to the right of the point (&minus;5, &minus;3)?",
   "choices": {
-   "A": "(&minus;12, &minus;3)",
-   "B": "(&minus;5, &minus;10)",
-   "C": "(&minus;5, 4)",
-   "D": "(2, &minus;3)"
+   "A": "(&minus;5, &minus;10)",
+   "B": "(&minus;5, 4)",
+   "C": "(2, &minus;3)",
+   "D": "(&minus;12, &minus;3)"
   },
-  "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the point to the RIGHT.</i> Right or left changes ONLY the first number (x). Up or down changes only the second number (y).<br>Right means add: &minus;5 + 7 = 2.<br>The second number stays &minus;3. Answer: (2, &minus;3). <br>Wrong choices: <b>C</b>: Moved UP: changed the second number (her 12/6 mistake) &middot; <b>A</b>: Moved LEFT: subtracted 7 from the first number &middot; <b>B</b>: Moved DOWN: subtracted 7 from the second number",
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the point to the RIGHT.</i> Right or left changes ONLY the first number (x). Up or down changes only the second number (y).<br>Right means add: &minus;5 + 7 = 2.<br>The second number stays &minus;3. Answer: (2, &minus;3). <br>Wrong choices: <b>B</b>: Moved UP: changed the second number (her 12/6 mistake) &middot; <b>D</b>: Moved LEFT: subtracted 7 from the first number &middot; <b>A</b>: Moved DOWN: subtracted 7 from the second number",
   "ref": "Medium &middot; Real-test mix &middot; Topic: Identifying Points on a Coordinate Plane &middot; Built on: 12/6 practice test MA #17 (53.4%, others 70 s) (her result: x (picked the point 6 units UP, 79 s)) &middot; Compared with the real one: Same as the real one (move a point left/right, same 3 traps: up, left, down); new point and distance",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "",
   "tags": {
-   "C": "Moved UP: changed the second number (her 12/6 mistake)",
-   "A": "Moved LEFT: subtracted 7 from the first number",
-   "B": "Moved DOWN: subtracted 7 from the second number"
+   "B": "Moved UP: changed the second number (her 12/6 mistake)",
+   "D": "Moved LEFT: subtracted 7 from the first number",
+   "A": "Moved DOWN: subtracted 7 from the second number"
   }
  },
  {
@@ -626,25 +626,25 @@
  {
   "n": 27,
   "tier": "Hard",
-  "topic": "Algebraic Equations with Symbol Variables",
-  "q": "A baker made &#9633; trays of muffins and &#9675; trays of rolls on Saturday. Each tray holds &#9651; pieces. Which expression represents the total number of pieces the baker made?",
+  "topic": "Percent Increase Decrease basic",
+  "q": "The price of a bike is increased by 30% followed by a 30% decrease. What is the percent increase or percent decrease of the price?",
   "choices": {
-   "A": "(&#9633; + &#9675;) &divide; &#9651;",
-   "B": "(&#9633; + &#9675;) + &#9651;",
-   "C": "(&#9633; + &#9675;) &times; &#9651;",
-   "D": "(&#9633; &times; &#9675;) + &#9651;"
+   "A": "percent increase by 9%",
+   "B": "percent increase by 30%",
+   "C": "percent decrease by 30%",
+   "D": "percent decrease by 9%"
   },
-  "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: total pieces.</i> All the trays: &#9633; + &#9675;. Each tray holds &#9651;, so multiply: (&#9633; + &#9675;) &times; &#9651;. Try numbers: 2 + 3 = 5 trays of 10 = 50 pieces. <br>Wrong choices: <b>A</b>: Each tray HOLDS that many: multiply, not divide &middot; <b>B</b>: Added the pieces per tray once &middot; <b>D</b>: Multiplied the two kinds of trays",
-  "ref": "Hard &middot; Focus: story &rarr; equation / steps &middot; Topic: Algebraic Equations with Symbol Variables &middot; Built on: Lower 1 QR #33 (54.4%) (her result: x) &middot; Compared with the real one: Same as her Lower 1 #33 miss (symbol story to expression)",
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the overall percent change.</i> Try a price of $100.<br>Increased by 30%: 100 + 30 = $130.<br>Decreased by 30% OF 130: 30% of 130 = 39, so 130 &minus; 39 = $91.<br>$100 became $91: a 9% decrease. (The 30% decrease is 30% of the NEW price, not 30 dollars.) <br>Wrong choices: <b>C</b>: Only looked at the last change &middot; <b>A</b>: Right size, wrong direction &middot; <b>B</b>: Only looked at the first change",
+  "ref": "Hard &middot; Focus: pick the true sentence &middot; Topic: Percent Increase Decrease basic &middot; Built on: Lower 4 QR #38 (40.6%) (her result: x on Lower 4 #38; \"decreased by X%\" also missed on QR8 and MA3) &middot; Compared with the real one: Same as the real Lower 4 #38 (up X% then down X%, same 4-choice build); 30% instead of 20%",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "story",
+  "focus": "true",
   "tags": {
-   "A": "Each tray HOLDS that many: multiply, not divide",
-   "B": "Added the pieces per tray once",
-   "D": "Multiplied the two kinds of trays"
+   "C": "Only looked at the last change",
+   "A": "Right size, wrong direction",
+   "B": "Only looked at the first change"
   }
  },
  {
@@ -818,25 +818,25 @@
  {
   "n": 35,
   "tier": "Hard",
-  "topic": "Comparing Areas",
-  "q": "The floor of a kitchen is a square with an area of 144 square feet. The floor of a hallway is a rectangle 8 feet wide and 18 feet long. Which statement correctly compares the two floors?",
+  "topic": "Adding and Subtracting Fractions",
+  "q": "Ivy had 8 <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> yards of fabric. She used 3 <span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">8</span></span> yards of the fabric to make a costume. How many yards does she have left?",
   "choices": {
-   "A": "The area of the kitchen floor is less than the area of the hallway floor.",
-   "B": "The area of the kitchen floor is greater than the area of the hallway floor.",
-   "C": "The perimeter of the kitchen floor is less than the perimeter of the hallway floor.",
-   "D": "The perimeter of the kitchen floor is equal to the perimeter of the hallway floor."
+   "A": "5 <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span>",
+   "B": "5 <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>",
+   "C": "4 <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span>",
+   "D": "4 <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">8</span></span>"
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the TRUE comparison.</i> Kitchen: side 12 (12 &times; 12 = 144), perimeter 48. Hallway: area 8 &times; 18 = 144, perimeter 2 &times; (8 + 18) = 52. Areas equal; the kitchen's perimeter is less. <br>Wrong choices: <b>B</b>: Both areas are 144 &middot; <b>D</b>: Same area does not mean same perimeter &middot; <b>A</b>: Both areas are 144",
-  "ref": "Hard &middot; Focus: pick the true sentence &middot; Topic: Comparing Areas &middot; Built on: Lower 2 QR #38 (41.1%) (her result: x) &middot; Compared with the real one: Same as her Lower 2 #38 miss (square vs rectangle, area and perimeter statements); new numbers",
+  "key": "<b>Answer: C.</b> <i>The question asks for: yards LEFT.</i> 8 1/4 = 8 2/8.<br>2/8 is less than 7/8, so borrow 1 whole = 8/8: 7 10/8.<br>7 10/8 &minus; 3 7/8 = 4 3/8. <br>Wrong choices: <b>D</b>: Borrowed 1 but then subtracted the small fraction from the big one (7/8 &minus; 2/8) &middot; <b>B</b>: Did not borrow: 8 &minus; 3 and 7/8 &minus; 2/8 (backward) &middot; <b>A</b>: Borrowed for the fraction but did not take 1 from the 8",
+  "ref": "Hard &middot; Focus: story &rarr; equation / steps &middot; Topic: Adding and Subtracting Fractions &middot; Built on: What to Expect MA #25 (62.0%, hard third; Terry: 5 5/8 &minus; 3 3/4, must borrow) (her result: o on the real one; but borrow wrong on MA8 #17 and MA8 retest #4 and #10) &middot; Compared with the real one: Same as the real What to Expect MA #25 (a length minus a length used, fourths and eighths, must borrow); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "true",
+  "focus": "story",
   "tags": {
-   "B": "Both areas are 144",
-   "D": "Same area does not mean same perimeter",
-   "A": "Both areas are 144"
+   "D": "Borrowed 1 but then subtracted the small fraction from the big one (7/8 &minus; 2/8)",
+   "B": "Did not borrow: 8 &minus; 3 and 7/8 &minus; 2/8 (backward)",
+   "A": "Borrowed for the fraction but did not take 1 from the 8"
   }
  },
  {
