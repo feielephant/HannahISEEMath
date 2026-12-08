@@ -3,24 +3,24 @@
   "n": 1,
   "tier": "Easy",
   "topic": "Matching Stories to Equations",
-  "q": "Leo has <i>p</i> packs of trading cards. Each pack has 15 cards in it. He has a total of 165 cards.<br>Which equation best fits the story?",
+  "q": "Priya ordered 19 boxes of pencils. Each box contained 24 pencils. Priya gave 11 of these pencils to her classmates. Which equation can be used to find <i>b</i>, the total number of pencils that Priya did not give away?",
   "choices": {
-   "A": "165 &times; 15 = <i>p</i>",
-   "B": "165 + 15 = <i>p</i>",
-   "C": "<i>p</i> + 15 = 165",
-   "D": "<i>p</i> &times; 15 = 165"
+   "A": "<i>b</i> = (19 &minus; 24) + 11",
+   "B": "<i>b</i> = (19 &times; 24) + 11",
+   "C": "<i>b</i> = (19 + 24) &minus; 11",
+   "D": "<i>b</i> = (19 &times; 24) &minus; 11"
   },
   "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the equation for the story.</i> p packs with 15 in each pack: p &times; 15. That makes the total, 165. So p &times; 15 = 165. <br>Wrong choices: <b>C</b>: Added instead of multiplied: 15 is the number in EACH pack &middot; <b>A</b>: Right operation, but the total (165) is on the wrong side &middot; <b>B</b>: Added, and the total is on the wrong side",
-  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Matching Stories to Equations &middot; Built on: 12/6 practice test QR #8 (97.2%) (her result: o but 154 s on 12/6 (others 26 s); 73 s on QR14 #3) &middot; Compared with the real one: Same as the real 12/6 #8 (equal groups story to equation; same 4 choices build); new numbers",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the equation for the pencils she did NOT give away.</i> Step 1: all the pencils: 19 boxes &times; 24 in each = 19 &times; 24. Step 2: she gave 11 away, so take away 11: (19 &times; 24) &minus; 11. <br>Wrong choices: <b>C</b>: 19 boxes with 24 in EACH box is times, not plus &middot; <b>A</b>: Wrong operation in both steps &middot; <b>B</b>: She GAVE AWAY 11: take away, not add",
+  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Matching Stories to Equations &middot; Built on: Lower 5 QR #10 (94.9%) (her result: o on Lower 5 #10; swapped 12/8 for the b &times; 9 = 126 format (right on QR14 #3, 73 s): same skill, a 2-step story) &middot; Compared with the real one: Same as the real Lower 5 #10 (boxes &times; items, then some used; which equation; same 4 choices build); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "C": "Added instead of multiplied: 15 is the number in EACH pack",
-   "A": "Right operation, but the total (165) is on the wrong side",
-   "B": "Added, and the total is on the wrong side"
+   "C": "19 boxes with 24 in EACH box is times, not plus",
+   "A": "Wrong operation in both steps",
+   "B": "She GAVE AWAY 11: take away, not add"
   }
  },
  {
@@ -51,24 +51,24 @@
   "n": 3,
   "tier": "Easy",
   "topic": "Solving for Remaining Value, given Total & All Other Values",
-  "q": "The table shows how many books students borrowed from the school library in the first three months of the school year. The number of books borrowed in December is <i>n</i>. Students borrowed 6,500 books in all in the four months. Which equation represents the situation?",
+  "q": "A total of 57 students were asked which sport they would like to play in gym class: soccer, basketball, or volleyball. If 29 students said they would like soccer and 11 students said they would like volleyball, how many students said they would like basketball?",
   "choices": {
-   "A": "6,500 = (1,250 + 2,080 + 1,640) + <i>n</i>",
-   "B": "6,500 = (1,250 + 2,080 + 1,640) &divide; <i>n</i>",
-   "C": "6,500 = (1,250 + 2,080 + 1,640) &minus; <i>n</i>",
-   "D": "6,500 = (1,250 + 2,080 + 1,640) &times; <i>n</i>"
+   "A": "17",
+   "B": "18",
+   "C": "28",
+   "D": "40"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: the equation for the total.</i> All four months add up to the total: Sept + Oct + Nov + Dec = 6,500. You do not need to add the numbers: just pick the + n. <br>Wrong choices: <b>C</b>: December ADDS to the total &middot; <b>D</b>: Months are added, not multiplied &middot; <b>B</b>: Months are added, not divided",
-  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Solving for Remaining Value, given Total & All Other Values &middot; Built on: Lower 2 QR #11 (88.9%) (her result: o but 115 s on QR14 #10) &middot; Compared with the real one: Same as the real one (table of 3 parts, the 4th is n, total given); new numbers. Pacing: this needs no adding at all",
-  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">LIBRARY BOOKS</div><table class=\"data\"><tr><th>Month</th><th>Books borrowed</th></tr><tr><td>September</td><td>1,250</td></tr><tr><td>October</td><td>2,080</td></tr><tr><td>November</td><td>1,640</td></tr><tr><td>December</td><td><i>n</i></td></tr></table>",
+  "key": "<b>Answer: A.</b> <i>The question asks for: the number who chose BASKETBALL.</i> Soccer and volleyball together: 29 + 11 = 40. The rest chose basketball: 57 &minus; 40 = 17. <br>Wrong choices: <b>B</b>: That is soccer minus volleyball (29 &minus; 11): it never used the total 57 &middot; <b>C</b>: Stopped early: took away soccer only &middot; <b>D</b>: Stopped early: soccer and volleyball together",
+  "ref": "Easy &middot; Focus: story &rarr; equation / steps &middot; Topic: Solving for Remaining Value, given Total & All Other Values &middot; Built on: Lower 6 MA #6 (94.1%) (her result: o on Lower 6 MA #6; swapped 12/8 for the table format (Lower 2 QR #11, used on QR14 #10 (115 s) and before)) &middot; Compared with the real one: Same as the real Lower 6 MA #6 (total of 3 groups given, 2 groups given, find the 3rd); new numbers",
+  "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "C": "December ADDS to the total",
-   "D": "Months are added, not multiplied",
-   "B": "Months are added, not divided"
+   "B": "That is soccer minus volleyball (29 &minus; 11): it never used the total 57",
+   "C": "Stopped early: took away soccer only",
+   "D": "Stopped early: soccer and volleyball together"
   }
  },
  {
@@ -267,24 +267,24 @@
   "n": 12,
   "tier": "Easy",
   "topic": "Order of Operations and Equivalence",
-  "q": "Ivy, Noah, and Zara disagree about the answer to this problem:<div style=\"text-align:center;margin:6px 0\">5 &times; (8 &minus; 3) + 4</div>Ivy says the answer is 41.<br>Noah says the answer is 45.<br>Zara says the answer is 29.<br>Who is right?",
+  "q": "Which expression is equal to 50?",
   "choices": {
-   "A": "Ivy",
-   "B": "Noah",
-   "C": "Zara",
-   "D": "None of them"
+   "A": "8 &times; (5 + 2 &minus; 6)",
+   "B": "(8 &times; 5) + 2 &minus; 6",
+   "C": "8 &times; (5 + 2) &minus; 6",
+   "D": "8 &times; 5 + (2 &minus; 6)"
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: who is right.</i> Brackets first: 8 &minus; 3 = 5. Then multiply: 5 &times; 5 = 25. Then add: 25 + 4 = 29. Zara is right. <br>Wrong choices: <b>A</b>: Skipped the brackets: 5 &times; 8 &minus; 3 + 4 &middot; <b>B</b>: Added 4 inside the brackets first &middot; <b>D</b>: A slip in one step",
-  "ref": "Easy &middot; Focus: pick the true sentence &middot; Topic: Order of Operations and Equivalence &middot; Built on: 12/6 practice test QR #7 (98.1%) (her result: o but 50 s on 12/6 (others 31 s)) &middot; Compared with the real one: Same as the real one; new numbers",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the expression whose value is 50.</i> Work each one, brackets first. 8 &times; (5 + 2) &minus; 6: 5 + 2 = 7, then 8 &times; 7 = 56, then 56 &minus; 6 = 50. <br>Wrong choices: <b>B</b>: Brackets around 8 &times; 5 change nothing: 40 + 2 &minus; 6 = 36 &middot; <b>D</b>: Still 40 + 2 &minus; 6 = 36 &middot; <b>A</b>: The 6 is inside the brackets: 8 &times; 1 = 8",
+  "ref": "Easy &middot; Real-test mix &middot; Topic: Order of Operations and Equivalence &middot; Built on: What to Expect MA #7 (91.9%) (her result: o on What to Expect MA #7; swapped 12/8 for the \"who is right\" format (right on QR14 #9 in 32 s)) &middot; Compared with the real one: Same as the real What to Expect MA #7 (same 4 numbers, the brackets move; two choices give the same wrong value like the real); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
-  "focus": "true",
+  "focus": "",
   "tags": {
-   "A": "Skipped the brackets: 5 &times; 8 &minus; 3 + 4",
-   "B": "Added 4 inside the brackets first",
-   "D": "A slip in one step"
+   "B": "Brackets around 8 &times; 5 change nothing: 40 + 2 &minus; 6 = 36",
+   "D": "Still 40 + 2 &minus; 6 = 36",
+   "A": "The 6 is inside the brackets: 8 &times; 1 = 8"
   }
  },
  {
@@ -315,24 +315,24 @@
   "n": 14,
   "tier": "Medium",
   "topic": "Comparing & Ordering Fractions & Decimals",
-  "q": "A group of fraction bars is shown. Which list shows the fractions <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">4</span></span>, <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span>, <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">6</span></span>, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span> in order from GREATEST to least?",
+  "q": "This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style=\"text-align:center;margin:6px 0\"><span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>, 0.4, ?, <span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">8</span></span></div>Which fraction goes in the blank?",
   "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">4</span></span>, <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span>, <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">6</span></span>, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>",
-   "B": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span>, <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">4</span></span>, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>, <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">6</span></span>",
-   "C": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">6</span></span>, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>, <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">4</span></span>, <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span>",
-   "D": "<span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">6</span></span>, <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">4</span></span>, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>, <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span>"
+   "A": "<span class=\"frac\"><span class=\"n\">11</span><span class=\"d\">12</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">5</span></span>",
+   "D": "<span class=\"frac\"><span class=\"n\">9</span><span class=\"d\">10</span></span>"
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: GREATEST to least.</i> Use the bars: 5/6 is almost the whole bar; 3/5 is a little more than half; 2/4 is exactly half; 1/3 is less than half.<br>Greatest to least: 5/6, 3/5, 2/4, 1/3. Check the words: GREATEST first. <br>Wrong choices: <b>B</b>: This is LEAST to greatest: reversed &middot; <b>A</b>: Just the order they were listed &middot; <b>D</b>: 3/5 is more than 2/4 (one half): those two are swapped",
-  "ref": "Medium &middot; Real-test mix &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 3 QR #20 (77.0%) (her result: x on Lower 3 #20 (picked the reversed list); right but 160 s on QR14 #14) &middot; Compared with the real one: Same as her Lower 3 #20 miss (fraction bars, four fractions; traps: reversed, as listed, two swapped); asks greatest-first this time",
-  "diagram": "<svg viewBox=\"0 0 360 162\" width=\"360\" height=\"162\" role=\"img\"><rect x=\"40.0\" y=\"8\" width=\"300.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"190.0\" y=\"25\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1</text><rect x=\"40.0\" y=\"38\" width=\"100.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"90.0\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/3</text><rect x=\"140.0\" y=\"38\" width=\"100.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"190.0\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/3</text><rect x=\"240.0\" y=\"38\" width=\"100.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"290.0\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/3</text><rect x=\"40.0\" y=\"68\" width=\"75.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"77.5\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/4</text><rect x=\"115.0\" y=\"68\" width=\"75.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"152.5\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/4</text><rect x=\"190.0\" y=\"68\" width=\"75.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"227.5\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/4</text><rect x=\"265.0\" y=\"68\" width=\"75.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"302.5\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/4</text><rect x=\"40.0\" y=\"98\" width=\"60.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"70.0\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/5</text><rect x=\"100.0\" y=\"98\" width=\"60.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"130.0\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/5</text><rect x=\"160.0\" y=\"98\" width=\"60.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"190.0\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/5</text><rect x=\"220.0\" y=\"98\" width=\"60.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"250.0\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/5</text><rect x=\"280.0\" y=\"98\" width=\"60.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"310.0\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/5</text><rect x=\"40.0\" y=\"128\" width=\"50.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"65.0\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/6</text><rect x=\"90.0\" y=\"128\" width=\"50.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"115.0\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/6</text><rect x=\"140.0\" y=\"128\" width=\"50.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"165.0\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/6</text><rect x=\"190.0\" y=\"128\" width=\"50.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"215.0\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/6</text><rect x=\"240.0\" y=\"128\" width=\"50.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"265.0\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/6</text><rect x=\"290.0\" y=\"128\" width=\"50.0\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"315.0\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">1/6</text></svg>",
+  "key": "<b>Answer: C.</b> <i>The question asks for: a fraction BETWEEN 0.4 and 7/8.</i> The blank must be more than 0.4 and less than 7/8 (0.875). Change each choice to a decimal: 1/3 &asymp; 0.33 (too small), 3/5 = 0.6 (fits), 9/10 = 0.9 and 11/12 &asymp; 0.92 (too big). <br>Wrong choices: <b>B</b>: Less than 0.4 (1/3 is about 0.33): it would go BEFORE 0.4 &middot; <b>D</b>: More than 7/8 (0.9 vs 0.875): it would go AFTER the last number &middot; <b>A</b>: More than 7/8: it would go after the last number",
+  "ref": "Medium &middot; Real-test mix &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Built on: Lower 3 MA #18 (83.2%) (her result: o on Lower 3 MA #18; swapped 12/8 for the fraction-bar list (Lower 3 QR #20 x; right but 160 s on QR14 #14)) &middot; Compared with the real one: Same as the real Lower 3 MA #18 (ordered list of fractions and a decimal, one blank; one choice too small, two just too big); new numbers",
+  "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "",
   "tags": {
-   "B": "This is LEAST to greatest: reversed",
-   "A": "Just the order they were listed",
-   "D": "3/5 is more than 2/4 (one half): those two are swapped"
+   "B": "Less than 0.4 (1/3 is about 0.33): it would go BEFORE 0.4",
+   "D": "More than 7/8 (0.9 vs 0.875): it would go AFTER the last number",
+   "A": "More than 7/8: it would go after the last number"
   }
  },
  {
@@ -411,48 +411,48 @@
   "n": 18,
   "tier": "Medium",
   "topic": "English Unit Conversions",
-  "q": "A roll has 15 yards of rope. There are 3 feet in 1 yard. Dana needs 42 feet of rope to build a swing. Which statement best explains how Dana can tell if she has enough rope?",
+  "q": "Nora is practicing the softball throw for field day. Her first throw measured 3 yards, 1 foot, 4 inches. Her second throw measured 2 yards, 4 feet, 9 inches. Her final throw measured 3 yards, 20 inches. Which statement about these throws is true? (1 yard = 3 feet; 1 foot = 12 inches)",
   "choices": {
-   "A": "Since 15 multiplied by 3 is greater than 42, Dana does not have enough rope.",
-   "B": "Since 15 divided by 3 is less than 42, Dana does have enough rope.",
-   "C": "Since 15 divided by 3 is less than 42, Dana does not have enough rope.",
-   "D": "Since 15 multiplied by 3 is greater than 42, Dana does have enough rope."
+   "A": "Nora threw the same distance on her first and final throws.",
+   "B": "Nora threw the same distance on her second and final throws.",
+   "C": "Nora threw farther on her first throw than on her second.",
+   "D": "Nora threw farther on her second throw than on her first."
   },
   "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: the statement with the right math AND the right conclusion.</i> 15 yards &times; 3 = 45 feet. 45 is more than 42, so she DOES have enough. Read the first half, then the second half. <br>Wrong choices: <b>A</b>: Right math, wrong conclusion &middot; <b>C</b>: Yards to feet is TIMES 3, not divide &middot; <b>B</b>: Wrong operation and wrong conclusion",
-  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: English Unit Conversions &middot; Built on: Lower 6 QR #25 (83.5%) (her result: x on Lower 6 #25 (107 s); right but 180 s on QR14 #21) &middot; Compared with the real one: Same as the real Lower 6 #25 (yards to feet, 4 statements: multiply/divide and does/does not); this time she HAS enough",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the TRUE statement.</i> Change every throw to inches (1 yard = 36 inches). First: 108 + 12 + 4 = 124. Second: 72 + 48 + 9 = 129. Final: 108 + 20 = 128. 129 is more than 124, so the second throw was farther. <br>Wrong choices: <b>C</b>: Compared only the yards (3 vs 2): the 4 feet in the second throw is more than a yard &middot; <b>A</b>: First = 124 inches, final = 128 inches &middot; <b>B</b>: Close, but second = 129 inches, final = 128 inches",
+  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: English Unit Conversions &middot; Built on: Lower 3 QR #25 (76.6%) (her result: o on Lower 3 QR #25; swapped 12/8 for the \"enough rope\" statement (Lower 6 #25 x; right but 180 s on QR14 #21)) &middot; Compared with the real one: Same as the real Lower 3 #25 (3 distances in yards/feet/inches, 4 statements; one pair is very close); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Right math, wrong conclusion",
-   "C": "Yards to feet is TIMES 3, not divide",
-   "B": "Wrong operation and wrong conclusion"
+   "C": "Compared only the yards (3 vs 2): the 4 feet in the second throw is more than a yard",
+   "A": "First = 124 inches, final = 128 inches",
+   "B": "Close, but second = 129 inches, final = 128 inches"
   }
  },
  {
   "n": 19,
   "tier": "Medium",
   "topic": "Dividing Equally From a Total",
-  "q": "Mrs. Shah has 12 girls and 4 boys in her art class. She divided 36 red crayons equally among the girls and divided 36 blue crayons equally among the boys. Which statement is true about how many crayons the students received?",
+  "q": "Mr. Cole has 4 fourth graders and 12 fifth graders in his club. He bought a total of 4 loaves of banana bread that were the same size. He divided 2 loaves equally among the fourth graders and divided 2 loaves equally among the fifth graders. Which statement is true about the amount of bread the students received?",
   "choices": {
-   "A": "Each girl received three times as many crayons as each boy.",
-   "B": "Each girl and each boy received the same number of crayons.",
-   "C": "Each boy received fewer crayons than each girl.",
-   "D": "Each boy received three times as many crayons as each girl."
+   "A": "Each fourth grader and each fifth grader received the same amount of bread.",
+   "B": "Each fourth grader received less bread than each fifth grader.",
+   "C": "Each fifth grader received three times as much bread as each fourth grader.",
+   "D": "Each fourth grader received three times as much bread as each fifth grader."
   },
   "correct": "D",
-  "key": "<b>Answer: D.</b> <i>The question asks for: who got more, and how many times more.</i> Each girl: 36 &divide; 12 = 3. Each boy: 36 &divide; 4 = 9. 9 is three times 3, so each boy got three times as many. <br>Wrong choices: <b>A</b>: Right numbers, people swapped &middot; <b>B</b>: Same 36 crayons, but different numbers of students share them &middot; <b>C</b>: Fewer boys share, so each boy gets MORE",
-  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Dividing Equally From a Total &middot; Built on: Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her result: o but 82 s on QR14 #26) &middot; Compared with the real one: Same as the real Official #15 (same total split between two groups; wordy choices); new numbers",
+  "key": "<b>Answer: D.</b> <i>The question asks for: who got more, and how many times more.</i> Each fourth grader: 2 loaves &divide; 4 = 2/4 = 1/2 loaf. Each fifth grader: 2 &divide; 12 = 2/12 = 1/6 loaf. 1/2 = 3/6, three times 1/6. <br>Wrong choices: <b>A</b>: Same 2 loaves, but different numbers of students share them &middot; <b>B</b>: Fewer fourth graders share, so each gets MORE &middot; <b>C</b>: Right size, grades swapped",
+  "ref": "Medium &middot; Focus: pick the true sentence &middot; Topic: Dividing Equally From a Total &middot; Built on: Lower 4 QR #22 (76.4%) (her result: o on Lower 4 #22; new source 12/8 (Official #15 / Lower 5 #20 already used twice; o but 82 s on QR14 #26)) &middot; Compared with the real one: Same as the real Lower 4 #22 (2 of the loaves for each group, so each share is a FRACTION; same 4 statements); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "true",
   "tags": {
-   "A": "Right numbers, people swapped",
-   "B": "Same 36 crayons, but different numbers of students share them",
-   "C": "Fewer boys share, so each boy gets MORE"
+   "A": "Same 2 loaves, but different numbers of students share them",
+   "B": "Fewer fourth graders share, so each gets MORE",
+   "C": "Right size, grades swapped"
   }
  },
  {
@@ -579,24 +579,24 @@
   "n": 25,
   "tier": "Medium",
   "topic": "Matching Stories to Equations",
-  "q": "A library lends 320 books on Monday. On Tuesday it lends 65 fewer books than on Monday. Which expression can be used to find <i>x</i>, the total number of books the library lends on Monday and Tuesday?",
+  "q": "At a bake sale, each family bought 3 muffins. A total of 17 blueberry muffins and 10 banana muffins were bought. If <i>n</i> represents the number of families who bought muffins, which equation is true?",
   "choices": {
-   "A": "320 + 320 + 65",
-   "B": "320 + 65",
-   "C": "320 + 320 &minus; 65",
-   "D": "320 &minus; 65"
+   "A": "(<i>n</i> &times; 3) &minus; (<i>n</i> &times; 10) = 17",
+   "B": "(<i>n</i> &times; 17) + (<i>n</i> &times; 10) = 3",
+   "C": "<i>n</i> &times; 3 = 17 + 10",
+   "D": "<i>n</i> &times; 10 = 17 &minus; 3"
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: the TOTAL for both days.</i> Monday: 320. Tuesday: 65 fewer than Monday, 320 &minus; 65. Total: 320 + (320 &minus; 65) = 320 + 320 &minus; 65. <br>Wrong choices: <b>A</b>: \"Fewer\" means take away, not add &middot; <b>B</b>: \"Fewer\" means take away, and this is only one day &middot; <b>D</b>: Stopped early: that is TUESDAY only",
-  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Matching Stories to Equations &middot; Built on: 12/6 practice test QR #26 (89.8%) (her result: o but 77 s on 12/6 (others 30 s); 52 s on QR14 #18) &middot; Compared with the real one: Same as the real 12/6 #26 (\"fewer than\", then the total of both; same 4 choices build); new numbers",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the equation for the number of FAMILIES.</i> Each family bought 3, so n families bought n &times; 3 muffins. All the muffins: 17 + 10. So n &times; 3 = 17 + 10. <br>Wrong choices: <b>D</b>: Mixed up the numbers: 3 is the muffins EACH family bought &middot; <b>A</b>: All the muffins are added, nothing is taken away &middot; <b>B</b>: Each family did not buy 17 and 10: those are the totals",
+  "ref": "Medium &middot; Focus: story &rarr; equation / steps &middot; Topic: Matching Stories to Equations &middot; Built on: Official Lower MA #20 (76.2%) (her result: o on Official MA #20; swapped 12/8 for the \"65 fewer\" format (right on QR14 #18 in 52 s)) &middot; Compared with the real one: Same as the real Official MA #20 (each person the same number, two kinds counted; n = number of people; same 4 choices build); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
   "focus": "story",
   "tags": {
-   "A": "\"Fewer\" means take away, not add",
-   "B": "\"Fewer\" means take away, and this is only one day",
-   "D": "Stopped early: that is TUESDAY only"
+   "D": "Mixed up the numbers: 3 is the muffins EACH family bought",
+   "A": "All the muffins are added, nothing is taken away",
+   "B": "Each family did not buy 17 and 10: those are the totals"
   }
  },
  {

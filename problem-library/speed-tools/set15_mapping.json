@@ -3,9 +3,9 @@
   "topic": "Matching Stories to Equations",
   "tier": "Easy",
   "focus": "story",
-  "built_on": "12/6 practice test QR #8 (97.2%) (her o but 154 s on 12/6 (others 26 s); 73 s on QR14 #3)",
-  "vs_latest": "Same as the real 12/6 #8 (equal groups story to equation; same 4 choices build); new numbers",
-  "asks": "the equation for the story",
+  "built_on": "Lower 5 QR #10 (94.9%) (her o on Lower 5 #10; swapped 12/8 for the b &times; 9 = 126 format (right on QR14 #3, 73 s): same skill, a 2-step story)",
+  "vs_latest": "Same as the real Lower 5 #10 (boxes &times; items, then some used; which equation; same 4 choices build); new numbers",
+  "asks": "the equation for the pencils she did NOT give away",
   "stop_early": []
  },
  "2": {
@@ -21,10 +21,13 @@
   "topic": "Solving for Remaining Value, given Total & All Other Values",
   "tier": "Easy",
   "focus": "story",
-  "built_on": "Lower 2 QR #11 (88.9%) (her o but 115 s on QR14 #10)",
-  "vs_latest": "Same as the real one (table of 3 parts, the 4th is n, total given); new numbers. Pacing: this needs no adding at all",
-  "asks": "the equation for the total",
-  "stop_early": []
+  "built_on": "Lower 6 MA #6 (94.1%) (her o on Lower 6 MA #6; swapped 12/8 for the table format (Lower 2 QR #11, used on QR14 #10 (115 s) and before))",
+  "vs_latest": "Same as the real Lower 6 MA #6 (total of 3 groups given, 2 groups given, find the 3rd); new numbers",
+  "asks": "the number who chose BASKETBALL",
+  "stop_early": [
+   "C",
+   "D"
+  ]
  },
  "4": {
   "topic": "Patterns in Data Tables and Lists",
@@ -107,10 +110,10 @@
  "12": {
   "topic": "Order of Operations and Equivalence",
   "tier": "Easy",
-  "focus": "true",
-  "built_on": "12/6 practice test QR #7 (98.1%) (her o but 50 s on 12/6 (others 31 s))",
-  "vs_latest": "Same as the real one; new numbers",
-  "asks": "who is right",
+  "focus": "",
+  "built_on": "What to Expect MA #7 (91.9%) (her o on What to Expect MA #7; swapped 12/8 for the \"who is right\" format (right on QR14 #9 in 32 s))",
+  "vs_latest": "Same as the real What to Expect MA #7 (same 4 numbers, the brackets move; two choices give the same wrong value like the real); new numbers",
+  "asks": "the expression whose value is 50",
   "stop_early": []
  },
  "13": {
@@ -126,9 +129,9 @@
   "topic": "Comparing & Ordering Fractions & Decimals",
   "tier": "Medium",
   "focus": "",
-  "built_on": "Lower 3 QR #20 (77.0%) (her x on Lower 3 #20 (picked the reversed list); right but 160 s on QR14 #14)",
-  "vs_latest": "Same as her Lower 3 #20 miss (fraction bars, four fractions; traps: reversed, as listed, two swapped); asks greatest-first this time",
-  "asks": "GREATEST to least",
+  "built_on": "Lower 3 MA #18 (83.2%) (her o on Lower 3 MA #18; swapped 12/8 for the fraction-bar list (Lower 3 QR #20 x; right but 160 s on QR14 #14))",
+  "vs_latest": "Same as the real Lower 3 MA #18 (ordered list of fractions and a decimal, one blank; one choice too small, two just too big); new numbers",
+  "asks": "a fraction BETWEEN 0.4 and 7/8",
   "stop_early": []
  },
  "15": {
@@ -162,17 +165,17 @@
   "topic": "English Unit Conversions",
   "tier": "Medium",
   "focus": "true",
-  "built_on": "Lower 6 QR #25 (83.5%) (her x on Lower 6 #25 (107 s); right but 180 s on QR14 #21)",
-  "vs_latest": "Same as the real Lower 6 #25 (yards to feet, 4 statements: multiply/divide and does/does not); this time she HAS enough",
-  "asks": "the statement with the right math AND the right conclusion",
+  "built_on": "Lower 3 QR #25 (76.6%) (her o on Lower 3 QR #25; swapped 12/8 for the \"enough rope\" statement (Lower 6 #25 x; right but 180 s on QR14 #21))",
+  "vs_latest": "Same as the real Lower 3 #25 (3 distances in yards/feet/inches, 4 statements; one pair is very close); new numbers",
+  "asks": "the TRUE statement",
   "stop_early": []
  },
  "19": {
   "topic": "Dividing Equally From a Total",
   "tier": "Medium",
   "focus": "true",
-  "built_on": "Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her o but 82 s on QR14 #26)",
-  "vs_latest": "Same as the real Official #15 (same total split between two groups; wordy choices); new numbers",
+  "built_on": "Lower 4 QR #22 (76.4%) (her o on Lower 4 #22; new source 12/8 (Official #15 / Lower 5 #20 already used twice; o but 82 s on QR14 #26))",
+  "vs_latest": "Same as the real Lower 4 #22 (2 of the loaves for each group, so each share is a FRACTION; same 4 statements); new numbers",
   "asks": "who got more, and how many times more",
   "stop_early": []
  },
@@ -229,12 +232,10 @@
   "topic": "Matching Stories to Equations",
   "tier": "Medium",
   "focus": "story",
-  "built_on": "12/6 practice test QR #26 (89.8%) (her o but 77 s on 12/6 (others 30 s); 52 s on QR14 #18)",
-  "vs_latest": "Same as the real 12/6 #26 (\"fewer than\", then the total of both; same 4 choices build); new numbers",
-  "asks": "the TOTAL for both days",
-  "stop_early": [
-   "D"
-  ]
+  "built_on": "Official Lower MA #20 (76.2%) (her o on Official MA #20; swapped 12/8 for the \"65 fewer\" format (right on QR14 #18 in 52 s))",
+  "vs_latest": "Same as the real Official MA #20 (each person the same number, two kinds counted; n = number of people; same 4 choices build); new numbers",
+  "asks": "the equation for the number of FAMILIES",
+  "stop_early": []
  },
  "26": {
   "topic": "Solving Problems with Geometric Formulas",

@@ -37,15 +37,15 @@ def add(tier, topic, focus, ref, her, q, ch, right, tags, asks, key, vs, diagram
 # never #fff or a solid fill under text, so every diagram reads the same in light and dark mode.
 
 # =============================== EASY THIRD (#1-13) ===============================
-assert 11 * 15 == 165
-add('Easy', 'Matching Stories to Equations', 'story', '12/6 practice test QR #8 (97.2%)', 'o but 154 s on 12/6 (others 26 s); 73 s on QR14 #3',
-    'Leo has <i>p</i> packs of trading cards. Each pack has 15 cards in it. He has a total of 165 cards.<br>Which equation best fits the story?',
-    ['<i>p</i> + 15 = 165', '<i>p</i> &times; 15 = 165', '165 &times; 15 = <i>p</i>', '165 + 15 = <i>p</i>'], '<i>p</i> &times; 15 = 165',
-    {'<i>p</i> + 15 = 165': 'Added instead of multiplied: 15 is the number in EACH pack', '165 &times; 15 = <i>p</i>': 'Right operation, but the total (165) is on the wrong side',
-     '165 + 15 = <i>p</i>': 'Added, and the total is on the wrong side'},
-    'the equation for the story',
-    'p packs with 15 in each pack: p &times; 15. That makes the total, 165. So p &times; 15 = 165.',
-    'Same as the real 12/6 #8 (equal groups story to equation; same 4 choices build); new numbers', free=True)
+assert 19 * 24 - 11 == 445
+add('Easy', 'Matching Stories to Equations', 'story', 'Lower 5 QR #10 (94.9%)', 'o on Lower 5 #10; swapped 12/8 for the b &times; 9 = 126 format (right on QR14 #3, 73 s): same skill, a 2-step story',
+    'Priya ordered 19 boxes of pencils. Each box contained 24 pencils. Priya gave 11 of these pencils to her classmates. Which equation can be used to find <i>b</i>, the total number of pencils that Priya did not give away?',
+    ['<i>b</i> = (19 + 24) &minus; 11', '<i>b</i> = (19 &times; 24) &minus; 11', '<i>b</i> = (19 &minus; 24) + 11', '<i>b</i> = (19 &times; 24) + 11'], '<i>b</i> = (19 &times; 24) &minus; 11',
+    {'<i>b</i> = (19 + 24) &minus; 11': '19 boxes with 24 in EACH box is times, not plus', '<i>b</i> = (19 &minus; 24) + 11': 'Wrong operation in both steps',
+     '<i>b</i> = (19 &times; 24) + 11': 'She GAVE AWAY 11: take away, not add'},
+    'the equation for the pencils she did NOT give away',
+    'Step 1: all the pencils: 19 boxes &times; 24 in each = 19 &times; 24. Step 2: she gave 11 away, so take away 11: (19 &times; 24) &minus; 11.',
+    'Same as the real Lower 5 #10 (boxes &times; items, then some used; which equation; same 4 choices build); new numbers', free=True)
 
 seq2 = [59, 52, 45, 38]
 assert all(a - b == 7 for a, b in zip(seq2, seq2[1:])) and 38 - 7 == 31 and 59 + 7 == 66
@@ -57,17 +57,14 @@ add('Easy', 'Numerical Patterns', '', 'Official Lower QR #2 (89.6%) / 12/6 pract
     'Each number is 7 LESS than the one before. Going backward, add 7: 52 + 7 = 59.',
     'Same as the real Official #2 (a pattern that goes DOWN; given the 2nd, 3rd, 4th, go back one step); new numbers')
 
-assert 1250 + 2080 + 1640 == 4970 and 6500 - 4970 == 1530
-add('Easy', 'Solving for Remaining Value, given Total & All Other Values', 'story', 'Lower 2 QR #11 (88.9%)', 'o but 115 s on QR14 #10',
-    'The table shows how many books students borrowed from the school library in the first three months of the school year. The number of books borrowed in December is <i>n</i>. Students borrowed 6,500 books in all in the four months. Which equation represents the situation?',
-    ['6,500 = (1,250 + 2,080 + 1,640) &minus; <i>n</i>', '6,500 = (1,250 + 2,080 + 1,640) &times; <i>n</i>', '6,500 = (1,250 + 2,080 + 1,640) + <i>n</i>', '6,500 = (1,250 + 2,080 + 1,640) &divide; <i>n</i>'],
-    '6,500 = (1,250 + 2,080 + 1,640) + <i>n</i>',
-    {'6,500 = (1,250 + 2,080 + 1,640) &minus; <i>n</i>': 'December ADDS to the total', '6,500 = (1,250 + 2,080 + 1,640) &times; <i>n</i>': 'Months are added, not multiplied',
-     '6,500 = (1,250 + 2,080 + 1,640) &divide; <i>n</i>': 'Months are added, not divided'},
-    'the equation for the total',
-    'All four months add up to the total: Sept + Oct + Nov + Dec = 6,500. You do not need to add the numbers: just pick the + n.',
-    'Same as the real one (table of 3 parts, the 4th is n, total given); new numbers. Pacing: this needs no adding at all', free=True,
-    diagram=table(['Month', 'Books borrowed'], [['September', '1,250'], ['October', '2,080'], ['November', '1,640'], ['December', '<i>n</i>']], 'LIBRARY BOOKS'))
+assert 57 - 29 - 11 == 17 and 29 - 11 == 18 and 57 - 29 == 28 and 29 + 11 == 40
+add('Easy', 'Solving for Remaining Value, given Total & All Other Values', 'story', 'Lower 6 MA #6 (94.1%)', 'o on Lower 6 MA #6; swapped 12/8 for the table format (Lower 2 QR #11, used on QR14 #10 (115 s) and before)',
+    'A total of 57 students were asked which sport they would like to play in gym class: soccer, basketball, or volleyball. If 29 students said they would like soccer and 11 students said they would like volleyball, how many students said they would like basketball?',
+    ['17', '18', '28', '40'], '17',
+    {'18': 'That is soccer minus volleyball (29 &minus; 11): it never used the total 57', '28': 'Stopped early: took away soccer only', '40': 'Stopped early: soccer and volleyball together'},
+    'the number who chose BASKETBALL',
+    'Soccer and volleyball together: 29 + 11 = 40. The rest chose basketball: 57 &minus; 40 = 17.',
+    'Same as the real Lower 6 MA #6 (total of 3 groups given, 2 groups given, find the 3rd); new numbers')
 
 omar = [(t, 75 * t) for t in (2, 4, 6, 8, 10)]
 lily = [150, 300, 400, 500, 600]
@@ -194,14 +191,15 @@ add('Easy', 'Comparing Adding Subtracting Bar Graph Data Table Values', '', 'Off
     'Add the two bars for each fruit: apple 13, banana 6 + 8 = 14, grape 13, mango 12. Banana has the most. The tallest single bar (grape) is the trap.',
     'Same as the real Official #12 (double bar graph, both classes together; the tallest single bar is not the answer); new numbers', diagram=dbar())
 
-assert 5 * (8 - 3) + 4 == 29 and 5 * 8 - 3 + 4 == 41 and 5 * (8 - 3 + 4) == 45
-add('Easy', 'Order of Operations and Equivalence', 'true', '12/6 practice test QR #7 (98.1%)', 'o but 50 s on 12/6 (others 31 s)',
-    'Ivy, Noah, and Zara disagree about the answer to this problem:<div style="text-align:center;margin:6px 0">5 &times; (8 &minus; 3) + 4</div>Ivy says the answer is 41.<br>Noah says the answer is 45.<br>Zara says the answer is 29.<br>Who is right?',
-    ['Ivy', 'Noah', 'Zara', 'None of them'], 'Zara',
-    {'Ivy': 'Skipped the brackets: 5 &times; 8 &minus; 3 + 4', 'Noah': 'Added 4 inside the brackets first', 'None of them': 'A slip in one step'},
-    'who is right',
-    'Brackets first: 8 &minus; 3 = 5. Then multiply: 5 &times; 5 = 25. Then add: 25 + 4 = 29. Zara is right.',
-    'Same as the real one; new numbers')
+assert 8 * (5 + 2) - 6 == 50 and (8 * 5) + 2 - 6 == 36 and 8 * 5 + (2 - 6) == 36 and 8 * (5 + 2 - 6) == 8
+add('Easy', 'Order of Operations and Equivalence', '', 'What to Expect MA #7 (91.9%)', 'o on What to Expect MA #7; swapped 12/8 for the "who is right" format (right on QR14 #9 in 32 s)',
+    'Which expression is equal to 50?',
+    ['(8 &times; 5) + 2 &minus; 6', '8 &times; (5 + 2) &minus; 6', '8 &times; 5 + (2 &minus; 6)', '8 &times; (5 + 2 &minus; 6)'], '8 &times; (5 + 2) &minus; 6',
+    {'(8 &times; 5) + 2 &minus; 6': 'Brackets around 8 &times; 5 change nothing: 40 + 2 &minus; 6 = 36', '8 &times; 5 + (2 &minus; 6)': 'Still 40 + 2 &minus; 6 = 36',
+     '8 &times; (5 + 2 &minus; 6)': 'The 6 is inside the brackets: 8 &times; 1 = 8'},
+    'the expression whose value is 50',
+    'Work each one, brackets first. 8 &times; (5 + 2) &minus; 6: 5 + 2 = 7, then 8 &times; 7 = 56, then 56 &minus; 6 = 50.',
+    'Same as the real What to Expect MA #7 (same 4 numbers, the brackets move; two choices give the same wrong value like the real); new numbers', free=True)
 
 assert 4 * 4 + 3 * 3 == 25 and 3 * 4 + 3 * 3 == 21 and 4 * 4 + 5 * 3 == 31 and 5 * 4 + 3 * 3 == 29
 add('Easy', 'Mixture Problems', 'true', 'Lower 5 MA #8 (90.5%)', 'o; replaces a bare decimal sum (parent 12/8: pick wordy problems)',
@@ -213,25 +211,16 @@ add('Easy', 'Mixture Problems', 'true', 'Lower 5 MA #8 (90.5%)', 'o; replaces a 
     'Same as the real Lower 5 MA #8 (two containers, pick the combination for an exact total; wordy choices); new numbers')
 
 # =============================== MEDIUM THIRD (#14-26) ===============================
-fr = {'2/4': F(2, 4), '1/3': F(1, 3), '5/6': F(5, 6), '3/5': F(3, 5)}
-desc = sorted(fr, key=fr.get, reverse=True)
-assert desc == ['5/6', '3/5', '2/4', '1/3']
-def fbars15():
-    b = ''; W = 300; x0 = 40
-    for r, n in enumerate([1, 3, 4, 5, 6]):
-        y = 8 + r * 30
-        for k in range(n):
-            b += f'<rect x="{x0 + W*k/n:.1f}" y="{y}" width="{W/n:.1f}" height="24" {SW}/>' + txt(x0 + W*(k+0.5)/n, y + 17, '1' if n == 1 else f'1/{n}', 12)
-    return svg(360, 162, b)
-lst = lambda ks: ', '.join(frac(int(k[0]), int(k[2])) for k in ks)
-o_right, o_rev, o_as, o_swap = lst(desc), lst(desc[::-1]), lst(['2/4', '1/3', '5/6', '3/5']), lst(['5/6', '2/4', '3/5', '1/3'])
-add('Medium', 'Comparing & Ordering Fractions & Decimals', '', 'Lower 3 QR #20 (77.0%)', 'x on Lower 3 #20 (picked the reversed list); right but 160 s on QR14 #14',
-    'A group of fraction bars is shown. Which list shows the fractions ' + lst(['2/4', '1/3', '5/6', '3/5']) + ' in order from GREATEST to least?',
-    [o_as, o_rev, o_right, o_swap], o_right,
-    {o_rev: 'This is LEAST to greatest: reversed', o_as: 'Just the order they were listed', o_swap: '3/5 is more than 2/4 (one half): those two are swapped'},
-    'GREATEST to least',
-    'Use the bars: 5/6 is almost the whole bar; 3/5 is a little more than half; 2/4 is exactly half; 1/3 is less than half.<br>Greatest to least: 5/6, 3/5, 2/4, 1/3. Check the words: GREATEST first.',
-    'Same as her Lower 3 #20 miss (fraction bars, four fractions; traps: reversed, as listed, two swapped); asks greatest-first this time', diagram=fbars15())
+lo, hi = F(2, 5), F(7, 8)
+assert F(1, 5) < lo and [c for c in (F(1, 3), F(3, 5), F(9, 10), F(11, 12)) if lo < c < hi] == [F(3, 5)]
+add('Medium', 'Comparing & Ordering Fractions & Decimals', '', 'Lower 3 MA #18 (83.2%)', 'o on Lower 3 MA #18; swapped 12/8 for the fraction-bar list (Lower 3 QR #20 x; right but 160 s on QR14 #14)',
+    'This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style="text-align:center;margin:6px 0">' + frac(1, 5) + ', 0.4, ?, ' + frac(7, 8) + '</div>Which fraction goes in the blank?',
+    [frac(1, 3), frac(3, 5), frac(9, 10), frac(11, 12)], frac(3, 5),
+    {frac(1, 3): 'Less than 0.4 (1/3 is about 0.33): it would go BEFORE 0.4', frac(9, 10): 'More than 7/8 (0.9 vs 0.875): it would go AFTER the last number',
+     frac(11, 12): 'More than 7/8: it would go after the last number'},
+    'a fraction BETWEEN 0.4 and 7/8',
+    'The blank must be more than 0.4 and less than 7/8 (0.875). Change each choice to a decimal: 1/3 &asymp; 0.33 (too small), 3/5 = 0.6 (fits), 9/10 = 0.9 and 11/12 &asymp; 0.92 (too big).',
+    'Same as the real Lower 3 MA #18 (ordered list of fractions and a decimal, one blank; one choice too small, two just too big); new numbers', free=True)
 
 base = [2, 4, 4, 6, 7, 9, 9, 9, 13, 13]
 assert stt.median(base) == 8
@@ -269,29 +258,32 @@ add('Medium', 'Interpreting Linear Equations from Word Problems', 'story', '12/6
     'Try numbers: 5 boxes. Bars: 5 &times; 12 = 60. Students: 60 &divide; 2 = 30. So: boxes &times; 12, then &divide; 2.',
     'Same type as the real 12/6 #21 (which two steps); asked in the other direction this time (how many people, not how many to buy)', free=True)
 
-assert 15 * 3 == 45 > 42
-add('Medium', 'English Unit Conversions', 'true', 'Lower 6 QR #25 (83.5%)', 'x on Lower 6 #25 (107 s); right but 180 s on QR14 #21',
-    'A roll has 15 yards of rope. There are 3 feet in 1 yard. Dana needs 42 feet of rope to build a swing. Which statement best explains how Dana can tell if she has enough rope?',
-    ['Since 15 divided by 3 is less than 42, Dana does not have enough rope.', 'Since 15 multiplied by 3 is greater than 42, Dana does have enough rope.',
-     'Since 15 multiplied by 3 is greater than 42, Dana does not have enough rope.', 'Since 15 divided by 3 is less than 42, Dana does have enough rope.'],
-    'Since 15 multiplied by 3 is greater than 42, Dana does have enough rope.',
-    {'Since 15 multiplied by 3 is greater than 42, Dana does not have enough rope.': 'Right math, wrong conclusion', 'Since 15 divided by 3 is less than 42, Dana does not have enough rope.': 'Yards to feet is TIMES 3, not divide',
-     'Since 15 divided by 3 is less than 42, Dana does have enough rope.': 'Wrong operation and wrong conclusion'},
-    'the statement with the right math AND the right conclusion',
-    '15 yards &times; 3 = 45 feet. 45 is more than 42, so she DOES have enough. Read the first half, then the second half.',
-    'Same as the real Lower 6 #25 (yards to feet, 4 statements: multiply/divide and does/does not); this time she HAS enough', free=True)
+j1, j2, j3 = 3 * 36 + 12 + 4, 2 * 36 + 4 * 12 + 9, 3 * 36 + 20
+assert (j1, j2, j3) == (124, 129, 128)
+add('Medium', 'English Unit Conversions', 'true', 'Lower 3 QR #25 (76.6%)', 'o on Lower 3 QR #25; swapped 12/8 for the "enough rope" statement (Lower 6 #25 x; right but 180 s on QR14 #21)',
+    'Nora is practicing the softball throw for field day. Her first throw measured 3 yards, 1 foot, 4 inches. Her second throw measured 2 yards, 4 feet, 9 inches. Her final throw measured 3 yards, 20 inches. Which statement about these throws is true? (1 yard = 3 feet; 1 foot = 12 inches)',
+    ['Nora threw farther on her first throw than on her second.', 'Nora threw farther on her second throw than on her first.',
+     'Nora threw the same distance on her first and final throws.', 'Nora threw the same distance on her second and final throws.'],
+    'Nora threw farther on her second throw than on her first.',
+    {'Nora threw farther on her first throw than on her second.': 'Compared only the yards (3 vs 2): the 4 feet in the second throw is more than a yard',
+     'Nora threw the same distance on her first and final throws.': 'First = 124 inches, final = 128 inches',
+     'Nora threw the same distance on her second and final throws.': 'Close, but second = 129 inches, final = 128 inches'},
+    'the TRUE statement',
+    'Change every throw to inches (1 yard = 36 inches). First: 108 + 12 + 4 = 124. Second: 72 + 48 + 9 = 129. Final: 108 + 20 = 128. 129 is more than 124, so the second throw was farther.',
+    'Same as the real Lower 3 #25 (3 distances in yards/feet/inches, 4 statements; one pair is very close); new numbers', free=True)
 
-assert 36 // 12 == 3 and 36 // 4 == 9 and 9 == 3 * 3
-add('Medium', 'Dividing Equally From a Total', 'true', 'Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%)', 'o but 82 s on QR14 #26',
-    'Mrs. Shah has 12 girls and 4 boys in her art class. She divided 36 red crayons equally among the girls and divided 36 blue crayons equally among the boys. Which statement is true about how many crayons the students received?',
-    ['Each girl received three times as many crayons as each boy.', 'Each girl and each boy received the same number of crayons.',
-     'Each boy received fewer crayons than each girl.', 'Each boy received three times as many crayons as each girl.'],
-    'Each boy received three times as many crayons as each girl.',
-    {'Each girl received three times as many crayons as each boy.': 'Right numbers, people swapped', 'Each girl and each boy received the same number of crayons.': 'Same 36 crayons, but different numbers of students share them',
-     'Each boy received fewer crayons than each girl.': 'Fewer boys share, so each boy gets MORE'},
+assert F(2, 4) == 3 * F(2, 12)
+add('Medium', 'Dividing Equally From a Total', 'true', 'Lower 4 QR #22 (76.4%)', 'o on Lower 4 #22; new source 12/8 (Official #15 / Lower 5 #20 already used twice; o but 82 s on QR14 #26)',
+    'Mr. Cole has 4 fourth graders and 12 fifth graders in his club. He bought a total of 4 loaves of banana bread that were the same size. He divided 2 loaves equally among the fourth graders and divided 2 loaves equally among the fifth graders. Which statement is true about the amount of bread the students received?',
+    ['Each fourth grader received three times as much bread as each fifth grader.', 'Each fourth grader and each fifth grader received the same amount of bread.',
+     'Each fourth grader received less bread than each fifth grader.', 'Each fifth grader received three times as much bread as each fourth grader.'],
+    'Each fourth grader received three times as much bread as each fifth grader.',
+    {'Each fourth grader and each fifth grader received the same amount of bread.': 'Same 2 loaves, but different numbers of students share them',
+     'Each fourth grader received less bread than each fifth grader.': 'Fewer fourth graders share, so each gets MORE',
+     'Each fifth grader received three times as much bread as each fourth grader.': 'Right size, grades swapped'},
     'who got more, and how many times more',
-    'Each girl: 36 &divide; 12 = 3. Each boy: 36 &divide; 4 = 9. 9 is three times 3, so each boy got three times as many.',
-    'Same as the real Official #15 (same total split between two groups; wordy choices); new numbers', free=True)
+    'Each fourth grader: 2 loaves &divide; 4 = 2/4 = 1/2 loaf. Each fifth grader: 2 &divide; 12 = 2/12 = 1/6 loaf. 1/2 = 3/6, three times 1/6.',
+    'Same as the real Lower 4 #22 (2 of the loaves for each group, so each share is a FRACTION; same 4 statements); new numbers', free=True)
 
 assert 9000 < 28406 / 3 < 10000 and 27000 // 3 == 9000 and 27000 * 3 == 81000
 add('Medium', 'Estimating Multiplication & Division', '', '12/6 practice test MA #15 (92.4%)', 'o but 259 s (others 73 s)',
@@ -351,14 +343,16 @@ add('Medium', 'Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.', 
     'Figure 1 is 2 by 2, Figure 2 is 3 by 3: the side is always the figure number + 1. Figure 7: side 8, dots 8 &times; 8 = 64.',
     'Same as the real Lower 5 #25 (square dot arrays starting at 2 by 2, a later figure; same traps: figure number, one side, off by one); the 7th instead of the 6th', diagram=dots())
 
-assert 320 + (320 - 65) == 575
-add('Medium', 'Matching Stories to Equations', 'story', '12/6 practice test QR #26 (89.8%)', 'o but 77 s on 12/6 (others 30 s); 52 s on QR14 #18',
-    'A library lends 320 books on Monday. On Tuesday it lends 65 fewer books than on Monday. Which expression can be used to find <i>x</i>, the total number of books the library lends on Monday and Tuesday?',
-    ['320 + 320 + 65', '320 + 65', '320 + 320 &minus; 65', '320 &minus; 65'], '320 + 320 &minus; 65',
-    {'320 + 320 + 65': '"Fewer" means take away, not add', '320 + 65': '"Fewer" means take away, and this is only one day', '320 &minus; 65': 'Stopped early: that is TUESDAY only'},
-    'the TOTAL for both days',
-    'Monday: 320. Tuesday: 65 fewer than Monday, 320 &minus; 65. Total: 320 + (320 &minus; 65) = 320 + 320 &minus; 65.',
-    'Same as the real 12/6 #26 ("fewer than", then the total of both; same 4 choices build); new numbers')
+assert (17 + 10) % 3 == 0
+add('Medium', 'Matching Stories to Equations', 'story', 'Official Lower MA #20 (76.2%)', 'o on Official MA #20; swapped 12/8 for the "65 fewer" format (right on QR14 #18 in 52 s)',
+    'At a bake sale, each family bought 3 muffins. A total of 17 blueberry muffins and 10 banana muffins were bought. If <i>n</i> represents the number of families who bought muffins, which equation is true?',
+    ['<i>n</i> &times; 3 = 17 + 10', '<i>n</i> &times; 10 = 17 &minus; 3', '(<i>n</i> &times; 3) &minus; (<i>n</i> &times; 10) = 17', '(<i>n</i> &times; 17) + (<i>n</i> &times; 10) = 3'],
+    '<i>n</i> &times; 3 = 17 + 10',
+    {'<i>n</i> &times; 10 = 17 &minus; 3': 'Mixed up the numbers: 3 is the muffins EACH family bought', '(<i>n</i> &times; 3) &minus; (<i>n</i> &times; 10) = 17': 'All the muffins are added, nothing is taken away',
+     '(<i>n</i> &times; 17) + (<i>n</i> &times; 10) = 3': 'Each family did not buy 17 and 10: those are the totals'},
+    'the equation for the number of FAMILIES',
+    'Each family bought 3, so n families bought n &times; 3 muffins. All the muffins: 17 + 10. So n &times; 3 = 17 + 10.',
+    'Same as the real Official MA #20 (each person the same number, two kinds counted; n = number of people; same 4 choices build); new numbers', free=True)
 
 assert 7 ** 2 - 4 ** 2 == 33 and (7 - 4) ** 2 == 9
 def ring15():
@@ -642,6 +636,9 @@ assert tiers == ['Easy'] * 13 + ['Medium'] * 13 + ['Hard'] * 12, tiers
 fc = Counter(p['focus'] for p in P)
 print('focus:', fc)
 
+OLD_KEY = 'DCACBBCDABBCBCBDADDBCABDCCADCABBADAACB'  # published 12/8 (7235d7c)
+SWAPPED_12_8 = {1, 3, 12, 14, 18, 19, 25}
+PIN = {n: OLD_KEY[n - 1] for n in range(1, 39) if n != 3}  # swapped ones keep their old letter too; #3 has numeric choices in order (answer A)
 # letters: fixed problems keep their order; free ones get rotated to balance, no 3 in a row
 cnt = Counter('ABCD'[p['ch'].index(p['right'])] for p in P if not p['free'])
 seq = [None] * len(P)
@@ -651,7 +648,10 @@ for i, p in enumerate(P):
 for i, p in enumerate(P):
     if not p['free']: continue
     best = None
-    for r in sorted(range(4), key=lambda r: cnt['ABCD'[(p['ch'].index(p['right']) - r) % 4]]):
+    order = sorted(range(4), key=lambda r: cnt['ABCD'[(p['ch'].index(p['right']) - r) % 4]])
+    if i + 1 in PIN:  # 12/8 swaps: problems not swapped keep the letter they had when first published
+        order = [r for r in range(4) if 'ABCD'[(p['ch'].index(p['right']) - r) % 4] == PIN[i + 1]]
+    for r in order:
         c2 = p['ch'][r:] + p['ch'][:r]; L = 'ABCD'[c2.index(p['right'])]
         s = list(seq); s[i] = L
         if all(not (s[j] and s[j] == s[j+1] == s[j+2]) for j in range(max(0, i-2), min(i+1, len(P)-2))):
@@ -661,6 +661,7 @@ for p in P: p['correct'] = 'ABCD'[p['ch'].index(p['right'])]
 s = ''.join(p['correct'] for p in P)
 cnt = Counter(s)
 print(cnt, s)
+assert all(s[n - 1] == L for n, L in PIN.items()), [(n, L, s[n-1]) for n, L in PIN.items() if s[n-1] != L]
 assert max(cnt.values()) - min(cnt.values()) <= 3, cnt
 assert all(not (s[i] == s[i+1] == s[i+2]) for i in range(len(s) - 2)), s
 
