@@ -211,16 +211,16 @@ add('Easy', 'Mixture Problems', 'true', 'Lower 5 MA #8 (90.5%)', 'o; replaces a 
     'Same as the real Lower 5 MA #8 (two containers, pick the combination for an exact total; wordy choices); new numbers')
 
 # =============================== MEDIUM THIRD (#14-26) ===============================
-lo, hi = F(2, 5), F(7, 8)
-assert F(1, 5) < lo and [c for c in (F(1, 3), F(3, 5), F(9, 10), F(11, 12)) if lo < c < hi] == [F(3, 5)]
+lo, hi = F(1, 5), F(3, 5)
+assert F(1, 8) < lo and F(1, 10) < F(1, 8) and [c for c in (F(1, 10), F(1, 3), F(4, 5), F(2, 3)) if lo < c < hi] == [F(1, 3)]
 add('Medium', 'Comparing & Ordering Fractions & Decimals', '', 'Lower 3 MA #18 (83.2%)', 'o on Lower 3 MA #18; swapped 12/8 for the fraction-bar list (Lower 3 QR #20 x; right but 160 s on QR14 #14)',
-    'This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style="text-align:center;margin:6px 0">' + frac(1, 5) + ', 0.4, ?, ' + frac(7, 8) + '</div>Which fraction goes in the blank?',
-    [frac(1, 3), frac(3, 5), frac(9, 10), frac(11, 12)], frac(3, 5),
-    {frac(1, 3): 'Less than 0.4 (1/3 is about 0.33): it would go BEFORE 0.4', frac(9, 10): 'More than 7/8 (0.9 vs 0.875): it would go AFTER the last number',
-     frac(11, 12): 'More than 7/8: it would go after the last number'},
-    'a fraction BETWEEN 0.4 and 7/8',
-    'The blank must be more than 0.4 and less than 7/8 (0.875). Change each choice to a decimal: 1/3 &asymp; 0.33 (too small), 3/5 = 0.6 (fits), 9/10 = 0.9 and 11/12 &asymp; 0.92 (too big).',
-    'Same as the real Lower 3 MA #18 (ordered list of fractions and a decimal, one blank; one choice too small, two just too big); new numbers', free=True)
+    'This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style="text-align:center;margin:6px 0">' + frac(1, 8) + ', 0.2, ?, ' + frac(3, 5) + '</div>Which fraction goes in the blank?',
+    [frac(1, 10), frac(1, 3), frac(4, 5), frac(2, 3)], frac(1, 3),
+    {frac(1, 10): 'Less than 1/8 (0.1 vs 0.125): it would go at the very START', frac(4, 5): 'More than 3/5 (0.8 vs 0.6): it would go AFTER the last number',
+     frac(2, 3): 'More than 3/5 (about 0.67 vs 0.6): it would go after the last number'},
+    'a fraction BETWEEN 0.2 and 3/5',
+    'The blank must be more than 0.2 and less than 3/5 (0.6). Change each choice to a decimal: 1/10 = 0.1 (too small), 1/3 &asymp; 0.33 (fits), 2/3 &asymp; 0.67 and 4/5 = 0.8 (too big).',
+    'Same as the real Lower 3 MA #18 (ordered list of fractions and a decimal, one blank; answer a friendly fraction; one choice below the first number, two just above the last, like the real 1/5, 5/6, 3/4); new numbers', free=True)
 
 base = [2, 4, 4, 6, 7, 9, 9, 9, 13, 13]
 assert stt.median(base) == 8
@@ -258,32 +258,32 @@ add('Medium', 'Interpreting Linear Equations from Word Problems', 'story', '12/6
     'Try numbers: 5 boxes. Bars: 5 &times; 12 = 60. Students: 60 &divide; 2 = 30. So: boxes &times; 12, then &divide; 2.',
     'Same type as the real 12/6 #21 (which two steps); asked in the other direction this time (how many people, not how many to buy)', free=True)
 
-j1, j2, j3 = 3 * 36 + 12 + 4, 2 * 36 + 4 * 12 + 9, 3 * 36 + 20
-assert (j1, j2, j3) == (124, 129, 128)
+j1, j2, j3 = 3 * 36 + 12 + 8, 2 * 36 + 3 * 12 + 5, 3 * 36 + 21
+assert (j1, j2, j3) == (128, 113, 129)
 add('Medium', 'English Unit Conversions', 'true', 'Lower 3 QR #25 (76.6%)', 'o on Lower 3 QR #25; swapped 12/8 for the "enough rope" statement (Lower 6 #25 x; right but 180 s on QR14 #21)',
-    'Nora is practicing the softball throw for field day. Her first throw measured 3 yards, 1 foot, 4 inches. Her second throw measured 2 yards, 4 feet, 9 inches. Her final throw measured 3 yards, 20 inches. Which statement about these throws is true? (1 yard = 3 feet; 1 foot = 12 inches)',
+    'Nora is practicing the softball throw for field day. Her first throw measured 3 yards, 1 foot, 8 inches. Her second throw measured 2 yards, 3 feet, 5 inches. Her final throw measured 3 yards, 21 inches. Which statement about these throws is true? (1 yard = 3 feet; 1 foot = 12 inches)',
     ['Nora threw farther on her first throw than on her second.', 'Nora threw farther on her second throw than on her first.',
      'Nora threw the same distance on her first and final throws.', 'Nora threw the same distance on her second and final throws.'],
-    'Nora threw farther on her second throw than on her first.',
-    {'Nora threw farther on her first throw than on her second.': 'Compared only the yards (3 vs 2): the 4 feet in the second throw is more than a yard',
-     'Nora threw the same distance on her first and final throws.': 'First = 124 inches, final = 128 inches',
-     'Nora threw the same distance on her second and final throws.': 'Close, but second = 129 inches, final = 128 inches'},
+    'Nora threw farther on her first throw than on her second.',
+    {'Nora threw farther on her second throw than on her first.': 'Second = 113 inches, first = 128 inches',
+     'Nora threw the same distance on her first and final throws.': 'Close, but first = 128 inches, final = 129 inches',
+     'Nora threw the same distance on her second and final throws.': 'Second = 113 inches, final = 129 inches'},
     'the TRUE statement',
-    'Change every throw to inches (1 yard = 36 inches). First: 108 + 12 + 4 = 124. Second: 72 + 48 + 9 = 129. Final: 108 + 20 = 128. 129 is more than 124, so the second throw was farther.',
-    'Same as the real Lower 3 #25 (3 distances in yards/feet/inches, 4 statements; one pair is very close); new numbers', free=True)
+    'Change every throw to inches (1 yard = 36 inches). First: 108 + 12 + 8 = 128. Second: 72 + 36 + 5 = 113. Final: 108 + 21 = 129. 128 is more than 113, so the first throw was farther.',
+    'Same as the real Lower 3 #25 (3 distances in yards/feet/inches; the 2nd has 3 feet = a whole yard, the 1st and final are 1 inch apart; same 4 statements); new numbers', free=True)
 
-assert F(2, 4) == 3 * F(2, 12)
+assert F(2, 3) == 2 * F(2, 6)
 add('Medium', 'Dividing Equally From a Total', 'true', 'Lower 4 QR #22 (76.4%)', 'o on Lower 4 #22; new source 12/8 (Official #15 / Lower 5 #20 already used twice; o but 82 s on QR14 #26)',
-    'Mr. Cole has 4 fourth graders and 12 fifth graders in his club. He bought a total of 4 loaves of banana bread that were the same size. He divided 2 loaves equally among the fourth graders and divided 2 loaves equally among the fifth graders. Which statement is true about the amount of bread the students received?',
-    ['Each fourth grader received three times as much bread as each fifth grader.', 'Each fourth grader and each fifth grader received the same amount of bread.',
-     'Each fourth grader received less bread than each fifth grader.', 'Each fifth grader received three times as much bread as each fourth grader.'],
-    'Each fourth grader received three times as much bread as each fifth grader.',
+    'Mr. Cole has 3 fourth graders and 6 fifth graders in his club. He bought a total of 4 loaves of banana bread that were the same size. He divided 2 loaves equally among the fourth graders and divided 2 loaves equally among the fifth graders. Which statement is true about the amount of bread the students received?',
+    ['Each fourth grader received twice as much bread as each fifth grader.', 'Each fourth grader and each fifth grader received the same amount of bread.',
+     'Each fourth grader received less bread than each fifth grader.', 'Each fifth grader received twice as much bread as each fourth grader.'],
+    'Each fourth grader received twice as much bread as each fifth grader.',
     {'Each fourth grader and each fifth grader received the same amount of bread.': 'Same 2 loaves, but different numbers of students share them',
      'Each fourth grader received less bread than each fifth grader.': 'Fewer fourth graders share, so each gets MORE',
-     'Each fifth grader received three times as much bread as each fourth grader.': 'Right size, grades swapped'},
+     'Each fifth grader received twice as much bread as each fourth grader.': 'Right size, grades swapped'},
     'who got more, and how many times more',
-    'Each fourth grader: 2 loaves &divide; 4 = 2/4 = 1/2 loaf. Each fifth grader: 2 &divide; 12 = 2/12 = 1/6 loaf. 1/2 = 3/6, three times 1/6.',
-    'Same as the real Lower 4 #22 (2 of the loaves for each group, so each share is a FRACTION; same 4 statements); new numbers', free=True)
+    'Each fourth grader: 2 loaves &divide; 3 = 2/3 loaf. Each fifth grader: 2 &divide; 6 = 2/6 = 1/3 loaf. 2/3 is twice 1/3.',
+    'Same as the real Lower 4 #22 (half the loaves for each group, so each share is a FRACTION; one group twice the size, so twice as much; same 4 statements); new numbers', free=True)
 
 assert 9000 < 28406 / 3 < 10000 and 27000 // 3 == 9000 and 27000 * 3 == 81000
 add('Medium', 'Estimating Multiplication & Division', '', '12/6 practice test MA #15 (92.4%)', 'o but 259 s (others 73 s)',
@@ -343,15 +343,15 @@ add('Medium', 'Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.', 
     'Figure 1 is 2 by 2, Figure 2 is 3 by 3: the side is always the figure number + 1. Figure 7: side 8, dots 8 &times; 8 = 64.',
     'Same as the real Lower 5 #25 (square dot arrays starting at 2 by 2, a later figure; same traps: figure number, one side, off by one); the 7th instead of the 6th', diagram=dots())
 
-assert (17 + 10) % 3 == 0
+assert (22 + 8) % 3 == 0
 add('Medium', 'Matching Stories to Equations', 'story', 'Official Lower MA #20 (76.2%)', 'o on Official MA #20; swapped 12/8 for the "65 fewer" format (right on QR14 #18 in 52 s)',
-    'At a bake sale, each family bought 3 muffins. A total of 17 blueberry muffins and 10 banana muffins were bought. If <i>n</i> represents the number of families who bought muffins, which equation is true?',
-    ['<i>n</i> &times; 3 = 17 + 10', '<i>n</i> &times; 10 = 17 &minus; 3', '(<i>n</i> &times; 3) &minus; (<i>n</i> &times; 10) = 17', '(<i>n</i> &times; 17) + (<i>n</i> &times; 10) = 3'],
-    '<i>n</i> &times; 3 = 17 + 10',
-    {'<i>n</i> &times; 10 = 17 &minus; 3': 'Mixed up the numbers: 3 is the muffins EACH family bought', '(<i>n</i> &times; 3) &minus; (<i>n</i> &times; 10) = 17': 'All the muffins are added, nothing is taken away',
-     '(<i>n</i> &times; 17) + (<i>n</i> &times; 10) = 3': 'Each family did not buy 17 and 10: those are the totals'},
+    'At a bake sale, each family bought 3 muffins. A total of 22 blueberry muffins and 8 banana muffins were bought. If <i>n</i> represents the number of families who bought muffins, which equation is true?',
+    ['<i>n</i> &times; 3 = 22 + 8', '<i>n</i> &times; 8 = 22 &minus; 3', '(<i>n</i> &times; 3) &minus; (<i>n</i> &times; 8) = 22', '(<i>n</i> &times; 22) + (<i>n</i> &times; 8) = 3'],
+    '<i>n</i> &times; 3 = 22 + 8',
+    {'<i>n</i> &times; 8 = 22 &minus; 3': 'Mixed up the numbers: 3 is the muffins EACH family bought', '(<i>n</i> &times; 3) &minus; (<i>n</i> &times; 8) = 22': 'All the muffins are added, nothing is taken away',
+     '(<i>n</i> &times; 22) + (<i>n</i> &times; 8) = 3': 'Each family did not buy 22 and 8: those are the totals'},
     'the equation for the number of FAMILIES',
-    'Each family bought 3, so n families bought n &times; 3 muffins. All the muffins: 17 + 10. So n &times; 3 = 17 + 10.',
+    'Each family bought 3, so n families bought n &times; 3 muffins. All the muffins: 22 + 8. So n &times; 3 = 22 + 8.',
     'Same as the real Official MA #20 (each person the same number, two kinds counted; n = number of people; same 4 choices build); new numbers', free=True)
 
 assert 7 ** 2 - 4 ** 2 == 33 and (7 - 4) ** 2 == 9

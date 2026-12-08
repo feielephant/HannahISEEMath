@@ -130,8 +130,8 @@
   "tier": "Medium",
   "focus": "",
   "built_on": "Lower 3 MA #18 (83.2%) (her o on Lower 3 MA #18; swapped 12/8 for the fraction-bar list (Lower 3 QR #20 x; right but 160 s on QR14 #14))",
-  "vs_latest": "Same as the real Lower 3 MA #18 (ordered list of fractions and a decimal, one blank; one choice too small, two just too big); new numbers",
-  "asks": "a fraction BETWEEN 0.4 and 7/8",
+  "vs_latest": "Same as the real Lower 3 MA #18 (ordered list of fractions and a decimal, one blank; answer a friendly fraction; one choice below the first number, two just above the last, like the real 1/5, 5/6, 3/4); new numbers",
+  "asks": "a fraction BETWEEN 0.2 and 3/5",
   "stop_early": []
  },
  "15": {
@@ -166,7 +166,7 @@
   "tier": "Medium",
   "focus": "true",
   "built_on": "Lower 3 QR #25 (76.6%) (her o on Lower 3 QR #25; swapped 12/8 for the \"enough rope\" statement (Lower 6 #25 x; right but 180 s on QR14 #21))",
-  "vs_latest": "Same as the real Lower 3 #25 (3 distances in yards/feet/inches, 4 statements; one pair is very close); new numbers",
+  "vs_latest": "Same as the real Lower 3 #25 (3 distances in yards/feet/inches; the 2nd has 3 feet = a whole yard, the 1st and final are 1 inch apart; same 4 statements); new numbers",
   "asks": "the TRUE statement",
   "stop_early": []
  },
@@ -175,7 +175,7 @@
   "tier": "Medium",
   "focus": "true",
   "built_on": "Lower 4 QR #22 (76.4%) (her o on Lower 4 #22; new source 12/8 (Official #15 / Lower 5 #20 already used twice; o but 82 s on QR14 #26))",
-  "vs_latest": "Same as the real Lower 4 #22 (2 of the loaves for each group, so each share is a FRACTION; same 4 statements); new numbers",
+  "vs_latest": "Same as the real Lower 4 #22 (half the loaves for each group, so each share is a FRACTION; one group twice the size, so twice as much; same 4 statements); new numbers",
   "asks": "who got more, and how many times more",
   "stop_early": []
  },
