@@ -27,13 +27,15 @@
   "stop_early": []
  },
  "4": {
-  "topic": "Divisibility / number constraints (Serena/Who am I style)",
+  "topic": "Patterns in Data Tables and Lists",
   "tier": "Easy",
   "focus": "",
-  "built_on": "Lower 3 QR #11 (85.9%) (her x on Lower 3 #11 (picked 48: divisible by 3 but even); 198 s on QR14 #12)",
-  "vs_latest": "Same as her Lower 3 #11 miss (a range and two rules; one trap passes only one rule); even + 3 instead of odd + 3; same trap set (two pass only the even/odd rule, one passes only the divisible rule)",
-  "asks": "the number that is BOTH even AND divisible by 3",
-  "stop_early": []
+  "built_on": "Lower 2 QR #8 (88.2%) (her o; replaces a 2nd who-am-I (#32 has the same digit-sum check; parent 12/8: no same-skill repeats))",
+  "vs_latest": "Same as the real Lower 2 #8 (two walkers, table every 2 minutes up to 10, predict one walker at 14; same traps: last row, the other walker, one step too far); new numbers",
+  "asks": "OMAR at 14 minutes",
+  "stop_early": [
+   "A"
+  ]
  },
  "5": {
   "topic": "Fractional Parts Word Problems",
@@ -81,7 +83,7 @@
   "vs_latest": "Same as the real Lower 5 #14 (a word-number total, find \"the rest\" as a fraction; same traps); new numbers",
   "asks": "the WHITE fraction",
   "stop_early": [
-   "A"
+   "B"
   ]
  },
  "10": {
@@ -198,7 +200,7 @@
   "focus": "",
   "built_on": "12/6 practice test MA #11 (93.5%) (her o but 117 s (others 31 s))",
   "vs_latest": "Same as the real MA #11 (three colors, probability of one, simplified choices); new numbers",
-  "asks": "the chance of WHITE",
+  "asks": "the chance of GREEN",
   "stop_early": []
  },
  "23": {
@@ -323,7 +325,7 @@
   "vs_latest": "Same as the real MA #24 (start amount minus two mixed-number uses, three denominators where each goes into the next, no carry when adding the uses, borrow when subtracting; same traps: no borrow, the amount used, one whole too many); new numbers",
   "asks": "feet of string LEFT",
   "stop_early": [
-   "C"
+   "B"
   ]
  },
  "35": {

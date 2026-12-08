@@ -69,23 +69,25 @@ add('Easy', 'Solving for Remaining Value, given Total & All Other Values', 'stor
     'Same as the real one (table of 3 parts, the 4th is n, total given); new numbers. Pacing: this needs no adding at all', free=True,
     diagram=table(['Month', 'Books borrowed'], [['September', '1,250'], ['October', '2,080'], ['November', '1,640'], ['December', '<i>n</i>']], 'LIBRARY BOOKS'))
 
-cands4 = [k for k in range(51, 60) if k % 2 == 0 and k % 3 == 0]
-assert cands4 == [54] and 56 % 3 and 58 % 3 and 57 % 3 == 0 and 57 % 2 == 1
-add('Easy', 'Divisibility / number constraints (Serena/Who am I style)', '', 'Lower 3 QR #11 (85.9%)', 'x on Lower 3 #11 (picked 48: divisible by 3 but even); 198 s on QR14 #12',
-    'Nora picked a number greater than 50 but less than 60. If the number is an even number that is divisible by 3, what number did Nora pick?',
-    ['54', '56', '57', '58'], '54',
-    {'56': 'Even, but 5 + 6 = 11 is not divisible by 3', '57': 'Divisible by 3, but 57 is ODD (her Lower 3 #11 pick type: passes only one rule)', '58': 'Even, but 5 + 8 = 13 is not divisible by 3'},
-    'the number that is BOTH even AND divisible by 3',
-    'Go through the choices once, checking both rules: 54 is even, and 5 + 4 = 9, so it is divisible by 3. Done. (60 s rule: this is a 20-second problem.)',
-    'Same as her Lower 3 #11 miss (a range and two rules; one trap passes only one rule); even + 3 instead of odd + 3; same trap set (two pass only the even/odd rule, one passes only the divisible rule)')
+omar = [(t, 75 * t) for t in (2, 4, 6, 8, 10)]
+lily = [150, 300, 400, 500, 600]
+assert 75 * 14 == 1050 and lily[-1] + 2 * 100 == 800 and 75 * 16 == 1200
+add('Easy', 'Patterns in Data Tables and Lists', '', 'Lower 2 QR #8 (88.2%)', 'o; replaces a 2nd who-am-I (#32 has the same digit-sum check; parent 12/8: no same-skill repeats)',
+    'Omar and Lily each start walking home from school at the same time. The distance each person has walked is recorded every 2 minutes and is shown in the table. According to the pattern from the data, what would be the predicted distance Omar is from school after 14 minutes?',
+    ['750 yards', '800 yards', '1,050 yards', '1,200 yards'], '1,050 yards',
+    {'750 yards': 'Stopped early: that is Omar at 10 minutes, the last row', '800 yards': 'Followed LILY\'s pattern, not Omar\'s', '1,200 yards': 'Went one step too far: that is 16 minutes'},
+    'OMAR at 14 minutes',
+    'Use only the Time and Omar columns. Omar walks 150 yards every 2 minutes, which is 75 yards each minute. At 14 minutes: 14 &times; 75 = 1,050 yards. (Or keep adding: 12 min 900, 14 min 1,050.)',
+    'Same as the real Lower 2 #8 (two walkers, table every 2 minutes up to 10, predict one walker at 14; same traps: last row, the other walker, one step too far); new numbers',
+    diagram=table(['Time', 'Omar', 'Lily'], [[f'{t} min', f'{d:,} yd', f'{l:,} yd'] for (t, d), l in zip(omar, lily)], 'DISTANCE FROM SCHOOL'))
 
-assert F(2, 7) * 28 == 8 and F(1, 7) * 28 == 4 and 28 // 2 == 14 and 28 - 8 == 20
+assert F(2, 7) * 42 == 12 and F(1, 7) * 42 == 6 and 42 // 2 == 21 and 42 - 12 == 30
 add('Easy', 'Fractional Parts Word Problems', '', '12/6 practice test MA #5 (95.7%)', 'o but 92 s (others 18 s)',
-    'Mia has 28 marbles. Of the marbles, ' + frac(2, 7) + ' are blue. How many blue marbles does Mia have?',
-    ['4', '8', '14', '20'], '8',
-    {'4': 'Stopped early: that is only 1/7 of 28', '14': 'Took half: 2/7 is LESS than half', '20': 'That is the marbles that are NOT blue'},
+    'Mia has 42 marbles. Of the marbles, ' + frac(2, 7) + ' are blue. How many blue marbles does Mia have?',
+    ['6', '12', '21', '30'], '12',
+    {'6': 'Stopped early: that is only 1/7 of 42', '21': 'Took half: 2/7 is LESS than half', '30': 'That is the marbles that are NOT blue'},
     'how many BLUE marbles',
-    '1/7 of 28 = 28 &divide; 7 = 4. 2/7 is two of those: 4 &times; 2 = 8. Check: 2/7 is less than half (14), so 8 makes sense.',
+    '1/7 of 42 = 42 &divide; 7 = 6. 2/7 is two of those: 6 &times; 2 = 12. Check: 2/7 is less than half (21), so 12 makes sense.',
     'Same as the real MA #5 (a fraction less than half of a small whole number; same traps: one part, half, the rest); new numbers')
 
 # number line: ticks every 12 from 336 to 384; labels 336, 348, 384; Q halfway between 348 and 384
@@ -313,13 +315,13 @@ add('Medium', 'Area of Triangles', '', '12/6 practice test MA #16 (88.9%)', 'o b
     'A = &frac12; &times; 14 &times; 9. Half of 14 is 7, and 7 &times; 9 = 63. (Halve the even number first: it is faster.)',
     'Same as the real MA #16 (right triangle, base and height given with the formula; same traps); new numbers', diagram=rtri())
 
-assert F(4, 18) == F(2, 9) and F(4, 14) == F(2, 7) and F(6, 18) == F(1, 3) and F(8, 18) == F(4, 9)
+assert F(3, 15) == F(1, 5) and F(3, 12) == F(1, 4) and F(5, 15) == F(1, 3) and F(7, 15) == F(7, 15)
 add('Medium', 'Probability of 1 Event, given a List of Items', '', '12/6 practice test MA #11 (93.5%)', 'o but 117 s (others 31 s)',
-    'There are three different colors of beads in a bag: 6 blue, 4 white, and 8 black.<br>What is the probability of randomly choosing a white bead from the bag?',
-    [frac(2, 9), frac(2, 7), frac(1, 3), frac(4, 9)], frac(2, 9),
-    {frac(2, 7): 'White over the OTHER beads (4/14), not over all the beads', frac(1, 3): 'That is the BLUE beads (6/18)', frac(4, 9): 'That is the BLACK beads (8/18)'},
-    'the chance of WHITE',
-    'All the beads: 6 + 4 + 8 = 18. White: 4. 4/18 = 2/9 (divide top and bottom by 2).',
+    'There are three different colors of tiles in a box: 5 red, 3 green, and 7 yellow.<br>What is the probability of randomly choosing a green tile from the box?',
+    [frac(1, 5), frac(1, 4), frac(1, 3), frac(7, 15)], frac(1, 5),
+    {frac(1, 4): 'Green over the OTHER tiles (3/12), not over all the tiles', frac(1, 3): 'That is the RED tiles (5/15)', frac(7, 15): 'That is the YELLOW tiles (7/15)'},
+    'the chance of GREEN',
+    'All the tiles: 5 + 3 + 7 = 15. Green: 3. 3/15 = 1/5 (divide top and bottom by 3).',
     'Same as the real MA #11 (three colors, probability of one, simplified choices); new numbers')
 
 assert F(3, 8) * 280 == 105 and F(5, 8) * 280 == 175 and 280 // 8 == 35 and F(3, 5) * 280 == 168
