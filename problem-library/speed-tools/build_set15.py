@@ -554,14 +554,18 @@ def cube_pic():
     b += '<polygon points="' + ' '.join(f'{px:.1f},{py:.1f}' for px, py in pts) + '" fill="none" stroke="currentColor" stroke-width="2"/>'
     return svg(ox + s + d + 20, oy + s + 15, b)
 nA, nB, nC, nD = net_svg(net_ok), net_svg(net_b), net_svg(net_c), net_svg(net_d)
-add('Hard', '3D shape from its net (unfolding a solid)', '', '12/6 practice test QR #37 (56.6%)', 'o on 12/6 #37 but in 9 s at the very end (others 25 s): likely a lucky pick',
-    'Keira has a cube where three sides have shapes and three sides are blank.<br>Which diagram can be folded to make a cube like Keira\'s?',
-    [nA, nB, nC, nD], nA,
-    {nB: 'The outlined triangle points the wrong way: the flat edges of the two triangles must face each other', nC: 'The circle ends up on the BOTTOM, across from the top',
-     nD: 'The filled triangle ends up on the LEFT side of the outlined one, not the right'},
-    'the net that folds into THIS cube',
-    'On the cube, the outlined triangle (front) and the filled triangle (right side) touch at one edge, and their FLAT edges face each other across it. The circle is on the top, touching the outlined triangle\'s face. In the right net, the outlined triangle\'s flat edge is next to the filled triangle\'s square, and the circle\'s square is right above the outlined triangle.',
-    'Same as the real 12/6 #37 (a cube with 3 shapes and 3 blanks, cross nets, orientation of two triangles matters); different shapes and sides; checked by a folding program', diagram=cube_pic(), free=True)
+# 12/8 parent: cube nets are secure (6 right in a row since 10/30, 9-14 s), so #33 is the 12/6 QR #38 type instead:
+# add the two terms before; 11 terms shown, find the 15th (4 more 3-digit additions, like the real 89, 144, 233, 377)
+seq = [2, 1]
+while len(seq) < 15: seq.append(seq[-1] + seq[-2])
+assert seq[:11] == [2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123] and seq[11:] == [199, 322, 521, 843]
+add('Hard', 'Numerical Patterns', '', '12/6 practice test QR #38 (50%, others 73 s)', 'blank on 12/6 #38 (14 s when time ran out); QR14 #38 not reached in the timed part (right later on paper); replaces the cube net (secure: 6 right in a row since 10/30)',
+    'What is the fifteenth term of this sequence?<div style="text-align:center;margin:6px 0">2, 1, 3, 4, 7, 11, 18, 29, 47, 76, 123, ...</div>',
+    ['199', '246', '322', '843'], '843',
+    {'199': 'Stopped early: that is only the 12th term', '246': 'Wrong rule: doubled the last term (123 &times; 2)', '322': 'Stopped early: that is the 13th term'},
+    'the FIFTEENTH term',
+    'Find the rule first: each term is the sum of the two terms just before it (2 + 1 = 3, 1 + 3 = 4, 3 + 4 = 7 ...). 11 terms are shown, so you need 4 more. Write the term number above each new one so you do not miscount:<br>12th: 76 + 123 = 199<br>13th: 123 + 199 = 322<br>14th: 199 + 322 = 521<br>15th: 322 + 521 = 843',
+    'Same as the real 12/6 #38 (add the two before; 11 terms shown, find the 15th = 4 more 3-digit additions; same 4 choices build: 12th term, doubled last, 13th term, answer); starts 2, 1 instead of 0, 1')
 
 a, b1, b2 = F(32, 3), F(13, 6), F(43, 12)
 assert b1 + b2 == 5 + F(3, 4) and a - b1 - b2 == 4 + F(11, 12) and F(2, 12) + F(7, 12) < 1  # used-sum has NO carry, like the real one
@@ -640,7 +644,7 @@ print('focus:', fc)
 
 OLD_KEY = 'DCACBBCDABBCBCBDADDBCABDCCADCABBADAACB'  # published 12/8 (7235d7c)
 SWAPPED_12_8 = {1, 3, 12, 14, 18, 19, 25}
-PIN = {n: OLD_KEY[n - 1] for n in range(1, 39) if n != 3}  # swapped ones keep their old letter too; #3 has numeric choices in order (answer A)
+PIN = {n: OLD_KEY[n - 1] for n in range(1, 39) if n not in (3, 33)}  # swapped ones keep their old letter too; #3 and #33 have numeric choices in order (answers A, D)
 # letters: fixed problems keep their order; free ones get rotated to balance, no 3 in a row
 cnt = Counter('ABCD'[p['ch'].index(p['right'])] for p in P if not p['free'])
 seq = [None] * len(P)

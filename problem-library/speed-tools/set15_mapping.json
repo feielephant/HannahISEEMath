@@ -310,13 +310,16 @@
   "stop_early": []
  },
  "33": {
-  "topic": "3D shape from its net (unfolding a solid)",
+  "topic": "Numerical Patterns",
   "tier": "Hard",
   "focus": "",
-  "built_on": "12/6 practice test QR #37 (56.6%) (her o on 12/6 #37 but in 9 s at the very end (others 25 s): likely a lucky pick)",
-  "vs_latest": "Same as the real 12/6 #37 (a cube with 3 shapes and 3 blanks, cross nets, orientation of two triangles matters); different shapes and sides; checked by a folding program",
-  "asks": "the net that folds into THIS cube",
-  "stop_early": []
+  "built_on": "12/6 practice test QR #38 (50%, others 73 s) (her blank on 12/6 #38 (14 s when time ran out); QR14 #38 not reached in the timed part (right later on paper); replaces the cube net (secure: 6 right in a row since 10/30))",
+  "vs_latest": "Same as the real 12/6 #38 (add the two before; 11 terms shown, find the 15th = 4 more 3-digit additions; same 4 choices build: 12th term, doubled last, 13th term, answer); starts 2, 1 instead of 0, 1",
+  "asks": "the FIFTEENTH term",
+  "stop_early": [
+   "A",
+   "C"
+  ]
  },
  "34": {
   "topic": "Adding and Subtracting Fractions",
