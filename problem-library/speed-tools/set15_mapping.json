@@ -1,0 +1,367 @@
+{
+ "1": {
+  "topic": "Matching Stories to Equations",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #8 (97.2%) (her o but 154 s on 12/6 (others 26 s); 73 s on QR14 #3)",
+  "vs_latest": "Same as the real 12/6 #8 (equal groups story to equation; same 4 choices build); new numbers",
+  "asks": "the equation for the story",
+  "stop_early": []
+ },
+ "2": {
+  "topic": "Numerical Patterns",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "Official Lower QR #2 (89.6%) / 12/6 practice test QR #6 (95.5%) (her o but 154 s on 12/6 #6 (others 26 s); 54 s on QR14 #2)",
+  "vs_latest": "Same as the real Official #2 (a pattern that goes DOWN; given the 2nd, 3rd, 4th, go back one step); new numbers",
+  "asks": "the FIRST number",
+  "stop_early": []
+ },
+ "3": {
+  "topic": "Solving for Remaining Value, given Total & All Other Values",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Lower 2 QR #11 (88.9%) (her o but 115 s on QR14 #10)",
+  "vs_latest": "Same as the real one (table of 3 parts, the 4th is n, total given); new numbers. Pacing: this needs no adding at all",
+  "asks": "the equation for the total",
+  "stop_early": []
+ },
+ "4": {
+  "topic": "Divisibility / number constraints (Serena/Who am I style)",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "Lower 3 QR #11 (85.9%) (her x on Lower 3 #11 (picked 48: divisible by 3 but even); 198 s on QR14 #12)",
+  "vs_latest": "Same as her Lower 3 #11 miss (a range and two rules; one trap passes only one rule); even + 3 instead of odd + 3; same trap set (two pass only the even/odd rule, one passes only the divisible rule)",
+  "asks": "the number that is BOTH even AND divisible by 3",
+  "stop_early": []
+ },
+ "5": {
+  "topic": "Fractional Parts Word Problems",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "12/6 practice test MA #5 (95.7%) (her o but 92 s (others 18 s))",
+  "vs_latest": "Same as the real MA #5 (a fraction less than half of a small whole number; same traps: one part, half, the rest); new numbers",
+  "asks": "how many BLUE marbles",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "6": {
+  "topic": "Determining Points on Number Lines",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "Lower 5 QR #11 (90.9%) / 12/6 practice test QR #9 (97.3%) (her o but 102 s on Lower 5 #11; 39 s on 12/6 #9 (others 21 s))",
+  "vs_latest": "Same as the real Lower 5 #11 (only some marks labeled, Q halfway between two marks); new numbers",
+  "asks": "the value at Q",
+  "stop_early": []
+ },
+ "7": {
+  "topic": "Multiplying and Dividing Integers",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Lower 2 QR #9 (88.2%) (her o; replaces a bare equation (parent 12/8: pick wordy problems))",
+  "vs_latest": "Same as the real Lower 2 #9 (total &divide; per customer, then &times; the new amount; same trap set); new numbers",
+  "asks": "the tickets sold with 8 EACH",
+  "stop_early": []
+ },
+ "8": {
+  "topic": "Determining Total Cost",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Official Lower QR #4 (92.3%) (her o but 62 s)",
+  "vs_latest": "Same as the real Official #4 (two fees per person &times; the group); new numbers",
+  "asks": "the TOTAL cost for everyone",
+  "stop_early": []
+ },
+ "9": {
+  "topic": "Fractional Parts Word Problems",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "Lower 5 QR #14 (90.8%) / Official Lower QR #11 (89.3%) (her o but 64 s on Lower 5 #14, 62 s on Official #11)",
+  "vs_latest": "Same as the real Lower 5 #14 (a word-number total, find \"the rest\" as a fraction; same traps); new numbers",
+  "asks": "the WHITE fraction",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "10": {
+  "topic": "Estimating Fraction of a Whole, given Figure",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "Official Lower QR #10 (85.4%) (her o (39 s))",
+  "vs_latest": "Same as the real Official #10 (one slice is about 1/4, find the whole, answer in hours); new numbers",
+  "asks": "the TOTAL time in HOURS",
+  "stop_early": []
+ },
+ "11": {
+  "topic": "Comparing Adding Subtracting Bar Graph Data Table Values",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "Official Lower QR #12 (93.1%) (her o but 50 s)",
+  "vs_latest": "Same as the real Official #12 (double bar graph, both classes together; the tallest single bar is not the answer); new numbers",
+  "asks": "the MOST votes from BOTH classes",
+  "stop_early": []
+ },
+ "12": {
+  "topic": "Order of Operations and Equivalence",
+  "tier": "Easy",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #7 (98.1%) (her o but 50 s on 12/6 (others 31 s))",
+  "vs_latest": "Same as the real one; new numbers",
+  "asks": "who is right",
+  "stop_early": []
+ },
+ "13": {
+  "topic": "Mixture Problems",
+  "tier": "Easy",
+  "focus": "true",
+  "built_on": "Lower 5 MA #8 (90.5%) (her o; replaces a bare decimal sum (parent 12/8: pick wordy problems))",
+  "vs_latest": "Same as the real Lower 5 MA #8 (two containers, pick the combination for an exact total; wordy choices); new numbers",
+  "asks": "the combination that holds EXACTLY 25 cups",
+  "stop_early": []
+ },
+ "14": {
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "Lower 3 QR #20 (77.0%) (her x on Lower 3 #20 (picked the reversed list); right but 160 s on QR14 #14)",
+  "vs_latest": "Same as her Lower 3 #20 miss (fraction bars, four fractions; traps: reversed, as listed, two swapped); asks greatest-first this time",
+  "asks": "GREATEST to least",
+  "stop_early": []
+ },
+ "15": {
+  "topic": "Finding Median, given Sets of Numbers",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "12/6 practice test QR #25 (51.8%) (her x on 12/6 #25 (picked 7) AND x on QR14 #15 (picked 8): both a number ABOVE the middle)",
+  "vs_latest": "Same as the real 12/6 #25 (even-size list, one number replaced by a small number, find which); two above-the-middle traps",
+  "asks": "which number was REMOVED",
+  "stop_early": []
+ },
+ "16": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #16 (83.2%) (her x on 12/6 #16 (picked \"twice as fast\"); right on QR14 #16 but 96 s)",
+  "vs_latest": "Same as the real 12/6 #16 (a fraction of an hour vs minutes, wordy choices); this time the answer is NOT \"same rate\"",
+  "asks": "compare the RATES (same amount of time)",
+  "stop_early": []
+ },
+ "17": {
+  "topic": "Interpreting Linear Equations from Word Problems",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #21 (72.7%) / Official QR #35 (her x on 12/6 #21 (120 s); right on QR14 #19 (64 s))",
+  "vs_latest": "Same type as the real 12/6 #21 (which two steps); asked in the other direction this time (how many people, not how many to buy)",
+  "asks": "the STEPS to get the number of STUDENTS",
+  "stop_early": []
+ },
+ "18": {
+  "topic": "English Unit Conversions",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "Lower 6 QR #25 (83.5%) (her x on Lower 6 #25 (107 s); right but 180 s on QR14 #21)",
+  "vs_latest": "Same as the real Lower 6 #25 (yards to feet, 4 statements: multiply/divide and does/does not); this time she HAS enough",
+  "asks": "the statement with the right math AND the right conclusion",
+  "stop_early": []
+ },
+ "19": {
+  "topic": "Dividing Equally From a Total",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "Official Lower QR #15 (90.3%) / Lower 5 QR #20 (88.3%) (her o but 82 s on QR14 #26)",
+  "vs_latest": "Same as the real Official #15 (same total split between two groups; wordy choices); new numbers",
+  "asks": "who got more, and how many times more",
+  "stop_early": []
+ },
+ "20": {
+  "topic": "Estimating Multiplication & Division",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "12/6 practice test MA #15 (92.4%) (her o but 259 s (others 73 s))",
+  "vs_latest": "Same as the real MA #15 (a fraction of a 5-digit number; the nearest thousand does NOT divide evenly, so pick a friendly number; same traps: lost zero, the other part, multiplied); 1/3 instead of 1/4",
+  "asks": "APPROXIMATELY how many picture books",
+  "stop_early": []
+ },
+ "21": {
+  "topic": "Area of Triangles",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "12/6 practice test MA #16 (88.9%) (her o but 205 s (others 46 s))",
+  "vs_latest": "Same as the real MA #16 (right triangle, base and height given with the formula; same traps); new numbers",
+  "asks": "the AREA",
+  "stop_early": []
+ },
+ "22": {
+  "topic": "Probability of 1 Event, given a List of Items",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "12/6 practice test MA #11 (93.5%) (her o but 117 s (others 31 s))",
+  "vs_latest": "Same as the real MA #11 (three colors, probability of one, simplified choices); new numbers",
+  "asks": "the chance of WHITE",
+  "stop_early": []
+ },
+ "23": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "Lower 6 QR #17 (73.9%) (her o but 76 s)",
+  "vs_latest": "Same as the real Lower 6 #17 (part : total ratio, find the part; same traps: one part, the other part); new numbers",
+  "asks": "how many MYSTERY books",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "24": {
+  "topic": "Nth Term, given Arithmetic Sequence, Progressive Pattern, etc.",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "Lower 5 QR #25 (77.4%) (her o but 102 s)",
+  "vs_latest": "Same as the real Lower 5 #25 (square dot arrays starting at 2 by 2, a later figure; same traps: figure number, one side, off by one); the 7th instead of the 6th",
+  "asks": "the number of DOTS in Figure 7",
+  "stop_early": [
+   "B"
+  ]
+ },
+ "25": {
+  "topic": "Matching Stories to Equations",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #26 (89.8%) (her o but 77 s on 12/6 (others 30 s); 52 s on QR14 #18)",
+  "vs_latest": "Same as the real 12/6 #26 (\"fewer than\", then the total of both; same 4 choices build); new numbers",
+  "asks": "the TOTAL for both days",
+  "stop_early": [
+   "D"
+  ]
+ },
+ "26": {
+  "topic": "Solving Problems with Geometric Formulas",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "12/6 practice test QR #34 (52.3%) (parent 12/7: 3rd time in a row, so a MEDIUM slot) (her x on 12/6 #34 (7 s guess) AND x on QR14 #37 (paper: 9&pi;, the cut-out circle only))",
+  "vs_latest": "Same as the real 12/6 #34 (circle minus a removed circle; keeps the real trap of subtracting the radii first, plus her own two picks: the removed circle and the whole circle); new radii",
+  "asks": "the area that is LEFT",
+  "stop_early": [
+   "B",
+   "D"
+  ]
+ },
+ "27": {
+  "topic": "Remaining Amount after Reducing by Fractions",
+  "tier": "Hard",
+  "focus": "story",
+  "built_on": "12/6 practice test QR #32 (42.9%) (her x on 12/6 #32 (173 s, picked the amount left after the FIRST step); right on QR14 #29 (59 s))",
+  "vs_latest": "Same as the real 12/6 #32 (a fraction, then a fraction of the REST; same stop-early traps); new numbers",
+  "asks": "rolls LEFT at the END of the day",
+  "stop_early": [
+   "C",
+   "D"
+  ]
+ },
+ "28": {
+  "topic": "Area of Square Perimeter",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #28 (37.7%) (her x on 12/6 #28 (picked 144 = sq yd &times; 36) AND x on QR14 #28 (picked 1,296 = sq yd &times; 144))",
+  "vs_latest": "Same as the real 12/6 #28 (perimeter in yards &rarr; side &rarr; inches &rarr; area; traps = her two earlier mistakes); 20 yd",
+  "asks": "AREA in square INCHES",
+  "stop_early": []
+ },
+ "29": {
+  "topic": "Fractional Parts Word Problems",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #29 (59.8%) (her o on 12/6 #29 but 96 s; QR14 #31 skipped in the timed part (right later on paper))",
+  "vs_latest": "Same as the real 12/6 #29 (three coin types, two kinds removed, fraction of what is left); new numbers",
+  "asks": "QUARTERS out of ALL the coins LEFT",
+  "stop_early": []
+ },
+ "30": {
+  "topic": "Finding Ratios given Probability",
+  "tier": "Hard",
+  "focus": "true",
+  "built_on": "12/6 practice test QR #30 (49.5%) (her o on 12/6 #30 (39 s); removed from QR14 before she took it)",
+  "vs_latest": "Same as the real 12/6 #30 (probability \"exactly a out of b\" to green/other counts; same trap: the b used as the others); new numbers",
+  "asks": "a possible green / others combination",
+  "stop_early": []
+ },
+ "31": {
+  "topic": "Comparing Volume of Cubes",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #31 (76.4%) (her o but 98 s (others 42 s))",
+  "vs_latest": "Same as the real 12/6 #31 (two cubes built of small cubes, difference; same traps: A only, B only, surface squares); 4 and 5 instead of 3 and 4",
+  "asks": "how many MORE cubes in B",
+  "stop_early": [
+   "C",
+   "D"
+  ]
+ },
+ "32": {
+  "topic": "Whole Number Who am I",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #36 (59%) (her x on 12/6 #36 (3 s guess when time ran out); the easier who-am-I took 198 s on QR14 #12)",
+  "vs_latest": "Same as the real 12/6 #36 (range, consecutive digits up or down, divisible by 3 and 5, asks one place); new range",
+  "asks": "the TENS digit",
+  "stop_early": []
+ },
+ "33": {
+  "topic": "3D shape from its net (unfolding a solid)",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test QR #37 (56.6%) (her o on 12/6 #37 but in 9 s at the very end (others 25 s): likely a lucky pick)",
+  "vs_latest": "Same as the real 12/6 #37 (a cube with 3 shapes and 3 blanks, cross nets, orientation of two triangles matters); different shapes and sides; checked by a folding program",
+  "asks": "the net that folds into THIS cube",
+  "stop_early": []
+ },
+ "34": {
+  "topic": "Adding and Subtracting Fractions",
+  "tier": "Hard",
+  "focus": "story",
+  "built_on": "12/6 practice test MA #24 (78.2%) (her o but 190 s (others 94 s); borrow right on QR14 #35 (44 s))",
+  "vs_latest": "Same as the real MA #24 (start amount minus two mixed-number uses, three denominators where each goes into the next, no carry when adding the uses, borrow when subtracting; same traps: no borrow, the amount used, one whole too many); new numbers",
+  "asks": "feet of string LEFT",
+  "stop_early": [
+   "C"
+  ]
+ },
+ "35": {
+  "topic": "Input Output Tables",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test MA #23 (Hard) (her x on 12/6 MA #23 (picked 10: a rule from one row))",
+  "vs_latest": "Same as the real MA #23 (square-then-add/subtract rule, find the INPUT for a big output; same 4 back-to-back choices to test); minus 1 instead of plus 1",
+  "asks": "the INPUT",
+  "stop_early": []
+ },
+ "36": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test MA #26 (44.7%) (her x on 12/6 MA #26 (picked 180 cm: off by ten in the unit change); right on QR14 #36 map scale (22 s))",
+  "vs_latest": "Same as the real MA #26 (scale model, same proportions, cm and m; same trap: off by ten in the unit change); new numbers",
+  "asks": "the LENGTH of the real flag",
+  "stop_early": []
+ },
+ "37": {
+  "topic": "Finding MMMR given Bar Graph Data Table",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test MA #29 (Hard, 14.1% chose the unsorted-middle trap) (her x on 12/6 MA #29 (2 s guess when time ran out))",
+  "vs_latest": "Same as the real MA #29 (5 numbers out of order, add the median, mean of 6; same traps); new numbers",
+  "asks": "the MEAN of all SIX numbers",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "38": {
+  "topic": "Angles in Triangles",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "12/6 practice test MA #30 (54.3%) (her not reached on 12/6 MA (0 s))",
+  "vs_latest": "Same as the real MA #30 (a right triangle with two equal legs, find a base angle; same traps); a pole and rope instead of a fence and ladder",
+  "asks": "the angle between the ROPE and the GROUND",
+  "stop_early": []
+ }
+}
