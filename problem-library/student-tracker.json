@@ -64,8 +64,8 @@
    "topic": "Solving Problems with Geometric Formulas",
    "tier": "Hard",
    "real_tests": 4,
-   "wrong": 4,
-   "graded": 11,
+   "wrong": 5,
+   "graded": 12,
    "habits": [],
    "priority": "high",
    "_sec_total": 246.0,
@@ -79,7 +79,7 @@
    "tier": "Hard",
    "real_tests": 4,
    "wrong": 1,
-   "graded": 9,
+   "graded": 10,
    "habits": [
     "sequential-fraction-of-remainder",
     "exact-thing-asked"
@@ -515,7 +515,7 @@
    "tier": "Medium",
    "real_tests_note": "not yet cross-checked against official-test tagging as of 2026-10-11; introduced via set 3 (book/platform-sourced)",
    "wrong": 7,
-   "graded": 22,
+   "graded": 23,
    "habits": [
     "first-order-only pattern reading"
    ],
