@@ -436,9 +436,11 @@ def cubes():
             b += f'<line x1="{ox + W + i*d}" y1="{oy - i*d}" x2="{ox + W + i*d}" y2="{oy + W - i*d}" stroke="currentColor"/>'
             b += f'<line x1="{ox + W}" y1="{oy + i*s}" x2="{ox + W + D}" y2="{oy + i*s - D}" stroke="currentColor"/>'
         return b
-    b = cube(20, 70, 4, 22) + cube(200, 50, 5, 22)
-    b += txt(20 + 2 * 22 + 22, 185, 'Cube A', 15) + txt(200 + 2.5 * 22 + 27, 185, 'Cube B', 15)
-    return svg(380, 195, b)
+    # 12/8 audit: Cube B used to start at y=50, so its top face (depth 55) went above the picture and was cut off
+    b = cube(20, 90, 4, 22) + cube(200, 70, 5, 22)
+    assert 70 - 5 * 11 >= 10 and 90 + 4 * 22 <= 190 and 70 + 5 * 22 <= 190
+    b += txt(20 + 2 * 22 + 22, 205, 'Cube A', 15) + txt(200 + 2.5 * 22 + 27, 205, 'Cube B', 15)
+    return svg(380, 215, b)
 add('Hard', 'Comparing Volume of Cubes', '', '12/6 practice test QR #31 (76.4%)', 'o but 98 s (others 42 s)',
     'Cube <i>A</i> and Cube <i>B</i> are shown. How many more small cubes are used to build Cube <i>B</i> than are used to build Cube <i>A</i>?',
     ['54', '61', '64', '125'], '61',
