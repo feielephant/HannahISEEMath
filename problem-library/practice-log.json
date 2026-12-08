@@ -126,7 +126,7 @@
     "diagram_count": 20,
     "library_check": "Difficulty compared against real examples (official and book). Not-done originals still not substituted.",
     "difficulty_pass": "2026-10-06 second pass: items 1,3,4,5,7,10,11,18,19,21,22,26,28,29,33,36,38 rewritten to match or exceed real-test difficulty (multi-step, unlike denominators, multi-digit estimation, decimals with more places). All answers checked with exact arithmetic.",
-    "estimation_pass": "2026-10-06: estimation items rewritten to the real format: (a × b) ÷ c with 'between X and Y' answers (3, 7, 33), range sum of four prices (4), and 'which expression best estimates' money-division items (5, 21, 28). Real examples are two products over a third value, often with ranges."
+    "estimation_pass": "2026-10-06: estimation items rewritten to the real format: (a \u00d7 b) \u00f7 c with 'between X and Y' answers (3, 7, 33), range sum of four prices (4), and 'which expression best estimates' money-division items (5, 21, 28). Real examples are two products over a third value, often with ranges."
    },
    "graded_2026-10-06": {
     "score": "26/38",
@@ -153,9 +153,9 @@
      36
     ],
     "total_elapsed_minutes": 41.4,
-    "timing_note": "Elapsed time exceeded the 35-min budget; could not confirm whether the lock (pushed 2026-10-07) was active during this attempt, or whether Reset was used mid-test (both since fixed — Reset removed, Clear now resets the timer too).",
+    "timing_note": "Elapsed time exceeded the 35-min budget; could not confirm whether the lock (pushed 2026-10-07) was active during this attempt, or whether Reset was used mid-test (both since fixed \u2014 Reset removed, Clear now resets the timer too).",
     "time_vs_wrong_correlation": "Weak/near-zero (Pearson r=-0.08). Most wrong answers were fast (<15s, likely rushed/guessed), not slow. Two exceptions genuinely slow+wrong: #3 (144s), #22 (249s).",
-    "review_file": "reviews/speed-set-2-review-2026-10-07.html (local only, not in git) — has Hannah/parent diagnosis per missed problem",
+    "review_file": "reviews/speed-set-2-review-2026-10-07.html (local only, not in git) \u2014 has Hannah/parent diagnosis per missed problem",
     "real_gaps_confirmed": [
      "Estimating Multiplication & Division (sticky, #3 and #33)",
      "Comparing & Ordering Fractions & Decimals (decimal vs non-nice fraction)",
@@ -167,14 +167,14 @@
      "Measurement Scaling (#25, missed final unit)",
      "Multi-step unit conversion (#32, matches existing off-by-10 habit)",
      "Adding and Subtracting Decimals (#26, digit slip)",
-     "Dividing Equally From a Total (#22, calculation slip: 115 = 23×5, proves both steps were done)"
+     "Dividing Equally From a Total (#22, calculation slip: 115 = 23\u00d75, proves both steps were done)"
     ],
     "unconfirmed_needs_retest": {
-     "36": "gave the right final answer on review (54) but only after narrowing to 2 choices; may have been elimination, not recall. Set 3 should include a fresh-numbers version of 'whole number times a quantity with a half/fraction' to confirm. Timing now confirms genuine deliberation (27.3s, 3 changes), not a snap guess — consistent with partial understanding rather than zero understanding, but still not proof she can produce the answer from scratch."
+     "36": "gave the right final answer on review (54) but only after narrowing to 2 choices; may have been elimination, not recall. Set 3 should include a fresh-numbers version of 'whole number times a quantity with a half/fraction' to confirm. Timing now confirms genuine deliberation (27.3s, 3 changes), not a snap guess \u2014 consistent with partial understanding rather than zero understanding, but still not proof she can produce the answer from scratch."
     },
     "timing_recomputed_2026-10-07": {
      "source": "full click log (speed-set-2-click-log.csv), recomputed with the fixed attribution formula",
-     "correlation": "still weak/near-zero: r=-0.109 (was -0.08 under the old formula) — time spent is not a strong predictor of right/wrong",
+     "correlation": "still weak/near-zero: r=-0.109 (was -0.08 under the old formula) \u2014 time spent is not a strong predictor of right/wrong",
      "slowest_10": [
       [
        4,
@@ -282,9 +282,9 @@
      "correction": "Problem #36 moved OUT of the fast group under the fix: old formula showed 4s (looked like a rushed guess), real accumulated time is 27.3s (three changes at the end: C to A to B to A). This matches Hannah's own account of wavering between two values, not a snap pick."
     },
     "revised_notes_2026-10-07": {
-     "23": "9.8s, single click, no revision — fast and confident, not struggling with phrasing. Real gap is simplifying 3n+8-5 to 3n+3; absent that, she scans choices for a literal trailing '-5' and picks C, which happens to have that surface feature despite being wrong for a different reason (wrong grouping). New habit: scans-for-surface-match, distinct from the simplification gap.",
-     "36": "27.3s across 4 clicks (chose C [correct] -> A -> B -> A [final, wrong]). Her first instinct was right; she talked herself out of a correct answer, flipping rapidly (A/B/A within 1.5s) near the very end — looks like confidence/overthinking under time pressure, not a missing concept. Same bidirectional pattern as #9 (wrong->right): she second-guesses in both directions.",
-     "22": "Her wrong answer 115 = 23×5 or a miscarried 21×5 — proves both steps were done, one digit slipped. Not a gap; reclassified from 'stops after first step' to calculation slip, same bucket as #26. Confirmed directly by Hannah: skipped long division first time (did it in her head), got it wrong; used long division on redo, got 21 correctly. Fix = habit (write out long division for multi-digit division), not re-teaching."
+     "23": "9.8s, single click, no revision \u2014 fast and confident, not struggling with phrasing. Real gap is simplifying 3n+8-5 to 3n+3; absent that, she scans choices for a literal trailing '-5' and picks C, which happens to have that surface feature despite being wrong for a different reason (wrong grouping). New habit: scans-for-surface-match, distinct from the simplification gap.",
+     "36": "27.3s across 4 clicks (chose C [correct] -> A -> B -> A [final, wrong]). Her first instinct was right; she talked herself out of a correct answer, flipping rapidly (A/B/A within 1.5s) near the very end \u2014 looks like confidence/overthinking under time pressure, not a missing concept. Same bidirectional pattern as #9 (wrong->right): she second-guesses in both directions.",
+     "22": "Her wrong answer 115 = 23\u00d75 or a miscarried 21\u00d75 \u2014 proves both steps were done, one digit slipped. Not a gap; reclassified from 'stops after first step' to calculation slip, same bucket as #26. Confirmed directly by Hannah: skipped long division first time (did it in her head), got it wrong; used long division on redo, got 21 correctly. Fix = habit (write out long division for multi-digit division), not re-teaching."
     }
    }
   },
@@ -353,7 +353,7 @@
      "Area of Triangles (deferred in favor of Angles in Triangles this round)"
     ],
     "diagram_count": 9,
-    "difficulty": "Same rules as set 2's final corrected version: no easier than real, estimation in (a×b)÷c range format, diagrams label only given sides, no intermediate percent values, every answer checked with exact arithmetic (not by hand).",
+    "difficulty": "Same rules as set 2's final corrected version: no easier than real, estimation in (a\u00d7b)\u00f7c range format, diagrams label only given sides, no intermediate percent values, every answer checked with exact arithmetic (not by hand).",
     "net_trim_2026-10-07": "Trimmed 3D-net from 3 slots to 1 (kept #5, swapped #16 and #36). Its tracker priority was 'high' from before any evidence existed; now downgraded to 'maintain' given she's shown to be fine on it. #16 -> Multi-step unit conversion (off-by-10 habit, confirmed gap, absent from set 3 until now). #36 -> Divisibility (high priority, absent from set 3 until now).",
     "second_pass_2026-10-07": "Estimating Division with Money had the same stale-high-priority-then-3x pattern as the net topic (3 instances in set 2, all correct; 3 instances in set 3). Downgraded priority (see tracker) and trimmed set 3 from 3 to 2 (#11, #13 kept; #14 swapped). #14 -> Multiplying and Dividing Integers, restoring coverage of a topic dropped from the tracker entirely after set 1.",
     "nondiag_trim_2026-10-10": "Several diagrams that only restated given text without adding structure were removed between build and this pass, bringing the live count from 22 down to 9 (see integrity_notes for the 2026-10-10 round-to-table leak, the last of these fixes).",
@@ -710,11 +710,11 @@
      "right_to_wrong": []
     },
     "notes_summary": {
-     "1": "Did not write the equation out — mental-math gap",
+     "1": "Did not write the equation out \u2014 mental-math gap",
      "4": "Letter misread, plus a real borrowing/regrouping gap",
-     "7": "Ordering more than 2 numbers — confirmed, number-line technique works",
+     "7": "Ordering more than 2 numbers \u2014 confirmed, number-line technique works",
      "10": "Did multi-step conversion mentally instead of on paper",
-     "15": "Worksheet formatting bug, not a skill gap — flagging for the template",
+     "15": "Worksheet formatting bug, not a skill gap \u2014 flagging for the template",
      "37": "Same mental-math gap as #1, not pacing"
     }
    }
@@ -799,9 +799,9 @@
      "3": "Long division breaks down by the 3rd digit on non-simplifiable denominators",
      "5": "Confirmed again -- still not writing out the difference sequence first",
      "6": "Thinks 7 inches is more than a foot",
-     "9": "Forgot the ÷2 step converting perimeter to width",
+     "9": "Forgot the \u00f72 step converting perimeter to width",
      "12": "Did not use scratch paper",
-     "14": "“Decreased by 30%” language, not the percent calculation itself",
+     "14": "\u201cDecreased by 30%\u201d language, not the percent calculation itself",
      "15": "Stopped at the intermediate value again -- forgot to multiply by 3",
      "22": "No method yet for solving simultaneous symbolic equations",
      "23": "Fell for the intended off-by-one trap under time pressure -- but a reframe fixed it",
@@ -3810,7 +3810,7 @@
      "D": "That is the angle between the pole and the ground"
     }
    },
-   "published_commit": "f0886fcdaa8e6181c57cb49b2f35435039e5d467",
+   "published_commit": "82e8cd270ebd0eea21bdb5df58a6f425da9c6891",
    "revised_2026-12-08": "Before she started: same-skill audit (parent). #4 who-am-I replaced by Lower 2 QR #8 table pattern (#32 has the same digit-sum check); #22 new numbers (answer was 2/9, same as #30 \"2 out of 9\"; beads like #9); #5 now 2/7 of 42 (28 echoed #20 28,406). Re-stamped published_commit.",
    "revised_2026-12-08b": "Before she started (parent 12/8): QR14-repeat audit. Problems that were the same skill + wording + steps as a QR14 problem she got right were moved to a different real format of the same skill, same third: #1 b x 9 = 126 -> Lower 5 QR #10 (2-step boxes x items - used); #3 table -> Lower 6 MA #6 (total of 3 groups); #12 who-is-right -> What to Expect MA #7 (which expression = 50); #14 fraction bars -> Lower 3 MA #18 (missing fraction in an ordered list with a decimal; format seen once on MA3 #6); #18 enough-rope statement -> Lower 3 QR #25 (yd/ft/in throws; format seen once on QR11 #21); #19 same format, new source Lower 4 QR #22 (shares are fractions); #25 \"65 fewer\" -> Official MA #20 (n people x 2 = 7 + 5). Kept: #15/#26/#28 (wrong on QR14), #29 (not done timed), #2 (format on 4 real tests, still slow), #27 (missed on real 12/6), #16 (still slow), #17 (no unused real 2-step source). Answer key unchanged.",
    "revised_2026-12-08c": "Before she started (parent 12/8: \"no easier than any real practice test, not too much harder\"): difficulty double audit. Source pass rate by third: easy 91.2 (real tests 87.2-96.0), medium 76.8 (67.0-86.6), hard about 58 (50.9-69.8), overall about 76 (69.9-82.7). Three of the new swaps were made to match their sources: #14 list 1/8, 0.2, ?, 3/5 (answer 1/3; was 3/5 between 0.4 and 7/8, closer traps than the real); #18 first > second like the real, first and final 1 inch apart (was the reversed trap); #19 twice, like the real (was three times). #25 numbers 22 + 8 (17 was #3's answer). Answer key unchanged.",
@@ -4265,12 +4265,12 @@
     "notes_summary": {
      "8": "Percent decrease: picked $4.62 (price went UP by 12 cents)",
      "9": "Grid: counted half-unit squares (22 instead of 11)",
-     "15": "a ÷ b × c estimate: 600-900 again (3 of 3 the same)",
+     "15": "a \u00f7 b \u00d7 c estimate: 600-900 again (3 of 3 the same)",
      "16": "Three bottles: changed from right (C) to the middle bottle (A)",
-     "21": "Minus in front of a bracket: kept the minus on 9 × 3",
+     "21": "Minus in front of a bracket: kept the minus on 9 \u00d7 3",
      "23": "Right numbers, wrong conclusion (108 < 120 \"does have enough\")"
     },
-    "vs_ma4": "MA4 21/30 -> MA5 24/30 (23/30 timer-only). Repeats: a÷b×c estimate 600-900 a third time; minus-before-bracket a fourth bracket miss; percent decrease again. New: half-unit grid squares."
+    "vs_ma4": "MA4 21/30 -> MA5 24/30 (23/30 timer-only). Repeats: a\u00f7b\u00d7c estimate 600-900 a third time; minus-before-bracket a fourth bracket miss; percent decrease again. New: half-unit grid squares."
    },
    "paper_after_timer_2026-11-11": "Timer ran out during #27-28; she clicked #28 (C, 14 s), #29 (A, 3 s), #30 (C->D, 14 s) as guesses, then redid 28-30 on paper after time (Drive Hannahisee/Scanned_20261111-1812.pdf): 28 D, 29 A, 30 D, all right. Graded with paper answers (24/30); timer-only score 23/30 (#28 wrong). She saw the redrawn #9 grid (fix live 14:33, she started 17:17)."
   },
@@ -4388,7 +4388,7 @@
     "7": "Same: same table format, different animal and different row that does not vary",
     "8": "Harder: total is 25 (not 10) and two groups must be added first",
     "9": "Slightly harder: 6 values instead of 5; last practiced 10/21",
-    "10": "Harder: same (□ + ○) &times; △ as the real one, plus getting-ready time on both days, and one choice drops the parentheses",
+    "10": "Harder: same (\u25a1 + \u25cb) &times; \u25b3 as the real one, plus getting-ready time on both days, and one choice drops the parentheses",
     "11": "Slightly harder: 15% (not 25%) to find the whole, then two more steps",
     "12": "Same: four close numbers like QR11 #1, now with decimals mixed in and in the greatest-to-least direction",
     "13": "Harder: 3/4 is given but she must find the other 1/4 (empty seats)",
@@ -4412,7 +4412,7 @@
    },
    "published_commit": "73332aeb171b4b54d98e9effa6a4f16d502fe49c",
    "change_before_taken_2026-11-20": "Parent rule 11/20: real-test references count only from the last third (QR 26-38, MA 21-30); her recent tries on our sets count too. Replaced 5 problems with no last-third source: #2 unit price -> stem-and-leaf conclusion (ISEE Lower #2 QR #37); #3 'decreased by 14%' fish (easier than its only source, an official exercise) -> bike $64 +25% then -30%, asked as a price so the 'subtract 0.30' habit is a choice (ISEE Lower #4 QR #38); #5 yards/feet leftover -> prediction from a table, two groups (ISEE Lower #2 QR #34); #6 remainder with two divisors -> ramp ratio backward to length in cm (Official MA #29); #16 nth term from two terms -> muffins 'how many fewer' (Official QR #30). Kept #18 (hours 'left') and #22 (fraction of the rest) as partial matches by parent decision. All 30 now last-third sources.",
-   "change_before_taken_2_2026-11-20": "Parent: #10 double bar graph was secured (last 3 comparable right; the 127 s on Official MA #26 did not repeat on Official QR #12 the same day). Replaced with ISEE Lower #1 QR #33 type, (□ + ○) × △ plus getting-ready time on both days; one choice drops the parentheses.",
+   "change_before_taken_2_2026-11-20": "Parent: #10 double bar graph was secured (last 3 comparable right; the 127 s on Official MA #26 did not repeat on Official QR #12 the same day). Replaced with ISEE Lower #1 QR #33 type, (\u25a1 + \u25cb) \u00d7 \u25b3 plus getting-ready time on both days; one choice drops the parentheses.",
    "change_before_taken_3_2026-11-20": "Parent: #25 should ask the distributed (equivalent) form, as the real test does, not the final value (brackets-first skips the distributing). Now: which expression equals 300 - 6 x (25 + 8); + inside so the sign does not flip (QR11 #16 / MA5 #21 had - inside).",
    "change_before_taken_4_2026-11-20": "Parent could not read #2: the stem-and-leaf was drawn as a bordered table with Stem/Leaf headers. Redrawn like the real ISEE Lower #2 QR #37 (title, top rule, vertical bar, no headers). True statement changed from range (most - fewest, which duplicated #17) to an 'or more' count like the real one; answer still D.",
    "change_before_taken_5_2026-11-20": "Record fix (parent asked for #1's own mapping): QR2 #25 (model car, inches -> feet) is a unit-change problem, moved from #1's record to #6's. #1 = o o x (WTE QR #26, QR7 #34, QR11 #8); #6 = x o* (QR2 #25, Official MA #29). Problems unchanged.",
@@ -5469,7 +5469,7 @@
   },
   {
    "date": "2026-10-09",
-   "finding": "Real-test (a x b)-over-c estimation items always use a slash (e.g. '(51 x 743) / 25'), never a division sign -- checked all 9 real examples in the library. Set 2's #3/#33 (already taken) and set 3's original #3/#26 used ÷. Fixed in set 3 (now /); can't change set 2. Doesn't change the math or the gap finding, just a minor notation mismatch worth knowing about."
+   "finding": "Real-test (a x b)-over-c estimation items always use a slash (e.g. '(51 x 743) / 25'), never a division sign -- checked all 9 real examples in the library. Set 2's #3/#33 (already taken) and set 3's original #3/#26 used \u00f7. Fixed in set 3 (now /); can't change set 2. Doesn't change the math or the gap finding, just a minor notation mismatch worth knowing about."
   },
   {
    "date": "2026-10-10",
@@ -6276,7 +6276,7 @@
      18
     ],
     "minutes": 30.0,
-    "note": "Used exactly 30 min. #18: picked trapezoid for two pairs of parallel sides (3rd real quadrilateral-name miss: PT1 MA #23, PT5 MA #28). #19 input/output find-the-input (÷2 + 1) right. Slow but right: #4 bananas 99s, #10 probability 0-1 123s, #23 3/10 = 0.3 158s, #25 1/3 of 59,905 207s (possibly exact division instead of rounding), #26 double bar 127s, #29 ramp 119s."
+    "note": "Used exactly 30 min. #18: picked trapezoid for two pairs of parallel sides (3rd real quadrilateral-name miss: PT1 MA #23, PT5 MA #28). #19 input/output find-the-input (\u00f72 + 1) right. Slow but right: #4 bananas 99s, #10 probability 0-1 123s, #23 3/10 = 0.3 158s, #25 1/3 of 59,905 207s (possibly exact division instead of rounding), #26 double bar 127s, #29 ramp 119s."
    },
    "gids": "problem_library 1540-1577 (QR); ma_library test_set OFFICIAL LOWER (MA). Screenshots: mathspeed test/actual-practice-tests/Official Lower/.",
    "review_page": "reviews/official-lower-wrong-2026-11-15.html (local, private: real test content)",
@@ -6286,7 +6286,7 @@
     "Digit-rules box asking for one place (hundreds/tens/thousands), largest/smallest even/odd. Real misses PT3 QR #31 and Official QR #36; vary which place is asked.",
     "Quadrilateral names and properties as statement choices (parallel sides, square is a rectangle/rhombus/parallelogram). 3 real misses.",
     "Speed items she got right slowly: shape identities with 0 and 1, symbol story to equation, quarter-turn rotation, hidden-rule odd-one-out.",
-    "Still open from practice: a ÷ b × c estimate rounding (3 in a row), minus before a bracket, percent decrease ($4.62 cause pending).",
+    "Still open from practice: a \u00f7 b \u00d7 c estimate rounding (3 in a row), minus before a bracket, percent decrease ($4.62 cause pending).",
     "Owed from QR10/MA5: Venn (WTE #10), divisible by 8 (PT2 MA #24), number-line average, average of mixed numbers."
    ],
    "time_graph_2026-11-29": {
