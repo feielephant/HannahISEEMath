@@ -19,9 +19,9 @@
   "topic": "Comparing & Ordering Fractions & Decimals",
   "tier": "Medium",
   "focus": "",
-  "built_on": "QR15 #14 (Lower 3 MA #18, harder version) (her x on QR15 #14 (picked 9/10, just bigger than 7/8, in 16 s))",
-  "vs_latest": "Same as QR15 #14 (ordered list, one blank; one choice just too small, two just too big); new numbers",
-  "asks": "a fraction BETWEEN 0.45 and 5/6"
+  "built_on": "QR15 #14 (Lower 3 MA #18), at the REAL difficulty (parent 12/8) (her x on QR15 #14 (picked 9/10, just bigger than 7/8, in 16 s: the harder version))",
+  "vs_latest": "Same as the real Lower 3 MA #18 (1/4, 0.3, ?, 2/3 with 1/5, 1/2, 5/6, 3/4): a friendly answer, one choice below the first number, two above the last; NOT the harder QR15 version (parent 12/8)",
+  "asks": "a fraction BETWEEN 0.35 and 3/4"
  },
  "4": {
   "topic": "Finding Median, given Sets of Numbers",

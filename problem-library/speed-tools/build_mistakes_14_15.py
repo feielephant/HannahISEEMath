@@ -46,16 +46,16 @@ add('Easy', 'Determining Total Cost', 'story', 'QR15 #8 (Official Lower QR #4)',
     diagram=table(['Item', 'Cost per person'], [['Zoo Pass', '$15.00'], ['Train Ride', '$9.00']], 'ZOO FEES'))
 
 # ============ MEDIUM ============
-lo, hi = F(45, 100), F(5, 6)
-assert F(1, 4) < lo and [c for c in (F(2, 5), F(2, 3), F(7, 8), F(9, 10)) if lo < c < hi] == [F(2, 3)] and F(7, 8) > hi and F(2, 5) < lo
-add('Medium', 'Comparing & Ordering Fractions & Decimals', '', 'QR15 #14 (Lower 3 MA #18, harder version)', 'x on QR15 #14 (picked 9/10, just bigger than 7/8, in 16 s)',
-    'This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style="text-align:center;margin:6px 0">' + frac(1, 4) + ', 0.45, ?, ' + frac(5, 6) + '</div>Which fraction goes in the blank?',
-    [frac(2, 5), frac(2, 3), frac(7, 8), frac(9, 10)], frac(2, 3),
-    {frac(2, 5): 'Less than 0.45 (2/5 = 0.4): it would go BEFORE 0.45', frac(7, 8): 'More than 5/6 (0.875 vs about 0.83): it would go AFTER the last number',
-     frac(9, 10): 'More than 5/6: it would go after the last number'},
-    'a fraction BETWEEN 0.45 and 5/6',
-    'The blank must be more than 0.45 and less than 5/6 (about 0.83). Change each choice to a decimal: 2/5 = 0.4 (too small), 2/3 &asymp; 0.67 (fits), 7/8 = 0.875 and 9/10 = 0.9 (too big).',
-    'Same as QR15 #14 (ordered list, one blank; one choice just too small, two just too big); new numbers', free=True)
+lo, hi = F(35, 100), F(3, 4)
+assert F(1, 5) < lo and [c for c in (F(1, 10), F(1, 2), F(4, 5), F(9, 10)) if lo < c < hi] == [F(1, 2)] and F(1, 10) < F(1, 5) and F(4, 5) > hi
+add('Medium', 'Comparing & Ordering Fractions & Decimals', '', 'QR15 #14 (Lower 3 MA #18), at the REAL difficulty (parent 12/8)', 'x on QR15 #14 (picked 9/10, just bigger than 7/8, in 16 s: the harder version)',
+    'This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style="text-align:center;margin:6px 0">' + frac(1, 5) + ', 0.35, ?, ' + frac(3, 4) + '</div>Which fraction goes in the blank?',
+    [frac(1, 10), frac(1, 2), frac(4, 5), frac(9, 10)], frac(1, 2),
+    {frac(1, 10): 'Less than 1/5: it would go at the very START', frac(4, 5): 'More than 3/4 (0.8 vs 0.75): it would go AFTER the last number',
+     frac(9, 10): 'More than 3/4: it would go after the last number (her QR15 pick type)'},
+    'a fraction BETWEEN 0.35 and 3/4',
+    'The blank must be more than 0.35 and less than 3/4 (0.75). Change each choice to a decimal: 1/10 = 0.1 (too small), 1/2 = 0.5 (fits), 4/5 = 0.8 and 9/10 = 0.9 (too big).',
+    'Same as the real Lower 3 MA #18 (1/4, 0.3, ?, 2/3 with 1/5, 1/2, 5/6, 3/4): a friendly answer, one choice below the first number, two above the last; NOT the harder QR15 version (parent 12/8)', free=True)
 
 base = [3, 5, 6, 6, 8, 10, 11, 11, 14, 15]
 def med_after(x):
@@ -205,7 +205,7 @@ for i, p in enumerate(P, 1):
     blob = (p['diagram'] or '') + ''.join(p['ch'])
     assert not re.search(r'#[0-9a-fA-F]{3,6}\b', blob), i
     assert 'fill="white"' not in blob, i
-answers = [re.sub('<[^>]+>', '', p['right']) for p in P]
+answers = [re.sub('<[^>]+>', '', re.sub(r'<span class="n">(\d+)</span><span class="d">(\d+)</span>', r'\1/\2', p['right'])) for p in P]
 assert len(set(answers)) == len(answers), answers
 # letters: fixed (numbers in order) keep order; free ones rotate to balance, no 3 in a row
 seq = [None] * len(P); cnt = Counter()
