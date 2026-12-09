@@ -75,7 +75,7 @@
   "n": 4,
   "tier": "Medium",
   "topic": "Comparing & Ordering Fractions & Decimals",
-  "q": "This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style=\"text-align:center;margin:6px 0\"><span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>, 0.35, ?, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span></div>Which fraction goes in the blank?",
+  "q": "This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style=\"text-align:center;margin:6px 0\"><span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>, 0.35, <span style=\"display:inline-block;width:1.1em;height:1.1em;border:1.5px solid currentColor;border-radius:2px;vertical-align:middle\"></span>, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span></div>Which fraction goes in the box?",
   "choices": {
    "A": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
    "B": "<span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">5</span></span>",
@@ -83,7 +83,7 @@
    "D": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">10</span></span>"
   },
   "correct": "A",
-  "key": "<b>Answer: A.</b> <i>The question asks for: a fraction BETWEEN 0.35 and 3/4.</i> The blank must be more than 0.35 and less than 3/4 (0.75). Change each choice to a decimal: 1/10 = 0.1 (too small), 1/2 = 0.5 (fits), 4/5 = 0.8 and 9/10 = 0.9 (too big). <br>Wrong choices: <b>D</b>: Less than 1/5: it would go at the very START &middot; <b>B</b>: More than 3/4 (0.8 vs 0.75): it would go AFTER the last number &middot; <b>C</b>: More than 3/4: it would go after the last number (her QR15 pick type)",
+  "key": "<b>Answer: A.</b> <i>The question asks for: a fraction BETWEEN 0.35 and 3/4.</i> The box must be more than 0.35 and less than 3/4 (0.75). Change each choice to a decimal: 1/10 = 0.1 (too small), 1/2 = 0.5 (fits), 4/5 = 0.8 and 9/10 = 0.9 (too big). <br>Wrong choices: <b>D</b>: Less than 1/5: it would go at the very START &middot; <b>B</b>: More than 3/4 (0.8 vs 0.75): it would go AFTER the last number &middot; <b>C</b>: More than 3/4: it would go after the last number (her QR15 pick type)",
   "ref": "Medium &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Rebuilt from: QR15 #14 (Lower 3 MA #18), at the REAL difficulty (parent 12/8) (her result: x on QR15 #14 (picked 9/10, just bigger than 7/8, in 16 s: the harder version)) &middot; Same as the real Lower 3 MA #18 (1/4, 0.3, ?, 2/3 with 1/5, 1/2, 5/6, 3/4): a friendly answer, one choice below the first number, two above the last; NOT the harder QR15 version (parent 12/8) &middot; NEW numbers (the only problem not copied exactly)",
   "diagram": null,
   "gid": null,
@@ -195,7 +195,7 @@
   "n": 9,
   "tier": "Medium",
   "topic": "English Unit Conversions",
-  "q": "Nora is practicing the softball throw for field day. Her first throw measured 3 yards, 1 foot, 4 inches. Her second throw measured 2 yards, 4 feet, 9 inches. Her final throw measured 3 yards, 20 inches. Which statement about these throws is true? (1 yard = 3 feet; 1 foot = 12 inches)",
+  "q": "Nora is practicing the softball throw for field day. Her first throw measured 3 yards, 1 foot, 4 inches. Her second throw measured 2 yards, 4 feet, 9 inches. Her final throw measured 3 yards, 20 inches. Which statement about these throws is true? <span style=\"white-space:nowrap\">(1 yard = 3 feet; 1 foot = 12 inches)</span>",
   "choices": {
    "A": "Nora threw the same distance on her first and final throws.",
    "B": "Nora threw the same distance on her second and final throws.",
@@ -267,7 +267,7 @@
   "n": 12,
   "tier": "Hard",
   "topic": "Area of Square Perimeter",
-  "q": "A square has a perimeter of 20 yards (yd). In square inches, what is the area of the square? (1 yd = 3 feet, 1 foot = 12 inches)",
+  "q": "A square has a perimeter of 20 yards (yd). In square inches, what is the area of the square? <span style=\"white-space:nowrap\">(1 yd = 3 feet, 1 foot = 12 inches)</span>",
   "choices": {
    "A": "900",
    "B": "3,600",
@@ -339,7 +339,7 @@
   "n": 15,
   "tier": "Hard",
   "topic": "Word Problems with Ratios",
-  "q": "A student builds a scale model of a ship. The model's flag has a width of 12 centimeters (cm) and a length of 20 cm. The real ship has a flag with the same proportions, with a width of 4.5 meters (m). What is the length of the real flag? (1 m = 100 cm)",
+  "q": "A student builds a scale model of a ship. The model's flag has a width of 12 centimeters (cm) and a length of 20 cm. The real ship has a flag with the same proportions, with a width of 4.5 meters (m). What is the length of the real flag? <span style=\"white-space:nowrap\">(1 m = 100 cm)</span>",
   "choices": {
    "A": "7.5 m",
    "B": "75 cm",

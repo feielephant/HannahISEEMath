@@ -69,6 +69,18 @@ for d in QUICK:
     m = dict(topic=d['topic'], tier=d['tier'], focus='', built_on='QUICK (12/9): ' + d['built_on'], vs_latest=d['vs'], asks=d['asks'], stop_early=[])
     out.insert(d['at'] - 1, (p, m))
 # re-number; `out` now mixes plain problems (with mapping in mp by old n) and (p, m) tuples
+# --- 12/9 audit: #4 said "blank" but showed "?": use an empty box like the real Lower 3 MA #18 ("goes in the box");
+#     keep unit-conversion notes on one line.
+BOX = '<span style="display:inline-block;width:1.1em;height:1.1em;border:1.5px solid currentColor;border-radius:2px;vertical-align:middle"></span>'
+for it in out:
+    p = it[0] if isinstance(it, tuple) else it
+    if p['topic'].startswith('Comparing & Ordering'):
+        assert ', 0.35, ?, ' in p['q'] and 'goes in the blank?' in p['q']
+        p['q'] = p['q'].replace(', 0.35, ?, ', ', 0.35, ' + BOX + ', ').replace('goes in the blank?', 'goes in the box?')
+        p['key'] = p['key'].replace('The blank must be', 'The box must be')
+    for conv in ['(1 yard = 3 feet; 1 foot = 12 inches)', '(1 yd = 3 feet, 1 foot = 12 inches)', '(1 m = 100 cm)']:
+        if conv in p['q']:
+            p['q'] = p['q'].replace(conv, '<span style="white-space:nowrap">' + conv + '</span>')
 old_mp = mp; mp = {}; final = []
 for i, it in enumerate(out, 1):
     if isinstance(it, tuple): p, m = it
