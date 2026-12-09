@@ -1,7 +1,7 @@
 """QR mistake set (built 2026-12-08, 2 days before the Dec 10 retest): every problem Hannah got wrong on QR14 and QR15,
 rebuilt with NEW numbers in the SAME format (same wording, steps, traps; her wrong pick is a choice).
 QR14 #28 and QR15 #28 are the same format (square perimeter in yards -> area in square inches), so they are one problem here.
-QR14 #15 (median replace) and #37 (ring) were missed on QR14 but right on QR15 (#15 45 s, #26 36 s); kept because the parent asked for all errors.
+QR14 #15 (median replace) and #37 (ring) are NOT here: missed on QR14, then right on QR15 in reasonable time (#15 45 s, #26 36 s); parent 12/8: once she gets it right the second time in a reasonable time, drop it.
 Every math claim is asserted."""
 import json, os, re
 from fractions import Fraction as F
@@ -56,19 +56,6 @@ add('Medium', 'Comparing & Ordering Fractions & Decimals', '', 'QR15 #14 (Lower 
     'a fraction BETWEEN 0.35 and 3/4',
     'The blank must be more than 0.35 and less than 3/4 (0.75). Change each choice to a decimal: 1/10 = 0.1 (too small), 1/2 = 0.5 (fits), 4/5 = 0.8 and 9/10 = 0.9 (too big).',
     'Same as the real Lower 3 MA #18 (1/4, 0.3, ?, 2/3 with 1/5, 1/2, 5/6, 3/4): a friendly answer, one choice below the first number, two above the last; NOT the harder QR15 version (parent 12/8)', free=True)
-
-base = [3, 5, 6, 6, 8, 10, 11, 11, 14, 15]
-def med_after(x):
-    s = sorted([v for i, v in enumerate(base) if i != base.index(x)] + [2]); return (s[4] + s[5]) / 2
-assert (base[4] + base[5]) / 2 == 9 and med_after(8) == 8 and med_after(6) == 9 and med_after(10) == 7 and med_after(11) == 7
-add('Medium', 'Finding Median, given Sets of Numbers', '', 'QR14 #15 (12/6 practice test QR #25)', 'x on QR14 #15 (picked 8, above the middle) and x on 12/6 #25; right on QR15 #15 (45 s)',
-    'Use the set of numbers shown to answer the question.<div style="text-align:center;margin:6px 0">' + ', '.join(map(str, base)) + '</div>One number is removed and replaced with a 2. After the change, the median becomes 8. Which number was removed?',
-    ['6', '8', '10', '11'], '8',
-    {'6': 'Removing 6 leaves the middle pair 8 and 10: median stays 9', '10': 'Her pick type (a number ABOVE the middle): the middle pair becomes 6 and 8, median 7',
-     '11': 'Also above the middle: the middle pair becomes 6 and 8, median 7'},
-    'which number was REMOVED',
-    'Try EVERY choice, and write the new list each time:<br>Remove 8, add 2: 2, 3, 5, 6, 6, 10, 11, 11, 14, 15. Middle pair 6 and 10: median 8. &#10003;<br>Remove 10: 2, 3, 5, 6, 6, 8, 11, 11, 14, 15: middle pair 6 and 8, median 7.',
-    'Same as QR14 #15 (even-size list, one number replaced by a small number, find which); new numbers')
 
 assert F(5, 15) * 45 == 15 and 45 / 15 == 3
 add('Medium', 'Word Problems with Ratios', 'true', 'QR15 #16 (12/6 practice test QR #16)', 'x on QR15 #16 (right size, people swapped) and x on 12/6 #16',
@@ -166,24 +153,6 @@ add('Hard', 'Word Problems with Ratios', '', 'QR15 #36 (12/6 practice test MA #2
     'Model: width 4, height 10, so the height is 10/4 = 2.5 times the width. Real width 2.8 m = 280 cm. 280 &times; 2.5 = 700 cm = 7 m. Check the unit last: 700 cm is 7 m, not 70 cm.',
     'Same as QR15 #36 (scale model, same proportions, cm and m); new numbers', free=True)
 
-def ring():
-    b = '<circle cx="85" cy="85" r="72" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2"/>'
-    b += '<circle cx="85" cy="85" r="45" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>'
-    b += '<line x1="85" y1="85" x2="157" y2="85" stroke="currentColor" stroke-width="2"/>' + txt(140, 79, '8 m', 13)
-    b += '<line x1="85" y1="85" x2="85" y2="40" stroke="currentColor" stroke-width="2"/>' + txt(81, 68, '5 m', 13, 'end')
-    b += '<circle cx="260" cy="85" r="72" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="2"/>'
-    b += '<circle cx="260" cy="85" r="45" fill="var(--surface,Canvas)" stroke="currentColor" stroke-width="2"/>'
-    b += txt(85, 180, 'Figure 1', 15) + txt(260, 180, 'Figure 2', 15)
-    return svg(345, 190, b)
-assert 64 - 25 == 39 and (8 - 5) ** 2 == 9
-add('Hard', 'Solving Problems with Geometric Formulas', '', 'QR14 #37 (12/6 practice test QR #34)', 'x on QR14 #37 (paper: 9&pi;, the cut-out circle only) and x on 12/6 #34; right on QR15 #26 (36 s)',
-    'Figure 1 is a circle with an 8-meter (m) radius (<i>r</i>). A circle with a 5-m radius is cut out of its center, leaving Figure 2. In m<sup>2</sup>, what is the area (<i>A</i>) of Figure 2? (<i>A</i> = &pi;<i>r</i><sup>2</sup>)',
-    ['9&pi;', '25&pi;', '39&pi;', '64&pi;'], '39&pi;',
-    {'25&pi;': 'Stopped early: that is the small circle that was CUT OUT (her QR14 mistake type)', '64&pi;': 'Stopped early: that is the whole big circle', '9&pi;': 'Subtracted the radii first (8 &minus; 5 = 3, 3 &times; 3 = 9): take away AREAS, not radii'},
-    'the area that is LEFT',
-    'Big circle: &pi; &times; 8 &times; 8 = 64&pi;. Cut-out circle: &pi; &times; 5 &times; 5 = 25&pi;. Left: 64&pi; &minus; 25&pi; = 39&pi;.',
-    'Same as QR14 #37 (circle minus a cut-out circle); new radii', diagram=ring())
-
 def ladder():
     b = '<line x1="20" y1="170" x2="280" y2="170" stroke="currentColor" stroke-width="2"/>'
     b += '<line x1="200" y1="170" x2="200" y2="30" stroke="currentColor" stroke-width="6"/>'
@@ -200,7 +169,7 @@ add('Hard', 'Angles in Triangles', '', 'QR15 #38 (12/6 practice test MA #30)', '
     'Same as QR15 #38 (a right triangle with two equal legs, find a base angle); a ladder and wall like the real MA #30', diagram=ladder())
 
 # ------------------------------------------------------------------
-assert len(P) == 15
+assert len(P) == 13
 for i, p in enumerate(P, 1):
     blob = (p['diagram'] or '') + ''.join(p['ch'])
     assert not re.search(r'#[0-9a-fA-F]{3,6}\b', blob), i
@@ -231,8 +200,8 @@ for n, p in enumerate(P, 1):
                 'key': f'<b>Answer: {p["correct"]}.</b> <i>The question asks for: {p["asks"]}.</i> {p["key"]} <br>Wrong choices: {tagline}',
                 'ref': f'{p["tier"]} &middot; Topic: {p["topic"]} &middot; Rebuilt from: {p["ref"]} (her result: {p["her"]}) &middot; {p["vs"]}',
                 'diagram': p['diagram'], 'gid': None, 'ma_idx': None, 'focus': p['focus'], 'tags': {"ABCD"[p['ch'].index(c)]: v for c, v in p['tags'].items()}})
-json.dump(out, open(os.path.join(HERE, 'mistakes_14_15_problems.json'), 'w'), indent=1)
+json.dump(out, open(os.path.join(HERE, 'mistakes_14_15_newnum_problems.json'), 'w'), indent=1)
 json.dump({str(o['n']): dict(topic=o['topic'], tier=o['tier'], focus=o['focus'], built_on=f"{P[o['n']-1]['ref']} (her {P[o['n']-1]['her']})",
            vs_latest=P[o['n']-1]['vs'], asks=P[o['n']-1]['asks']) for o in out},
-          open(os.path.join(HERE, 'mistakes_14_15_mapping.json'), 'w'), indent=1)
+          open(os.path.join(HERE, 'mistakes_14_15_newnum_mapping.json'), 'w'), indent=1)
 print('ok')

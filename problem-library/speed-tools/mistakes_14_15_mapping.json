@@ -3,17 +3,21 @@
   "topic": "Patterns in Data Tables and Lists",
   "tier": "Easy",
   "focus": "",
-  "built_on": "QR15 #4 (Lower 2 QR #8) (her x on QR15 #4 (picked 1,200 = one row too far, 71 s))",
-  "vs_latest": "Same as QR15 #4 (two walkers, table every 2 minutes up to 10, predict one walker at 14); new numbers",
-  "asks": "JADA at 14 minutes"
+  "built_on": "EXACT QR15 #4; Lower 2 QR #8 (88.2%) (her o; replaces a 2nd who-am-I (#32 has the same digit-sum check; parent 12/8: no same-skill repeats))",
+  "vs_latest": "Same as the real Lower 2 #8 (two walkers, table every 2 minutes up to 10, predict one walker at 14; same traps: last row, the other walker, one step too far); new numbers",
+  "asks": "OMAR at 14 minutes",
+  "stop_early": [
+   "A"
+  ]
  },
  "2": {
   "topic": "Determining Total Cost",
   "tier": "Easy",
   "focus": "story",
-  "built_on": "QR15 #8 (Official Lower QR #4) (her x on QR15 #8 (picked $24 &times; 18: added the prices wrong, 165 s))",
-  "vs_latest": "Same as QR15 #8 (two fees per person &times; the group); new numbers",
-  "asks": "the TOTAL cost for everyone"
+  "built_on": "EXACT QR15 #8; Official Lower QR #4 (92.3%) (her o but 62 s)",
+  "vs_latest": "Same as the real Official #4 (two fees per person &times; the group); new numbers",
+  "asks": "the TOTAL cost for everyone",
+  "stop_early": []
  },
  "3": {
   "topic": "Comparing & Ordering Fractions & Decimals",
@@ -24,99 +28,98 @@
   "asks": "a fraction BETWEEN 0.35 and 3/4"
  },
  "4": {
-  "topic": "Finding Median, given Sets of Numbers",
-  "tier": "Medium",
-  "focus": "",
-  "built_on": "QR14 #15 (12/6 practice test QR #25) (her x on QR14 #15 (picked 8, above the middle) and x on 12/6 #25; right on QR15 #15 (45 s))",
-  "vs_latest": "Same as QR14 #15 (even-size list, one number replaced by a small number, find which); new numbers",
-  "asks": "which number was REMOVED"
- },
- "5": {
   "topic": "Word Problems with Ratios",
   "tier": "Medium",
   "focus": "true",
-  "built_on": "QR15 #16 (12/6 practice test QR #16) (her x on QR15 #16 (right size, people swapped) and x on 12/6 #16)",
-  "vs_latest": "Same as QR15 #16 (a fraction of an hour vs minutes, wordy choices); new numbers",
-  "asks": "compare the RATES (same amount of time)"
+  "built_on": "EXACT QR15 #16; 12/6 practice test QR #16 (83.2%) (her x on 12/6 #16 (picked \"twice as fast\"); right on QR14 #16 but 96 s)",
+  "vs_latest": "Same as the real 12/6 #16 (a fraction of an hour vs minutes, wordy choices); this time the answer is NOT \"same rate\"",
+  "asks": "compare the RATES (same amount of time)",
+  "stop_early": []
  },
- "6": {
+ "5": {
   "topic": "Interpreting Linear Equations from Word Problems",
   "tier": "Medium",
   "focus": "story",
-  "built_on": "QR15 #17 (12/6 practice test QR #21) (her x on QR15 #17 (multiplied the two given numbers first) and x on 12/6 #21)",
-  "vs_latest": "Same as QR15 #17 (which two steps, how many people); new numbers",
-  "asks": "the STEPS to get the number of STUDENTS"
+  "built_on": "EXACT QR15 #17; 12/6 practice test QR #21 (72.7%) / Official QR #35 (her x on 12/6 #21 (120 s); right on QR14 #19 (64 s))",
+  "vs_latest": "Same type as the real 12/6 #21 (which two steps); asked in the other direction this time (how many people, not how many to buy)",
+  "asks": "the STEPS to get the number of STUDENTS",
+  "stop_early": []
  },
- "7": {
+ "6": {
   "topic": "English Unit Conversions",
   "tier": "Medium",
   "focus": "true",
-  "built_on": "QR15 #18 (Lower 3 QR #25, harder version) (her x on QR15 #18 (compared only the yards, 46 s); x on QR8 #6, right on QR11 #21)",
-  "vs_latest": "Same as QR15 #18 (3 lengths in yards/feet/inches, a hidden yard in the feet, one close pair); new numbers",
-  "asks": "the TRUE statement"
+  "built_on": "EXACT QR15 #18; Lower 3 QR #25 (76.6%) (her o on Lower 3 QR #25; swapped 12/8 for the \"enough rope\" statement (Lower 6 #25 x; right but 180 s on QR14 #21))",
+  "vs_latest": "Same as the real Lower 3 #25 (3 distances in yards/feet/inches, 4 statements; one pair is very close); A BIT HARDER: the 2nd throw has fewer yards but is farther (4 feet hide a yard), the trap she missed on QR8 #6 and beat on QR11 #21; parent OK 12/8",
+  "asks": "the TRUE statement",
+  "stop_early": []
  },
- "8": {
+ "7": {
   "topic": "Word Problems with Ratios",
   "tier": "Medium",
   "focus": "",
-  "built_on": "QR15 #23 (Lower 6 QR #17) (her x on QR15 #23 (picked ONE part: stopped early))",
-  "vs_latest": "Same as QR15 #23 (part : total ratio, find the part; same traps); new numbers",
-  "asks": "how many TOMATO plants"
+  "built_on": "EXACT QR15 #23; Lower 6 QR #17 (73.9%) (her o but 76 s)",
+  "vs_latest": "Same as the real Lower 6 #17 (part : total ratio, find the part; same traps: one part, the other part); new numbers",
+  "asks": "how many MYSTERY books",
+  "stop_early": [
+   "A"
+  ]
  },
- "9": {
+ "8": {
   "topic": "Remaining Amount after Reducing by Fractions",
   "tier": "Hard",
   "focus": "story",
-  "built_on": "QR15 #27 (12/6 practice test QR #32) (her x on QR15 #27 (picked the amount left after the FIRST step) and x on 12/6 #32)",
-  "vs_latest": "Same as QR15 #27 (a fraction, then a fraction of the REST); new numbers",
-  "asks": "muffins LEFT at the END of the day"
+  "built_on": "EXACT QR15 #27; 12/6 practice test QR #32 (42.9%) (her x on 12/6 #32 (173 s, picked the amount left after the FIRST step); right on QR14 #29 (59 s))",
+  "vs_latest": "Same as the real 12/6 #32 (a fraction, then a fraction of the REST; same stop-early traps); new numbers",
+  "asks": "rolls LEFT at the END of the day",
+  "stop_early": [
+   "C",
+   "D"
+  ]
  },
- "10": {
+ "9": {
   "topic": "Area of Square Perimeter",
   "tier": "Hard",
   "focus": "",
-  "built_on": "QR15 #28 = QR14 #28 (12/6 practice test QR #28) (her x three times: 12/6 #28 (sq yd &times; 36), QR14 #28 (1,296), QR15 #28 (3,600 = sq yd &times; 144))",
-  "vs_latest": "Same as QR14/QR15 #28 (perimeter in yards &rarr; side &rarr; inches &rarr; area); 16 yd",
-  "asks": "AREA in square INCHES"
+  "built_on": "EXACT QR15 #28; 12/6 practice test QR #28 (37.7%) (her x on 12/6 #28 (picked 144 = sq yd &times; 36) AND x on QR14 #28 (picked 1,296 = sq yd &times; 144))",
+  "vs_latest": "Same as the real 12/6 #28 (perimeter in yards &rarr; side &rarr; inches &rarr; area; traps = her two earlier mistakes); 20 yd",
+  "asks": "AREA in square INCHES",
+  "stop_early": []
  },
- "11": {
+ "10": {
   "topic": "Fractional Parts Word Problems",
   "tier": "Hard",
   "focus": "",
-  "built_on": "QR15 #29 (12/6 practice test QR #29) (her x on QR15 #29 (picked quarters over the OTHER coins))",
-  "vs_latest": "Same as QR15 #29 (three kinds, two kinds removed, fraction of what is left); new numbers",
-  "asks": "GREEN out of ALL the marbles LEFT"
+  "built_on": "EXACT QR15 #29; 12/6 practice test QR #29 (59.8%) (her o on 12/6 #29 but 96 s; QR14 #31 skipped in the timed part (right later on paper))",
+  "vs_latest": "Same as the real 12/6 #29 (three coin types, two kinds removed, fraction of what is left); new numbers",
+  "asks": "QUARTERS out of ALL the coins LEFT",
+  "stop_early": []
  },
- "12": {
+ "11": {
   "topic": "Input Output Tables",
   "tier": "Hard",
   "focus": "",
-  "built_on": "QR15 #35 (12/6 practice test MA #23) (her x on QR15 #35 (picked 11) and x on 12/6 MA #23 (a rule from one row))",
-  "vs_latest": "Same as QR15 #35 (square-then-add rule, find the INPUT for a big output; 4 back-to-back choices); plus 3",
-  "asks": "the INPUT"
+  "built_on": "EXACT QR15 #35; 12/6 practice test MA #23 (Hard) (her x on 12/6 MA #23 (picked 10: a rule from one row))",
+  "vs_latest": "Same as the real MA #23 (square-then-add/subtract rule, find the INPUT for a big output; same 4 back-to-back choices to test); minus 1 instead of plus 1",
+  "asks": "the INPUT",
+  "stop_early": []
  },
- "13": {
+ "12": {
   "topic": "Word Problems with Ratios",
   "tier": "Hard",
   "focus": "",
-  "built_on": "QR15 #36 (12/6 practice test MA #26) (her x on QR15 #36 (copied the width, after the timer) and x on 12/6 MA #26 (unit off by ten))",
-  "vs_latest": "Same as QR15 #36 (scale model, same proportions, cm and m); new numbers",
-  "asks": "the HEIGHT of the real sail"
+  "built_on": "EXACT QR15 #36; 12/6 practice test MA #26 (44.7%) (her x on 12/6 MA #26 (picked 180 cm: off by ten in the unit change); right on QR14 #36 map scale (22 s))",
+  "vs_latest": "Same as the real MA #26 (scale model, same proportions, cm and m; same trap: off by ten in the unit change); new numbers",
+  "asks": "the LENGTH of the real flag",
+  "stop_early": []
  },
- "14": {
-  "topic": "Solving Problems with Geometric Formulas",
-  "tier": "Hard",
-  "focus": "",
-  "built_on": "QR14 #37 (12/6 practice test QR #34) (her x on QR14 #37 (paper: 9&pi;, the cut-out circle only) and x on 12/6 #34; right on QR15 #26 (36 s))",
-  "vs_latest": "Same as QR14 #37 (circle minus a cut-out circle); new radii",
-  "asks": "the area that is LEFT"
- },
- "15": {
+ "13": {
   "topic": "Angles in Triangles",
   "tier": "Hard",
   "focus": "",
-  "built_on": "QR15 #38 (12/6 practice test MA #30) (her x on QR15 #38 (picked 90 = the wall/pole and the ground) and not reached on 12/6 MA #30)",
-  "vs_latest": "Same as QR15 #38 (a right triangle with two equal legs, find a base angle); a ladder and wall like the real MA #30",
-  "asks": "the angle between the LADDER and the GROUND"
+  "built_on": "EXACT QR15 #38; 12/6 practice test MA #30 (54.3%) (her not reached on 12/6 MA (0 s))",
+  "vs_latest": "Same as the real MA #30 (a right triangle with two equal legs, find a base angle; same traps); a pole and rope instead of a fence and ladder",
+  "asks": "the angle between the ROPE and the GROUND",
+  "stop_early": []
  }
 }

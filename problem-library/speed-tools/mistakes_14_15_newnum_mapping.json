@@ -1,0 +1,106 @@
+{
+ "1": {
+  "topic": "Patterns in Data Tables and Lists",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "QR15 #4 (Lower 2 QR #8) (her x on QR15 #4 (picked 1,200 = one row too far, 71 s))",
+  "vs_latest": "Same as QR15 #4 (two walkers, table every 2 minutes up to 10, predict one walker at 14); new numbers",
+  "asks": "JADA at 14 minutes"
+ },
+ "2": {
+  "topic": "Determining Total Cost",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "QR15 #8 (Official Lower QR #4) (her x on QR15 #8 (picked $24 &times; 18: added the prices wrong, 165 s))",
+  "vs_latest": "Same as QR15 #8 (two fees per person &times; the group); new numbers",
+  "asks": "the TOTAL cost for everyone"
+ },
+ "3": {
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "QR15 #14 (Lower 3 MA #18), at the REAL difficulty (parent 12/8) (her x on QR15 #14 (picked 9/10, just bigger than 7/8, in 16 s: the harder version))",
+  "vs_latest": "Same as the real Lower 3 MA #18 (1/4, 0.3, ?, 2/3 with 1/5, 1/2, 5/6, 3/4): a friendly answer, one choice below the first number, two above the last; NOT the harder QR15 version (parent 12/8)",
+  "asks": "a fraction BETWEEN 0.35 and 3/4"
+ },
+ "4": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "QR15 #16 (12/6 practice test QR #16) (her x on QR15 #16 (right size, people swapped) and x on 12/6 #16)",
+  "vs_latest": "Same as QR15 #16 (a fraction of an hour vs minutes, wordy choices); new numbers",
+  "asks": "compare the RATES (same amount of time)"
+ },
+ "5": {
+  "topic": "Interpreting Linear Equations from Word Problems",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "QR15 #17 (12/6 practice test QR #21) (her x on QR15 #17 (multiplied the two given numbers first) and x on 12/6 #21)",
+  "vs_latest": "Same as QR15 #17 (which two steps, how many people); new numbers",
+  "asks": "the STEPS to get the number of STUDENTS"
+ },
+ "6": {
+  "topic": "English Unit Conversions",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "QR15 #18 (Lower 3 QR #25, harder version) (her x on QR15 #18 (compared only the yards, 46 s); x on QR8 #6, right on QR11 #21)",
+  "vs_latest": "Same as QR15 #18 (3 lengths in yards/feet/inches, a hidden yard in the feet, one close pair); new numbers",
+  "asks": "the TRUE statement"
+ },
+ "7": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "QR15 #23 (Lower 6 QR #17) (her x on QR15 #23 (picked ONE part: stopped early))",
+  "vs_latest": "Same as QR15 #23 (part : total ratio, find the part; same traps); new numbers",
+  "asks": "how many TOMATO plants"
+ },
+ "8": {
+  "topic": "Remaining Amount after Reducing by Fractions",
+  "tier": "Hard",
+  "focus": "story",
+  "built_on": "QR15 #27 (12/6 practice test QR #32) (her x on QR15 #27 (picked the amount left after the FIRST step) and x on 12/6 #32)",
+  "vs_latest": "Same as QR15 #27 (a fraction, then a fraction of the REST); new numbers",
+  "asks": "muffins LEFT at the END of the day"
+ },
+ "9": {
+  "topic": "Area of Square Perimeter",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "QR15 #28 = QR14 #28 (12/6 practice test QR #28) (her x three times: 12/6 #28 (sq yd &times; 36), QR14 #28 (1,296), QR15 #28 (3,600 = sq yd &times; 144))",
+  "vs_latest": "Same as QR14/QR15 #28 (perimeter in yards &rarr; side &rarr; inches &rarr; area); 16 yd",
+  "asks": "AREA in square INCHES"
+ },
+ "10": {
+  "topic": "Fractional Parts Word Problems",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "QR15 #29 (12/6 practice test QR #29) (her x on QR15 #29 (picked quarters over the OTHER coins))",
+  "vs_latest": "Same as QR15 #29 (three kinds, two kinds removed, fraction of what is left); new numbers",
+  "asks": "GREEN out of ALL the marbles LEFT"
+ },
+ "11": {
+  "topic": "Input Output Tables",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "QR15 #35 (12/6 practice test MA #23) (her x on QR15 #35 (picked 11) and x on 12/6 MA #23 (a rule from one row))",
+  "vs_latest": "Same as QR15 #35 (square-then-add rule, find the INPUT for a big output; 4 back-to-back choices); plus 3",
+  "asks": "the INPUT"
+ },
+ "12": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "QR15 #36 (12/6 practice test MA #26) (her x on QR15 #36 (copied the width, after the timer) and x on 12/6 MA #26 (unit off by ten))",
+  "vs_latest": "Same as QR15 #36 (scale model, same proportions, cm and m); new numbers",
+  "asks": "the HEIGHT of the real sail"
+ },
+ "13": {
+  "topic": "Angles in Triangles",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "QR15 #38 (12/6 practice test MA #30) (her x on QR15 #38 (picked 90 = the wall/pole and the ground) and not reached on 12/6 MA #30)",
+  "vs_latest": "Same as QR15 #38 (a right triangle with two equal legs, find a base angle); a ladder and wall like the real MA #30",
+  "asks": "the angle between the LADDER and the GROUND"
+ }
+}

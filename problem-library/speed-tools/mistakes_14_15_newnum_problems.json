@@ -1,0 +1,314 @@
+[
+ {
+  "n": 1,
+  "tier": "Easy",
+  "topic": "Patterns in Data Tables and Lists",
+  "q": "Jada and Ben each start walking home from school at the same time. The distance each person has walked is recorded every 2 minutes and is shown in the table. According to the pattern from the data, what would be the predicted distance Jada is from school after 14 minutes?",
+  "choices": {
+   "A": "900 yards",
+   "B": "960 yards",
+   "C": "1,260 yards",
+   "D": "1,440 yards"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: JADA at 14 minutes.</i> Use only the Time and Jada columns. Jada walks 180 yards every 2 minutes. Write the minutes next to each new number: 12 min 1,080; 14 min 1,260. (Or 14 &times; 90 = 1,260.) <br>Wrong choices: <b>A</b>: Stopped early: that is Jada at 10 minutes, the last row &middot; <b>B</b>: Followed BEN's pattern, not Jada's &middot; <b>D</b>: Went one step too far: that is 16 minutes (her QR15 mistake)",
+  "ref": "Easy &middot; Topic: Patterns in Data Tables and Lists &middot; Rebuilt from: QR15 #4 (Lower 2 QR #8) (her result: x on QR15 #4 (picked 1,200 = one row too far, 71 s)) &middot; Same as QR15 #4 (two walkers, table every 2 minutes up to 10, predict one walker at 14); new numbers",
+  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">DISTANCE FROM SCHOOL</div><table class=\"data\"><tr><th>Time</th><th>Jada</th><th>Ben</th></tr><tr><td>2 min</td><td>180 yd</td><td>180 yd</td></tr><tr><td>4 min</td><td>360 yd</td><td>360 yd</td></tr><tr><td>6 min</td><td>540 yd</td><td>480 yd</td></tr><tr><td>8 min</td><td>720 yd</td><td>600 yd</td></tr><tr><td>10 min</td><td>900 yd</td><td>720 yd</td></tr></table>",
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "Stopped early: that is Jada at 10 minutes, the last row",
+   "B": "Followed BEN's pattern, not Jada's",
+   "D": "Went one step too far: that is 16 minutes (her QR15 mistake)"
+  }
+ },
+ {
+  "n": 2,
+  "tier": "Easy",
+  "topic": "Determining Total Cost",
+  "q": "A group of 17 students goes to the zoo. Everyone buys a Zoo Pass and a ticket to the Train Ride. What is the total cost for the group?",
+  "choices": {
+   "A": "$264",
+   "B": "$408",
+   "C": "$425",
+   "D": "$135"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the TOTAL cost for everyone.</i> One person: $15 + $9 = $24 (write it down and check it). 17 people: 24 &times; 17 = 408 (24 &times; 10 = 240, 24 &times; 7 = 168, 240 + 168 = 408). <br>Wrong choices: <b>D</b>: Multiplied the two prices &middot; <b>A</b>: Only the Zoo Pass for everyone, plus ONE ride ticket &middot; <b>C</b>: Added the prices wrong ($25 each instead of $24)",
+  "ref": "Easy &middot; Topic: Determining Total Cost &middot; Rebuilt from: QR15 #8 (Official Lower QR #4) (her result: x on QR15 #8 (picked $24 &times; 18: added the prices wrong, 165 s)) &middot; Same as QR15 #8 (two fees per person &times; the group); new numbers",
+  "diagram": "<div style=\"font-weight:600;margin-bottom:4px\">ZOO FEES</div><table class=\"data\"><tr><th>Item</th><th>Cost per person</th></tr><tr><td>Zoo Pass</td><td>$15.00</td></tr><tr><td>Train Ride</td><td>$9.00</td></tr></table>",
+  "gid": null,
+  "ma_idx": null,
+  "focus": "story",
+  "tags": {
+   "D": "Multiplied the two prices",
+   "A": "Only the Zoo Pass for everyone, plus ONE ride ticket",
+   "C": "Added the prices wrong ($25 each instead of $24)"
+  }
+ },
+ {
+  "n": 3,
+  "tier": "Medium",
+  "topic": "Comparing & Ordering Fractions & Decimals",
+  "q": "This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style=\"text-align:center;margin:6px 0\"><span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>, 0.35, ?, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span></div>Which fraction goes in the blank?",
+  "choices": {
+   "A": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">2</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">5</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">9</span><span class=\"d\">10</span></span>",
+   "D": "<span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">10</span></span>"
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: a fraction BETWEEN 0.35 and 3/4.</i> The blank must be more than 0.35 and less than 3/4 (0.75). Change each choice to a decimal: 1/10 = 0.1 (too small), 1/2 = 0.5 (fits), 4/5 = 0.8 and 9/10 = 0.9 (too big). <br>Wrong choices: <b>D</b>: Less than 1/5: it would go at the very START &middot; <b>B</b>: More than 3/4 (0.8 vs 0.75): it would go AFTER the last number &middot; <b>C</b>: More than 3/4: it would go after the last number (her QR15 pick type)",
+  "ref": "Medium &middot; Topic: Comparing & Ordering Fractions & Decimals &middot; Rebuilt from: QR15 #14 (Lower 3 MA #18), at the REAL difficulty (parent 12/8) (her result: x on QR15 #14 (picked 9/10, just bigger than 7/8, in 16 s: the harder version)) &middot; Same as the real Lower 3 MA #18 (1/4, 0.3, ?, 2/3 with 1/5, 1/2, 5/6, 3/4): a friendly answer, one choice below the first number, two above the last; NOT the harder QR15 version (parent 12/8)",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "D": "Less than 1/5: it would go at the very START",
+   "B": "More than 3/4 (0.8 vs 0.75): it would go AFTER the last number",
+   "C": "More than 3/4: it would go after the last number (her QR15 pick type)"
+  }
+ },
+ {
+  "n": 4,
+  "tier": "Medium",
+  "topic": "Word Problems with Ratios",
+  "q": "Leo can paint 5 fence boards in a quarter of an hour. Maya can paint 45 fence boards in 45 minutes. Which of the following is true?",
+  "choices": {
+   "A": "Maya paints three times as fast as Leo.",
+   "B": "Leo paints three times as fast as Maya.",
+   "C": "They paint at the same rate.",
+   "D": "Maya paints nine times as fast as Leo."
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: compare the RATES (same amount of time).</i> A quarter of an hour = 15 minutes. 45 minutes is 3 times 15 minutes. Leo in 45 minutes: 5 &times; 3 = 15 boards. Maya: 45. 45 is 3 times 15, so MAYA is three times as fast. Last check: who has the bigger number? Put that name first. <br>Wrong choices: <b>B</b>: Right size, people swapped (her QR15 mistake) &middot; <b>C</b>: Did not make the times the same &middot; <b>D</b>: Compared 45 with 5 and forgot the time",
+  "ref": "Medium &middot; Topic: Word Problems with Ratios &middot; Rebuilt from: QR15 #16 (12/6 practice test QR #16) (her result: x on QR15 #16 (right size, people swapped) and x on 12/6 #16) &middot; Same as QR15 #16 (a fraction of an hour vs minutes, wordy choices); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "true",
+  "tags": {
+   "B": "Right size, people swapped (her QR15 mistake)",
+   "C": "Did not make the times the same",
+   "D": "Compared 45 with 5 and forgot the time"
+  }
+ },
+ {
+  "n": 5,
+  "tier": "Medium",
+  "topic": "Interpreting Linear Equations from Word Problems",
+  "q": "Ms. Diaz bought some packs of stickers for her class. Each pack has 18 stickers, and each student will get 3 stickers. How can Ms. Diaz figure out how many students she can give stickers to?",
+  "choices": {
+   "A": "multiply 18 by 3, then divide by the number of packs",
+   "B": "divide 18 by 3, then add the number of packs",
+   "C": "multiply the number of packs by 3, then divide by 18",
+   "D": "multiply the number of packs by 18, then divide by 3"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: the STEPS to get the number of STUDENTS.</i> Try numbers: 2 packs. Stickers: 2 &times; 18 = 36. Students: 36 &divide; 3 = 12. So: packs &times; 18, then &divide; 3. <br>Wrong choices: <b>A</b>: Multiplied the two given numbers first (her QR15 mistake) &middot; <b>B</b>: Adding the packs makes no sense here &middot; <b>C</b>: Swapped the 18 and the 3",
+  "ref": "Medium &middot; Topic: Interpreting Linear Equations from Word Problems &middot; Rebuilt from: QR15 #17 (12/6 practice test QR #21) (her result: x on QR15 #17 (multiplied the two given numbers first) and x on 12/6 #21) &middot; Same as QR15 #17 (which two steps, how many people); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "story",
+  "tags": {
+   "A": "Multiplied the two given numbers first (her QR15 mistake)",
+   "B": "Adding the packs makes no sense here",
+   "C": "Swapped the 18 and the 3"
+  }
+ },
+ {
+  "n": 6,
+  "tier": "Medium",
+  "topic": "English Unit Conversions",
+  "q": "Owen is measuring how far his paper airplane flies. His first flight measured 4 yards, 1 foot, 2 inches. His second flight measured 3 yards, 5 feet, 3 inches. His final flight measured 4 yards, 25 inches. Which statement about these flights is true? (1 yard = 3 feet; 1 foot = 12 inches)",
+  "choices": {
+   "A": "The first flight was longer than the second flight.",
+   "B": "The second flight was longer than the first flight.",
+   "C": "The first flight and the final flight were the same length.",
+   "D": "The second flight and the final flight were the same length."
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the TRUE statement.</i> Change every flight to inches (1 yard = 36 inches). First: 144 + 12 + 2 = 158. Second: 108 + 60 + 3 = 171. Final: 144 + 25 = 169. 171 is more than 158, so the second flight was longer. <br>Wrong choices: <b>A</b>: Compared only the yards (4 vs 3): the 5 feet in the second flight is more than a yard (her QR15 mistake) &middot; <b>C</b>: First = 158 inches, final = 169 inches &middot; <b>D</b>: Close, but second = 171 inches, final = 169 inches",
+  "ref": "Medium &middot; Topic: English Unit Conversions &middot; Rebuilt from: QR15 #18 (Lower 3 QR #25, harder version) (her result: x on QR15 #18 (compared only the yards, 46 s); x on QR8 #6, right on QR11 #21) &middot; Same as QR15 #18 (3 lengths in yards/feet/inches, a hidden yard in the feet, one close pair); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "true",
+  "tags": {
+   "A": "Compared only the yards (4 vs 3): the 5 feet in the second flight is more than a yard (her QR15 mistake)",
+   "C": "First = 158 inches, final = 169 inches",
+   "D": "Close, but second = 171 inches, final = 169 inches"
+  }
+ },
+ {
+  "n": 7,
+  "tier": "Medium",
+  "topic": "Word Problems with Ratios",
+  "q": "In a school garden, the ratio of tomato plants to the total number of plants is 5 : 9. If there are 252 plants in the garden, how many are tomato plants?",
+  "choices": {
+   "A": "28",
+   "B": "90",
+   "C": "112",
+   "D": "140"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: how many TOMATO plants.</i> 5 : 9 is part : TOTAL. One part: 252 &divide; 9 = 28. Tomato is 5 parts: 28 &times; 5 = 140. Ask: is 28 the tomato plants, or only one part? <br>Wrong choices: <b>A</b>: Stopped early: that is ONE part (252 &divide; 9) (her QR15 mistake) &middot; <b>B</b>: Used 5 : 9 as tomato : OTHER plants (14 parts) &middot; <b>C</b>: That is the plants that are NOT tomato",
+  "ref": "Medium &middot; Topic: Word Problems with Ratios &middot; Rebuilt from: QR15 #23 (Lower 6 QR #17) (her result: x on QR15 #23 (picked ONE part: stopped early)) &middot; Same as QR15 #23 (part : total ratio, find the part; same traps); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "Stopped early: that is ONE part (252 &divide; 9) (her QR15 mistake)",
+   "B": "Used 5 : 9 as tomato : OTHER plants (14 parts)",
+   "C": "That is the plants that are NOT tomato"
+  }
+ },
+ {
+  "n": 8,
+  "tier": "Hard",
+  "topic": "Remaining Amount after Reducing by Fractions",
+  "q": "A bakery made 200 muffins for the day. In the morning, they sold <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">8</span></span> of the muffins. In the afternoon, they sold <span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">5</span></span> of the muffins that were left after the morning sales. How many muffins were left unsold at the end of the day?",
+  "choices": {
+   "A": "25",
+   "B": "40",
+   "C": "100",
+   "D": "125"
+  },
+  "correct": "A",
+  "key": "<b>Answer: A.</b> <i>The question asks for: muffins LEFT at the END of the day.</i> Morning: 3/8 of 200 = 75 sold, 200 &minus; 75 = 125 left. Afternoon: 4/5 of 125 = 100 sold, 125 &minus; 100 = 25 left. <br>Wrong choices: <b>B</b>: Took 1/5 of 200 (used the wrong amount for the second step) &middot; <b>C</b>: Stopped early: that is how many were sold in the afternoon &middot; <b>D</b>: Stopped early: that is what was left after the MORNING (her QR15 mistake)",
+  "ref": "Hard &middot; Topic: Remaining Amount after Reducing by Fractions &middot; Rebuilt from: QR15 #27 (12/6 practice test QR #32) (her result: x on QR15 #27 (picked the amount left after the FIRST step) and x on 12/6 #32) &middot; Same as QR15 #27 (a fraction, then a fraction of the REST); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "story",
+  "tags": {
+   "B": "Took 1/5 of 200 (used the wrong amount for the second step)",
+   "C": "Stopped early: that is how many were sold in the afternoon",
+   "D": "Stopped early: that is what was left after the MORNING (her QR15 mistake)"
+  }
+ },
+ {
+  "n": 9,
+  "tier": "Hard",
+  "topic": "Area of Square Perimeter",
+  "q": "A square has a perimeter of 16 yards (yd). In square inches, what is the area of the square? (1 yd = 3 feet, 1 foot = 12 inches)",
+  "choices": {
+   "A": "576",
+   "B": "2,304",
+   "C": "9,216",
+   "D": "20,736"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: AREA in square INCHES.</i> Side: 16 &divide; 4 = 4 yd.<br>Change the SIDE to inches BEFORE squaring: 4 yd = 12 feet = 144 inches.<br>Area: 144 &times; 144 = 20,736 square inches. <br>Wrong choices: <b>A</b>: Her 12/6 mistake type: 16 square yards &times; 36 &middot; <b>B</b>: Her QR15 mistake type: 16 square yards &times; 144 (only feet to inches) &middot; <b>C</b>: 16 square yards &times; 576: still not a full change",
+  "ref": "Hard &middot; Topic: Area of Square Perimeter &middot; Rebuilt from: QR15 #28 = QR14 #28 (12/6 practice test QR #28) (her result: x three times: 12/6 #28 (sq yd &times; 36), QR14 #28 (1,296), QR15 #28 (3,600 = sq yd &times; 144)) &middot; Same as QR14/QR15 #28 (perimeter in yards &rarr; side &rarr; inches &rarr; area); 16 yd",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "Her 12/6 mistake type: 16 square yards &times; 36",
+   "B": "Her QR15 mistake type: 16 square yards &times; 144 (only feet to inches)",
+   "C": "16 square yards &times; 576: still not a full change"
+  }
+ },
+ {
+  "n": 10,
+  "tier": "Hard",
+  "topic": "Fractional Parts Word Problems",
+  "q": "Lena has 26 red, 31 blue, and 27 green marbles in a bag. Her brother takes 9 red marbles and 6 green marbles out of the bag. What fraction of the marbles that Lena has left in the bag are green?",
+  "choices": {
+   "A": "<span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">84</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">27</span><span class=\"d\">69</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">69</span></span>",
+   "D": "<span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">48</span></span>"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: GREEN out of ALL the marbles LEFT.</i> Marbles at first: 26 + 31 + 27 = 84. Removed: 9 + 6 = 15, so 69 are left. Green left: 27 &minus; 6 = 21. Fraction: 21/69. The bottom number is ALL the marbles left. <br>Wrong choices: <b>A</b>: Forgot to take the 15 removed marbles off the total &middot; <b>B</b>: Forgot to take the 6 green marbles out &middot; <b>D</b>: Used the OTHER marbles as the bottom number, not all the marbles (her QR15 mistake)",
+  "ref": "Hard &middot; Topic: Fractional Parts Word Problems &middot; Rebuilt from: QR15 #29 (12/6 practice test QR #29) (her result: x on QR15 #29 (picked quarters over the OTHER coins)) &middot; Same as QR15 #29 (three kinds, two kinds removed, fraction of what is left); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "Forgot to take the 15 removed marbles off the total",
+   "B": "Forgot to take the 6 green marbles out",
+   "D": "Used the OTHER marbles as the bottom number, not all the marbles (her QR15 mistake)"
+  }
+ },
+ {
+  "n": 11,
+  "tier": "Hard",
+  "topic": "Input Output Tables",
+  "q": "In every row of the table, the same rule turns an input number into an output number.<br>Which input number would create an output of 147?",
+  "choices": {
+   "A": "10",
+   "B": "11",
+   "C": "12",
+   "D": "13"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: the INPUT.</i> Check a rule on EVERY row: 1 &rarr; 4, 2 &rarr; 7, 3 &rarr; 12, 4 &rarr; 19: each output is the input times itself, plus 3 (4 &times; 4 + 3 = 19). Backward: 147 &minus; 3 = 144, and 12 &times; 12 = 144, so the input is 12. Or test each choice. <br>Wrong choices: <b>A</b>: 10 &times; 10 + 3 = 103, not 147 &middot; <b>B</b>: 11 &times; 11 + 3 = 124, not 147 &middot; <b>D</b>: 13 &times; 13 + 3 = 172, not 147",
+  "ref": "Hard &middot; Topic: Input Output Tables &middot; Rebuilt from: QR15 #35 (12/6 practice test MA #23) (her result: x on QR15 #35 (picked 11) and x on 12/6 MA #23 (a rule from one row)) &middot; Same as QR15 #35 (square-then-add rule, find the INPUT for a big output; 4 back-to-back choices); plus 3",
+  "diagram": "<table class=\"data\"><tr><th>Input</th><th>Output</th></tr><tr><td>1</td><td>4</td></tr><tr><td>2</td><td>7</td></tr><tr><td>3</td><td>12</td></tr><tr><td>4</td><td>19</td></tr><tr><td>5</td><td>28</td></tr></table>",
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "10 &times; 10 + 3 = 103, not 147",
+   "B": "11 &times; 11 + 3 = 124, not 147",
+   "D": "13 &times; 13 + 3 = 172, not 147"
+  }
+ },
+ {
+  "n": 12,
+  "tier": "Hard",
+  "topic": "Word Problems with Ratios",
+  "q": "A student builds a scale model of a sailboat. The model's sail has a width of 4 centimeters (cm) and a height of 10 cm. The real sailboat has a sail with the same proportions, with a width of 2.8 meters (m). What is the height of the real sail? (1 m = 100 cm)",
+  "choices": {
+   "A": "1.12 m",
+   "B": "7 m",
+   "C": "70 cm",
+   "D": "280 cm"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the HEIGHT of the real sail.</i> Model: width 4, height 10, so the height is 10/4 = 2.5 times the width. Real width 2.8 m = 280 cm. 280 &times; 2.5 = 700 cm = 7 m. Check the unit last: 700 cm is 7 m, not 70 cm. <br>Wrong choices: <b>A</b>: Used the ratio upside down (4 : 10 turned around) &middot; <b>C</b>: Right digits, wrong unit (7 m is 700 cm) &middot; <b>D</b>: Copied the width (her QR15 mistake)",
+  "ref": "Hard &middot; Topic: Word Problems with Ratios &middot; Rebuilt from: QR15 #36 (12/6 practice test MA #26) (her result: x on QR15 #36 (copied the width, after the timer) and x on 12/6 MA #26 (unit off by ten)) &middot; Same as QR15 #36 (scale model, same proportions, cm and m); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "Used the ratio upside down (4 : 10 turned around)",
+   "C": "Right digits, wrong unit (7 m is 700 cm)",
+   "D": "Copied the width (her QR15 mistake)"
+  }
+ },
+ {
+  "n": 13,
+  "tier": "Hard",
+  "topic": "Angles in Triangles",
+  "q": "A wall stands straight up, perpendicular to the flat ground. A ladder leans against the wall. The top of the ladder touches the wall 5 meters (m) above the ground, and the bottom of the ladder is 5 m from the bottom of the wall.<br>In degrees, what is the measure of the angle between the ladder and the ground?",
+  "choices": {
+   "A": "30",
+   "B": "45",
+   "C": "60",
+   "D": "90"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: the angle between the LADDER and the GROUND.</i> The wall and the ground make a 90&deg; angle, so this is a right triangle. The two sides next to the right angle are both 5 m, so the other two angles are equal. 180 &minus; 90 = 90, and 90 &divide; 2 = 45&deg;. <br>Wrong choices: <b>A</b>: Guessed a \"small\" angle &middot; <b>C</b>: Treated the triangle as having three equal angles &middot; <b>D</b>: That is the angle between the WALL and the ground (her QR15 mistake)",
+  "ref": "Hard &middot; Topic: Angles in Triangles &middot; Rebuilt from: QR15 #38 (12/6 practice test MA #30) (her result: x on QR15 #38 (picked 90 = the wall/pole and the ground) and not reached on 12/6 MA #30) &middot; Same as QR15 #38 (a right triangle with two equal legs, find a base angle); a ladder and wall like the real MA #30",
+  "diagram": "<svg viewBox=\"0 0 300 200\" width=\"300\" height=\"200\" role=\"img\"><line x1=\"20\" y1=\"170\" x2=\"280\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"200\" y1=\"170\" x2=\"200\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"6\"/><line x1=\"200\" y1=\"40\" x2=\"70\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"2\"/><polyline points=\"184,170 184,154 200,154\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"212\" y=\"110\" font-size=\"14\" text-anchor=\"start\" font-weight=\"normal\" fill=\"currentColor\">5 m</text><text x=\"135\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">5 m</text><text x=\"122\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">ladder</text><text x=\"236\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"currentColor\">wall</text></svg>",
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "Guessed a \"small\" angle",
+   "C": "Treated the triangle as having three equal angles",
+   "D": "That is the angle between the WALL and the ground (her QR15 mistake)"
+  }
+ }
+]
