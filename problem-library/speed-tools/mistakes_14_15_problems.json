@@ -2,6 +2,30 @@
  {
   "n": 1,
   "tier": "Easy",
+  "topic": "Multi-step Solving Equations",
+  "q": "If 3 &times; &#9651; = 21, and &square; + &#9651; = 20, what is the value of &square; &minus; &#9651;?",
+  "choices": {
+   "A": "4",
+   "B": "6",
+   "C": "7",
+   "D": "13"
+  },
+  "correct": "B",
+  "key": "<b>Answer: B.</b> <i>The question asks for: &square; &minus; &#9651;.</i> 3 &times; &#9651; = 21, so &#9651; = 7. &square; + 7 = 20, so &square; = 13. 13 &minus; 7 = 6. <br>Wrong choices: <b>A</b>: A subtraction slip (13 &minus; 7 = 6) &middot; <b>C</b>: That is &#9651; only &middot; <b>D</b>: Stopped early: that is &square; only",
+  "ref": "QUICK one (12/9 parent: real problems she can do fast) &middot; Easy &middot; Topic: Multi-step Solving Equations &middot; Built on: ISEE Lower #5 QR #2 (98.2%) (her o, 24 s; others 21 s) &middot; Compared with the real one: Same as the real Lower #5 #2 (find &#9651; from a product, then &square; from a sum, then the difference); new numbers",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "A subtraction slip (13 &minus; 7 = 6)",
+   "C": "That is &#9651; only",
+   "D": "Stopped early: that is &square; only"
+  }
+ },
+ {
+  "n": 2,
+  "tier": "Easy",
   "topic": "Patterns in Data Tables and Lists",
   "q": "Omar and Lily each start walking home from school at the same time. The distance each person has walked is recorded every 2 minutes and is shown in the table. According to the pattern from the data, what would be the predicted distance Omar is from school after 14 minutes?",
   "choices": {
@@ -24,7 +48,7 @@
   }
  },
  {
-  "n": 2,
+  "n": 3,
   "tier": "Easy",
   "topic": "Determining Total Cost",
   "q": "A group of 18 students goes to the science museum. Everyone buys a Museum Pass and a ticket to the Planetarium Show. What is the total cost for the group?",
@@ -48,7 +72,7 @@
   }
  },
  {
-  "n": 3,
+  "n": 4,
   "tier": "Medium",
   "topic": "Comparing & Ordering Fractions & Decimals",
   "q": "This list of numbers is in order from least to greatest. A fraction is missing in the list.<div style=\"text-align:center;margin:6px 0\"><span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">5</span></span>, 0.35, ?, <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span></div>Which fraction goes in the blank?",
@@ -72,7 +96,31 @@
   }
  },
  {
-  "n": 4,
+  "n": 5,
+  "tier": "Medium",
+  "topic": "Remainder when Divided by a given Number",
+  "q": "When a number is divided by 7, the remainder is 3. Which could be the number?",
+  "choices": {
+   "A": "23",
+   "B": "30",
+   "C": "38",
+   "D": "43"
+  },
+  "correct": "C",
+  "key": "<b>Answer: C.</b> <i>The question asks for: a number that leaves 3 after dividing by 7.</i> 35 is 5 &times; 7, and 35 + 3 = 38. Check each: 23 R 2, 30 R 2, 38 R 3, 43 R 1. <br>Wrong choices: <b>A</b>: 23 &divide; 7 = 3 R 2 (ends in 3, but the remainder is 2) &middot; <b>B</b>: 30 &divide; 7 = 4 R 2 &middot; <b>D</b>: 43 &divide; 7 = 6 R 1 (ends in 3, but the remainder is 1)",
+  "ref": "QUICK one (12/9 parent: real problems she can do fast) &middot; Medium &middot; Topic: Remainder when Divided by a given Number &middot; Built on: ISEE Lower #6 QR #16 (93.3%) (her o, 15 s; others 31 s) &middot; Compared with the real one: Same as the real Lower #6 #16 (which number leaves remainder r); divide by 7 instead of 6; two choices end in 3 as a trap",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "23 &divide; 7 = 3 R 2 (ends in 3, but the remainder is 2)",
+   "B": "30 &divide; 7 = 4 R 2",
+   "D": "43 &divide; 7 = 6 R 1 (ends in 3, but the remainder is 1)"
+  }
+ },
+ {
+  "n": 6,
   "tier": "Medium",
   "topic": "Word Problems with Ratios",
   "q": "Ana can fold 8 napkins in a quarter of an hour. Ben can fold 48 napkins in 45 minutes. Which of the following is true?",
@@ -96,7 +144,7 @@
   }
  },
  {
-  "n": 5,
+  "n": 7,
   "tier": "Medium",
   "topic": "Interpreting Linear Equations from Word Problems",
   "q": "Mr. Lee bought some boxes of granola bars for a class trip. Each box has 12 bars, and each student will get 2 bars. How can Mr. Lee figure out how many students he can give bars to?",
@@ -120,7 +168,31 @@
   }
  },
  {
-  "n": 6,
+  "n": 8,
+  "tier": "Medium",
+  "topic": "Area and Perimeter of Complex Polygons",
+  "q": "The perimeter of a regular hexagon is 42<i>n</i>. What is the length of one side? (Note: A regular hexagon has six sides of equal length.)",
+  "choices": {
+   "A": "6",
+   "B": "7",
+   "C": "6<i>n</i>",
+   "D": "7<i>n</i>"
+  },
+  "correct": "D",
+  "key": "<b>Answer: D.</b> <i>The question asks for: ONE side.</i> Six equal sides: 42<i>n</i> &divide; 6 = 7<i>n</i>. Keep the <i>n</i>. <br>Wrong choices: <b>A</b>: Number of sides, no <i>n</i> &middot; <b>B</b>: Right number but dropped the <i>n</i> &middot; <b>C</b>: Number of sides with <i>n</i>",
+  "ref": "QUICK one (12/9 parent: real problems she can do fast) &middot; Medium &middot; Topic: Area and Perimeter of Complex Polygons &middot; Built on: ISEE Lower #6 QR #21 (79%) (her o, 19 s; others 27 s) &middot; Compared with the real one: Same as the real Lower #6 #21 (perimeter with a letter &divide; number of equal sides); hexagon (6 sides) instead of triangle",
+  "diagram": null,
+  "gid": null,
+  "ma_idx": null,
+  "focus": "",
+  "tags": {
+   "A": "Number of sides, no <i>n</i>",
+   "B": "Right number but dropped the <i>n</i>",
+   "C": "Number of sides with <i>n</i>"
+  }
+ },
+ {
+  "n": 9,
   "tier": "Medium",
   "topic": "English Unit Conversions",
   "q": "Nora is practicing the softball throw for field day. Her first throw measured 3 yards, 1 foot, 4 inches. Her second throw measured 2 yards, 4 feet, 9 inches. Her final throw measured 3 yards, 20 inches. Which statement about these throws is true? (1 yard = 3 feet; 1 foot = 12 inches)",
@@ -144,7 +216,7 @@
   }
  },
  {
-  "n": 7,
+  "n": 10,
   "tier": "Medium",
   "topic": "Word Problems with Ratios",
   "q": "In a school library, the ratio of mystery books to the total number of books on one shelf is 3 : 8. If there are 280 books on the shelf, how many are mystery books?",
@@ -168,7 +240,7 @@
   }
  },
  {
-  "n": 8,
+  "n": 11,
   "tier": "Hard",
   "topic": "Remaining Amount after Reducing by Fractions",
   "q": "A bakery made 120 rolls for the day. In the morning, they sold <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">5</span></span> of the rolls. In the afternoon, they sold <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span> of the rolls that were left after the morning sales. How many rolls were left unsold at the end of the day?",
@@ -192,7 +264,7 @@
   }
  },
  {
-  "n": 9,
+  "n": 12,
   "tier": "Hard",
   "topic": "Area of Square Perimeter",
   "q": "A square has a perimeter of 20 yards (yd). In square inches, what is the area of the square? (1 yd = 3 feet, 1 foot = 12 inches)",
@@ -216,19 +288,19 @@
   }
  },
  {
-  "n": 10,
+  "n": 13,
   "tier": "Hard",
   "topic": "Fractional Parts Word Problems",
-  "q": "Sam has 32 nickels, 25 dimes, and 23 quarters in a jar. His sister takes 12 nickels and 8 quarters out of the jar. What fraction of the coins that Sam has left in the jar are quarters?",
+  "q": "Sam has 32 nickels, 27 dimes, and 21 quarters in a jar. His sister takes 12 nickels and 8 quarters out of the jar. What fraction of the coins that Sam has left in the jar are quarters?",
   "choices": {
-   "A": "<span class=\"frac\"><span class=\"n\">15</span><span class=\"d\">80</span></span>",
-   "B": "<span class=\"frac\"><span class=\"n\">23</span><span class=\"d\">60</span></span>",
-   "C": "<span class=\"frac\"><span class=\"n\">15</span><span class=\"d\">60</span></span>",
-   "D": "<span class=\"frac\"><span class=\"n\">15</span><span class=\"d\">45</span></span>"
+   "A": "<span class=\"frac\"><span class=\"n\">13</span><span class=\"d\">80</span></span>",
+   "B": "<span class=\"frac\"><span class=\"n\">21</span><span class=\"d\">60</span></span>",
+   "C": "<span class=\"frac\"><span class=\"n\">13</span><span class=\"d\">60</span></span>",
+   "D": "<span class=\"frac\"><span class=\"n\">13</span><span class=\"d\">47</span></span>"
   },
   "correct": "C",
-  "key": "<b>Answer: C.</b> <i>The question asks for: QUARTERS out of ALL the coins LEFT.</i> Coins at first: 32 + 25 + 23 = 80. Removed: 12 + 8 = 20, so 60 are left. Quarters left: 23 &minus; 8 = 15. Fraction: 15/60. <br>Wrong choices: <b>A</b>: Forgot to take the 20 removed coins off the total &middot; <b>B</b>: Forgot to take the 8 quarters out &middot; <b>D</b>: Used the OTHER coins as the bottom number, not all the coins",
-  "ref": "EXACT QR15 #29 as she saw it &middot; Hard &middot; Real-test mix &middot; Topic: Fractional Parts Word Problems &middot; Built on: 12/6 practice test QR #29 (59.8%) (her result: o on 12/6 #29 but 96 s; QR14 #31 skipped in the timed part (right later on paper)) &middot; Compared with the real one: Same as the real 12/6 #29 (three coin types, two kinds removed, fraction of what is left); new numbers",
+  "key": "<b>Answer: C.</b> <i>The question asks for: QUARTERS out of ALL the coins LEFT.</i> Coins at first: 32 + 27 + 21 = 80. Removed: 12 + 8 = 20, so 60 are left. Quarters left: 21 &minus; 8 = 13. Fraction: 13/60. <br>Wrong choices: <b>A</b>: Forgot to take the 20 removed coins off the total &middot; <b>B</b>: Forgot to take the 8 quarters out &middot; <b>D</b>: Used the OTHER coins as the bottom number, not all the coins (her QR15 pick)",
+  "ref": "QR15 #29 with 21 quarters instead of 23 (12/9 parent: answer in lowest terms like the real one) &middot; Hard &middot; Real-test mix &middot; Topic: Fractional Parts Word Problems &middot; Built on: 12/6 practice test QR #29 (59.8%) (her result: o on 12/6 #29 but 96 s; QR14 #31 skipped in the timed part (right later on paper)) &middot; Compared with the real one: Same as the real 12/6 #29 (three coin types, two kinds removed, fraction of what is left); new numbers",
   "diagram": null,
   "gid": null,
   "ma_idx": null,
@@ -236,11 +308,11 @@
   "tags": {
    "A": "Forgot to take the 20 removed coins off the total",
    "B": "Forgot to take the 8 quarters out",
-   "D": "Used the OTHER coins as the bottom number, not all the coins"
+   "D": "Used the OTHER coins as the bottom number, not all the coins (her QR15 pick)"
   }
  },
  {
-  "n": 11,
+  "n": 14,
   "tier": "Hard",
   "topic": "Input Output Tables",
   "q": "In every row of the table, the same rule turns an input number into an output number.<br>Which input number would create an output of 80?",
@@ -264,7 +336,7 @@
   }
  },
  {
-  "n": 12,
+  "n": 15,
   "tier": "Hard",
   "topic": "Word Problems with Ratios",
   "q": "A student builds a scale model of a ship. The model's flag has a width of 12 centimeters (cm) and a length of 20 cm. The real ship has a flag with the same proportions, with a width of 4.5 meters (m). What is the length of the real flag? (1 m = 100 cm)",
@@ -288,7 +360,7 @@
   }
  },
  {
-  "n": 13,
+  "n": 16,
   "tier": "Hard",
   "topic": "Angles in Triangles",
   "q": "A pole with a height of 6 meters (m) stands straight up, perpendicular to the flat ground. A rope goes from the top of the pole to a stake in the ground 6 m from the bottom of the pole.<br>In degrees, what is the measure of the angle between the rope and the ground?",
