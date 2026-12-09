@@ -3856,10 +3856,9 @@
      "29": "Wrong bottom number",
      "35": "Probably a rule from one row",
      "36": "Answered after the time ran out",
-     "38": "Guess at the start"
+     "38": "Picked the pole-ground angle"
     },
-    "how_taken": "Timed 35 min: answered 28 (#1-24, then 26, 30, 31, 35), 20 right. Part 2 (speed-set-15-rest.html, 15-min timer): the 10 not reached; #36 answered after the timer (C, per parent); #37 (right) and #38 were 5-6 s guesses clicked first.",
-    "others_time_check": "Sum of others avg times: QR15 ~33.6 min vs QR14 ~28.3 vs real tests 23.4-26; her pace vs others ~1.7x easy, 1.5x medium on both QR14 and QR15."
+    "how_taken": "Timed 35 min: answered 28 (#1-24, then 26, 30, 31, 35), 20 right. Part 2 (speed-set-15-rest.html, 15-min timer): the 10 not reached; #36 answered after the timer (C, per parent). #37 (right) and #38 (wrong, 90) were clicked first in 5-6 s; parent 12/8: she likely worked them earlier (end of session 1 or the break), so they count as worked, time unknown."
    }
   }
  ],
