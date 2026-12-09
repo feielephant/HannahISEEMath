@@ -3816,7 +3816,51 @@
    "revised_2026-12-08c": "Before she started (parent 12/8: \"no easier than any real practice test, not too much harder\"): difficulty double audit. Source pass rate by third: easy 91.2 (real tests 87.2-96.0), medium 76.8 (67.0-86.6), hard about 58 (50.9-69.8), overall about 76 (69.9-82.7). Three of the new swaps were made to match their sources: #14 list 1/8, 0.2, ?, 3/5 (answer 1/3; was 3/5 between 0.4 and 7/8, closer traps than the real); #18 first > second like the real, first and final 1 inch apart (was the reversed trap); #19 twice, like the real (was three times). #25 numbers 22 + 8 (17 was #3's answer). Answer key unchanged.",
    "revised_2026-12-08d": "Parent 12/8: \"a bit harder is fine\" -> the first-swap versions of #14 (1/5, 0.4, ?, 7/8; answer 3/5), #18 (2nd throw 2 yd 4 ft 9 in is farther than 3 yd 1 ft 4 in; the hidden-yard trap missed on QR8 #6, right on QR11 #21) and #19 (three times, 1/2 vs 1/6) are back. #25 keeps 22 + 8. Answer key unchanged.",
    "revised_2026-12-08e": "Final error audit (parent 12/8: missing conditions, plots, diagrams): every answer and wrong choice recomputed; all 12 diagrams checked against their text. One fix: #31 Cube B top face was cut off at the top of the picture (cubes moved down, picture taller). No other errors. Answer key unchanged.",
-   "revised_2026-12-08f": "Before she started (parent 12/8): #33 cube net (secure: 6 right in a row since 10/30, 9-14 s) -> 12/6 QR #38 type (add the two before; 11 shown, find the 15th; 2, 1, 3, ... 123 -> 843; same 4-choice build as the real: 12th, doubled last, 13th). Answer letter A -> D (numeric choices in order). Estimate a/b*c considered and dropped: method gap (hard divisors), teach directly."
+   "revised_2026-12-08f": "Before she started (parent 12/8): #33 cube net (secure: 6 right in a row since 10/30, 9-14 s) -> 12/6 QR #38 type (add the two before; 11 shown, find the 15th; 2, 1, 3, ... 123 -> 843; same 4-choice build as the real: 12th, doubled last, 13th). Answer letter A -> D (numeric choices in order). Estimate a/b*c considered and dropped: method gap (hard divisors), teach directly.",
+   "graded_2026-12-08": {
+    "score": "25/38",
+    "wrong": [
+     4,
+     8,
+     14,
+     16,
+     17,
+     18,
+     23,
+     27,
+     28,
+     29,
+     35,
+     36,
+     38
+    ],
+    "blank": [],
+    "total_elapsed_minutes": 47.23,
+    "first_then_changed": {
+     "wrong_to_right": [
+      10
+     ],
+     "wrong_to_wrong": [],
+     "right_to_wrong": []
+    },
+    "notes_summary": {
+     "4": "One row too far",
+     "8": "Adding slip",
+     "14": "The harder trap (restored 12/8)",
+     "16": "Rates: people swapped",
+     "17": "Which two steps (12/6 #21 type again)",
+     "18": "The harder trap (restored 12/8): compared only yards",
+     "23": "Stopped one step early",
+     "27": "Stopped one step early (fraction of the rest)",
+     "28": "Square units: 3rd miss",
+     "29": "Wrong bottom number",
+     "35": "Probably a rule from one row",
+     "36": "Answered after the time ran out",
+     "38": "Guess at the start"
+    },
+    "how_taken": "Timed 35 min: answered 28 (#1-24, then 26, 30, 31, 35), 20 right. Part 2 (speed-set-15-rest.html, 15-min timer): the 10 not reached; #36 answered after the timer (C, per parent); #37 (right) and #38 were 5-6 s guesses clicked first.",
+    "others_time_check": "Sum of others avg times: QR15 ~33.6 min vs QR14 ~28.3 vs real tests 23.4-26; her pace vs others ~1.7x easy, 1.5x medium on both QR14 and QR15."
+   }
   }
  ],
  "rotation_notes": {
