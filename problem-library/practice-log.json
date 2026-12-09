@@ -3859,6 +3859,35 @@
      "38": "Picked the pole-ground angle"
     },
     "how_taken": "Timed 35 min: answered 28 (#1-24, then 26, 30, 31, 35), 20 right. Part 2 (speed-set-15-rest.html, 15-min timer): the 10 not reached; #36 answered after the timer (C, per parent). #37 (right) and #38 (wrong, 90) were clicked first in 5-6 s; parent 12/8: she likely worked them earlier (end of session 1 or the break), so they count as worked, time unknown."
+   },
+   "graded_2026-12-09_part3": {
+    "page": "speed-set-15-part3 (16 problems, 19-min timer)",
+    "score": "9/16 (redo 6/13, quick 3/3)",
+    "finished": true,
+    "total_seconds": 1101,
+    "wrong": {
+     "2": "D 1,200 yd again (one row too far, same pick as QR15 #4)",
+     "3": "C $261 = 14x18 + 9 (new slip)",
+     "6": "B Ana twice as fast again (same pick as QR15 #16)",
+     "7": "D boxes x 2 then / 12 (new wrong pick)",
+     "10": "A 35 = one part again (same as QR15 #23)",
+     "15": "B 75 cm (was on A=right for 2 s, changed); rushed end",
+     "16": "D 90 again in 9 s (same as QR15 #38); rushed end"
+    },
+    "right_were_wrong_on_qr15": [
+     4,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "changed": {
+     "13": "D->C wrong to right",
+     "15": "C->A->B ends wrong"
+    },
+    "order_note": "did #1-12 in order (15.7 min), then #16, 15, 14, 13 backwards in the last 2.6 min",
+    "memory_check": "no sign she copied remembered right answers: 4 of 7 misses are her OWN old wrong picks; rights took working time (87-131 s) except #14 (25 s, plausible check of 9x9-1)"
    }
   }
  ],
