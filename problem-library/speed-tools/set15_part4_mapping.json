@@ -1,0 +1,69 @@
+{
+ "1": {
+  "topic": "Patterns in Data Tables and Lists",
+  "tier": "Easy",
+  "focus": "",
+  "built_on": "Part 3 #2; EXACT QR15 #4; Lower 2 QR #8 (88.2%) (her o; replaces a 2nd who-am-I (#32 has the same digit-sum check; parent 12/8: no same-skill repeats))",
+  "vs_latest": "Same as the real Lower 2 #8 (two walkers, table every 2 minutes up to 10, predict one walker at 14; same traps: last row, the other walker, one step too far); new numbers",
+  "asks": "OMAR at 14 minutes",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "2": {
+  "topic": "Determining Total Cost",
+  "tier": "Easy",
+  "focus": "story",
+  "built_on": "Part 3 #3; EXACT QR15 #8; Official Lower QR #4 (92.3%) (her o but 62 s)",
+  "vs_latest": "Same as the real Official #4 (two fees per person &times; the group); new numbers",
+  "asks": "the TOTAL cost for everyone",
+  "stop_early": []
+ },
+ "3": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Medium",
+  "focus": "true",
+  "built_on": "Part 3 #6; EXACT QR15 #16; 12/6 practice test QR #16 (83.2%) (her x on 12/6 #16 (picked \"twice as fast\"); right on QR14 #16 but 96 s)",
+  "vs_latest": "Same as the real 12/6 #16 (a fraction of an hour vs minutes, wordy choices); this time the answer is NOT \"same rate\"",
+  "asks": "compare the RATES (same amount of time)",
+  "stop_early": []
+ },
+ "4": {
+  "topic": "Interpreting Linear Equations from Word Problems",
+  "tier": "Medium",
+  "focus": "story",
+  "built_on": "Part 3 #7; EXACT QR15 #17; 12/6 practice test QR #21 (72.7%) / Official QR #35 (her x on 12/6 #21 (120 s); right on QR14 #19 (64 s))",
+  "vs_latest": "Same type as the real 12/6 #21 (which two steps); asked in the other direction this time (how many people, not how many to buy)",
+  "asks": "the STEPS to get the number of STUDENTS",
+  "stop_early": []
+ },
+ "5": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Medium",
+  "focus": "",
+  "built_on": "Part 3 #10; EXACT QR15 #23; Lower 6 QR #17 (73.9%) (her o but 76 s)",
+  "vs_latest": "Same as the real Lower 6 #17 (part : total ratio, find the part; same traps: one part, the other part); new numbers",
+  "asks": "how many MYSTERY books",
+  "stop_early": [
+   "A"
+  ]
+ },
+ "6": {
+  "topic": "Word Problems with Ratios",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "Part 3 #15; EXACT QR15 #36; 12/6 practice test MA #26 (44.7%) (her x on 12/6 MA #26 (picked 180 cm: off by ten in the unit change); right on QR14 #36 map scale (22 s))",
+  "vs_latest": "Same as the real MA #26 (scale model, same proportions, cm and m; same trap: off by ten in the unit change); new numbers",
+  "asks": "the LENGTH of the real flag",
+  "stop_early": []
+ },
+ "7": {
+  "topic": "Angles in Triangles",
+  "tier": "Hard",
+  "focus": "",
+  "built_on": "Part 3 #16; EXACT QR15 #38; 12/6 practice test MA #30 (54.3%) (her not reached on 12/6 MA (0 s))",
+  "vs_latest": "Same as the real MA #30 (a right triangle with two equal legs, find a base angle; same traps); a pole and rope instead of a fence and ladder",
+  "asks": "the angle between the ROPE and the GROUND",
+  "stop_early": []
+ }
+}
