@@ -3888,6 +3888,22 @@
     },
     "order_note": "did #1-12 in order (15.7 min), then #16, 15, 14, 13 backwards in the last 2.6 min",
     "memory_check": "no sign she copied remembered right answers: 4 of 7 misses are her OWN old wrong picks; rights took working time (87-131 s) except #14 (25 s, plausible check of 9x9-1)"
+   },
+   "graded_2026-12-09_part4": {
+    "page": "speed-set-15-part4 (7 exact Part 3 misses, 8-min timer)",
+    "score": "4/7",
+    "right": {
+     "1": "Omar table (132 s; parent: missed at first that minutes go up by 2)",
+     "2": "total cost $414",
+     "3": "Ben twice as fast",
+     "6": "flag 7.5 m (entered per parent, no time)"
+    },
+    "wrong": {
+     "4": "B multiply 12 by 2 then / boxes = her QR15 pick again",
+     "5": "A 35 = one part, 3rd time same pick (QR15 #23, Part 3 #10, Part 4 #5)",
+     "7": "C 60 (rope angle; was 90 twice)"
+    },
+    "timing": "about 6.4 min for 6 timed + #6; parent: timing reasonable"
    }
   }
  ],
