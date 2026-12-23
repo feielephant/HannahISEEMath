@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fractions practice 12/22</title>
+<style>:root{--bg:#EEF2F0;--surface:#FFFFFF;--surface-alt:#E7EDEA;--ink:#1E2A28;--ink-muted:#57655F;--border:#D6DFDA;--accent:#1C7A69;--accent-ink:#0F5648;--accent-soft:#E1F2EC;--bad:#B3261E;--bad-soft:#FBE9E7;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--bad:#F2B8B5;--bad-soft:rgba(242,184,181,0.12);color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--bad:#F2B8B5;--bad-soft:rgba(242,184,181,0.12);color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.45;-webkit-user-select:none;user-select:none;}
+input{-webkit-user-select:text;user-select:text;}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 64px;}
+h1{font-family:Georgia,serif;font-size:1.8rem;margin:0 0 6px;}
+.lede{color:var(--ink-muted);margin:0 0 18px;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px;margin:0 0 14px;}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0 10px;border-bottom:1px solid var(--border);margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;}
+.navgrid{display:flex;flex-wrap:wrap;gap:4px;}
+.navbtn{width:34px;height:34px;border:1px solid var(--border);border-radius:6px;background:var(--surface-alt);color:var(--ink);font:inherit;font-size:0.85rem;cursor:pointer;}
+.navbtn.answered{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-ink);font-weight:600;}
+.navbtn.current{outline:2px solid var(--accent);outline-offset:1px;font-weight:700;}
+.clock{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:1.4rem;font-weight:700;padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);}
+.clock.over{color:var(--bad);border-color:var(--bad);}
+.num{font-family:Georgia,serif;font-style:italic;color:var(--ink-muted);margin-bottom:8px;}
+.expr{font-size:1.2rem;line-height:2.1;margin:6px 0 22px;}
+.calc{font-size:1.6rem;display:flex;align-items:center;flex-wrap:wrap;gap:6px;}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 2px;}
+.frac .n{border-bottom:2px solid currentColor;padding:0 4px 2px;}
+.frac .d{padding:2px 4px 0;}
+.mixed{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;}
+.paren{font-size:2.4rem;font-weight:300;line-height:1;}
+.ansrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.ans{display:flex;align-items:center;gap:6px;}
+.ans input{font:inherit;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:1.15rem;width:64px;padding:6px;text-align:center;border:1px solid var(--border);border-radius:6px;background:var(--surface-alt);color:var(--ink);}
+.ans .stack{display:flex;flex-direction:column;gap:4px;align-items:center;}
+.ans .stack hr{width:64px;border:none;border-top:2px solid var(--ink);margin:0;}
+.fmts{display:flex;gap:12px;flex-wrap:wrap;}
+.fmt{border:1px solid var(--border);border-radius:8px;padding:8px 12px;background:var(--surface);}
+.fmt.on{border-color:var(--accent);background:var(--accent-soft);}
+.flabel{font-size:0.8rem;color:var(--ink-muted);margin-bottom:6px;font-weight:600;}
+.hint{font-size:0.85rem;color:var(--ink-muted);margin-top:10px;}
+.controls{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap;}
+button.big{font:inherit;padding:10px 18px;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);color:var(--ink);cursor:pointer;font-weight:600;}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface);}
+button.big:disabled{opacity:0.4;cursor:not-allowed;}
+.expired{border-left:4px solid var(--bad);background:var(--bad-soft);padding:10px 12px;border-radius:6px;margin:0 0 12px;}
+.hidden{display:none;}
+.small{font-size:0.85rem;color:var(--ink-muted);}
+.kp{border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin:0 0 10px;}
+.kx{color:var(--ink-muted);margin:6px 0 8px;line-height:2.2;}
+.kb{font:inherit;padding:6px 12px;border:1px solid var(--border);border-radius:6px;background:var(--surface-alt);color:var(--ink);cursor:pointer;margin:0 6px 4px 0;}
+.kb.sel{background:var(--accent-soft);border-color:var(--accent);font-weight:600;}
+.kb.sel.no{background:var(--bad-soft);border-color:var(--bad);}
+.kb:disabled{cursor:default;}
+.kmsg{margin:8px 0 12px;font-weight:600;}
+.hintbox{border-left:4px solid var(--accent);background:var(--accent-soft);padding:10px 12px;border-radius:6px;margin:0 0 12px;}
+.roundlabel{font-weight:700;color:var(--accent-ink);margin-bottom:6px;}
+@media (max-width:520px){.expr{font-size:1.1rem}.calc{font-size:1.35rem}}</style></head>
+<body><div class="wrap">
+<h1>Fractions practice 12/22</h1>
+<p class="lede">8 problems · aim for 22 minutes · the page locks at 27:00.</p>
+<div id="intro" class="card">
+  <p style="margin-top:0"><b>Before you start</b></p>
+  <ul style="margin:0 0 12px;padding-left:20px">
+    <li><b>Use scratch paper.</b> This is not a test of doing it in your head. Write down whatever you need to get it right. You decide what goes on paper.</li>
+
+    <li>Aim to finish in 22 minutes. You get 5 extra minutes, then the page locks at 27:00. There is no pause.</li>
+    <li>For each answer, choose whole number, fraction, or mixed number. Use the simplest form.</li>
+    <li>When you are done, press <b>Submit</b>. The page tells you which problems need another try, and you get one more try on those, with hints. You never see the answers here.</li>
+  </ul>
+  <p style="margin:16px 0 8px"><b>Check what you know.</b> Read each point and its example, then choose.</p>
+  <div class="kp"><div><b>1.</b> <b>Multiplying fractions:</b> any top number can cancel with any bottom number anywhere in the product, even far apart.</div><div class="kx">Example: <span class="frac"><span class="n">3</span><span class="d">4</span></span> &times; <span class="frac"><span class="n">4</span><span class="d">5</span></span> &times; <span class="frac"><span class="n">5</span><span class="d">7</span></span>: the 4s cancel and the 5s cancel &rarr; <span class="frac"><span class="n">3</span><span class="d">7</span></span></div><button type="button" class="kb" data-k="0" data-v="yes">I understand</button><button type="button" class="kb" data-k="0" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>2.</b> <b>Common factors:</b> a top number and a bottom number that share a factor can both be divided by it.</div><div class="kx">Example: <span class="frac"><span class="n">15</span><span class="d">8</span></span> &times; <span class="frac"><span class="n">4</span><span class="d">25</span></span>: 15 and 25 share 5, 8 and 4 share 4 &rarr; <span class="frac"><span class="n">3</span><span class="d">2</span></span> &times; <span class="frac"><span class="n">1</span><span class="d">5</span></span> = <span class="frac"><span class="n">3</span><span class="d">10</span></span></div><button type="button" class="kb" data-k="1" data-v="yes">I understand</button><button type="button" class="kb" data-k="1" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>3.</b> <b>Reciprocals:</b> dividing by a fraction = multiplying by its reciprocal, and a number times its reciprocal is 1.</div><div class="kx">Example: <span class="frac"><span class="n">5</span><span class="d">6</span></span> &divide; <span class="frac"><span class="n">5</span><span class="d">9</span></span> = <span class="frac"><span class="n">5</span><span class="d">6</span></span> &times; <span class="frac"><span class="n">9</span><span class="d">5</span></span> = <span class="frac"><span class="n">3</span><span class="d">2</span></span>, and <span class="frac"><span class="n">4</span><span class="d">7</span></span> &times; <span class="frac"><span class="n">7</span><span class="d">4</span></span> = 1</div><button type="button" class="kb" data-k="2" data-v="yes">I understand</button><button type="button" class="kb" data-k="2" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>4.</b> <b>Distributive property:</b> a &times; c + b &times; c &minus; d &times; c = (a + b &minus; d) &times; c.</div><div class="kx">Example: <span class="frac"><span class="n">2</span><span class="d">9</span></span> &times; <span class="frac"><span class="n">3</span><span class="d">4</span></span> + <span class="frac"><span class="n">7</span><span class="d">9</span></span> &times; <span class="frac"><span class="n">3</span><span class="d">4</span></span> = (<span class="frac"><span class="n">2</span><span class="d">9</span></span> + <span class="frac"><span class="n">7</span><span class="d">9</span></span>) &times; <span class="frac"><span class="n">3</span><span class="d">4</span></span> = 1 &times; <span class="frac"><span class="n">3</span><span class="d">4</span></span> = <span class="frac"><span class="n">3</span><span class="d">4</span></span></div><button type="button" class="kb" data-k="3" data-v="yes">I understand</button><button type="button" class="kb" data-k="3" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>5.</b> <b>Factorials:</b> n! = n &times; (n &minus; 1) &times; &hellip; &times; 1, and n! = n &times; (n &minus; 1)!.</div><div class="kx">Example: <span class="frac"><span class="n">6!</span><span class="d">4!</span></span> = 6 &times; 5 = 30, because 6! = 6 &times; 5 &times; 4!</div><button type="button" class="kb" data-k="4" data-v="yes">I understand</button><button type="button" class="kb" data-k="4" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>6.</b> <b>Adding and subtracting mixed numbers:</b> use a common denominator; borrow 1 whole from the whole part if the top is too small.</div><div class="kx">Example: <span class="mixed"><span>5</span><span class="frac"><span class="n">1</span><span class="d">4</span></span></span> &minus; <span class="mixed"><span>2</span><span class="frac"><span class="n">2</span><span class="d">3</span></span></span> = <span class="mixed"><span>5</span><span class="frac"><span class="n">3</span><span class="d">12</span></span></span> &minus; <span class="mixed"><span>2</span><span class="frac"><span class="n">8</span><span class="d">12</span></span></span> = <span class="mixed"><span>4</span><span class="frac"><span class="n">15</span><span class="d">12</span></span></span> &minus; <span class="mixed"><span>2</span><span class="frac"><span class="n">8</span><span class="d">12</span></span></span> = <span class="mixed"><span>2</span><span class="frac"><span class="n">7</span><span class="d">12</span></span></span></div><button type="button" class="kb" data-k="5" data-v="yes">I understand</button><button type="button" class="kb" data-k="5" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>7.</b> <b>How many groups of a size fit in an amount?</b> amount &divide; size of one group. A leftover means a part of a group, not a whole one.</div><div class="kx">Example: 11 &divide; <span class="mixed"><span>2</span><span class="frac"><span class="n">1</span><span class="d">2</span></span></span> = 11 &times; <span class="frac"><span class="n">2</span><span class="d">5</span></span> = <span class="frac"><span class="n">22</span><span class="d">5</span></span> = <span class="mixed"><span>4</span><span class="frac"><span class="n">2</span><span class="d">5</span></span></span>: that is 4 whole groups and <span class="frac"><span class="n">2</span><span class="d">5</span></span> of a group</div><button type="button" class="kb" data-k="6" data-v="yes">I understand</button><button type="button" class="kb" data-k="6" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>8.</b> <b>Scaling:</b> if one amount becomes k times as big, an amount that goes with it also becomes k times as big.</div><div class="kx">Example: A recipe for 8 muffins uses <span class="frac"><span class="n">3</span><span class="d">4</span></span> cup of milk. 20 muffins is 20 &divide; 8 = <span class="frac"><span class="n">5</span><span class="d">2</span></span> times as many, so <span class="frac"><span class="n">3</span><span class="d">4</span></span> &times; <span class="frac"><span class="n">5</span><span class="d">2</span></span> = <span class="frac"><span class="n">15</span><span class="d">8</span></span> = <span class="mixed"><span>1</span><span class="frac"><span class="n">7</span><span class="d">8</span></span></span> cups.<br>Sense check: a bit more than twice the muffins &rarr; a bit more than twice the milk. Multiplying all the numbers together (8 &times; 20 &times; <span class="frac"><span class="n">3</span><span class="d">4</span></span> = 120 cups) is far too much.</div><button type="button" class="kb" data-k="7" data-v="yes">I understand</button><button type="button" class="kb" data-k="7" data-v="no">I don't understand</button></div>
+  <div class="kp"><div><b>9.</b> <b>Fraction of a whole:</b> part = fraction &times; whole, so whole = part &divide; fraction.</div><div class="kx">Example: <span class="frac"><span class="n">3</span><span class="d">4</span></span> of a tank is 12 liters, so the whole tank = 12 &divide; <span class="frac"><span class="n">3</span><span class="d">4</span></span> = 12 &times; <span class="frac"><span class="n">4</span><span class="d">3</span></span> = 16 liters</div><button type="button" class="kb" data-k="8" data-v="yes">I understand</button><button type="button" class="kb" data-k="8" data-v="no">I don't understand</button></div>
+  <div class="kmsg" id="kmsg"></div>
+  <button id="kcheck" class="big primary" type="button" disabled>Submit check</button>
+  <button id="kagain" class="big hidden" type="button">Check again</button>
+  <button id="start" class="big primary hidden" type="button">Start</button>
+</div>
+<div id="test" class="hidden">
+  <div class="bar"><div class="navgrid" id="navgrid"></div><div class="clock" id="clock">27:00</div></div>
+  <div class="card">
+    <div class="roundlabel" id="roundlabel"></div>
+    <div class="num" id="qnum"></div>
+    <details class="hintbox hidden" id="hintpanel"><summary><b>Hints</b> (in no particular order)</summary><div id="hintlist" style="margin-top:8px"></div></details>
+    <div class="expr" id="expr"></div>
+    <div class="ansrow"><span>Answer:</span>
+      <div class="fmts">
+        <div class="fmt" data-g="W"><div class="flabel">Whole number</div><div class="ans"><input id="ww" class="bx" inputmode="numeric" autocomplete="off" aria-label="whole number"></div></div>
+        <div class="fmt" data-g="F"><div class="flabel">Fraction</div><div class="ans"><div class="stack"><input id="fn" class="bx" inputmode="numeric" autocomplete="off" aria-label="fraction top"><hr><input id="fd" class="bx" inputmode="numeric" autocomplete="off" aria-label="fraction bottom"></div></div></div>
+        <div class="fmt" data-g="M"><div class="flabel">Mixed number</div><div class="ans"><input id="mw" class="bx" inputmode="numeric" autocomplete="off" aria-label="mixed whole part"><div class="stack"><input id="mn" class="bx" inputmode="numeric" autocomplete="off" aria-label="mixed top"><hr><input id="md" class="bx" inputmode="numeric" autocomplete="off" aria-label="mixed bottom"></div></div></div>
+      </div>
+    </div>
+    <div class="hint">Pick <b>one</b> way to write your answer and fill in only that one. Typing in one way clears the others. Simplest form, no units.</div>
+    <div class="controls"><button class="big" id="prev" type="button">← Back</button><button class="big" id="next" type="button">Next →</button></div>
+  </div>
+  <div style="text-align:right"><button class="big primary" id="submit" type="button">Submit</button></div>
+</div>
+<div id="r2intro" class="hidden"><div class="card">
+  <p style="margin-top:0;font-size:1.2rem"><b>Round 1 submitted.</b></p>
+  <p id="r2line"></p>
+  <p id="r2time"></p>
+  <p style="margin:14px 0 8px"><b>Hints for these problems</b> (in no particular order; work out which hint helps which problem). Read each one, then choose.</p>
+  <div id="r2hints"></div>
+  <div class="kmsg" id="k2msg"></div>
+  <button id="k2check" class="big primary" type="button" disabled>Submit check</button>
+  <button id="start2" class="big primary hidden" type="button">Start round 2</button>
+  <p class="small">Your round 1 answers are already saved in a file. Use scratch paper again.</p>
+</div></div>
+<div id="done" class="hidden"><div class="card">
+  <div class="expired hidden" id="expmsg"></div>
+  <p style="margin-top:0;font-size:1.2rem"><b>Submitted.</b></p>
+  <p id="doneline"></p>
+  <p class="small">Your answers were saved as files (check Downloads). Give them to your parent.</p>
+  <button class="big" id="again" type="button">Download the files again</button>
+</div></div>
+</div>
+<script>(function(){
+var KEY="aops-practice-12-22-v10", NAME="aops-practice-12-22", TOTAL=1620, TARGET=1320;
+var P=["<div class=\"calc\">Compute <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">3</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">13</span><span class=\"d\">4</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">19</span><span class=\"d\">11</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">29</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">19</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">11</span><span class=\"d\">13</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">29</span><span class=\"d\">9</span></span></div>", "<div class=\"calc\">Compute <span class=\"paren\">(</span> <span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">9</span></span> <span>÷</span> <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> <span class=\"paren\">)</span> <span>·</span> <span class=\"paren\">(</span> <span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">9</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> <span class=\"paren\">)</span> <span>·</span> <span class=\"paren\">(</span> <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">7</span></span> <span>÷</span> <span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">9</span></span> <span class=\"paren\">)</span></div>", "<div class=\"calc\">Compute <span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">7</span></span> <span>·</span> <span>19</span> <span>·</span> <span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">45</span></span> <span>·</span> <span>26</span> <span>·</span> <span class=\"frac\"><span class=\"n\">9</span><span class=\"d\">13</span></span> <span>·</span> <span>5</span> <span>·</span> <span class=\"frac\"><span class=\"n\">4</span><span class=\"d\">38</span></span> <span>·</span> <span>20</span></div>", "<div class=\"calc\">Compute <span class=\"paren\">(</span> <span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">15</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">12</span></span> <span class=\"paren\">)</span> <span>+</span> <span class=\"paren\">(</span> <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">15</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">12</span></span> <span class=\"paren\">)</span> <span>+</span> <span class=\"paren\">(</span> <span class=\"frac\"><span class=\"n\">8</span><span class=\"d\">15</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">12</span></span> <span class=\"paren\">)</span> <span>−</span> <span class=\"paren\">(</span> <span class=\"frac\"><span class=\"n\">7</span><span class=\"d\">15</span></span> <span>·</span> <span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">12</span></span> <span class=\"paren\">)</span></div>", "<p style=\"margin:0 0 10px\">Recall that <i>n</i>! means \"<i>n</i> factorial\": the product of all positive integers less than or equal to <i>n</i>.</p><div class=\"calc\">Simplify <span class=\"frac\"><span class=\"n\">9!</span><span class=\"d\">4! · 5!</span></span></div>", "Leo made a <span class=\"mixed\"><span>29</span><span class=\"frac\"><span class=\"n\">5</span><span class=\"d\">6</span></span></span>-ounce batch of berry lemonade to share with his friends. He poured <span class=\"mixed\"><span>17</span><span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">3</span></span></span> ounces of the lemonade into a thermos. Then, he filled as many <span class=\"mixed\"><span>3</span><span class=\"frac\"><span class=\"n\">3</span><span class=\"d\">4</span></span></span>-ounce cups as he could with the remaining lemonade. How many <b><i>full</i></b> cups of lemonade did Leo fill?", "A recipe for 15 banana-walnut muffins calls for <span class=\"frac\"><span class=\"n\">9</span><span class=\"d\">10</span></span> of a cup of walnuts. If Maya wants to make 25 muffins, how many cups of walnuts does she need?", "A jug of apple cider is <span class=\"frac\"><span class=\"n\">2</span><span class=\"d\">3</span></span> full. After Sam pours himself a 15-ounce mug of cider, the jug is only <span class=\"frac\"><span class=\"n\">1</span><span class=\"d\">4</span></span> full. Nora pours the rest of the cider for herself. How many ounces of cider does Nora get?"], KT=["Multiplying fractions: any top number can cancel with any bottom number anywhere in the product, even far apart.", "Common factors: a top number and a bottom number that share a factor can both be divided by it.", "Reciprocals: dividing by a fraction = multiplying by its reciprocal, and a number times its reciprocal is 1.", "Distributive property: a  c + b  c  d  c = (a + b  d)  c.", "Factorials: n! = n  (n  1)    1, and n! = n  (n  1)!.", "Adding and subtracting mixed numbers: use a common denominator; borrow 1 whole from the whole part if the top is too small.", "How many groups of a size fit in an amount? amount  size of one group. A leftover means a part of a group, not a whole one.", "Scaling: if one amount becomes k times as big, an amount that goes with it also becomes k times as big.", "Fraction of a whole: part = fraction  whole, so whole = part  fraction."], K=KT.length, PASS=0.8, HINT=["In a long product, the same number on top and on the bottom cancels, even when they are far apart. Cancel everything you can before multiplying.", "Turn each division into multiplying by the reciprocal first. Then look at the whole product: a fraction and its reciprocal cancel to 1.", "Pair each whole number with a fraction whose bottom shares a factor with it (one is a multiple of the other) and cancel.", "The same fraction appears in every part. Pull it out (distributive property), combine what is left, then multiply once.", "Write the factorials as products. The biggest factorial on the bottom cancels part of the top; then divide what is left.", "Find what is left first (subtract). Then divide by the size of one container. Count only the FULL containers; the leftover does not count.", "Compare the new amount with the old amount: how many times as many is it? Multiply the ingredient by that same number. Check that the answer is a sensible size.", "When a container goes from one fraction full to another, the difference of the two fractions is the part that was poured out. Use it to find the whole container first, then answer the question."], AH=["adf05a086987544221c69d7c71f64e3467e69756a2d5acdf43f3d5a88fb1ba34", "8713fb8c213bda079ca3c891731fb475a1a4b746c91b43a98910e5e0371e7e01", "b0f0baad1ddca1e9169e99d2a9bf98613094ba06c5ddc88917595c0cfabd9539", "de12f40f83c20fb9e754e08d772d5148ddc75013f315a72536f5287ddafd55a2", "2e32d9f52cb0c37899f373c397b2b329058193f74d156ee8695f26f138a17541", "117836c7a92b9e81f39e335fd3ca21d1616fd686a9926e9ce6254d6443f27620", "dcc371dffc8a34c2cc780abb6087753a4dfe80ff1b6c4ebd2f08bc89b0677ebd", "f652db5f855acdb3214c5ee135ef421379f3dd9d3440ab522c67271e5ae7fa31"], SALT="43616f396f2c5969", BUD=[60, 90, 90, 90, 90, 300, 150, 240];
+var N=P.length, ALL=[]; for(var z=0;z<N;z++) ALL.push(z);
+function round(list,total,target){return {started:0,finished:0,idx:list[0],list:list,ans:{},visits:[],curStart:0,log:[],expired:false,expiredOn:null,res:{},total:total,target:target};}
+function blank(){ var b=round(ALL,TOTAL,TARGET); b.hidden=0; b.know={ch:{},opened:0,submitted:0,attempts:[]}; b.r2=null; return b; }
+var st=blank();
+try{var s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s) st=s;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+function $(id){return document.getElementById(id);}
+function now(){return Date.now();}
+function fmt(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+("0"+(s%60)).slice(-2);}
+// the round being worked on right now (round 1 = st itself, round 2 = st.r2)
+function R(){ return (st.r2 && st.r2.started && !st.r2.finished) ? st.r2 : st; }
+function ansText(a){ return (typeof a==="string"?a:"").replace(/\s+/g," ").replace(/\s*\/\s*/g,"/").trim(); }
+function answered(r,i){ return !!ansText(r.ans[i]); }
+function lastLogged(r,i){ for(var k=r.log.length-1;k>=0;k--) if(r.log[k].q===i) return r.log[k].v; return ""; }
+function history(r,i){ return r.log.filter(function(x){return x.q===i && x.v;}); }
+var BX=["ww","fn","fd","mw","mn","md"];
+function v_(id){ return $(id).value.trim(); }
+function readBoxes(){ var r=R(), t="";
+  if(v_("ww")) t=v_("ww");
+  else if(v_("fn")||v_("fd")) t=v_("fn")+"/"+v_("fd");
+  else if(v_("mw")||v_("mn")||v_("md")) t=(v_("mw")||"")+" "+v_("mn")+"/"+v_("md");
+  r.ans[r.idx]=t.trim(); markOn(); }
+function markOn(){ document.querySelectorAll(".fmt").forEach(function(f){ var on=[].some.call(f.querySelectorAll("input"),function(x){return x.value.trim();}); f.classList.toggle("on",on); }); }
+function fillBoxes(t){ t=typeof t==="string"?t:""; BX.forEach(function(id){$(id).value="";});
+  var m=t.match(/^(?:(\d*)\s+)?(\d*)\/(\d*)$/);
+  if(/^\d+$/.test(t)) $("ww").value=t;
+  else if(m && m[1]!==undefined && t.indexOf(" ")>=0){ $("mw").value=m[1]; $("mn").value=m[2]; $("md").value=m[3]; }
+  else if(m){ $("fn").value=m[2]; $("fd").value=m[3]; }
+  markOn(); }
+function storeInputs(at){ var r=R(); readBoxes(); if(r.started && !r.finished){ var v=ansText(r.ans[r.idx]); if(v!==lastLogged(r,r.idx)) r.log.push({q:r.idx,v:v,t:at||now()}); } }
+function closeVisit(r,at){ if(r.curStart){ r.visits.push({q:r.idx,s:r.curStart,e:Math.max(r.curStart,at||now())}); r.curStart=0; } }
+function openVisit(r){ if(r.started&&!r.finished) r.curStart=now(); }
+function secs(r,i){ var t=0; r.visits.forEach(function(v){ if(v.q===i) t+=(v.e-v.s)/1000; }); if(r.curStart&&r.idx===i) t+=(now()-r.curStart)/1000; return Math.round(t);}
+// answer check: compare a scrambled code of the answer with the stored code; the page never holds the answers
+function gcd(a,b){ while(b){ var t=a%b; a=b; b=t; } return a; }
+function canon(t){ t=ansText(t); var m;
+  if(/^\d+$/.test(t)) return parseInt(t,10)+"/1";
+  m=t.match(/^(?:(\d+) )?(\d+)\/(\d+)$/); if(!m) return null;
+  var w=parseInt(m[1]||"0",10), n=parseInt(m[2],10), d=parseInt(m[3],10); if(!d) return null;
+  n=w*d+n; var g=gcd(n,d)||1; return (n/g)+"/"+(d/g); }
+function hex(buf){ return Array.prototype.map.call(new Uint8Array(buf),function(b){return ("0"+b.toString(16)).slice(-2);}).join(""); }
+function check(i,t){ var c=canon(t); if(!c) return Promise.resolve(false);
+  return crypto.subtle.digest("SHA-256",new TextEncoder().encode(SALT+"|"+i+"|"+c)).then(function(h){ return hex(h)===AH[i]; }); }
+function gradeRound(r){ return Promise.all(r.list.map(function(i){ return check(i,r.ans[i]).then(function(ok){ r.res[i]=ok?"right":"not"; }); })); }
+
+function renderKnow(){
+  var ch=st.know.ch, done=st.know.submitted;
+  document.querySelectorAll(".kb").forEach(function(b){ var v=ch[b.dataset.k]; b.classList.toggle("sel", v===b.dataset.v); b.classList.toggle("no", b.dataset.v==="no"); b.disabled=!!done; });
+  var n=Object.keys(ch).length, no=[]; for(var i=0;i<K;i++) if(ch[i]==="no") no.push(i+1);
+  var ok=done && (K-no.length)/K>=PASS;
+  $("kcheck").disabled=n<K; $("kcheck").classList.toggle("hidden",!!done);
+  $("start").classList.toggle("hidden",!ok); $("kagain").classList.toggle("hidden",!(done&&!ok));
+  $("kmsg").textContent = !done ? (n<K ? "Choose for all "+K+" points ("+n+" done)." : "") :
+    !ok ? "You need to understand at least "+Math.ceil(PASS*K)+" of the "+K+" points before you can start. Ask your parent to explain #"+no.join(", #")+", then press Check again." :
+    (no.length ? "You marked #"+no.join(", #")+" as not understood. Ask your parent about it. You can start when you are ready." : "Great. Press Start when you are ready.");
+}
+function phase(){
+  if(!st.started) return "intro";
+  if(!st.finished) return "r1";
+  if(st.r2 && !st.r2.started) return "r2intro";
+  if(st.r2 && !st.r2.finished) return "r2";
+  return "done";
+}
+function render(){
+  var ph=phase();
+  $("intro").classList.toggle("hidden", ph!=="intro");
+  $("test").classList.toggle("hidden", ph!=="r1" && ph!=="r2");
+  $("r2intro").classList.toggle("hidden", ph!=="r2intro");
+  $("done").classList.toggle("hidden", ph!=="done");
+  if(ph==="intro"){ renderKnow(); return; }
+  if(ph==="r2intro"){ renderR2intro(); return; }
+  if(ph==="done"){ renderDone(); return; }
+  var r=R(), i=r.idx, pos=r.list.indexOf(i);
+  $("roundlabel").textContent = ph==="r2" ? "Round 2: try again (hints are in the Hints panel, in no particular order)" : "";
+  $("qnum").textContent = ph==="r2" ? "Problem #"+(i+1)+" ("+(pos+1)+" of "+r.list.length+" to redo)" : (i+1)+" of "+N;
+  $("hintpanel").classList.toggle("hidden", ph!=="r2");
+  if(ph==="r2" && !$("hintlist").dataset.built){ $("hintlist").innerHTML=hintCards(false); $("hintlist").dataset.built="1"; }
+  $("expr").innerHTML=P[i];
+  fillBoxes(r.ans[i]);
+  $("prev").disabled=pos<=0; $("next").disabled=pos>=r.list.length-1;
+  var g=$("navgrid"); g.innerHTML="";
+  r.list.forEach(function(k){ var b=document.createElement("button"); b.type="button";
+    b.className="navbtn"+(answered(r,k)?" answered":"")+(k===i?" current":""); b.textContent=k+1;
+    b.onclick=function(){go(k);}; g.appendChild(b); });
+}
+function go(k){ var r=R(); if(r.list.indexOf(k)<0) return; storeInputs(); closeVisit(r); r.idx=k; openVisit(r); save(); render(); $("ww").focus(); }
+function step(d){ var r=R(), pos=r.list.indexOf(r.idx)+d; if(pos>=0&&pos<r.list.length) go(r.list[pos]); }
+function tick(){
+  var ph=phase(); if(ph!=="r1"&&ph!=="r2") return;
+  var r=R(), left=r.total-(now()-r.started)/1000;
+  if(left<=0){ finish(true); return; }
+  var c=$("clock"); c.textContent=fmt(left); c.classList.toggle("over",left<=r.total-r.target);
+}
+var finishing=false;
+function finish(expired){
+  var r=R(); if(r.finished||finishing) return; finishing=true;
+  var end = expired ? r.started+r.total*1000 : now();
+  storeInputs(Math.min(now(),end)); closeVisit(r,end);
+  r.expired=!!expired; if(expired) r.expiredOn=r.idx; r.finished=end;
+  gradeRound(r).then(function(){
+    if(r===st){
+      download(1);
+      var wrong=st.list.filter(function(i){ return st.res[i]!=="right"; });
+      if(wrong.length){ var b=wrong.reduce(function(a,i){return a+BUD[i];},0); st.r2=round(wrong,b+120,b);
+        var o=wrong.slice(); for(var q=o.length-1;q>0;q--){ var j=Math.floor(Math.random()*(q+1)), tmp=o[q]; o[q]=o[j]; o[j]=tmp; }
+        if(o.length>1 && o.every(function(x,q){return x===wrong[q];})) o.push(o.shift());   // never in problem order
+        st.r2.order=o; st.r2.hk={ch:{},opened:now(),submitted:0}; }
+    } else download(2);
+    finishing=false; save(); render();
+  });
+}
+function hintCards(withButtons){
+  return st.r2.order.map(function(i,q){ return '<div class="kp"><div><b>Hint '+String.fromCharCode(65+q)+'.</b> '+HINT[i]+'</div>'+
+    (withButtons?'<div style="margin-top:8px"><button type="button" class="kb2 kb" data-q="'+q+'" data-v="yes">I understand</button><button type="button" class="kb2 kb" data-q="'+q+'" data-v="no">I don\'t understand</button></div>':'')+'</div>'; }).join("");
+}
+function renderR2intro(){
+  var w=st.r2.list.map(function(i){return "#"+(i+1);}), hk=st.r2.hk, n=Object.keys(hk.ch).length, K2=st.r2.order.length;
+  $("r2line").textContent = w.length===1 ? "Problem "+w[0]+" needs another try." : "These problems need another try: "+w.join(", ")+".";
+  $("r2time").textContent = "You have "+fmt(st.r2.total)+" for round 2 (aim for "+fmt(st.r2.target)+").";
+  if(!$("r2hints").dataset.built){ $("r2hints").innerHTML=hintCards(true); $("r2hints").dataset.built="1";
+    document.querySelectorAll(".kb2").forEach(function(b){ b.onclick=function(){ if(st.r2.hk.submitted) return; st.r2.hk.ch[b.dataset.q]=b.dataset.v; save(); renderR2intro(); }; }); }
+  document.querySelectorAll(".kb2").forEach(function(b){ b.classList.toggle("sel", hk.ch[b.dataset.q]===b.dataset.v); b.classList.toggle("no", b.dataset.v==="no"); b.disabled=!!hk.submitted; });
+  $("k2check").disabled=n<K2; $("k2check").classList.toggle("hidden",!!hk.submitted); $("start2").classList.toggle("hidden",!hk.submitted);
+  var no=[]; for(var q=0;q<K2;q++) if(hk.ch[q]==="no") no.push(String.fromCharCode(65+q));
+  $("k2msg").textContent = !hk.submitted ? (n<K2 ? "Choose for every hint ("+n+" of "+K2+" done)." : "") :
+    (no.length ? "Ask your parent to explain hint "+no.join(", ")+" before you start." : "Press Start round 2 when you are ready. The hints stay available during round 2.");
+}
+function renderDone(){
+  var em=$("expmsg"), lines=[];
+  em.classList.toggle("hidden",!st.expired);
+  if(st.expired) em.textContent="Round 1: time ran out while you were on #"+(st.expiredOn+1)+".";
+  if(!st.r2){ lines.push("Every answer in round 1 is right. Well done!"); }
+  else {
+    var still=st.r2.list.filter(function(i){return st.r2.res[i]!=="right";}), fixed=st.r2.list.filter(function(i){return st.r2.res[i]==="right";});
+    if(fixed.length) lines.push("Right with the hint: #"+fixed.map(function(i){return i+1;}).join(", #")+".");
+    if(still.length) lines.push("Still not right: #"+still.map(function(i){return i+1;}).join(", #")+". Ask your parent to go over "+(still.length>1?"these":"this")+" with you.");
+    else lines.push("Every problem is right now.");
+  }
+  $("doneline").innerHTML=lines.join("<br>");
+}
+function csvq(v){ return '"'+String(v).replace(/"/g,'""')+'"'; }
+function dstamp(t){ var x=new Date(t); return x.getFullYear()+"-"+("0"+(x.getMonth()+1)).slice(-2)+"-"+("0"+x.getDate()).slice(-2); }
+function logRows(r,out){ var prev={}; out.push("seq,problem,elapsed_s,clock,action,answer,previous");
+  r.log.forEach(function(x,k){ var p=prev[x.q]; var act=!x.v?"cleared":(!p?"entered":"changed");
+    out.push((k+1)+","+(x.q+1)+","+((x.t-r.started)/1000).toFixed(1)+","+csvq(new Date(x.t).toLocaleTimeString())+","+act+","+csvq(x.v)+","+csvq(p||"")); prev[x.q]=x.v; }); }
+function download(n){
+  var r= n===1 ? st : st.r2, out;
+  var total=Math.round((r.finished-r.started)/1000);
+  out=["set,"+NAME,"round,"+n,"started,"+csvq(new Date(r.started).toLocaleString()),"finished,"+csvq(new Date(r.finished).toLocaleTimeString()),
+    "total_seconds,"+total,"target_seconds,"+r.target,"time_ran_out,"+(r.expired?"yes (on #"+(r.expiredOn+1)+")":"no"),"left_the_tab,"+st.hidden];
+  if(n===1){
+    out.push("knowledge_check_seconds,"+Math.round((st.know.submitted-st.know.opened)/1000)); out.push(""); out.push("knowledge_point,choice,point");
+    for(var j=0;j<K;j++) out.push((j+1)+","+(st.know.ch[j]==="yes"?"understand":"NOT understand")+","+csvq(KT[j]));
+    (st.know.attempts||[]).forEach(function(a,k){ out.push("check_attempt_"+(k+1)+","+csvq(new Date(a.t).toLocaleTimeString()+(a.no.length?" not understood: #"+a.no.join(" #"):" all understood"))); });
+    out.push(""); out.push("problem,seconds,first_answer,final_answer,changes,page_check");
+    st.list.forEach(function(i){ var h=history(st,i);
+      out.push((i+1)+","+secs(st,i)+","+csvq(h.length?h[0].v:"")+","+csvq(ansText(st.ans[i]))+","+Math.max(0,h.length-1)+","+st.res[i]); });
+  } else {
+    out.push("hint_check_seconds,"+Math.round((st.r2.hk.submitted-st.r2.hk.opened)/1000)); out.push(""); out.push("hint,for_problem,choice");
+    st.r2.order.forEach(function(i,q){ out.push(String.fromCharCode(65+q)+","+(i+1)+","+(st.r2.hk.ch[q]==="yes"?"understand":"NOT understand")); });
+    out.push(""); out.push("problem,round1_answer,round2_seconds,round2_first,round2_final,round2_changes,round2_check");
+    st.r2.list.forEach(function(i){ var h=history(st.r2,i);
+      out.push((i+1)+","+csvq(ansText(st.ans[i]))+","+secs(st.r2,i)+","+csvq(h.length?h[0].v:"")+","+csvq(ansText(st.r2.ans[i]))+","+Math.max(0,h.length-1)+","+st.r2.res[i]); });
+  }
+  out.push(""); logRows(r,out);
+  var el=document.createElement("a"); el.href=URL.createObjectURL(new Blob([out.join("\n")],{type:"text/csv"}));
+  el.download=NAME+(n===1?"-answers-":"-round2-")+dstamp(r.started)+".csv"; document.body.appendChild(el); el.click(); el.remove();
+}
+document.querySelectorAll(".kb").forEach(function(b){ b.onclick=function(){ if(st.know.submitted) return; st.know.ch[b.dataset.k]=b.dataset.v; save(); renderKnow(); }; });
+$("kcheck").onclick=function(){ if(Object.keys(st.know.ch).length<K) return; st.know.submitted=now();
+  var no=[]; for(var i=0;i<K;i++) if(st.know.ch[i]==="no") no.push(i+1);
+  st.know.attempts.push({t:st.know.submitted,no:no}); save(); renderKnow(); };
+$("kagain").onclick=function(){ st.know.ch={}; st.know.submitted=0; save(); renderKnow(); };
+if(!st.know.opened){ st.know.opened=now(); save(); }
+$("start").onclick=function(){ if(!st.know.submitted) return; var nn=0; for(var i=0;i<K;i++) if(st.know.ch[i]==="no") nn++; if((K-nn)/K<PASS) return;
+  var kn=st.know; st=blank(); st.know=kn; st.started=now(); openVisit(st); save(); render(); tick(); $("ww").focus(); };
+$("k2check").onclick=function(){ var hk=st.r2.hk; if(Object.keys(hk.ch).length<st.r2.order.length) return; hk.submitted=now(); save(); renderR2intro(); };
+$("start2").onclick=function(){ if(!st.r2||st.r2.started||!st.r2.hk.submitted) return; st.r2.started=now(); openVisit(st.r2); save(); render(); tick(); $("ww").focus(); };
+$("prev").onclick=function(){step(-1);};
+$("next").onclick=function(){step(1);};
+BX.forEach(function(id){
+  $(id).addEventListener("beforeinput",function(e){ if(e.data && /[^0-9]/.test(e.data)) e.preventDefault(); });
+  $(id).addEventListener("input",function(){ var v=$(id).value.replace(/[^0-9]/g,""); if(v!==$(id).value) $(id).value=v; var g=$(id).closest(".fmt"); if($(id).value) document.querySelectorAll(".fmt").forEach(function(f){ if(f!==g) f.querySelectorAll("input").forEach(function(x){x.value="";}); }); readBoxes(); save(); var r=R(), b=[].filter.call($("navgrid").children,function(x){return +x.textContent===r.idx+1;})[0]; if(b) b.classList.toggle("answered", answered(r,r.idx)); });
+  $(id).addEventListener("blur",function(e){ var rt=e.relatedTarget; if(rt&&BX.indexOf(rt.id)>=0) return; var r=R(); if(r.started&&!r.finished){ storeInputs(); save(); } });
+  $(id).addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); step(1);} });
+});
+$("submit").onclick=function(){
+  readBoxes(); var r=R();
+  var blanks=r.list.filter(function(k){return !answered(r,k);}).map(function(k){return k+1;});
+  if(!confirm((blanks.length?"Not answered yet: #"+blanks.join(", #")+".\n\n":"")+"Submit now? You cannot change your answers after this.")) return;
+  finish(false);
+};
+$("again").onclick=function(){ download(1); if(st.r2&&st.r2.finished) download(2); };
+document.addEventListener("visibilitychange",function(){ var ph=phase(); if(document.hidden && (ph==="r1"||ph==="r2")){ st.hidden++; save(); } });
+["copy","cut","paste","contextmenu","selectstart","dragstart"].forEach(function(ev){
+  document.addEventListener(ev,function(e){ var t=e.target; if(ev==="selectstart"&&t&&t.tagName==="INPUT") return; e.preventDefault(); });
+});
+document.addEventListener("keydown",function(e){ if((e.metaKey||e.ctrlKey)&&/^[acpsu]$/i.test(e.key)&&!(e.target&&e.target.tagName==="INPUT"&&/^a$/i.test(e.key))) e.preventDefault(); });
+(function(){ var ph=phase(); if((ph==="r1"||ph==="r2") && !R().curStart) openVisit(R()); })();
+render(); tick(); setInterval(tick,500);
+})();</script>
+</body></html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What does this number mean?</title>
+<style>
+:root{--bg:#EEF2F0;--surface:#FFFFFF;--surface-alt:#E7EDEA;--ink:#1E2A28;--ink-muted:#57655F;--border:#D6DFDA;--accent:#1C7A69;--accent-ink:#0F5648;--accent-soft:#E1F2EC;--g1:#1C7A69;--g2:#E07A2E;--part:#9AA7A1;--bad:#B3261E;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--g1:#4FC4AC;--g2:#F0A35E;--part:#6B7A74;--bad:#F2B8B5;color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--g1:#4FC4AC;--g2:#F0A35E;--part:#6B7A74;--bad:#F2B8B5;color-scheme:dark;}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 80px}
+h1{font-family:Georgia,serif;font-size:clamp(27px,5vw,38px);line-height:1.1;margin:0 0 8px}
+h2{font-family:Georgia,serif;font-size:1.3rem;margin:0 0 8px}
+.lede{color:var(--ink-muted);margin:0 0 16px;max-width:65ch}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.story{font-size:1.15rem}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 2px}
+.frac>span:first-child{border-bottom:2px solid currentColor;padding:0 4px 2px}.frac>span:last-child{padding:2px 4px 0}
+.opts{display:grid;gap:8px;margin:10px 0}
+button{font:inherit;cursor:pointer;min-height:46px;border-radius:9px;border:2px solid var(--border);background:var(--surface-alt);color:var(--ink);padding:8px 14px}
+.opts button{text-align:left}.opts button.sel{border-color:var(--accent);background:var(--accent-soft);font-weight:700}
+button:disabled{opacity:.45;cursor:default}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:700}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.fb{margin-top:10px;padding:10px 12px;border-radius:0 8px 8px 0;border-left:4px solid var(--g2);background:var(--surface-alt)}
+.fb.good{border-color:var(--accent);background:var(--accent-soft)}
+.done{border-left:4px solid var(--accent);padding:4px 0 4px 12px;margin:8px 0}
+input{font:inherit;width:130px;min-height:46px;padding:6px 10px;border:2px solid var(--border);border-radius:9px;background:var(--surface-alt);color:var(--ink);text-align:center}
+.small{font-size:.9rem;color:var(--ink-muted)}
+svg{width:100%;height:auto;display:block;color:var(--ink)}
+.dots{display:flex;gap:6px;margin-bottom:12px}.dots i{width:34px;height:8px;border-radius:4px;background:var(--border)}.dots i.on{background:var(--accent)}
+.hide{display:none}
+</style></head><body><div class="wrap">
+<h1>What does this number mean?</h1>
+<p class="lede">Four recipe-type problems. The idea is not to be fast. It is to know what each number <b>means</b> before you use it.</p>
+<div id="app"></div>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id), app=$('app');
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const R=(n,d=1)=>{const g=gcd(n,d);return [n/g,d/g];}, mul=(a,b)=>R(a[0]*b[0],a[1]*b[1]), div=(a,b)=>R(a[0]*b[1],a[1]*b[0]), v=a=>a[0]/a[1];
+const H=a=>{const w=Math.floor(a[0]/a[1]),r=a[0]%a[1];return r?('<span style="white-space:nowrap">'+(w?w+'&nbsp;':'')+'<span class="frac"><span>'+r+'</span><span>'+a[1]+'</span></span></span>'):''+w;};
+const P=a=>{const w=Math.floor(a[0]/a[1]),r=a[0]%a[1];return r?((w?w+' ':'')+r+'/'+a[1]):''+w;};
+const parse=t=>{t=t.trim().replace(/\s+/g,' ').replace(/\s*\/\s*/g,'/');let m;if(m=t.match(/^(\d+)$/))return R(+m[1]);if((m=t.match(/^(\d+)\/(\d+)$/))&&+m[2])return R(+m[1],+m[2]);if((m=t.match(/^(\d+) (\d+)\/(\d+)$/))&&+m[3])return R(+m[1]*+m[3]+ +m[2],+m[3]);return null;};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+// have = items in the recipe, amt = what the recipe uses, want = items we want
+const PR=[
+ {it:'pancakes',one:'pancake',u:'cup',us:'cups',st:'milk',have:9,amt:[3,4],want:15,t:(p)=>`A recipe for <b>9 pancakes</b> uses <b>${H(p.amt)} cup</b> of milk. Priya wants to make <b>15 pancakes</b>. How many cups of milk are needed?`},
+ {it:'birdhouses',one:'birdhouse',mk:'covers',u:'can',us:'cans',st:'paint',have:10,amt:[5,6],want:28,t:(p)=>`It takes <b>${H(p.amt)} of a can</b> of paint to cover <b>10 birdhouses</b>. The art club has <b>28 birdhouses</b>, all the same size. How many cans of paint are needed?`},
+ {it:'cookies',one:'cookie',u:'cup',us:'cups',st:'sugar',have:24,amt:[3,2],want:10,t:(p)=>`A recipe for <b>24 cookies</b> uses <b>${H(p.amt)} cups</b> of sugar. Omar only wants <b>10 cookies</b>. How many cups of sugar are needed?`},
+ {it:'rolls',one:'roll',u:'cup',us:'cups',st:'cheese',have:20,amt:[8,9],want:36,t:(p)=>`A bakery uses <b>${H(p.amt)} of a cup</b> of cheese for <b>20 rolls</b>. An order comes in for <b>36 rolls</b>. How many cups of cheese are needed?`}];
+const log=[]; let qi=0, S=null, t0=0; const times=[], tally={know:0,guess:0};
+const now=()=>new Date().toLocaleTimeString('en-US');
+const rec=(step,pick,how,res)=>log.push([log.length+1,qi+1,now(),step,pick,how,res]);
+
+// two matching lines: things on top, amount below
+function lines(p,o={}){ const W=800,x0=40,x1=760,per=div(R(p.have),p.amt), mx=Math.max(p.have,p.want,o.per?v(per):0)*1.08, X=k=>x0+(x1-x0)*k/mx, yA=62,yB=132, acc='var(--accent)',or='var(--g2)';
+  const tick=(k,top,bot,col,dash)=>`<line x1="${X(k)}" y1="${yA}" x2="${X(k)}" y2="${yB}" stroke="${col}" stroke-width="2.5" ${dash?'stroke-dasharray="5 5"':''}/><text x="${X(k)}" y="${yA-12}" text-anchor="middle" font-size="19" font-weight="800" fill="${col}">${top}</text><text x="${X(k)}" y="${yB+26}" text-anchor="middle" font-size="19" font-weight="800" fill="${col}">${bot}</text>`;
+  let g=`<line x1="${x0}" y1="${yA}" x2="${x1}" y2="${yA}" stroke="currentColor" stroke-width="3"/><line x1="${x0}" y1="${yB}" x2="${x1}" y2="${yB}" stroke="currentColor" stroke-width="3"/>
+   <text x="${x0}" y="20" font-size="16" fill="currentColor">${p.it}</text><text x="${x0}" y="${yB+52}" font-size="16" fill="currentColor">${p.us} of ${p.st}</text>`+tick(0,'0','0','currentColor')+tick(p.have,p.have,P(p.amt),acc)+tick(p.want,p.want,o.ans||'?',or,!o.ans);
+  if(o.per) g+=tick(v(per),P(per),'1','currentColor');
+  if(o.unit) g+=`<text x="${x1}" y="${yB+52}" text-anchor="end" font-size="16" font-weight="700" fill="currentColor">1 ${p.one} needs ${P(div(p.amt,R(p.have)))} ${p.u}</text>`;
+  if(o.times) g+=`<text x="${x1}" y="${yB+52}" text-anchor="end" font-size="16" font-weight="700" fill="currentColor">${p.have} &#215; ${P(R(p.want,p.have))} = ${p.want} ${p.it}</text>`;
+  return `<svg viewBox="0 0 ${W} 192" role="img" aria-label="two matching lines: ${p.it} on top, ${p.us} below">${g}</svg>`; }
+
+function routes(p){ const h=R(p.have),w=R(p.want),per=div(h,p.amt),unit=div(p.amt,h),tm=div(w,h),ans=mul(tm,p.amt), one=`1 ${p.u}`;
+ return {ans, first:[
+  {k:'per',c:`${p.have} &divide; ${H(p.amt)}`,m:`how many ${p.it} you get from <b>1 ${p.u}</b>`,val:per,unit:`${p.it} from 1 ${p.u}`,ok:1},
+  {k:'unit',c:`${H(p.amt)} &divide; ${p.have}`,m:`how much of a ${p.u} <b>1 ${p.one}</b> needs`,val:unit,unit:`${p.u} for 1 ${p.one}`,ok:1},
+  {k:'times',c:`${p.want} &divide; ${p.have}`,m:`<b>how many times</b> the recipe we are making`,val:tm,unit:`times the recipe`,ok:1},
+  p.want>p.have?{k:'diff',c:`${p.want} &minus; ${p.have}`,m:`how many <b>more ${p.it}</b> we want`,why:`That is a true number: ${p.want-p.have} more ${p.it}. But it counts <b>${p.it}</b>, and the question asks for <b>${p.us}</b>. You cannot add ${p.it} to ${p.us}. Pick a step that connects the two.`}
+   :{k:'diff',c:`${p.have} &minus; ${p.want}`,m:`how many <b>fewer ${p.it}</b> we want`,why:`That is a true number: ${p.have-p.want} fewer ${p.it}. But it counts <b>${p.it}</b>, and the question asks for <b>${p.us}</b>. You cannot take ${p.it} away from ${p.us}. Pick a step that connects the two.`},
+  {k:'prod',c:`${p.have} &times; ${p.want}`,m:`nothing useful here`,why:`${p.have} ${p.it} times ${p.want} ${p.it}: can you say what that would count? If a number has no meaning in the story, do not use it.`}],
+ next:{
+  per:[{c:`${p.want} &divide; ${H(per)}`,ok:1,say:`Each ${p.u} ${p.mk||'makes'} ${H(per)} ${p.it}, so ask how many groups of ${H(per)} are in ${p.want}.`},
+       {c:`${p.want} &times; ${H(per)}`,why:`Each ${p.u} ${p.mk||'makes'} ${H(per)} ${p.it}. So ${p.want} &times; ${H(per)} counts the ${p.it} for <b>${p.want} ${p.us}</b>. We want ${p.want} <b>${p.it}</b>.`},
+       {c:`${p.want} + ${H(per)}`,why:`That adds ${p.it} to ${p.it}, so it counts ${p.it}. We need ${p.us}.`},
+       {c:`Stop. ${H(per)} is the answer.`,why:`${H(per)} counts <b>${p.it}</b> from 1 ${p.u}. The question asks for <b>${p.us}</b>, and we have not used the ${p.want} yet.`}],
+  unit:[{c:`${p.want} &times; ${H(unit)}`,ok:1,say:`Each ${p.one} needs ${H(unit)} ${p.u}, and there are ${p.want} of them.`},
+       {c:`${p.want} &divide; ${H(unit)}`,why:`That asks how many ${p.it} you could make with <b>${p.want} ${p.us}</b>. We want ${p.want} <b>${p.it}</b>.`},
+       {c:`${p.want} + ${H(unit)}`,why:`That adds ${p.it} to ${p.us}. They are different things, so the sum has no meaning.`},
+       {c:`Stop. ${H(unit)} is the answer.`,why:`${H(unit)} ${p.u} is enough for only <b>1 ${p.one}</b>. We want ${p.want}.`}],
+  times:[{c:`${H(p.amt)} &times; ${H(tm)}`,ok:1,say:`We make ${H(tm)} times the recipe, so we need ${H(tm)} times the ${p.st}.`},
+       {c:`${H(p.amt)} &divide; ${H(tm)}`,why:`${H(tm)} times the ${p.it} needs ${H(tm)} <b>times</b> the ${p.st}. Dividing would change it the opposite way.`},
+       {c:`${H(p.amt)} + ${H(tm)}`,why:`${H(tm)} means "times the recipe". It is not ${p.us}, so it cannot be added to ${p.us}.`},
+       {c:`Stop. ${H(tm)} is the answer.`,why:`${H(tm)} tells how many <b>times</b> the recipe. It is not ${p.us} yet.`}]}}; }
+
+function intro(){ const p={it:'waffles',us:'cups',u:'cup',one:'waffle',st:'flour',have:8,amt:[2,3],want:20};
+ app.innerHTML=`<div class="card"><h2>One example first</h2>
+ <p class="story">8 waffles use ${H([2,3])} cup of flour. How many cups for 20 waffles?</p>${lines(p,{per:1})}
+ <p><b>1. About how big?</b> 20 waffles is more than 2 times 8, so we need more than 2 times ${H([2,3])}, which is more than ${H([4,3])} cups.</p>
+ <p><b>2. A first step, and what it means.</b> 8 &divide; ${H([2,3])} = 12. <b>12 what?</b> 12 <b>waffles from 1 cup</b>.</p>
+ <p><b>3. Use that meaning.</b> Every 12 waffles take 1 cup. How many 12s are in 20? 20 &divide; 12 = ${H([5,3])} <b>cups</b>.</p>
+ <p><b>4. Check.</b> ${H([5,3])} is more than ${H([4,3])}. It fits.</p>
+ <p class="small">There are other good first steps too: 20 &divide; 8 = ${H([5,2])} <b>times the recipe</b>, then ${H([2,3])} &times; ${H([5,2])} = ${H([5,3])}. Any first step is fine if you can say what its number means.</p></div>
+ <div class="card"><p style="margin-top:0"><b>For every step you will press one of these:</b></p>
+ <p><b>I know why</b>: you can say the reason out loud.<br><b>I'm guessing</b>: that is fine and it helps. You get a clue first, then choose again.</p>
+ <p>Use scratch paper for the calculations. You decide what goes on paper.</p><button class="primary" id="go">Start</button></div>`;
+ $('go').onclick=()=>{ qi=0; startQ(); }; }
+
+function startQ(){ const p=PR[qi]; S={p,r:routes(p),steps:[],route:null}; t0=Date.now(); scrollTo(0,0); frame(); askSize(); }
+function frame(){ const p=S.p,o=S.view||{}; app.innerHTML=`<div class="dots">${PR.map((_,i)=>`<i class="${i<=qi?'on':''}"></i>`).join('')}</div><div class="card"><h2>Problem ${qi+1} of ${PR.length}</h2><p class="story">${p.t(p)}</p><div id="pic">${lines(p,o)}</div><div id="done">${S.steps.map(s=>`<div class="done">${s}</div>`).join('')}</div></div><div class="card" id="ask"></div>`; }
+const fb=(h,good)=>{ $('fb').innerHTML=`<div class="fb${good?' good':''}">${h}</div>`; };
+
+// a choice: pick, then say "I know why" or "I'm guessing"
+function choose(step,title,opts,clue,done,noShuffle){ const list=noShuffle?opts:shuffle(opts); let sel=null;
+ $('ask').innerHTML=`<b>${title}</b><div class="opts">${list.map((o,i)=>`<button type="button" data-i="${i}">${o.t}</button>`).join('')}</div><div class="row"><button type="button" id="know" class="primary" disabled>I know why</button><button type="button" id="guess" disabled>I'm guessing</button></div><div id="fb" aria-live="polite"></div>`;
+ const bs=[...$('ask').querySelectorAll('.opts button')];
+ bs.forEach(b=>b.onclick=()=>{ sel=+b.dataset.i; bs.forEach(x=>x.classList.toggle('sel',x===b)); $('know').disabled=$('guess').disabled=false; });
+ const txt=o=>{const d=document.createElement('div');d.innerHTML=o.t.replace(/<\/span><span>/g,'/').replace(/<span class="frac">/g,' ').replace(/&nbsp;/g,' ');return d.textContent.replace(/\s+/g,' ').trim();};
+ $('guess').onclick=()=>{ tally.guess++; rec(step,txt(list[sel]),'guessing',''); fb('<b>Good to say so.</b> '+clue+' Now choose again.'); bs.forEach(x=>x.classList.remove('sel')); sel=null; $('know').disabled=$('guess').disabled=true; };
+ $('know').onclick=()=>{ const o=list[sel]; tally.know++; rec(step,txt(o),'knows why',o.ok?'right':'not'); if(o.ok){ done(o); return; }
+   bs[sel].disabled=true; bs[sel].classList.remove('sel'); sel=null; $('know').disabled=$('guess').disabled=true; fb('<b>Think about what it means.</b> '+o.why); }; }
+
+function askSize(){ const p=S.p, dbl=mul(p.amt,R(2)), k=p.want<p.have?0:(p.want<2*p.have?1:2), a=H(p.amt), names=[`less than ${a}`,`between ${a} and ${H(dbl)}`,`more than ${H(dbl)}`];
+ choose('size','Before calculating: about how many '+p.us+' will it be?',names.map((n,i)=>({t:n,ok:i===k,why:`${p.have} ${p.it} use ${a}. ${2*p.have} ${p.it} would use ${H(dbl)}. Where does ${p.want} fall?`})),
+  `${p.have} ${p.it} use ${a}. ${2*p.have} ${p.it} would use ${H(dbl)}. Where does ${p.want} fall?`,
+  ()=>{ S.size=names[k]; S.steps.push(`About how big: <b>${names[k]}</b> ${p.us}`); frame(); askFirst(); },true); }
+function askFirst(){ const p=S.p;
+ choose('first step','Choose a first step. (More than one is good.)',S.r.first.map(f=>({...f,t:f.c})),`Look at the two lines. ${p.have} ${p.it} go with ${H(p.amt)} ${p.u}. Which calculation gives a number you can <b>name</b>?`,
+  f=>{ S.route=f; S.steps.push(`First step: ${f.c}`); frame(); askMean(); }); }
+function askMean(){ const f=S.route,p=S.p;
+ choose('meaning',`What will ${f.c} tell us?`,S.r.first.filter(x=>x.k!=='prod').map(x=>({t:x.m,ok:x.k===f.k,why:`Look at the order: ${f.c}. ${f.k==='per'?`We share ${p.have} ${p.it} over the ${p.us}, so it tells about 1 of the ${p.us}.`:f.k==='unit'?`We share the ${p.st} over ${p.have} ${p.it}, so it tells about 1 ${p.one}.`:`We compare ${p.it} with ${p.it}: how many ${p.have}s are in ${p.want}?`}`})),
+  f.k==='times'?`Both numbers count ${p.it}. How many ${p.have}s are in ${p.want}?`:`A &divide; B tells how much A goes with <b>1</b> of B. What is B here?`,
+  ()=>{ S.steps.push(`It means: ${f.m}`); frame(); askNum('first number',`Now work it out: ${f.c} = ?`,f.val,f.unit,()=>{ S.view={[f.k]:1}; S.steps.push(`${f.c} = <b>${H(f.val)}</b> ${f.unit}`); frame(); askNext(); }); }); }
+function askNum(step,title,val,unit,done){ let miss=0;
+ $('ask').innerHTML=`<b>${title}</b><div class="row"><input id="num" autocomplete="off" inputmode="text" aria-label="your answer"><span>${unit}</span><button type="button" class="primary" id="chk">Check</button></div><p class="small">Type it like 3 or 5/8 or 2 1/3.</p><div id="fb" aria-live="polite"></div>`;
+ const go=()=>{ const t=$('num').value, a=parse(t); if(!a){ fb('Type a number like 3 or 5/8 or 2 1/3.'); return; }
+   const ok=a[0]*val[1]===a[1]*val[0]; rec(step,t.trim(),'',ok?'right':'not'); if(ok){ done(); return; }
+   miss++; fb(miss<3?'Your plan is right. Check the calculation on paper: did you flip the number you divide by? Is a mixed number changed correctly?':'Your plan is right, but the calculation is not there yet. <button type="button" id="sh">Show this number</button>');
+   if(miss>=3) $('sh').onclick=()=>{ rec(step,'shown','',''); done(); }; };
+ $('chk').onclick=go; $('num').onkeydown=e=>{ if(e.key==='Enter') go(); }; $('num').focus({preventScroll:true}); }
+function askNext(){ const p=S.p,f=S.route;
+ choose('next step',`We know: <b>${H(f.val)} ${f.unit}</b>. We want ${p.us} for ${p.want} ${p.it}. What next?`,S.r.next[f.k].map(o=>({...o,t:o.c})),
+  f.k==='per'?`1 ${p.u} ${p.mk||'makes'} ${H(f.val)} ${p.it}. Would 2 ${p.us} be too many or too few for ${p.want}?`:f.k==='unit'?`1 ${p.one} needs ${H(f.val)} ${p.u}. What would 2 ${p.it} need? And ${p.want}?`:`If we made 2 times the recipe, how much ${p.st} would we need? Now it is ${H(f.val)} times.`,
+  o=>{ S.steps.push(`Next: ${o.c}. ${o.say}`); frame(); askNum('answer',`Work it out: ${o.c} = ?`,S.r.ans,p.us+' of '+p.st,()=>finish(o)); }); }
+function finish(o){ const p=S.p; times[qi]=Math.round((Date.now()-t0)/1000); S.view={...S.view,ans:P(S.r.ans)}; S.steps.push(`${o.c} = <b>${H(S.r.ans)} ${p.us}</b>`); frame();
+ $('ask').innerHTML=`<div class="fb good" style="margin-top:0"><b>${H(S.r.ans)} ${p.us} of ${p.st}.</b> You said it would be ${S.size}, and it fits.</div><p><b>Say it out loud:</b> what did ${H(S.route.val)} mean, and why was that the right next step?</p><button class="primary" id="nx">${qi<PR.length-1?'Next problem':'Finish'}</button>`;
+ $('nx').onclick=()=>{ if(qi<PR.length-1){ qi++; startQ(); } else end(); }; }
+function csv(){ const q=x=>/^\d+$/.test(x)?x:'"'+String(x).replace(/"/g,'""')+'"'; const d=new Date();
+ return ['set,recipe-numbers','finished,'+q(d.toLocaleString('en-US')),'total_seconds,'+times.reduce((a,b)=>a+b,0),'said_know_why,'+tally.know,'said_guessing,'+tally.guess,'','problem,seconds',...times.map((t,i)=>(i+1)+','+t),'','seq,problem,clock,step,pick,how,result',...log.map(r=>r.map(q).join(','))].join('\n'); }
+function save(){ const d=new Date(), n=`recipe-numbers-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.csv`, a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv()],{type:'text/csv'})); a.download=n; document.body.appendChild(a); a.click(); a.remove(); }
+function end(){ save(); app.innerHTML=`<div class="card"><h2>All 4 done</h2><p>Your file was downloaded. Show it to your parent.</p><p>You said <b>I know why</b> ${tally.know} times and <b>I'm guessing</b> ${tally.guess} times. Saying "I'm guessing" is useful: it shows what to talk about.</p><p><b>To remember:</b> after every step, ask <b>"This number is how many what?"</b></p><button id="again">Download the file again</button></div>`; $('again').onclick=save; scrollTo(0,0); }
+intro();
+}
+</script></body></html>

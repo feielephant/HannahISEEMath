@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One sentence</title>
+<style>
+:root{--bg:#EEF2F0;--surface:#FFFFFF;--surface-alt:#E7EDEA;--ink:#1E2A28;--ink-muted:#57655F;--border:#D6DFDA;--accent:#1C7A69;--accent-ink:#0F5648;--accent-soft:#E1F2EC;--hot:#E07A2E;--hot-soft:#FCEBDD;--juice:#F29E38;--bad:#B3261E}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--hot:#F0A35E;--hot-soft:rgba(240,163,94,0.15);--juice:#F5B25C;--bad:#F2B8B5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--hot:#F0A35E;--hot-soft:rgba(240,163,94,0.15);--juice:#F5B25C;--bad:#F2B8B5;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.5;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 60px}
+h1{font-family:Georgia,serif;font-size:clamp(26px,4.5vw,38px);line-height:1.1;margin:0 0 6px}
+.lede{color:var(--ink-muted);margin:0 0 14px;max-width:70ch}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 2px}
+.frac>span:first-child{border-bottom:2px solid currentColor;padding:0 3px 1px}.frac>span:last-child{padding:1px 3px 0}
+.mixed{display:inline-flex;align-items:center;gap:1px;vertical-align:middle}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.tabs button{font:inherit;font-weight:700;padding:10px 14px;min-height:44px;border:2px solid var(--border);border-radius:10px;background:var(--surface-alt);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.nav button{font:inherit;padding:10px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);color:var(--ink);cursor:pointer;font-weight:600;min-height:44px}
+.nav button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.nav button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:6px;margin-left:auto}.dots i{width:10px;height:10px;border-radius:50%;background:var(--border)}.dots i.on{background:var(--accent)}
+.grid{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:14px}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
+ol.plan{margin:0;padding:0;list-style:none;display:grid;gap:6px;counter-reset:p}
+ol.plan li{counter-increment:p;border:2px solid var(--border);border-radius:10px;padding:8px 10px 8px 36px;position:relative;font-size:.92rem;color:var(--ink-muted);background:var(--surface-alt);transition:all .3s}
+ol.plan li::before{content:counter(p);position:absolute;left:10px;top:8px;font-weight:900}
+ol.plan li.on{border-color:var(--accent);background:var(--accent-soft);color:var(--ink);font-weight:700}
+ol.plan li.done{color:var(--ink)}
+.sent{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:6px}
+.box{flex:1 1 150px;max-width:230px;border:2px dashed var(--border);border-radius:12px;padding:8px;text-align:center;background:var(--surface-alt);transition:all .35s;min-height:86px;display:flex;flex-direction:column;justify-content:center}
+.box .v{font-family:Georgia,serif;font-size:clamp(22px,4vw,30px);font-weight:800;line-height:1.1}
+.box .l{font-size:.85rem;color:var(--ink-muted)}
+.box.named{border-style:dashed;border-color:var(--accent)}
+.box.named .l{color:var(--ink);font-weight:700;font-size:.95rem}
+.box.given{border-style:solid;border-color:var(--accent);background:var(--accent-soft)}
+.box.miss{border-style:solid;border-color:var(--hot);background:var(--hot-soft);animation:glow 1.2s ease-in-out infinite}
+.box.got{border-style:solid;border-color:var(--hot);background:var(--hot-soft)}
+@keyframes glow{50%{box-shadow:0 0 0 6px var(--hot-soft)}}
+@media (prefers-reduced-motion: reduce){.box.miss{animation:none}}
+.op{align-self:center;font-size:30px;font-weight:800}
+.say{text-align:center;color:var(--ink-muted);font-size:.95rem;margin:0 0 4px;min-height:1.4em}.say b{color:var(--ink)}
+.rule{text-align:center;font-weight:700;min-height:1.6em;margin:2px 0 8px}
+.rule .k{color:var(--hot)}
+.stage{background:var(--surface-alt);border-radius:10px;padding:4px}
+svg{width:100%;height:auto;display:block;color:var(--ink)}
+.cap{margin-top:10px;font-size:1.06rem;min-height:3em}
+.cap .eq{display:inline-block;margin-top:6px;padding:6px 10px;border-radius:8px;background:var(--accent-soft);font-size:1.15rem}
+.mv{transition:transform .9s cubic-bezier(.4,.1,.2,1), opacity .5s}
+.lv{transform-box:fill-box;transform-origin:50% 100%;transition:transform 1s ease}
+.fd{transition:opacity .5s}
+@media (prefers-reduced-motion: reduce){.mv,.lv,.fd{transition:none}}
+.small{font-size:.88rem;color:var(--ink-muted)}
+</style></head>
+<body><div class="wrap">
+<h1>One sentence for every step</h1>
+<p class="lede">Every step of these problems is the same sentence: <b>___ = ___ &times; ___</b>. Fill in the two numbers you know, find the <b>?</b>, and the rule tells you what to do.</p>
+<div class="tabs" id="tabs"></div>
+<div class="card">
+  <div class="nav">
+    <button id="back" type="button">&larr; Back</button>
+    <button id="next" class="primary" type="button">Next step &rarr;</button>
+    <button id="play" type="button">&#9654; Play</button>
+    <div class="dots" id="dots"></div>
+  </div>
+  <div class="grid">
+    <ol class="plan" id="plan">
+      <li>Write ___ = ___ &times; ___ and name the 3 parts</li>
+      <li>Put the <b>?</b> on what is asked</li>
+      <li>Fill the 2 you know (work one out first if it is not given)</li>
+      <li><b>?</b> alone on the left &rarr; &times; &nbsp; <b>?</b> on the right &rarr; &divide;</li>
+      <li>Answer what was asked, and check</li>
+    </ol>
+    <div>
+      <div class="sent">
+        <div class="box" id="bA"><div class="v"></div><div class="l"></div></div>
+        <div class="op">=</div>
+        <div class="box" id="bB"><div class="v"></div><div class="l"></div></div>
+        <div class="op">&times;</div>
+        <div class="box" id="bC"><div class="v"></div><div class="l"></div></div>
+      </div>
+      <div class="say" id="say"></div>
+      <div class="rule" id="rule"></div>
+      <div class="stage"><svg id="pic" viewBox="0 0 760 300" role="img" aria-label="story picture"></svg></div>
+      <div class="cap" id="cap"></div>
+    </div>
+  </div>
+</div>
+<p class="small" style="margin-top:12px">The rule: if the <b>?</b> is alone on the left, <b>multiply</b>. If the <b>?</b> is on the right, <b>divide</b> (the left side by the other number). It works the same for whole numbers and fractions.</p>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const F=(n,d,w)=>(w?'<span class="mixed"><span>'+w+'</span>':'')+'<span class="frac"><span>'+n+'</span><span>'+d+'</span></span>'+(w?'</span>':'');
+// ---------- tiny SVG patcher: keeps elements (by id) so CSS transitions play ----------
+function patch(svg,markup){
+  const tmp=document.createElementNS('http://www.w3.org/2000/svg','svg'); tmp.innerHTML=markup;
+  const keep=new Set();
+  [...tmp.children].forEach(n=>{ keep.add(n.id); let cur=svg.querySelector('#'+CSS.escape(n.id));
+    if(!cur){ svg.appendChild(n.cloneNode(true)); return; }
+    if(cur.tagName!==n.tagName){ cur.replaceWith(n.cloneNode(true)); return; }
+    [...cur.attributes].forEach(a=>{ if(!n.hasAttribute(a.name)) cur.removeAttribute(a.name); });
+    [...n.attributes].forEach(a=>{ if(cur.getAttribute(a.name)!==a.value) cur.setAttribute(a.name,a.value); });
+    if(cur.innerHTML!==n.innerHTML) cur.innerHTML=n.innerHTML; });
+  [...svg.children].forEach(c=>{ if(!keep.has(c.id)) c.remove(); });
+}
+// shapes
+const cup=(id,x,y,w,h,lvl,col,o)=>`<g id="${id}" class="fd" style="opacity:${o??1}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/></g>`+
+  `<rect id="${id}L" class="lv" x="${x+3}" y="${y+3}" width="${w-6}" height="${h-6}" rx="4" fill="${col}" style="transform:scaleY(${Math.max(0,Math.min(1,lvl))});opacity:${o??1}"/>`;
+const txt=(id,x,y,t,o,size,col,anchor)=>`<text id="${id}" class="fd" x="${x}" y="${y}" text-anchor="${anchor||'middle'}" font-size="${size||16}" font-weight="800" fill="${col||'currentColor'}" style="opacity:${o??1}">${t}</text>`;
+const pan=(id,x,y,o)=>`<g id="${id}" class="mv" style="transform:translate(${x}px,${y}px);opacity:${o??1}"><ellipse cx="0" cy="0" rx="22" ry="7" fill="#C98A45"/><ellipse cx="0" cy="-3" rx="20" ry="5" fill="#E9B56A"/></g>`;
+// ---------- the three scenes (new numbers; same shapes as the homework) ----------
+const SC={
+ juice:{name:'Juice: how many full glasses?', steps:[
+  {plan:0, cap:`We made <b>18 3/4 oz</b> of juice and poured <b>8 1/4 oz</b> into a pitcher. Glasses hold <b>2 1/2 oz</b>. How many <b>full</b> glasses can we fill with the rest?<br>The three parts: <b>all the juice that goes into glasses</b>, <b>the juice in one glass</b>, <b>the number of glasses</b>.`, s:{A:['','all the juice for the glasses'],B:['','juice in one glass'],C:['','number of glasses']}, pic:{jug:18.75, pit:0, one:0, row:0, fill:0, cross:0}},
+  {plan:1, cap:`What is asked? <b>The number of glasses</b>. Put the <b>?</b> there.`, s:{A:['','all the juice for the glasses'],B:['','juice in one glass'],C:['?','number of glasses'],miss:'C'}, pic:{jug:18.75, pit:0, one:0, row:1, fill:0, cross:0}},
+  {plan:2, cap:`Fill what we know. One glass is <b>2 1/2 oz</b>. All the juice for the glasses is what is left after the pitcher (not the whole 18 3/4). Work it out first:<br><span class="eq">18 3/4 &minus; 8 1/4 = 10 1/2 oz</span>`, s:{A:['10 1/2 oz','all the juice for the glasses (what is left)'],B:['2 1/2 oz','juice in one glass'],C:['?','number of glasses'],miss:'C'}, pic:{jug:10.5, pit:8.25, one:1, row:1, fill:0, cross:0, hiA:1}},
+  {plan:3, cap:`The <b>?</b> is on the right, so divide:<br><span class="eq">10 1/2 &divide; 2 1/2 = 4 1/5 glasses</span>`, s:{A:['10 1/2 oz','all the juice for the glasses (what is left)'],B:['2 1/2 oz','juice in one glass'],C:['4 1/5','number of glasses'],miss:'C',got:1,rule:1}, pic:{jug:0, pit:8.25, one:1, row:1, fill:1, cross:0}},
+  {plan:4, cap:`Answer what was asked: <b>full</b> glasses only. The 5th glass is only 1/5 full, so it does not count. <b>Answer: 4 glasses.</b>`, s:{A:['10 1/2 oz','all the juice for the glasses (what is left)'],B:['2 1/2 oz','juice in one glass'],C:['4 1/5','number of glasses'],miss:'C',got:1,rule:1}, pic:{jug:0, pit:8.25, one:1, row:1, fill:1, cross:1}}],
+  draw(p){
+   const J=css('--juice'), hot=css('--hot'); let g='';
+   g+=cup('jug',40,40,120,200,p.jug/20,J)+txt('jugT',100,268,(p.jug>0?(p.jug===18.75?'18 3/4 oz':'10 1/2 oz left'):'empty'),1,16);
+   g+=`<rect id="jugH" class="fd" x="32" y="32" width="136" height="216" rx="12" fill="none" stroke="${hot}" stroke-width="4" style="opacity:${p.hiA?1:0}"/>`;
+   g+=cup('pit',190,150,60,90,p.pit/10,J,p.pit?1:0)+txt('pitT',220,268,'8 1/4 oz',p.pit?1:0,14)+txt('pitN',220,140,'pitcher',p.pit?1:0,13);
+   g+=cup('one',300,60,40,64,1,J,p.one)+txt('oneT',320,146,'1 glass = 2 1/2 oz',p.one,14);
+   for(let k=0;k<5;k++){ const x=380+k*74, lvl=p.fill?(k<4?1:0.2):0;
+     g+=cup('g'+k,x,160,48,76,lvl,J,p.row);
+     g+=`<style id="gd${k}">#g${k}L{transition-delay:${reduce?0:(k*0.45)}s}</style>`;
+     g+=txt('gt'+k,x+24,262,k<4?String(k+1):'1/5',p.fill?1:0,15,k<4?'currentColor':hot); }
+   g+=`<path id="cross" class="fd" d="M672,156 L736,244 M736,156 L672,244" stroke="${css('--bad')}" stroke-width="5" style="opacity:${p.cross?1:0}"/>`;
+   g+=txt('rowT',560,150,'how many glasses?',p.row&&!p.fill?1:0,15,hot);
+   return g; }},
+ pecans:{name:'Pecans: two sentences', steps:[
+  {plan:0, cap:`A recipe for <b>8 pancakes</b> uses <b>2/3 cup</b> of pecans. We want <b>20 pancakes</b>. How many cups of pecans?<br>The three parts: <b>the pecans for all the batches</b>, <b>the pecans for one batch</b>, <b>the number of batches</b>.`, s:{A:['','pecans for all the batches'],B:['','pecans for one batch'],C:['','number of batches']}, pic:{mode:'grid', card:0, scoops:0, cups:0}},
+  {plan:1, cap:`What is asked? <b>The cups of pecans</b>. Put the <b>?</b> there.`, s:{A:['?','pecans for all the batches'],B:['','pecans for one batch'],C:['','number of batches'],miss:'A'}, pic:{mode:'grid', card:0, scoops:0, cups:0}},
+  {plan:2, cap:`Fill what we know. One batch needs <b>2/3 cup</b>.`, s:{A:['?','pecans for all the batches'],B:['2/3 cup','pecans for one batch'],C:['','number of batches'],miss:'A'}, pic:{mode:'grid', card:1, scoops:0, cups:0}},
+  {plan:2, cap:`How many batches is not given, so work it out first with its own small sentence: <b>20 pancakes = 8 pancakes in one batch &times; number of batches</b>. The ? is on the right, so divide:<br><span class="eq">20 &divide; 8 = 2 1/2 batches</span>`, s:{A:['?','pecans for all the batches'],B:['2/3 cup','pecans for one batch'],C:['2 1/2','number of batches'],miss:'A'}, pic:{mode:'piles', card:1, scoops:0, cups:0}},
+  {plan:3, cap:`Now the <b>?</b> is alone on the left, so multiply:<br><span class="eq">2/3 &times; 2 1/2 = 1 2/3 cups</span>`, s:{A:['1 2/3 cups','pecans for all the batches'],B:['2/3 cup','pecans for one batch'],C:['2 1/2','number of batches'],miss:'A',got:1,rule:1}, pic:{mode:'piles', card:1, scoops:1, cups:1}},
+  {plan:4, cap:`Check: a bit more than 2 batches needs a bit more than 2 &times; 2/3 = 1 1/3 cups. 1 2/3 fits. (Multiplying everything, 8 &times; 20 &times; 2/3, would give about 107 cups: far too much.) <b>Answer: 1 2/3 cups.</b>`, s:{A:['1 2/3 cups','pecans for all the batches'],B:['2/3 cup','pecans for one batch'],C:['2 1/2','number of batches'],miss:'A',got:1,rule:1}, pic:{mode:'piles', card:1, scoops:1, cups:1}}],
+  draw(p){
+   const hot=css('--hot'), N='#8A5A2B'; let g='';
+   for(let i=0;i<20;i++){ let x,y; if(p.mode==='grid'){ x=60+(i%5)*52; y=60+Math.floor(i/5)*44; } else { const pile=Math.floor(i/8), k=i%8; x=90+pile*150; y=230-k*12; } g+=pan('p'+i,x,y,1); }
+   ['batch 1','batch 2','1/2 batch'].forEach((t,k)=>{ g+=txt('pl'+k,90+k*150,262,t,p.mode==='piles'?1:0,15,k===2?hot:'currentColor'); });
+   g+=`<g id="card" class="fd" style="opacity:${p.card}"><rect x="500" y="20" width="230" height="64" rx="10" fill="none" stroke="currentColor" stroke-width="2"/></g>`+txt('cardT',615,48,'1 batch = 8 pancakes',p.card,15)+txt('cardT2',615,72,'= 2/3 cup pecans',p.card,15);
+   for(let k=0;k<3;k++) g+=cup('s'+k,70+k*150,40,40,50,k<2?2/3:1/3,N,p.scoops)+txt('st'+k,90+k*150,32,k<2?'2/3 cup':'1/3 cup',p.scoops,13);
+   g+=cup('c0',540,120,70,110,p.cups?1:0,N,p.cups)+cup('c1',630,120,70,110,p.cups?2/3:0,N,p.cups)+txt('cT',620,262,'1 2/3 cups',p.cups,17,hot);
+   return g; }},
+ pitcher:{name:'Pitcher: find the whole', steps:[
+  {plan:0, cap:`A pitcher is <b>3/4 full</b>. After <b>10 oz</b> is poured into a glass, it is only <b>1/3 full</b>. Grogg gets the rest. How many ounces does Grogg get?<br>The three parts: <b>Grogg's ounces</b>, <b>Grogg's part of the pitcher</b>, <b>the whole pitcher</b>.`, s:{A:['',"Grogg's juice"],B:['',"Grogg's part (of the whole pitcher)"],C:['','the whole pitcher (oz)']}, pic:{filled:9, poured:0, glass:0, oz:0, grogg:0}},
+  {plan:1, cap:`What is asked? <b>Grogg's ounces</b>. Put the <b>?</b> there.`, s:{A:['?',"Grogg's juice (oz)"],B:['',"Grogg's part (of the whole pitcher)"],C:['','the whole pitcher (oz)'],miss:'A'}, pic:{filled:9, poured:0, glass:0, oz:0, grogg:0}},
+  {plan:2, cap:`Fill what we know. After the glass is poured, the pitcher is 1/3 full, and Grogg gets that rest: <b>1/3</b> of the pitcher. (The pitcher is drawn in 12 equal bands: 3/4 = 9 bands, 1/3 = 4 bands.)`, s:{A:['?',"Grogg's juice (oz)"],B:['1/3',"Grogg's part (of the whole pitcher)"],C:['','the whole pitcher (oz)'],miss:'A'}, pic:{filled:4, poured:1, glass:1, oz:0, grogg:0}},
+  {plan:2, cap:`The whole pitcher is not given, so work it out first. The glass took 3/4 &minus; 1/3 = <b>5/12</b> of the pitcher, and that was 10 oz. Small sentence: <b>10 oz poured = 5/12 of the whole pitcher</b>, that is 10 = 5/12 &times; ?. The ? is on the right, so divide:<br><span class="eq">10 &divide; 5/12 = 24 oz</span> (each band is 10 &divide; 5 = 2 oz; 12 bands = 24 oz)`, s:{A:['?',"Grogg's juice (oz)"],B:['1/3',"Grogg's part (of the whole pitcher)"],C:['24 oz','the whole pitcher'],miss:'A'}, pic:{filled:4, poured:1, glass:1, oz:1, grogg:0, hiP:1}},
+  {plan:3, cap:`Now the <b>?</b> is alone on the left, so multiply:<br><span class="eq">1/3 &times; 24 = 8 oz</span>`, s:{A:['8 oz',"Grogg's juice"],B:['1/3',"Grogg's part (of the whole pitcher)"],C:['24 oz','the whole pitcher'],miss:'A',got:1,rule:1}, pic:{filled:4, poured:1, glass:1, oz:1, grogg:1}},
+  {plan:4, cap:`Check: Grogg's 4 bands &times; 2 oz = 8 oz. <b>Answer: 8 oz.</b>`, s:{A:['8 oz',"Grogg's juice"],B:['1/3',"Grogg's part (of the whole pitcher)"],C:['24 oz','the whole pitcher'],miss:'A',got:1,rule:1}, pic:{filled:4, poured:1, glass:1, oz:1, grogg:1}}],
+  draw(p){
+   const J=css('--juice'), hot=css('--hot'), acc=css('--accent'); let g='';
+   const X=70,Y=24,W=120,BH=20;
+   g+=`<rect id="pO" x="${X-4}" y="${Y-4}" width="${W+8}" height="${12*BH+8}" rx="10" fill="none" stroke="currentColor" stroke-width="3"/>`;
+   for(let b=0;b<12;b++){ const y=Y+(11-b)*BH, isF=b<p.filled, isP=b>=4&&b<9;
+     g+=`<rect id="bd${b}" class="fd" x="${X}" y="${y+1}" width="${W}" height="${BH-2}" rx="3" fill="${isF?(p.grogg?hot:J):(isP&&p.poured?'none':'none')}" stroke="${isP&&p.poured?(p.hiP?hot:acc):'currentColor'}" stroke-width="${isP&&p.poured?2.5:1}" stroke-dasharray="${isP&&p.poured?'5 4':''}" style="opacity:${isF||isP&&p.poured?1:0.35}"/>`;
+     g+=txt('bt'+b,X+W+30,y+15,'2 oz',p.oz?1:0,13,'currentColor'); }
+   g+=txt('f34',X-28,Y+3*BH+6,'3/4',1,15)+`<line id="f34l" x1="${X-12}" y1="${Y+3*BH}" x2="${X}" y2="${Y+3*BH}" stroke="currentColor" stroke-width="2"/>`;
+   g+=txt('f13',X-28,Y+8*BH+6,'1/3',1,15)+`<line id="f13l" x1="${X-12}" y1="${Y+8*BH}" x2="${X}" y2="${Y+8*BH}" stroke="currentColor" stroke-width="2"/>`;
+   g+=txt('pT',X+W/2,Y+12*BH+28,p.oz?'whole pitcher = 12 &#215; 2 = 24 oz':'pitcher',1,15);
+   const bx=X+W+62, yTopP=Y+(11-8)*BH+2, yBotP=Y+(11-4)*BH+BH-2, yTopG=Y+(11-3)*BH+2, yBotG=Y+12*BH-2;
+   g+=`<path id="brP" class="fd" d="M${bx},${yTopP} h8 V${yBotP} h-8" fill="none" stroke="${acc}" stroke-width="3" style="opacity:${p.poured?1:0}"/>`;
+   g+=txt('poT',bx+16,(yTopP+yBotP)/2+5,'10 oz poured',p.poured?1:0,15,acc,'start');
+   g+=`<path id="brG" class="fd" d="M${bx},${yTopG} h8 V${yBotG} h-8" fill="none" stroke="${hot}" stroke-width="3" style="opacity:${p.grogg?1:0}"/>`;
+   g+=cup('gl',470,110,70,100,p.glass?1:0,J,p.glass)+txt('glT',505,232,'10 oz glass',p.glass,14);
+   g+=txt('grT',bx+16,(yTopG+yBotG)/2+5,'Grogg: 4 bands = 8 oz',p.grogg,15,hot,'start');
+   return g; }}
+};
+let SCN='juice', st=0, timer=null;
+function boxes(s){
+  ['A','B','C'].forEach(k=>{ const el=$('b'+k), v=s[k];
+    el.querySelector('.v').innerHTML=v?(v[0]||'&nbsp;'):''; el.querySelector('.l').textContent=v?v[1]:'';
+    el.className='box'+(v?(s.miss===k&&v[0]?(s.got?' got':' miss'):(v[0]?' given':' named')):''); });
+  $('say').innerHTML = (s.A&&s.B&&s.C) ? `Read it: <b>${s.A[1].replace(/ \(.*\)/,'')}</b> = <b>${s.B[1].replace(/ \(.*\)/,'')}</b> &times; <b>${s.C[1].replace(/ \(.*\)/,'')}</b>${/part/.test(s.B[1])?' &nbsp;(here &times; means &ldquo;of&rdquo;: Grogg&rsquo;s part <i>of</i> the whole pitcher)':''}` : '';
+  if(s.rule&&s.miss){ const right=s.miss!=='A'; $('rule').innerHTML=right?'The <span class="k">?</span> is on the right &rarr; <span class="k">divide</span>':'The <span class="k">?</span> is alone on the left &rarr; <span class="k">multiply</span>'; }
+  else $('rule').innerHTML='';
+}
+function render(){
+  const S=SC[SCN], step=S.steps[st];
+  $('tabs').innerHTML=Object.entries(SC).map(([k,v],i)=>`<button type="button" data-k="${k}" class="${k===SCN?'on':''}">${i+1}. ${v.name}</button>`).join('');
+  $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{stop();SCN=b.dataset.k;st=0;$('pic').innerHTML='';render();});
+  [...$('plan').children].forEach((li,i)=>{ li.className=i===step.plan?'on':(i<step.plan?'done':''); });
+  boxes(step.s);
+  patch($('pic'),S.draw(step.pic));
+  $('cap').innerHTML=step.cap;
+  $('back').disabled=st===0; $('next').disabled=st===S.steps.length-1;
+  $('dots').innerHTML=S.steps.map((_,i)=>`<i class="${i<=st?'on':''}"></i>`).join('');
+}
+function stop(){ if(timer){clearInterval(timer);timer=null;$('play').innerHTML='&#9654; Play';} }
+$('next').onclick=()=>{stop(); if(st<SC[SCN].steps.length-1){st++;render();}};
+$('back').onclick=()=>{stop(); if(st>0){st--;render();}};
+$('play').onclick=()=>{ if(timer){stop();return;} st=0;render(); $('play').innerHTML='&#10074;&#10074; Pause';
+  timer=setInterval(()=>{ if(st<SC[SCN].steps.length-1){st++;render();} else stop(); }, reduce?1800:3800); };
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{$('pic').innerHTML='';render();});
+if(location.hash&&SC[location.hash.slice(1)]) SCN=location.hash.slice(1);
+render();
+}
+</script>
+</body></html>

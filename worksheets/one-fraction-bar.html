@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One fraction bar</title>
+<style>
+:root{--bg:#EEF2F0;--surface:#FFFFFF;--surface-alt:#E7EDEA;--ink:#1E2A28;--ink-muted:#57655F;--border:#D6DFDA;--accent:#1C7A69;--accent-ink:#0F5648;--accent-soft:#E1F2EC;--bad:#B3261E;--bad-soft:#FBE9E7;--x:#B3261E;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--bad:#F2B8B5;--bad-soft:rgba(242,184,181,0.12);--x:#F2B8B5;color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--bad:#F2B8B5;--bad-soft:rgba(242,184,181,0.12);--x:#F2B8B5;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.5;-webkit-user-select:none;user-select:none}
+input{-webkit-user-select:text;user-select:text}
+.wrap{max-width:820px;margin:0 auto;padding:28px 16px 64px}
+h1{font-family:Georgia,serif;font-size:2rem;margin:0 0 6px}
+h2{font-family:Georgia,serif;font-size:1.4rem;margin:28px 0 10px}
+.lede{color:var(--ink-muted);margin:0 0 18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:0 0 14px}
+.calc{font-size:1.35rem;line-height:2.4;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.1;margin:0 2px}
+.frac>span:first-child{border-bottom:2px solid currentColor;padding:0 5px 2px}.frac>span:last-child{padding:2px 5px 0}
+.mixed{display:inline-flex;align-items:center;gap:1px;vertical-align:middle}
+s{color:var(--x);text-decoration-thickness:2px}
+ol.steps{margin:6px 0 0;padding-left:22px}ol.steps li{margin:6px 0}
+.step{display:none;border-left:3px solid var(--accent);padding:4px 12px;margin:8px 0;background:var(--accent-soft);border-radius:0 6px 6px 0}
+.step.on{display:block}
+.step .lbl{font-size:.85rem;font-weight:700;color:var(--accent-ink)}
+button.big{font:inherit;padding:9px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);color:var(--ink);cursor:pointer;font-weight:600;margin-top:6px}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+button.big:disabled{opacity:.45;cursor:default}
+.ansrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.ansrow input{font:inherit;font-family:ui-monospace,monospace;font-size:1.1rem;width:130px;padding:7px;border:1px solid var(--border);border-radius:6px;background:var(--surface-alt);color:var(--ink);text-align:center}
+.msg{font-weight:700}.msg.ok{color:var(--accent-ink)}.msg.no{color:var(--bad)}
+.tag{font-size:.8rem;font-weight:700;color:var(--ink-muted);text-transform:none}
+.small{font-size:.88rem;color:var(--ink-muted)}
+.big3{font-size:1.05rem}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sum div{background:var(--surface-alt);border-radius:8px;padding:8px 10px}
+@media(max-width:520px){.calc{font-size:1.15rem}.sum{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><div class="wrap">
+<h1>One fraction bar</h1>
+<p class="lede">You already know how to cancel when everything sits on one fraction bar. This page shows how to turn ANY product into that one-bar form first. Then the cancelling is the part you already do well.</p>
+
+<h2>1. One problem, different looks</h2>
+<p class="small">Work out each look on paper and type the answer. The next look opens after you try. Watch the answers.</p>
+<div id="ladders"></div>
+
+<h2>2. You already know this</h2>
+<div class="card">
+  <div class="calc">Compute <span class="frac"><span>2 · 9 · 5</span><span>3 · 6 · 10</span></span></div>
+  <p class="big3">You don't multiply. You cross out what matches: <span class="frac"><span><s>2</s> · <s>9</s> · <s>5</s></span><span><s>3</s> · <s>6</s> · <s>10</s></span></span> &rarr; 2·9 = 18 and 3·6 = 18 cancel, 5 and 10 leave <span class="frac"><span>1</span><span>2</span></span>. Answer <b><span class="frac"><span>1</span><span>2</span></span></b>.</p>
+  <p class="small">That is the skill. The trick is getting every problem to look like this.</p>
+</div>
+
+<h2>3. The method: get it onto ONE bar</h2>
+<div class="card">
+  <ol class="steps">
+    <li><b>Turn every &divide; into &times;</b> by flipping the number right after the &divide;.</li>
+    <li><b>Write every whole number over 1</b> (23 = <span class="frac"><span>23</span><span>1</span></span>), so it goes on top.</li>
+    <li><b>Put everything on one bar:</b> all the tops on top, all the bottoms on the bottom, joined by &middot;. Brackets that are only &times; can be dropped.</li>
+    <li><b>Cancel</b> matching numbers and shared factors, top against bottom, anywhere on the bar. Then multiply what is left.</li>
+  </ol>
+  <p class="small">Don't multiply anything until step 4 is finished.</p>
+</div>
+
+<h2>4. Worked examples (press Next step)</h2>
+<div id="examples"></div>
+
+<h2>5. Your turn</h2>
+<p class="small">For each one: do the 4 steps on paper, type your answer (like 3/7, 12 or 1 1/2), and press Check. After you check, you can open the steps.</p>
+<div id="practice"></div>
+<div class="card" id="summary">
+  <b>Your times</b>
+  <div class="sum" id="sumgrid" style="margin-top:8px"></div>
+  <button class="big" id="dl" type="button">Save my work (file for your parent)</button>
+</div>
+</div>
+<script>
+{
+const F=(n,d,w)=>(w?'<span class="mixed"><span>'+w+'</span>':'')+'<span class="frac"><span>'+n+'</span><span>'+d+'</span></span>'+(w?'</span>':'');
+const B=(t,b)=>'<span class="frac"><span>'+t+'</span><span>'+b+'</span></span>';
+const EX=[
+ {kind:'A chain of fractions',q:'Compute '+F(5,6)+' · '+F(3,7)+' · '+F(7,10)+' · '+F(4,3),
+  steps:[['Steps 1 and 2','No &divide; and no whole numbers here. Nothing to change.'],
+         ['Step 3: one bar',B('5 · 3 · 7 · 4','6 · 7 · 10 · 3')],
+         ['Step 4: cancel',B('<s>5</s> · <s>3</s> · <s>7</s> · 4','6 · <s>7</s> · <s>10</s> · <s>3</s>')+' &rarr; 5 with 10 leaves 2 on the bottom: '+B('4','6 · 2')+' = '+F(4,12)+' = <b>'+F(1,3)+'</b>']]},
+ {kind:'Brackets with &divide;',q:'Compute ('+F(2,3)+' &divide; '+F(4,5)+') · ('+F(4,5)+' &divide; '+F(2,9)+')',
+  steps:[['Step 1: flip after each &divide;','('+F(2,3)+' · '+F(5,4)+') · ('+F(4,5)+' · '+F(9,2)+')'],
+         ['Step 3: one bar (brackets are only &times; now, so drop them)',B('2 · 5 · 4 · 9','3 · 4 · 5 · 2')],
+         ['Step 4: cancel',B('<s>2</s> · <s>5</s> · <s>4</s> · 9','3 · <s>4</s> · <s>5</s> · <s>2</s>')+' = '+F(9,3)+' = <b>3</b>']]},
+ {kind:'Fractions and whole numbers',q:'Compute '+F(4,9)+' · 15 · '+F(3,10)+' · 6',
+  steps:[['Step 2: whole numbers over 1',F(4,9)+' · '+F(15,1)+' · '+F(3,10)+' · '+F(6,1)],
+         ['Step 3: one bar',B('4 · 15 · 3 · 6','9 · 10')],
+         ['Step 4: cancel','15 and 10 share 5 &rarr; 3 and 2. 3 · 6 = 18 and 9 share 9 &rarr; 2 and 1: '+B('4 · 3 · 2','2')+' = <b>12</b>']]},
+];
+const PR=[
+ {kind:'A chain of fractions',q:'Compute '+F(4,9)+' · '+F(7,5)+' · '+F(9,14)+' · '+F(5,8),a:'1/4',
+  sol:[B('4 · 7 · 9 · 5','9 · 5 · 14 · 8'),'9s and 5s cancel; 7 with 14 leaves 2; 4 with 8 leaves 2: '+B('1','2 · 2')+' = '+F(1,4)]},
+ {kind:'A chain of fractions',q:'Compute '+F(2,7)+' · '+F(13,3)+' · '+F(7,11)+' · '+F(3,13)+' · '+F(11,4),a:'1/2',
+  sol:[B('2 · 13 · 7 · 3 · 11','7 · 3 · 11 · 13 · 4'),'13, 7, 3 and 11 all cancel: '+F(2,4)+' = '+F(1,2)]},
+ {kind:'Brackets with &divide;',q:'Compute ('+F(3,4)+' &divide; '+F(5,6)+') · ('+F(3,4)+' · '+F(5,6)+') · ('+F(5,6)+' &divide; '+F(3,4)+')',a:'5/8',
+  sol:['Flip: ('+F(3,4)+' · '+F(6,5)+') · ('+F(3,4)+' · '+F(5,6)+') · ('+F(5,6)+' · '+F(4,3)+')',B('3 · 6 · 3 · 5 · 5 · 4','4 · 5 · 4 · 6 · 6 · 3'),'Cancel a 3, a 6, a 5 and a 4: '+B('3 · 5','4 · 6')+' = '+F(15,24)+' = '+F(5,8)]},
+ {kind:'Brackets with &divide;',q:'Compute ('+F(2,9)+' &divide; '+F(4,3)+') · ('+F(8,5)+' &divide; '+F(2,15)+')',a:'2',
+  sol:['Flip: ('+F(2,9)+' · '+F(3,4)+') · ('+F(8,5)+' · '+F(15,2)+')',B('2 · 3 · 8 · 15','9 · 4 · 5 · 2'),'2s cancel; 8 with 4 leaves 2; 15 with 5 leaves 3; 3 · 3 = 9 cancels the 9: '+B('2','1')+' = 2']},
+ {kind:'Fractions and whole numbers',q:'Compute '+F(3,8)+' · 14 · '+F(4,21)+' · 5',a:'5',
+  sol:[B('3 · 14 · 4 · 5','8 · 21'),'3 · 14 = 42 = 2 · 21, so 21 cancels and leaves 2; 2 · 4 = 8 cancels the 8: what is left is 5']},
+ {kind:'Fractions and whole numbers',q:'Compute '+F(5,12)+' · 18 · '+F(7,15)+' · 26 · '+F(3,13),a:'21',
+  sol:[B('5 · 18 · 7 · 26 · 3','12 · 15 · 13'),'26 with 13 leaves 2; 5 · 3 = 15 cancels the 15; 18 · 2 = 36 with 12 leaves 3: 3 · 7 = 21']},
+];
+const LAD=[
+ {looks:[
+   {name:'Look A: one fraction bar (like the one you got right)',q:'Compute '+B('4 · 9 · 10 · 7','6 · 5 · 14 · 3'),a:'2'},
+   {name:'Look B: a chain of fractions',q:'Compute '+F(4,6)+' · '+F(9,5)+' · '+F(10,14)+' · '+F(7,3),a:'2'},
+   {name:'Look C: brackets with &divide;',q:'Compute ('+F(4,6)+' &divide; '+F(5,9)+') · ('+F(10,14)+' &divide; '+F(3,7)+')',a:'2'}],
+  reveal:'All three are <b>the same problem</b>. Look B: put every top on top and every bottom on the bottom and you get Look A. Look C: flip after each &divide; ('+F(5,9)+' becomes '+F(9,5)+', '+F(3,7)+' becomes '+F(7,3)+') and you get Look B, so Look A again. Same numbers, same answer: <b>2</b>.'},
+ {looks:[
+   {name:'Look A: one fraction bar',q:'Compute '+B('4 · 9 · 7 · 5','6 · 14'),a:'15'},
+   {name:'Look D: fractions and whole numbers',q:'Compute '+F(4,6)+' · 9 · '+F(7,14)+' · 5',a:'15'}],
+  reveal:'Same problem again. A whole number is a top with 1 underneath (9 = '+F(9,1)+'), so 9 and 5 go on top and nothing new goes on the bottom. That is Look A: <b>15</b>.'}];
+const KEY='one-fraction-bar-v1';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+st.p=st.p||{}; st.l=st.l||{};
+document.getElementById('ladders').innerHTML=LAD.map((L,li)=>'<div class="card"><div class="tag">Ladder '+(li+1)+'</div>'+L.looks.map((k,ki)=>`<div class="lk" id="lk${li}_${ki}" style="${ki?'display:none;':''}margin:8px 0 14px"><div style="font-weight:700;color:var(--accent-ink)">${k.name}</div><div class="calc">${k.q}</div>
+<div class="ansrow"><input id="li${li}_${ki}" autocomplete="off" aria-label="ladder answer"><button class="big primary" type="button" data-lc="${li}_${ki}">Check</button><span class="msg" id="lm${li}_${ki}"></span></div></div>`).join('')+'<div class="step" id="lr'+li+'"><div class="calc" style="line-height:2.2;font-size:1.05rem">'+L.reveal+'</div></div></div>').join('');
+const lshow=()=>LAD.forEach((L,li)=>{let open=true;L.looks.forEach((k,ki)=>{const id=li+'_'+ki,r=st.l[id];document.getElementById('lk'+id).style.display=open?'':'none';
+  const m=document.getElementById('lm'+id);if(r&&r.tries.length){document.getElementById('li'+id).value=r.tries[r.tries.length-1].v;m.textContent=r.done?'Right!':'Not yet. Try again.';m.className='msg '+(r.done?'ok':'no');}
+  open=open&&!!(r&&r.tries.length);});
+  document.getElementById('lr'+li).classList.toggle('on',L.looks.every((k,ki)=>st.l[li+'_'+ki]&&st.l[li+'_'+ki].done));});
+
+document.getElementById('examples').innerHTML=EX.map((e,i)=>`<div class="card"><div class="tag">Example ${i+1}: ${e.kind}</div><div class="calc">${e.q}</div>
+${e.steps.map((s,j)=>`<div class="step" id="e${i}s${j}"><div class="lbl">${s[0]}</div><div class="calc">${s[1]}</div></div>`).join('')}
+<button class="big" type="button" data-ex="${i}">Next step</button></div>`).join('');
+document.querySelectorAll('[data-ex]').forEach(b=>{let k=0;b.onclick=()=>{const i=+b.dataset.ex;const el=document.getElementById('e'+i+'s'+k);if(el){el.classList.add('on');k++;}if(k>=EX[i].steps.length){b.disabled=true;b.textContent='All steps shown';}};});
+const canon=t=>{t=(t||'').replace(/\s+/g,' ').replace(/\s*\/\s*/g,'/').trim();let m;if(/^\d+$/.test(t))return[+t,1];m=t.match(/^(?:(\d+) )?(\d+)\/(\d+)$/);if(!m||!+m[3])return null;return[(+m[1]||0)*(+m[3])+(+m[2]),+m[3]];};
+const eq=(t,a)=>{const x=canon(t),y=canon(a);return x&&y&&x[0]*y[1]===y[0]*x[1];};
+const now=()=>Date.now();
+document.getElementById('practice').innerHTML=PR.map((p,i)=>`<div class="card" id="pc${i}"><div class="tag">Practice ${i+1}: ${p.kind}</div><div class="calc">${p.q}</div>
+<div class="ansrow"><input id="in${i}" autocomplete="off" inputmode="text" aria-label="answer ${i+1}"><button class="big primary" type="button" data-chk="${i}">Check</button><span class="msg" id="msg${i}"></span></div>
+<button class="big" type="button" data-sol="${i}" disabled>Show the steps</button>
+<div class="step" id="sol${i}">${p.sol.map(s=>'<div class="calc">'+s+'</div>').join('')}</div></div>`).join('');
+const S=i=>st.p[i]=st.p[i]||{tries:[],start:0,done:0,steps:0};
+PR.forEach((p,i)=>{const inp=document.getElementById('in'+i);
+ inp.addEventListener('focus',()=>{const r=S(i);if(!r.start){r.start=now();save();}});
+ if(st.p[i]&&st.p[i].tries.length){inp.value=st.p[i].tries[st.p[i].tries.length-1].v;}});
+const show=i=>{const r=st.p[i];if(!r)return;const m=document.getElementById('msg'+i);if(r.done){m.textContent='Right!';m.className='msg ok';}else if(r.tries.length){m.textContent='Not yet. Check each step, then try again.';m.className='msg no';}
+ document.querySelector('[data-sol="'+i+'"]').disabled=!r.tries.length; if(r.steps)document.getElementById('sol'+i).classList.add('on');};
+document.querySelectorAll('[data-chk]').forEach(b=>b.onclick=()=>{const i=+b.dataset.chk,r=S(i),v=document.getElementById('in'+i).value.trim();if(!v)return;if(!r.start)r.start=now();
+ const ok=eq(v,PR[i].a);r.tries.push({v:v,t:now(),ok:ok});if(ok&&!r.done)r.done=now();save();show(i);summary();});
+document.querySelectorAll('[data-sol]').forEach(b=>b.onclick=()=>{const i=+b.dataset.sol,r=S(i);r.steps=r.steps||now();save();show(i);summary();});
+document.querySelectorAll('[data-lc]').forEach(b=>b.onclick=()=>{const id=b.dataset.lc,[li,ki]=id.split('_').map(Number),v=document.getElementById('li'+id).value.trim();if(!v)return;
+  const r=st.l[id]=st.l[id]||{tries:[],start:0,done:0};if(!r.start)r.start=Date.now();const ok=eq(v,LAD[li].looks[ki].a);r.tries.push({v:v,t:Date.now(),ok:ok});if(ok&&!r.done)r.done=Date.now();save();lshow();});
+document.querySelectorAll('[id^="li"]').forEach(inp=>inp.addEventListener('focus',()=>{const id=inp.id.slice(2);st.l[id]=st.l[id]||{tries:[],start:0,done:0};if(!st.l[id].start){st.l[id].start=Date.now();save();}}));
+PR.forEach((p,i)=>show(i)); lshow();
+function summary(){document.getElementById('sumgrid').innerHTML=PR.map((p,i)=>{const r=st.p[i];let t='not started';if(r&&r.done)t=Math.round((r.done-r.start)/1000)+' s'+(r.tries.length>1?', '+r.tries.length+' tries':'')+(r.steps&&r.steps<r.done?', looked at steps':'');else if(r&&r.tries.length)t='not right yet ('+r.tries.length+' tries)';return '<div><b>'+(i+1)+'.</b> '+t+'</div>';}).join('');}
+summary();
+document.getElementById('dl').onclick=()=>{const q=v=>'"'+String(v).replace(/"/g,'""')+'"';const rows=['practice,kind,seconds_to_right,tries,answers,looked_at_steps_before_right'];
+ PR.forEach((p,i)=>{const r=st.p[i]||{tries:[]};rows.push((i+1)+','+q(p.kind.replace(/&divide;/g,'÷'))+','+(r.done?Math.round((r.done-r.start)/1000):'')+','+r.tries.length+','+q(r.tries.map(x=>x.v).join(' | '))+','+(r.steps&&(!r.done||r.steps<r.done)?'yes':'no'));});
+ rows.push('');rows.push('ladder_look,answers,right,seconds_to_right');
+ LAD.forEach((L,li)=>L.looks.forEach((k,ki)=>{const r=st.l[li+'_'+ki]||{tries:[]};rows.push(q('Ladder '+(li+1)+' '+k.name.split(':')[0])+','+q(r.tries.map(x=>x.v).join(' | '))+','+(r.done?'yes':'no')+','+(r.done?Math.round((r.done-r.start)/1000):''));}));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.join('\n')],{type:'text/csv'}));const d=new Date();a.download='one-fraction-bar-'+d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)+'.csv';document.body.appendChild(a);a.click();a.remove();};
+['copy','cut','contextmenu','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(!(e.target&&e.target.tagName==='INPUT'))e.preventDefault();}));
+}
+</script>
+</body></html>

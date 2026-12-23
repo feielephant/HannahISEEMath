@@ -1,0 +1,15 @@
+.DS_Store
+*.jpg
+*.jpeg
+*.png
+/photos/
+/results/
+/reviews/
+# Private: kept only in the private data repo. Never commit these here.
+/problem-library
+/CLAUDE.md
+/.claude/
+*.csv
+worksheets/*-answer-key.html
+worksheets/*wrong*.html
+!worksheets/verbal-*

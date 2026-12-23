@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why we flip</title>
+<style>
+:root{--bg:#EEF2F0;--surface:#FFFFFF;--surface-alt:#E7EDEA;--ink:#1E2A28;--ink-muted:#57655F;--border:#D6DFDA;--accent:#1C7A69;--accent-ink:#0F5648;--accent-soft:#E1F2EC;--g1:#1C7A69;--g2:#E07A2E;--part:#9AA7A1;--bad:#B3261E;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--g1:#4FC4AC;--g2:#F0A35E;--part:#6B7A74;--bad:#F2B8B5;color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#12181A;--surface:#1B2224;--surface-alt:#212A2C;--ink:#E8EFEC;--ink-muted:#9FB0AA;--border:#2C3739;--accent:#4FC4AC;--accent-ink:#8FE0CC;--accent-soft:rgba(79,196,172,0.14);--g1:#4FC4AC;--g2:#F0A35E;--part:#6B7A74;--bad:#F2B8B5;color-scheme:dark;}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.5;overflow-x:clip}
+.wrap{max-width:900px;margin:0 auto;padding:26px 16px 60px}
+h1{font-family:Georgia,serif;font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0 0 6px}
+h2{font-family:Georgia,serif;font-size:1.35rem;margin:26px 0 8px}
+.lede{color:var(--ink-muted);margin:0 0 16px;max-width:65ch}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 2px}
+.frac>span:first-child{border-bottom:2px solid currentColor;padding:0 4px 2px}.frac>span:last-child{padding:2px 4px 0}
+.eq{font-size:clamp(22px,4vw,30px);font-weight:700;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:2px 0 10px}
+.ctrls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:10px}
+.ctrl{display:flex;align-items:center;gap:6px;font-size:.95rem;color:var(--ink-muted)}
+.pill{font:inherit;min-width:40px;height:40px;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);color:var(--ink);cursor:pointer;font-weight:700}
+.pill.on{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+svg{width:100%;height:auto;display:block}
+.say{min-height:3.2em;font-size:1.1rem;margin:10px 0 4px}
+.say b{color:var(--accent-ink)}
+.nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.nav button{font:inherit;padding:10px 16px;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);color:var(--ink);cursor:pointer;font-weight:600;min-height:44px}
+.nav button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.nav button:disabled{opacity:.4;cursor:default}
+.dots{display:flex;gap:6px;margin-left:auto}.dots i{width:10px;height:10px;border-radius:50%;background:var(--border)}.dots i.on{background:var(--accent)}
+.rule{border-left:4px solid var(--accent);background:var(--accent-soft);padding:12px 14px;border-radius:0 8px 8px 0;font-size:1.1rem;line-height:2}
+.try{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0;font-size:1.2rem}
+.try input{font:inherit;width:90px;padding:6px;border:1px solid var(--border);border-radius:6px;background:var(--surface-alt);color:var(--ink);text-align:center}
+.try button{font:inherit;padding:6px 14px;border:1px solid var(--accent);border-radius:6px;background:var(--accent);color:var(--surface);cursor:pointer}
+.ok{color:var(--accent-ink);font-weight:700}.no{color:var(--bad);font-weight:700}
+.small{font-size:.88rem;color:var(--ink-muted)}
+.stage{background:var(--surface-alt);border-radius:10px;padding:6px;margin-top:8px}
+#mstage{color:var(--ink)}
+.mv{transition:transform 1s cubic-bezier(.4,.1,.2,1), opacity .5s}
+.fd{transition:opacity .6s}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}.tabs button{font:inherit;font-weight:700;padding:10px 14px;min-height:44px;border:2px solid var(--border);border-radius:10px;background:var(--surface-alt);color:var(--ink);cursor:pointer}.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.mp{border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin:10px 0;background:var(--surface)}
+.mh{font-size:1.08rem;margin-bottom:8px}
+.mrow{margin:8px 0}.mcap{font-size:.95rem;color:var(--ink-muted);margin-bottom:4px;line-height:2}
+.meqline{font-size:1.2rem;margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--accent-soft);display:inline-block}
+.mp svg{color:var(--ink)}
+.pc{transition:opacity .45s, transform .6s}.pc.hid{opacity:0}.xp{transform:translate(var(--dx),var(--dy))}.xp.hid{transform:translate(0,0)}
+.melon-tbl{width:100%;border-collapse:collapse;font-size:1rem}.melon-tbl td{border-top:1px solid var(--border);padding:6px 8px}.melon-tbl td:last-child{font-weight:700}
+@media (prefers-reduced-motion: reduce){svg *{transition:none!important}}
+</style></head>
+<body><div class="wrap">
+<h1>Why dividing by a fraction means flip and multiply</h1>
+<p class="lede">Dividing asks: <b>how many groups of this size fit?</b> It is the same question whether a box holds 2 whole pizzas or half a pizza. Start with pizzas in boxes, then see why we flip.</p>
+
+<h2>Start here: pizzas</h2>
+<div class="card">
+  <div class="tabs" id="mMode"></div>
+  <div class="eq" id="meq"></div>
+  <div class="ctrls">
+    <div class="ctrl">Pizzas <span id="mT"></span></div>
+    <div class="ctrl">Each box holds <span id="mS"></span></div>
+  </div>
+  <div class="nav" style="margin-top:6px">
+    <button id="mback" type="button">&larr; Back</button>
+    <button id="mnext" class="primary" type="button">Next step &rarr;</button>
+    <button id="mplay" type="button">&#9654; Play</button>
+    <div class="dots" id="mdots"></div>
+  </div>
+  <p class="small" id="mnote" style="margin:4px 0 0"></p>
+  <div class="stage"><svg id="mstage" role="img" aria-label="pizza slices moving step by step"></svg></div>
+  <div class="mp" id="mcap"></div>
+  <div id="mtable" style="margin-top:12px"></div>
+</div>
+
+<h2>Why we flip: the same idea with bars</h2>
+<div class="card">
+  <div class="eq" id="eq"></div>
+  <div class="ctrls">
+    <div class="ctrl">Whole bars <span id="cA"></span></div>
+    <div class="ctrl">Fraction top <span id="cP"></span></div>
+    <div class="ctrl">Fraction bottom <span id="cQ"></span></div>
+  </div>
+  <div class="nav">
+    <button id="back" type="button">&larr; Back</button>
+    <button id="next" class="primary" type="button">Next step &rarr;</button>
+    <button id="play" type="button">&#9654; Play</button>
+    <div class="dots" id="dots"></div>
+  </div>
+  <svg id="pic" viewBox="0 0 800 300" role="img" aria-label="bars cut into pieces and grouped"></svg>
+  <div class="say" id="say"></div>
+</div>
+
+<h2>The rule, and why</h2>
+<div class="rule" id="rule"></div>
+
+<h2>Try it</h2>
+<div class="card" id="tries"></div>
+<p class="small">Tip: change the numbers above to check your answer with the bars.</p>
+<p class="card" style="margin:16px 0"><b>Next:</b> <a href="one-sentence.html">One sentence for every step</a>: juice, pecans and a pitcher, each step written as ___ = ___ &times; ___.</p>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const F=(n,d)=>'<span class="frac"><span>'+n+'</span><span>'+d+'</span></span>';
+const gcd=(a,b)=>{while(b){[a,b]=[b,a%b]}return a};
+const nice=(n,d)=>{const g=gcd(n,d);n/=g;d/=g;if(d===1)return ''+n;const w=Math.floor(n/d),r=n%d;return (w?w+' ':'')+F(r,d);};
+let A=3,P=3,Q=4,step=0,timer=null;
+const STEPS=4;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function pills(el,vals,get,set){el.innerHTML=vals.map(v=>`<button type="button" class="pill${v===get()?' on':''}" data-v="${v}">${v}</button>`).join('');
+  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{set(+b.dataset.v);stop();step=0;build();});}
+function controls(){pills($('cA'),[1,2,3,4],()=>A,v=>A=v);
+  pills($('cQ'),[2,3,4,5,6],()=>Q,v=>{Q=v;if(P>Q)P=Q;});
+  pills($('cP'),Array.from({length:Q},(_,i)=>i+1),()=>P,v=>P=v);}
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
+function build(){
+  controls();
+  const total=A*Q, full=Math.floor(total/P), left=total%P;
+  $('eq').innerHTML=A+' &divide; '+F(P,Q)+' = <span id="ans" style="opacity:'+(step>=3?1:0.15)+'">'+nice(total,P)+'</span>';
+  const W=800,pad=20,barW=W-2*pad,rowH=Math.min(60,240/A),gap=Math.min(16,60/A),y0=30;
+  let s='';
+  const pw=barW/Q;
+  for(let a=0;a<A;a++){
+    const y=y0+a*(rowH+gap);
+    for(let k=0;k<Q;k++){
+      const idx=a*Q+k, g=Math.floor(idx/P), inPart=g>=full;
+      const fill= step<2 ? 'transparent' : (inPart ? css('--part') : (g%2?css('--g2'):css('--g1')));
+      const delay= reduce?0:(step===2? idx*Math.max(30,500/total):0);
+      s+=`<rect x="${pad+k*pw}" y="${y}" width="${pw}" height="${rowH}" fill="${fill}" fill-opacity="${step<2?0:0.85}" stroke="none" style="transition:fill-opacity .35s ${delay}ms"/>`;
+      if(step>=2 && idx%P===0) s+=`<text x="${pad+k*pw+6}" y="${y+16}" font-size="13" font-weight="700" fill="currentColor" style="opacity:.9">${inPart?'part':g+1}</text>`;
+    }
+    s+=`<rect x="${pad}" y="${y}" width="${barW}" height="${rowH}" fill="${step<1?css('--accent-soft'):'none'}" stroke="currentColor" stroke-width="2.5" rx="3"/>`;
+    for(let k=1;k<Q;k++) s+=`<line x1="${pad+k*pw}" y1="${y}" x2="${pad+k*pw}" y2="${y+rowH}" stroke="currentColor" stroke-width="1.5" stroke-dasharray="${step>=1?'0':'4 6'}" style="opacity:${step>=1?1:0};transition:opacity .4s ${reduce?0:k*80}ms"/>`;
+  }
+  const svg=$('pic'); const h=y0+A*(rowH+gap)+10; svg.setAttribute('viewBox',`0 0 ${W} ${h}`); svg.style.color=css('--ink');
+  svg.innerHTML=s;
+  const leftTxt= left? ` and ${left} piece${left>1?'s':''} left over, which is ${nice(left,P)} of a group`:'';
+  const says=[
+    `Here are <b>${A}</b> whole bar${A>1?'s':''}. The question ${A} &divide; ${F(P,Q)} asks: how many groups of size ${F(P,Q)} fit in ${A}?`,
+    `The bottom number is <b>${Q}</b>, so cut every bar into ${Q} equal pieces. Now there are ${A} &times; ${Q} = <b>${total}</b> pieces. <i>That is the &times;&nbsp;${Q}.</i>`,
+    `The top number is <b>${P}</b>, so one group is ${P} piece${P>1?'s':''}. Count the groups: ${total} &divide; ${P} = <b>${full} group${full===1?'':'s'}</b>${leftTxt}. <i>That is the &divide;&nbsp;${P}.</i>`,
+    `So ${A} &divide; ${F(P,Q)} = ${A} &times; ${Q} &divide; ${P} = ${A} &times; ${F(Q,P)} = <b>${nice(total,P)}</b>. Times ${Q}, then divide by ${P}, is the same as times ${F(Q,P)}: the fraction <b>flipped</b>.`
+  ];
+  $('say').innerHTML=says[step];
+  $('back').disabled=step===0; $('next').disabled=step===STEPS-1;
+  $('dots').innerHTML=Array.from({length:STEPS},(_,i)=>`<i class="${i<=step?'on':''}"></i>`).join('');
+  $('rule').innerHTML=`Dividing by ${F(P,Q)} means: cut into <b>${Q}</b> pieces (&times; ${Q}), then make groups of <b>${P}</b> (&divide; ${P}).<br>&times; ${Q} and &divide; ${P} together are &times; ${F(Q,P)}. That is why <b>&divide; ${F(P,Q)} = &times; ${F(Q,P)}</b>.<br>It works for any fraction: dividing by ${F('top','bottom')} = multiplying by ${F('bottom','top')}.`;
+}
+function stop(){if(timer){clearInterval(timer);timer=null;$('play').innerHTML='&#9654; Play';}}
+$('next').onclick=()=>{stop();if(step<STEPS-1){step++;build();}};
+$('back').onclick=()=>{stop();if(step>0){step--;build();}};
+$('play').onclick=()=>{if(timer){stop();return;}step=0;build();$('play').innerHTML='&#10074;&#10074; Pause';timer=setInterval(()=>{if(step<STEPS-1){step++;build();}else stop();},reduce?1200:2600);};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',build);
+build();
+
+/* ---------- pizzas ---------- */
+{
+const SERV_W=[[4,1],[3,1],[2,1],[1,1],[3,4],[2,3],[1,2],[1,3]];
+const SERV_L=[[1,8],[3,8],[1,4],[1,6],[1,3],[1,2]];
+const TOT_W=[[1,1],[2,1],[3,1],[4,1],[6,1]], TOT_L=[[1,2],[3,4],[2,3],[5,6]];
+const TOT_B=[[1,2],[2,3],[3,4],[5,6]], SERV_B=[[1,3],[1,2],[2,3],[3,4]];
+const lcm=(a,b)=>a*b/gcd(a,b);
+let MODE='whole', TA=6, TB=1, MP=3, MQ=4, ms=0, mtimer=null, mlast=-1; const seen={};
+if(location.hash==='#boxes'||location.hash==='#leftover'){MODE='boxes';TA=2;TB=3;MP=3;MQ=4;}
+if(location.hash==='#whole-from-part'){MODE='unit';TA=2;TB=3;MP=3;MQ=4;}
+const PART_U=[[3,4],[2,3],[3,5],[5,6]], WT_U=[[2,3],[1,2],[3,4],[4,5]];
+let MSTEPS=5;
+const lab=(p,q)=>q===1?''+p:F(p,q);
+const per=n=>n===1?'person':'people';
+const RIND='#C98A45', FLESH='#FFF3DA', PALE='#FFFAF0', PEP='#C8352B', PEPD='#8E1F17';
+// pepperoni for one slice (a0..a1) of a pizza of radius r centered at cx,cy: kept away from the label spot (0.62 r)
+function pep(cx,cy,r,a0,a1){ const w=a1-a0, mid=(a0+a1)/2, dot=(x,y,rr)=>`<circle cx="${x}" cy="${y}" r="${rr}" fill="${PEP}" stroke="${PEPD}" stroke-width="1"/>`;
+  if(w>=TAU-1e-6){ let g=''; for(let k=0;k<8;k++){const [x,y]=pt(cx,cy,r*0.68,k*TAU/8+0.3); g+=dot(x,y,r*0.12);} for(let k=0;k<4;k++){const [x,y]=pt(cx,cy,r*0.36,k*TAU/4+0.8); g+=dot(x,y,r*0.11);} return g; }
+  // spots kept away from the label in the middle of the slice (radius ~0.5 r)
+  const spots = w>=Math.PI/2-1e-6 ? [[0.83,mid-0.3*w],[0.83,mid],[0.83,mid+0.3*w],[0.62,mid-0.36*w],[0.62,mid+0.36*w]]
+              : w>Math.PI/5 ? [[0.86,mid-0.24*w],[0.86,mid+0.24*w],[0.7,mid-0.3*w],[0.7,mid+0.3*w]]
+              : [[0.7,mid],[0.9,mid]];
+  return spots.map(([f,a])=>{ const rr=Math.max(2.6,Math.min(r*0.11, f*r*Math.sin(Math.min(w,Math.PI)/2)*(w>Math.PI/5?0.32:0.36))); const [x,y]=pt(cx,cy,r*f,a); return dot(x,y,rr); }).join(''); }
+const TAU=2*Math.PI;
+function pillRow(el,items,isOn,onPick,fmt,off){el.innerHTML=items.map((it,i)=>{const d=off&&off(it);return `<button type="button" class="pill${isOn(it)?' on':''}" data-i="${i}" style="min-width:48px${d?';opacity:.3;cursor:not-allowed':''}"${d?' disabled title="Does not come out even with people. Try tab 3 (boxes)."':''}>${fmt(it)}</button>`;}).join('');
+  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{onPick(items[+b.dataset.i]);mstop();ms=0;mlast=-1;mbuild();});}
+function mpills(){
+  pillRow($('mMode'),['whole','boxes','unit'],m=>m===MODE,m=>{MODE=m; if(m==='whole'){TA=6;TB=1;MP=3;MQ=4;}else{TA=2;TB=3;MP=3;MQ=4;}},m=>m==='whole'?'1. Whole pizzas':(m==='boxes'?'2. Part of a pizza (fraction &divide; fraction)':'3. Find the whole (why we flip)'));
+  if(MODE==='unit'){ document.querySelector('#mT').previousSibling.textContent='We know '; document.querySelector('#mS').previousSibling.textContent='of the pizza weighs (lb) ';
+    try{ history.replaceState(null,'','#whole-from-part'); }catch(e){}
+    pillRow($('mT'),PART_U,([p,q])=>p===MP&&q===MQ,([p,q])=>{MP=p;MQ=q;},([p,q])=>lab(p,q));
+    pillRow($('mS'),WT_U,([a,b])=>a===TA&&b===TB,([a,b])=>{TA=a;TB=b;},([a,b])=>lab(a,b));
+    $('mnote').innerHTML='A sheet pizza is a rectangle, so it cuts into equal strips. We know what <b>part</b> of it weighs; we want the <b>whole</b>.'; return; }
+  document.querySelector('#mT').previousSibling.textContent = MODE==='whole'?'Pizzas ':'We have ';
+  try{ history.replaceState(null,'',MODE==='boxes'?'#boxes':location.pathname+location.search); }catch(e){}
+  pillRow($('mT'),MODE==='whole'?TOT_W:(MODE==='leftover'?TOT_L:TOT_B),([a,b])=>a===TA&&b===TB,([a,b])=>{TA=a;TB=b;},([a,b])=>lab(a,b));
+  const even=()=>true;
+  const SV=MODE==='whole'?SERV_W:(MODE==='leftover'?SERV_L:SERV_B);
+  if(!even([MP,MQ])){ const ok=SV.find(even); if(ok){MP=ok[0];MQ=ok[1];} }
+  pillRow($('mS'),SV,([p,q])=>p===MP&&q===MQ,([p,q])=>{MP=p;MQ=q;},([p,q])=>lab(p,q),x=>!even(x));
+  $('mnote').innerHTML = 'A box can be partly full, so the answer can be a fraction of a box.';
+  document.querySelector('#mS').previousSibling.textContent = 'Each box holds ';
+}
+const pt=(cx,cy,r,a)=>[cx+r*Math.sin(a),cy-r*Math.cos(a)];
+function sector(cx,cy,r,a0,a1,fill,extra){ if(a1-a0>=TAU-1e-6) return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" ${extra||''}/>`;
+  const [x0,y0]=pt(cx,cy,r,a0),[x1,y1]=pt(cx,cy,r,a1); return `<path d="M${cx},${cy} L${x0},${y0} A${r},${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1},${y1} Z" fill="${fill}" ${extra||''}/>`; }
+// a pizza slice with rind on its outer edge
+function wedge(cx,cy,r,a0,a1,fill){ if(a1-a0>=TAU-1e-6) return `<circle cx="${cx}" cy="${cy}" r="${r+5}" fill="${RIND}"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill||FLESH}"/>`+pep(cx,cy,r,a0,a1);
+  return sector(cx,cy,r+5,a0,a1,RIND)+sector(cx,cy,r,a0+0.02,a1-0.02,fill||FLESH)+pep(cx,cy,r,a0,a1); }
+function svgWrap(inner,w,h,label){return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}" style="max-width:${w}px">${inner}</svg>`;}
+// the starting amount as a list of pizzas: each {filled: fraction of the pizza that is there}
+function melons(){ if(TB===1) return Array.from({length:TA},()=>1); return [TA/TB]; }
+// all slices of size 1/MQ cut from what we have, in order (the last one may be partial)
+function cutPieces(){ const out=[]; melons().forEach((f,m)=>{ const end=TAU*f; for(let k=0;k*TAU/MQ<end-1e-9;k++){ const a0=k*TAU/MQ, a1=Math.min((k+1)*TAU/MQ,end); out.push({m,a0,a1,frac:(a1-a0)/(TAU/MQ)}); } }); return out; }
+function mbuild(){
+  mpills(); MSTEPS=MODE==='boxes'?6+Math.ceil(TA*MQ/(TB*MP)):(MODE==='unit'?7:5); if(ms>MSTEPS-1) ms=MSTEPS-1;
+  if(MODE==='boxes'){ bbuild(); return; }
+  if(MODE==='unit'){ ubuild(); return; }
+  const isInt=MQ===1, tot=lab(TA,TB), totWord=TB===1?(TA>1?' pizzas':' pizza'):' of a pizza';
+  const pn=TA*MQ, pd=TB;            // number of 1/MQ slices = TA*MQ/TB
+  const ans=nice(pn, pd*MP);        // people = slices / MP
+  const slicesTxt=nice(pn,pd);
+  $('meq').innerHTML=`${tot}${TB===1?'':''} &divide; ${lab(MP,MQ)} = <span style="opacity:${ms>=3?1:0.15}">${ans}</span>`;
+  const PC=cutPieces(), full=PC.filter(x=>x.frac>0.999).length;
+  const key=MODE+TA+'/'+TB+'|'+MP+'/'+MQ;
+  const M=melons(), whole=TB===1, r=whole?(M.length>4?44:50):70;
+  // --- layout A: pizzas in place (steps 1-2)
+  const cols=Math.min(M.length,whole?6:1), cw=r*2+44, Wm=Math.max(cols*cw,300), Hm=Math.ceil(M.length/cols)*cw;
+  const mc=m=>[cw*(m%cols)+cw/2 + (Math.max(Wm,840)-cols*cw)/2, cw/2+cw*Math.floor(m/cols)];
+  // --- layout B: groups of MP (steps 3-4); every slice turned to point down
+  const isW=MQ===1, ang=TAU/MQ, cell=isW?r*2+12:Math.max(46,2*(r+4)*Math.sin(Math.min(ang,Math.PI)/2)+10), sliceH=isW?r*2+8:r+4, gap=16, maxW=Math.max(Wm,840);
+  const slots=[], boxes=[]; let x=gap, y=20, grp=0;
+  for(let i=0;i<PC.length;i+=MP){ const n=Math.min(MP,PC.length-i), gw=MP*cell; if(x+gw>maxW){x=gap;y+=sliceH+96;}
+    const amt=PC.slice(i,i+MP).reduce((a,b)=>a+b.frac,0), part=amt<MP-1e-6;
+    boxes.push({x:x-6,y:y-10,w:MP*cell+12,h:sliceH+44,part,grp,n,sx:x,sy:y});
+    for(let k=0;k<n;k++) slots.push([x+k*cell+cell/2, isW?y+r+4:y]);
+    x+=gw+gap; grp++; }
+  const Hg=y+sliceH+96;
+  const W=Math.max(Wm,maxW), H=Math.max(Hm+60,Hg);
+  const stage=$('mstage');
+  if(stage.dataset.key!==key){ // (re)draw the slices once for this problem
+    stage.dataset.key=key; stage.setAttribute('viewBox',`0 0 ${W} ${Hm+8}`);
+    let g='';
+    if(!whole){ const [cx,cy]=mc(0); g+=`<circle class="fd" id="ghost" cx="${cx}" cy="${cy}" r="${r+4}" fill="none" stroke="currentColor" stroke-dasharray="6 7" stroke-width="2" opacity=".5"/>`; }
+    const shareTxt=isW?''+MP:MP+'/'+MQ;
+    const remN=pn%(pd*MP), remD=pd*MP, rg=gcd(remN||1,remD), partTxt=remN?(remN/rg)+'/'+(remD/rg):'';
+    boxes.forEach((b,i)=>{ const col=b.part?css('--part'):(b.grp%2?css('--g2'):css('--g1')), cx=b.x+b.w/2;
+      let empty=''; for(let k=b.n;k<MP;k++){ const ex=b.sx+k*cell+cell/2; empty+= isW ? `<circle cx="${ex}" cy="${b.sy+r+4}" r="${r}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="5 4" opacity=".6"/>` : sector(ex,b.sy,r,Math.PI-ang/2,Math.PI+ang/2,'none',`stroke="currentColor" stroke-width="1.8" stroke-dasharray="5 4" opacity=".6"`); }
+      g+=`<g class="fd gbox" style="opacity:0"><rect x="${b.x}" y="${b.y}" width="${b.w}" height="${b.h}" rx="12" fill="${col}" fill-opacity=".2" stroke="${col}" stroke-width="2.5"/>${empty}
+        <text x="${cx}" y="${b.y+b.h-10}" text-anchor="middle" font-size="18" font-weight="900" fill="currentColor">${b.part?b.n+' of '+MP+' places':shareTxt}</text></g>
+        <text class="fd gper" x="${cx}" y="${b.y+b.h+30}" text-anchor="middle" font-size="18" font-weight="900" fill="currentColor" style="opacity:0">${b.part?'&#8594; '+(b.n/gcd(b.n,MP))+'/'+(MP/gcd(b.n,MP))+' of a box':'box '+(b.grp+1)}</text>`; });
+    let labs='';
+    PC.forEach((pc,i)=>{ const fill=pc.frac<0.999?PALE:FLESH;
+      const shape= isW ? wedge(0,0,r,0,TAU,fill) : (sector(0,0,r+5,pc.a0,pc.a1,RIND)+sector(0,0,r,pc.a0+0.004,pc.a1-0.004,fill)+pep(0,0,r,pc.a0,pc.a1));
+      const mid=(pc.a0+pc.a1)/2, [tx,ty]=isW?[0,6]:pt(0,5,r*0.62,mid);
+      let plab=isW?'1':'1/'+MQ; if(pc.frac<0.999){ const k=Math.round(pc.a0/(TAU/MQ)), n0=TA*MQ-k*TB, d0=TB*MQ, gg=gcd(n0,d0); plab=(n0/gg)+'/'+(d0/gg); }
+      g+=`<g class="mv piece" data-i="${i}">${shape}</g>`;
+      labs+=`<text class="mv plab" data-i="${i}" x="0" y="0" text-anchor="middle" font-size="${r<40?13:16}" font-weight="900" fill="#fff" stroke="#000" stroke-width="2.5" paint-order="stroke" style="opacity:0">${plab}</text>`; });
+    g+=labs;
+    if(!isW){ M.forEach((f,m)=>{ const [cx,cy]=mc(m), n=PC.filter(pc=>pc.m===m).length, nf=PC.filter(pc=>pc.m===m&&pc.frac>0.999).length;
+      g+=`<text class="fd mlab" data-m="${m}" x="${cx}" y="${cy+r+34}" text-anchor="middle" font-size="${r<40?15:18}" font-weight="900" fill="${css('--accent')}" style="opacity:0">${nf===n?n+' slices':nf+' slices + a part'}</text>`; }); }
+    g+=`<text class="fd" id="countlbl" x="${W/2}" y="${Hm+64}" text-anchor="middle" font-size="28" font-weight="800" fill="currentColor" style="opacity:0">${isW?'= '+pn+(pn===1?' whole pizza':' whole pizzas'):(whole?`${TA} pizza${TA>1?'s':''} <tspan fill="${css('--accent')}">&#215; ${MQ}</tspan> = ${pn} slices of 1/${MQ}`:`${TA}/${TB} of a pizza <tspan fill="${css('--accent')}">&#215; ${MQ}</tspan> = ${(pn%pd)?Math.floor(pn/pd)+' '+(pn%pd/gcd(pn%pd,pd))+'/'+(pd/gcd(pn%pd,pd)):pn/pd} slices of 1/${MQ}`)}</text>`;
+    stage.innerHTML=g;
+    // start assembled, with no animation
+    stage.querySelectorAll('.piece').forEach(el=>{el.style.transition='none';});
+  }
+  // place every slice for the current step
+  const push=isW?0:Math.min(16,r*0.3);
+  stage.querySelectorAll('.piece').forEach(el=>{ const i=+el.dataset.i, pc=PC[i], mid=(pc.a0+pc.a1)/2, [cx,cy]=mc(pc.m);
+    let tf;
+    if(ms===0) tf=`translate(${cx}px,${cy}px)`;
+    else if(ms===1) tf=`translate(${cx+push*Math.sin(mid)}px,${cy-push*Math.cos(mid)}px)`;
+    else { const [sx,sy]=slots[i], rot=isW?0:(180-mid*180/Math.PI); tf=`translate(${sx}px,${sy}px) rotate(${rot}deg)`; }
+    el.style.transform=tf;
+    el.style.transitionDelay=(reduce||ms===0)?'0ms':(ms===1?i*Math.max(25,500/PC.length):i*Math.max(30,700/PC.length))+'ms';
+ });
+  stage.querySelectorAll('.plab').forEach(el=>{ const i=+el.dataset.i, pc=PC[i], mid=(pc.a0+pc.a1)/2, [cx,cy]=mc(pc.m); let x2,y2;
+    if(ms<=1){ const bx=ms===1?cx+push*Math.sin(mid):cx, by=ms===1?cy-push*Math.cos(mid):cy; [x2,y2]=isW?[bx,by+6]:pt(bx,by+5,r*0.5,mid); }
+    else { const [sx,sy]=slots[i]; [x2,y2]=isW?[sx,sy+6]:[sx,sy+r*0.5+5]; }
+    el.style.transform=`translate(${x2}px,${y2}px)`; el.style.opacity=ms>=1?1:0;
+    el.style.transitionDelay=(reduce||ms===0)?'0ms':(ms===1?i*Math.max(25,500/PC.length):i*Math.max(30,700/PC.length))+'ms'; });
+  requestAnimationFrame(()=>stage.querySelectorAll('.piece').forEach(el=>{el.style.transition='';}));
+  // fit the stage height to what this step shows, growing or shrinking smoothly
+  { const target= ms===0 ? Hm+8 : (ms===1 ? Hm+84 : (ms===2 ? Hg-30 : Hg));
+    const vb=stage.getAttribute('viewBox').split(' ').map(Number), from=vb[3]||target;
+    if(stage._tw) cancelAnimationFrame(stage._tw);
+    if(reduce||Math.abs(from-target)<1){ stage.setAttribute('viewBox',`0 0 ${W} ${target}`); }
+    else { const t0=performance.now(), d=ms>=2?900:500;
+      const stepF=t=>{ const k=Math.min(1,(t-t0)/d), e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2; stage.setAttribute('viewBox',`0 0 ${W} ${from+(target-from)*e}`); if(k<1) stage._tw=requestAnimationFrame(stepF); };
+      stage._tw=requestAnimationFrame(stepF); } }
+  { const per=Math.max(25,500/PC.length);
+    stage.querySelectorAll('.mlab').forEach(t=>{ const m=+t.dataset.m, lastI=PC.map((pc,i)=>pc.m===m?i:-1).filter(i=>i>=0).pop();
+      t.style.opacity=ms===1?1:0; t.style.transitionDelay=ms===1&&!reduce?(lastI*per+500)+'ms':'0ms'; });
+    $('countlbl').style.transitionDelay=ms===1&&!reduce?(PC.length*per+700)+'ms':'0ms'; }
+  $('countlbl').style.opacity=ms===1?1:0;
+  stage.querySelectorAll('.gbox').forEach((b,i)=>{b.style.opacity=ms>=2?1:0; b.style.transitionDelay=ms>=2&&!reduce?(900+i*150)+'ms':'0ms';});
+  stage.querySelectorAll('.gper').forEach((b,i)=>{b.style.opacity=ms>=3?1:0; b.style.transitionDelay=ms===3&&!reduce?(200+i*250)+'ms':'0ms';});
+  if($('ghost')) $('ghost').style.opacity=ms===0?0.5:0;
+  // caption: this step's words and equation only
+  let share='';
+  if(!isW){ let g2=`<circle cx="46" cy="46" r="40" fill="${RIND}"/>`; for(let k=0;k<MQ;k++) g2+=sector(46,46,36,k*TAU/MQ,(k+1)*TAU/MQ,k<MP?FLESH:PALE); for(let k=0;k<MQ;k++){const [x2,y2]=pt(46,46,36,k*TAU/MQ);g2+=`<line x1="46" y1="46" x2="${x2}" y2="${y2}" stroke="#fff" stroke-width="2.5"/>`;}
+    let x0=124; g2+=`<text x="${x0-24}" y="54" font-size="24" font-weight="700" fill="currentColor">=</text>`; for(let k=0;k<MP;k++){const a=TAU/MQ; g2+=wedge(x0+42*k+18,34,28,Math.PI-a/2,Math.PI+a/2);}
+    share=`<div class="mcap">One person's share is ${F(MP,MQ)} = <b>${MP}</b> slice${MP>1?'s':''} of size ${F(1,MQ)}:</div>${svgWrap(g2,x0+42*MP+30,96,'one share')}`; }
+  const people=Math.floor(pn/(pd*MP)+1e-9), leftAmt=nice(pn-people*MP*pd,pd*MP), hasLeft=pn%(pd*MP)!==0;
+  let money='';
+  { const coins=MQ===4?{n:'quarter',per:4,c:25}:(MQ===2?{n:'half-dollar coin',per:2,c:50}:null);
+    if(coins && (coins.per*TA)%TB===0){ const have=coins.per*TA/TB, cents=100*TA/TB;
+      money=`<p class="mcap" style="margin-top:6px"><b>Like money:</b> you have ${TB===1?TA+' dollar'+(TA>1?'s':''):cents+'&cent;'}, and each envelope holds ${MP*coins.c}&cent; = ${MP} ${coins.n}${MP>1?'s':''}. Change it all into ${coins.n}s: ${TB===1?TA+' &times; '+coins.per+' = ':''}${have} ${coins.n}${have>1?'s':''}. Each envelope takes ${MP}: ${have} &divide; ${MP} = ${nice(have,MP)}.</p>`; } }
+  const caps=[
+    `<div class="mh">Step 1. We have <b>${tot}</b>${totWord}. Each box holds <b>${lab(MP,MQ)}</b>${isInt?(MP>1?' pizzas':' pizza'):' of a pizza'}. How many boxes can we fill?</div>`,
+    `<div class="mh">Step 2. ${isInt?'A box holds whole pizzas, so nothing needs cutting. Count the pizzas.':`One box holds ${F(MP,MQ)}, which is ${MP} slice${MP>1?'s':''} of ${F(1,MQ)}. So split ${whole?(TA===1?'the pizza':'every pizza'):'what we have'} into ${F(1,MQ)} slices: every slice is ${F(1,MQ)}.`}</div><div class="meqline">${tot} &times; ${MQ} = <b>${slicesTxt}</b> ${isInt?(pn===1?'whole pizza':'whole pizzas'):'slices of size '+F(1,MQ)}${(pn%pd)?` (${full} whole slices and ${nice(pn%pd,pd)} of a slice)`:''}</div>${money}`,
+    `<div class="mh">Step 3. Fill the boxes, ${MP} ${isInt?(MP>1?'pizzas':'pizza'):(MP>1?'slices':'slice')} in each box${isInt?'':` (${MP} slice${MP>1?'s':''} of ${F(1,MQ)} = ${F(MP,MQ)})`}.</div><div class="meqline">${slicesTxt} ${isInt?(pn===1?'pizza':'pizzas'):(pn===1?'slice':'slices')}, ${MP} in each box</div>`,
+    `<div class="mh">Step 4. Count the boxes.${hasLeft?` The last box is not full: its empty places are dotted.`:''}</div><div class="meqline">${slicesTxt} &divide; ${MP} = <b>${ans}</b> ${hasLeft?(people===0?'of a box (not even 1 full box)':`boxes (${people} full box${people===1?'':'es'} and ${leftAmt} of a box)`):(pn===pd*MP?'box':'boxes')}</div>`,
+
+    `<div class="mh">Step 5. Put it together.</div><div class="meqline" style="font-size:1.3rem">${tot} &divide; ${lab(MP,MQ)} = ${tot} &times; ${MQ} &divide; ${MP} = ${tot} &times; ${F(MQ,MP)} = <b>${ans}</b></div><p>Step 2 split it into slices (&times; ${MQ}, the bottom number). Steps 3 and 4 put ${MP} in each box (&divide; ${MP}, the top number). &times; ${MQ} then &divide; ${MP} is &times; ${F(MQ,MP)}: the box size <b>flipped</b>.</p>${(!isInt&&TB===1)?`<p><b>Same as tab 2 (same-size slices):</b> ${TA} = ${F(pn,MQ)} and the box is ${F(MP,MQ)}. Both are ${F(1,MQ)} slices, so divide the counts: ${pn} &divide; ${MP} = <b>${ans}</b>.</p>`:''}`];
+  $('mcap').innerHTML=caps[ms];
+  mlast=ms;
+  $('mback').disabled=ms===0;$('mnext').disabled=ms===MSTEPS-1;
+  $('mdots').innerHTML=Array.from({length:MSTEPS},(_,i)=>`<i class="${i<=ms?'on':''}"></i>`).join('');
+  if(ms===MSTEPS-1){seen[TA+'/'+TB+'|'+MP+'/'+MQ]=[TA,TB,MP,MQ,ans];}
+  mtable();
+}
+function mtable(){
+  const rowsT=Object.values(seen);
+  $('mtable').innerHTML=rowsT.length?'<b>What you found</b><table class="pizza-tbl">'+rowsT.map(([a,b,p,q,x,box])=>true?`<tr><td>${lab(a,b)}${b===1?(a>1?' pizzas':' pizza'):' of a pizza'}, boxes of ${lab(p,q)}</td><td>${lab(a,b)} &divide; ${lab(p,q)} = ${x} ${a*q<b*p?'of a box':'boxes'}</td></tr>`:`<tr><td>${lab(a,b)}${b===1?' pizzas':' of a pizza'}, ${lab(p,q)} each</td><td>${lab(a,b)} &times; ${q} &divide; ${p} = ${x}</td></tr>`).join('')+'</table><p class="small">Whole or leftover, whole share or fraction share: the same steps every time.</p>':'';
+}
+// steps: 0-3 set up, then one step per box to fill, then count, then why. st = which kind of step, filled = boxes used so far
+function bbuild(){ const nB=Math.ceil(TA*MQ/(TB*MP)); bdraw(ms<4?ms:(ms<4+nB?4:ms-nB+1), ms<4?0:Math.min(nB,ms-3), ms); }
+function bdraw(ms,filled,real){
+  // always cut to 1/(TB*MQ): ours = TA*MQ slices, one box = MP*TB spots
+  const L=TB*MQ, have=TA*MQ, slots=MP*TB, nBox=Math.ceil(have/slots), fullB=Math.floor(have/slots), rem=have%slots;
+  const ans=nice(have,slots), key='B'+TA+'/'+TB+'|'+MP+'/'+MQ, ang=TAU/L, OR=css('--g2'), GR=css('--accent');
+  $('meq').innerHTML=`<span style="color:var(--accent)">${F(TA,TB)}</span> &divide; <span style="color:var(--g2)">${F(MP,MQ)}</span> = <span>${ms>=5?ans:'?'}</span>`;
+  const W=840, r=84, c1=[210,150], c2=[630,150], topH=316;
+  const cell=Math.max(36,2*(r+4)*Math.sin(Math.min(ang,Math.PI)/2)+8), bh=r+24, rowH=bh+58;
+  const rows=[[]]; let used=0;
+  for(let b=0;b<nBox;b++){ const bw=slots*cell+16; if(used&&used+18+bw>W-20){ rows.push([]); used=0; } rows[rows.length-1].push(bw); used+=(used?18:0)+bw; }
+  const box=[]; rows.forEach((R,ri)=>{ let x=(W-R.reduce((a,b)=>a+b,0)-18*(R.length-1))/2; R.forEach(bw=>{ box.push({x,y:topH+34+ri*rowH,w:bw}); x+=bw+18; }); });
+  const H=topH+34+rows.length*rowH+36;
+  const slotXY=i=>{ const b=box[Math.floor(i/slots)], j=i%slots; return [b.x+8+j*cell+cell/2, b.y+10]; };
+  const T=(x,y,t,col,cls,size,extra)=>`<text class="fd ${cls}" x="${x}" y="${y}" text-anchor="middle" font-size="${size||17}" font-weight="900" fill="${col}" style="opacity:0" ${extra||''}>${t}</text>`;
+  const sp=(t,col)=>`<tspan fill="${col}">${t}</tspan>`;
+  const stage=$('mstage');
+  if(stage.dataset.key!==key){
+    stage.dataset.key=key; stage.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    let g='';
+    [c1,c2].forEach(([x,y])=>{ g+=`<circle cx="${x}" cy="${y}" r="${r+4}" fill="none" stroke="currentColor" stroke-dasharray="6 7" stroke-width="2" opacity=".45"/>`; });
+    g+=T(c1[0],24,'Our pizza: '+TA+'/'+TB,GR,'ttl',18)+T(c2[0],24,'1 box holds: '+MP+'/'+MQ+' of a pizza',OR,'ttl',18);
+    // the rest of each whole pizza, cut the same way, so the whole count (L) can be seen
+    const rest=(c,n,cls)=>{ let q=`<g class="fd ${cls}" style="opacity:0">`; for(let i=n;i<L;i++){ const [x2,y2]=pt(c[0],c[1],r+4,i*ang); q+=`<line x1="${c[0]}" y1="${c[1]}" x2="${x2}" y2="${y2}" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 4" opacity=".5"/>`; } return q+'</g>'; };
+    g+=rest(c1,have,'rest1')+rest(c2,slots,'rest2');
+    // a stack of boxes: spare ones at the back, then the ones we will need, box 1 in front
+    const rect=(b,x)=>`<rect x="${b.x}" y="${b.y-4}" width="${b.w}" height="${bh}" rx="12" fill="${css('--surface-alt')}" stroke="currentColor" stroke-width="2.5"/>${x||''}`;
+    for(let k=3;k>=nBox;k--) g+=`<g class="fd spare" transform="translate(${8*k},${-8*k})">${rect(box[0])}</g>`;
+    const inside=(b,k)=>{ let q=''; for(let j=1;j<MP;j++){ const lx=b.x+8+j*TB*cell; q+=`<line x1="${lx}" y1="${b.y-4}" x2="${lx}" y2="${b.y+bh-4}" stroke="${OR}" stroke-width="3"/>`; }
+      if(k>0) for(let j=0;j<slots;j++){ const [sx,sy]=slotXY(k*slots+j); q+=sector(sx,sy,r,Math.PI-ang/2,Math.PI+ang/2,OR,`fill-opacity=".12" stroke="${OR}" stroke-width="1.6" stroke-dasharray="4 3"`); } return q; };
+    for(let k=nBox-1;k>=0;k--) g+=`<g class="mv bx" data-k="${k}">${rect(box[k],`<g class="fd ins">${inside(box[k],k)}</g>`)}</g>`;
+    g+=T(box[0].x+box[0].w/2,box[0].y+bh/2+14,'?','currentColor','bigq',54);
+    g+=T(W/2,H-14,'','currentColor','askq',21);
+    box.forEach((b,k)=>{
+      for(let q=0;q<MP;q++) g+=T(b.x+8+(q+0.5)*TB*cell,b.y+bh+18,'1/'+MQ,OR,'glab'+(k?' gx':'')+'" data-k="'+k,15);
+      const n=Math.min(slots,have-k*slots), d=gcd(n,slots);
+      g+=T(b.x+b.w/2,b.y+bh+20,n<slots?`${n} of ${slots} spots &#8594; ${n}/${slots}${d>1?' = '+(n/d)+'/'+(slots/d):''} of a box`:`box ${k+1}: full`,'currentColor','blab" data-k="'+k,17); });
+    for(let j=0;j<slots;j++) g+=`<g class="mv spot" data-i="${j}">${sector(0,0,r,j*ang,(j+1)*ang,OR,`fill-opacity=".14" stroke="${OR}" stroke-width="1.6" stroke-dasharray="4 3"`)}</g>`;
+    for(let i=0;i<have;i++) g+=`<g class="mv piece" data-i="${i}">${sector(0,0,r+5,i*ang,(i+1)*ang,RIND)+sector(0,0,r,i*ang+0.006,(i+1)*ang-0.006,FLESH)+pep(0,0,r,i*ang,(i+1)*ang)}</g>`;
+    let sm=''; for(let i=1;i<have;i++){ if(i%MQ===0) continue; const [x2,y2]=pt(0,0,r-1,i*ang); sm+=`<line x1="0" y1="0" x2="${x2}" y2="${y2}" stroke="${FLESH}" stroke-width="3.2"/>`; }
+    g+=`<g class="fd" id="seams" transform="translate(${c1[0]},${c1[1]})">${sm}</g>`;
+    let s2=''; for(let k=0;k<MP;k++) s2+=sector(0,0,r,k*TAU/MQ,(k+1)*TAU/MQ,css('--surface-alt'))+sector(0,0,r,k*TAU/MQ,(k+1)*TAU/MQ,OR,'fill-opacity=".14"');
+    g+=`<g class="fd" id="qcover" transform="translate(${c2[0]},${c2[1]})">${s2}</g>`;
+    const spokes=(n,den,col)=>{ let q=''; for(let k=0;k<=n;k++){ const [x2,y2]=pt(0,0,r+6,k*TAU/den); q+=`<line x1="0" y1="0" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="3.5" stroke-linecap="round"/>`; } return q; };
+    g+=`<g class="fd" id="tlines" transform="translate(${c1[0]},${c1[1]})">${spokes(TA,TB,GR)}</g><g class="fd" id="qlines" transform="translate(${c2[0]},${c2[1]})">${spokes(MP,MQ,OR)}</g>`;
+    // name of each big part, outside the circle: first its size, then how many small ones it was cut into
+    const around=(c,n,den,a,b,col,cls)=>{ for(let k=0;k<n;k++){ const m=(k+0.5)*TAU/den, [x,y]=pt(c[0],c[1],r+16,m), sn=Math.sin(m), an=sn>0.25?'start':(sn<-0.25?'end':'middle'), yy=y+5-(Math.cos(m)<-0.8?-8:0);
+      [[a,cls+'A'],[b,cls+'B']].forEach(([t,cl])=>{ g+=`<text class="fd ${cl}" x="${x}" y="${yy}" text-anchor="${an}" font-size="16" font-weight="900" fill="${col}" style="opacity:0">${t}</text>`; }); } };
+    around(c1,TA,TB,'1/'+TB,sp(MQ,OR)+' slices',GR,'o'); around(c2,MP,MQ,'1/'+MQ,sp(TB,GR)+' spots',OR,'q');
+    g+=T(c1[0],topH-14,`${sp(TA,GR)} &#215; ${sp(MQ,OR)} = ${have} slices`,'currentColor','sum1',20)+T(c2[0],topH-14,`${sp(MP,OR)} &#215; ${sp(TB,GR)} = ${slots} spots`,'currentColor','sum2',20);
+    const num=(n,cls,col,st)=>{ for(let i=0;i<n;i++) g+=`<text class="mv ${cls}" data-i="${i}" x="0" y="0" text-anchor="middle" font-size="${L>16?12:14}" font-weight="900" fill="${col}" ${st} style="opacity:0">${i%slots+1}</text>`; };
+    num(slots,'snum',OR,''); num(have,'plab','#fff','stroke="#000" stroke-width="2.5" paint-order="stroke"');
+    stage.innerHTML=g; stage.querySelectorAll('.piece,.plab,.spot,.snum,.bx').forEach(el=>el.style.transition='none');
+    stage.querySelectorAll('.plab').forEach(el=>el.textContent=+el.dataset.i+1);
+  }
+  const per=Math.max(40,700/have), perS=Math.max(40,700/slots);
+  const place=(sel,c,push,inBox,p,anim,label,show)=>stage.querySelectorAll(sel).forEach(el=>{ const i=+el.dataset.i, mid=(i+0.5)*ang, into=inBox(i); let x=c[0]+push*Math.sin(mid), y=c[1]-push*Math.cos(mid), rot=0;
+    if(into){ [x,y]=slotXY(i); rot=180-mid*180/Math.PI; }
+    if(label){ [x,y]=into?[x,y+r*0.52+5]:pt(x,y+5,r*0.52,mid); el.style.opacity=show?1:0; el.textContent=into?i%slots+1:i+1; }
+    el.style.transform=label?`translate(${x}px,${y}px)`:`translate(${x}px,${y}px) rotate(${rot}deg)`;
+    el.style.transitionDelay=reduce?'0ms':anim(i,p)+'ms'; });
+  // only the box being filled right now moves; a new box slides out of the stack first
+  const boxOf=i=>Math.floor(i/slots), perF=Math.max(60,900/slots), slide=filled>1?900:0, inF=i=>boxOf(i)<filled;
+  const aP=(i,p)=>ms===1?i*p:(ms===4&&boxOf(i)===filled-1?slide+(i%slots)*perF:0), aS=(i,p)=>ms===2||ms===3?i*p:0;
+  place('.piece',c1,ms>=1?7:0,inF,per,aP,false);
+  place('.plab',c1,7,inF,per,aP,true,ms>=1);
+  place('.spot',c2,ms>=2?7:0,()=>ms>=3,perS,aS,false);
+  place('.snum',c2,7,()=>ms>=3,perS,aS,true,ms>=2);
+  requestAnimationFrame(()=>stage.querySelectorAll('.piece,.plab,.spot,.snum,.bx').forEach(el=>el.style.transition=''));
+  const vis=(sel,on,d)=>stage.querySelectorAll(sel).forEach(el=>{ el.style.opacity=on?1:0; el.style.transitionDelay=on&&d&&!reduce?d+'ms':'0ms'; });
+  vis('.ttl',true); vis('#seams',ms===0); vis('#qcover',ms<=1); vis('#tlines',ms<=3); vis('#qlines',ms<=2);
+  vis('.oA',ms===0); vis('.oB',ms>=1&&ms<=3,ms===1?600:0); vis('.qA',ms<=1); vis('.qB',ms===2,ms===2?600:0);
+  vis('.rest1',ms>=1); vis('.rest2',ms>=2);
+  vis('.sum1',ms>=1,ms===1?have*per+400:0); vis('.sum2',ms>=2,ms===2?slots*perS+400:0);
+  stage.querySelectorAll('.bx').forEach(el=>{ const k=+el.dataset.k; el.style.transform=filled>k||!k?'translate(0px,0px)':`translate(${box[0].x-box[k].x+8*k}px,${box[0].y-box[k].y-8*k}px)`; });
+  vis('.spare',ms<4||(ms===4&&filled<nBox)); vis('.ins',ms>=2); vis('.bigq',ms<=1); vis('.askq',true);
+  vis('.glab',ms===2||ms===3); vis('.gx',false);
+  const lastPut=Math.min(slots,have-(filled-1)*slots), done=slide+lastPut*perF+700;
+  stage.querySelectorAll('.blab').forEach(el=>{ const k=+el.dataset.k; el.style.opacity=k<filled?1:0; el.style.transitionDelay=ms===4&&k===filled-1&&!reduce?done+'ms':'0ms'; });
+  // the running answer under the boxes
+  const fullNow=Math.min(filled,fullB), leftNow=have-Math.min(have,filled*slots), Q=x=>`<tspan font-size="26" fill="${GR}">${x}</tspan>`, rg=gcd(rem||1,slots), remTxt=`${rem}/${slots}${rg>1?' = '+(rem/rg)+'/'+(slots/rg):''}`;
+  stage.querySelector('.askq').innerHTML='How many boxes?&#160; '+(ms<4?'<tspan font-size="30">?</tspan>'
+    : ms===4&&filled<nBox ? `${fullNow} full so far, ${leftNow} slice${leftNow===1?'':'s'} left`
+    : (fullB?Q(fullB)+' full':'')+(fullB&&rem?' and ':'')+(rem?Q(remTxt)+' of a box':'')+(ms>=5&&fullB&&rem?' = '+Q(pf(have,slots)):''));
+  { const aq=stage.querySelector('.askq'); if(ms===4&&!reduce){ aq.style.transition='none'; aq.style.opacity=0; aq.getBoundingClientRect(); aq.style.transition=''; aq.style.opacity=1; aq.style.transitionDelay=done+'ms'; } }
+  // captions: green numbers come from our fraction, orange numbers from the box
+  const o=x=>`<b style="color:var(--g2)">${x}</b>`, u=x=>`<b style="color:var(--accent)">${x}</b>`, X=' &times; ';
+  const mine=F(u(TA),u(TB)), bx=F(o(MP),o(MQ)), unit=have<slots?'of a box':(have===slots?'box':'boxes');
+  const caps=[
+    `<div class="mh">Step 1. We have ${mine} of a pizza. We have a stack of empty boxes, and each box holds ${bx} of a pizza. <b>How many boxes will our pizza fill?</b> That is the <b>?</b>.</div><p>Our parts are ${F(1,u(TB))} size. The box is measured in ${F(1,o(MQ))} size. ${TB===MQ?'Here they already match, but the same steps still work.':'To count one against the other, we need <b>one small slice size that fits both</b>.'}</p><p class="small">Green numbers come from our pizza. Orange numbers come from the box.</p>`,
+    `<div class="mh">Step 2. Cut <b>our pizza</b>. The box is measured in ${F(1,o(MQ))} parts, so cut each ${F(1,u(TB))} into ${o(MQ)} slices.</div>
+     <div class="meqline">A whole pizza would be ${u(TB)}${X}${o(MQ)} = <b>${L}</b> slices, so each slice is ${F(1,L)}</div><br>
+     <div class="meqline">We have ${u(TA)} of those parts: ${u(TA)}${X}${o(MQ)} = <b>${have}</b> slices &nbsp; (${mine} = ${F(u(TA)+X+o(MQ),u(TB)+X+o(MQ))} = ${F(have,L)})</div>`,
+    `<div class="mh">Step 3. Cut <b>the box's size</b>. Our pizza is in ${F(1,u(TB))} parts, so cut each ${F(1,o(MQ))} into ${u(TB)} spots.</div>
+     <div class="meqline">A whole pizza would be ${o(MQ)}${X}${u(TB)} = <b>${L}</b> spots. Same ${L}, so <b>one spot fits one slice</b></div><br>
+     <div class="meqline">The box holds ${o(MP)} of those parts: ${o(MP)}${X}${u(TB)} = <b>${slots}</b> spots &nbsp; (${bx} = ${F(o(MP)+X+u(TB),o(MQ)+X+u(TB))} = ${F(slots,L)})</div>`,
+    `<div class="mh">Step 4. Put the ${slots} empty spots into the front box. <b>Now we can see the size of one box.</b></div><p>${slots} spots of ${F(1,L)} are ${F(slots,L)} of a pizza, which is ${bx}: exactly what one box holds.</p>`,
+    (()=>{ const f=filled-1, left=have-f*slots, put=Math.min(slots,left), after=left-put;
+      return `<div class="mh">Step ${real+1}. ${f?`Box ${f} is full, so take the <b>next box</b>. We have <b>${left}</b> slice${left===1?'':'s'} left.`:`We have <b>${have}</b> slice${have===1?'':'s'}. Fill the <b>first box</b>, one slice in each spot. <b>This is the dividing.</b>`}</div>
+      ${f?'':`<div class="meqline">${mine} &divide; ${bx} = ${F(have,L)} &divide; ${F(slots,L)} = ${have} slices &divide; ${slots} spots in a box</div>`}
+      <p>${put===slots?`${slots} slices go in. <b>Box ${f+1} is full.</b> ${after?`${left} &minus; ${slots} = <b>${after}</b> slice${after===1?'':'s'} left, so we need another box.`:'No slices are left.'}`:`Only ${put} slice${put===1?'':'s'} for ${slots} spots, so this box is <b>not full</b>: ${put} of ${slots} spots.`}</p>`; })(),
+    `<div class="mh">Step ${real+1}. Now we can answer the <b>?</b>.</div>
+     <div class="meqline">${have} &divide; ${slots} = <b>${fullB}</b>${rem?` remainder <b>${rem}</b>`:', nothing left over'}</div>
+     <p><b>Full boxes = the quotient = the whole number part:</b> ${fullB||'0, because no box is full'}.</p>
+     ${rem?`<p><b>Slices in the last box = the remainder = the fraction part:</b> ${rem} of ${slots} spots = ${F(rem,slots)}${gcd(rem,slots)>1?' = '+nice(rem,slots):''} of a box.</p>`:`<p><b>No remainder</b>, so there is no fraction part.</p>`}
+     <div class="meqline">${fullB&&rem?`${fullB} + ${nice(rem,slots)} = <b>${ans}</b> boxes &nbsp; (a mixed number)`:`<b>${ans}</b> ${unit}`}</div>
+     ${rem?`<p class="small">The fraction is out of ${slots}, not ${L}, because we are counting <b>boxes</b>, and a box has ${slots} spots.</p>`:''}`,
+    `<div class="mh">Step ${real+1}. Why we flip. Look at how we made the two counts:</div>
+     <div class="meqline">slices we have = ${u(TA)}${X}${o(MQ)} = ${have}<br>spots in a box = ${o(MP)}${X}${u(TB)} = ${slots}</div><br>
+     <div class="meqline" style="font-size:1.3rem">${F('slices','spots')} = ${F(u(TA)+X+o(MQ),u(TB)+X+o(MP))} = ${mine}${X}${F(o(MQ),o(MP))} = <b>${ans}</b></div>
+     <p>${o(MQ)} was on the bottom of the box's fraction. It cut <b>our</b> pizza, so it makes more slices: it goes on <b>top</b>. ${o(MP)} tells how much the <b>box</b> needs, so it goes on the <b>bottom</b>. That is the flip.</p>
+     <p><b>Whole pizzas work the same way.</b> 6 pizzas is ${F(u(6),u(1))}: ${u(6)}${X}${o(MQ)} = ${6*MQ} slices, and a box has ${o(MP)}${X}${u(1)} = ${MP} spot${MP>1?'s':''}. So 6 &divide; ${bx} = ${6*MQ} &divide; ${MP} = <b>${nice(6*MQ,MP)}</b> boxes.</p>`];
+  $('mcap').innerHTML=caps[ms];
+  { const target=H, from=stage.getAttribute('viewBox').split(' ').map(Number)[3]||target;
+    if(stage._tw) cancelAnimationFrame(stage._tw);
+    if(reduce||Math.abs(from-target)<1) stage.setAttribute('viewBox',`0 0 ${W} ${target}`);
+    else { const t0=performance.now(); const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/800)),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2; stage.setAttribute('viewBox',`0 0 ${W} ${from+(target-from)*e}`); if(k<1) stage._tw=requestAnimationFrame(f);}; stage._tw=requestAnimationFrame(f); } }
+  mlast=real;
+  $('mback').disabled=real===0;$('mnext').disabled=real===MSTEPS-1;
+  $('mdots').innerHTML=Array.from({length:MSTEPS},(_,i)=>`<i class="${i<=real?'on':''}"></i>`).join('');
+  if(real===MSTEPS-1) seen[key]=[TA,TB,MP,MQ,ans,1];
+  mtable();
+}
+
+// ---------- tab 3: find the whole (part of a sheet pizza weighs TA/TB lb; that part is MP/MQ) ----------
+function pf(n,d){const g=gcd(n,d);n/=g;d/=g;if(d===1)return ''+n;const w=Math.floor(n/d),r=n%d;return (w?w+' ':'')+r+'/'+d;}
+function ubuild(){
+  // the 3/4 part (MP/MQ) weighs TA/TB lb; one strip = TA/(TB*MP); whole = TA*MQ/(TB*MP)
+  const pn=TA, pd=TB*MP, wn=TA*MQ, wd=TB*MP;
+  const strip=pf(pn,pd), whole=pf(wn,wd), part=pf(TA,TB), key='U2'+TA+'/'+TB+'|'+MP+'/'+MQ, OR=css('--g2'), TEAL=css('--accent');
+  const o=x=>`<b style="color:var(--g2)">${x}</b>`, fwd=ms<=2, back=ms>=3;
+  $('meq').innerHTML = fwd ? `${F(MP,MQ)} &times; ${F(wn,wd)} = <span style="opacity:${ms>=2?1:0.15}">${nice(TA,TB)}</span>`
+                           : `${F(TA,TB)} &divide; ${F(MP,MQ)} = <span style="opacity:${ms>=5?1:0.15}">${nice(wn,wd)}</span>`;
+  const W=840, x0=140, TW=560, y0=74, TH=120, cw=TW/MQ, FY=300, H=FY+150;
+  const stage=$('mstage');
+  const pepCol=(x)=>{let g='';const cols=cw>130?3:2;for(let i=0;i<cols;i++)for(let j=0;j<3;j++){const px=x+cw*(i+0.5)/cols+((j%2)?6:-6), py=y0+20+j*(TH-40)/2; if(Math.abs(py-(y0+TH/2))<20&&Math.abs(px-(x+cw/2))<34) continue; g+=`<circle cx="${px}" cy="${py}" r="${Math.min(9,cw/10)}" fill="${PEP}" stroke="${PEPD}" stroke-width="1"/>`;}return g;};
+  const piece=(x,w)=>`<rect x="${x}" y="${y0}" width="${w}" height="${TH}" rx="8" fill="${RIND}"/><rect x="${x+6}" y="${y0+6}" width="${w-12}" height="${TH-12}" rx="4" fill="${FLESH}"/>`;
+  const brace=(xa,xb,y,up)=>{const d=up?-1:1;return `<path d="M${xa} ${y} v${10*d} H${xb} v${-10*d} M${(xa+xb)/2} ${y+10*d} v${8*d}" fill="none" stroke="currentColor" stroke-width="2.2"/>`;};
+  const T=(x,y,t,fill,size)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size||18}" font-weight="900" fill="${fill||'currentColor'}">${t}</text>`;
+  if(stage.dataset.key!==key){
+    stage.dataset.key=key; stage.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    let g=`<rect x="${x0}" y="${y0}" width="${TW}" height="${TH}" rx="8" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="7 7" opacity=".55"/>`;
+    const cols=[]; for(let k=0;k<MQ;k++) cols.push(x0+k*cw);
+    g+=`<g class="fd" id="uW">${piece(x0,TW)}${cols.map(pepCol).join('')}</g>`;
+    g+=`<g class="fd" id="uP" style="opacity:0">${piece(x0,MP*cw)}${cols.slice(0,MP).map(pepCol).join('')}</g>`;
+    for(let k=0;k<MQ;k++){ const x=cols[k];
+      g+=`<g class="fd ucol" data-k="${k}" style="opacity:0">${piece(x+2,cw-4)}${pepCol(x)}<text x="${x+cw/2}" y="${y0+TH/2+7}" text-anchor="middle" font-size="${cw<110?15:19}" font-weight="900" fill="#fff" stroke="#000" stroke-width="3" paint-order="stroke">${strip} lb</text></g>`;
+      g+=`<text class="fd utop" data-k="${k}" x="${x+cw/2}" y="${y0-10}" text-anchor="middle" font-size="16" font-weight="900" fill="${OR}" style="opacity:0">1/${MQ}</text>`; }
+    // brackets: over the part (top), under the whole (bottom)
+    const top=(id,t)=>`<g class="fd" id="${id}" style="opacity:0">${brace(x0,x0+MP*cw,y0-28,true)}${T(x0+MP*cw/2,y0-52,t)}</g>`;
+    const bot=(id,t,f)=>`<g class="fd" id="${id}" style="opacity:0">${brace(x0,x0+TW,y0+TH+10,false)}${T(x0+TW/2,y0+TH+52,t,f)}</g>`;
+    g+=top('tQ',`${MP}/${MQ} of the pizza = <tspan fill="${OR}">? lb</tspan>`)+top('tA',`${MP}/${MQ} of the pizza = ${MP} &#215; ${strip} = ${part} lb`)+top('tK',`${MP}/${MQ} of the pizza = ${part} lb`);
+    g+=bot('bK',`whole pizza = ${whole} lb`)+bot('bQ',`whole pizza = <tspan fill="${OR}">? lb</tspan>`)+bot('bA',`whole pizza = ${MQ} &#215; ${strip} = ${whole} lb`,OR);
+    g+=`<g id="uflow"></g>`;
+    stage.innerHTML=g;
+  }
+  const op=(el,v,delay)=>{ if(!el) return; el.style.opacity=v; el.style.transitionDelay=(v&&!reduce&&delay)?delay+'ms':'0ms'; };
+  op($('uW'),ms===0?1:0); op($('uP'),ms===3?1:0);
+  stage.querySelectorAll('.ucol,.utop').forEach(el=>{ const k=+el.dataset.k, isP=k<MP;
+    let v=0; if(ms===1||ms===6||ms===5) v=1; else if(ms===2) v=isP?1:0.22; else if(ms===4) v=isP?1:0;
+    const d= ms===1? 300+k*350 : (ms===5&&!isP? 300+(k-MP)*450 : (ms===4? 200+k*300:0)); op(el,v,d); });
+  op($('tQ'),ms<=1?1:0); op($('tA'),ms===2?1:0,500); op($('tK'),ms===3||ms===4?1:0);
+  op($('bK'),ms<=2?1:0); op($('bQ'),ms===3||ms===4?1:0); op($('bA'),ms>=5?1:0,700);
+  // flow diagram: whole <-> one strip <-> part ; forward on top (left to right), backward below (right to left)
+  { const bw=170, bh=64, bx=[60,335,610], by=FY;
+    const val=[ (ms<=2||ms>=5)? whole+' lb' : '?', (ms===1||ms===2||ms>=4)? strip+' lb' : '?', (ms>=2)? part+' lb' : '?' ];
+    const tgt= fwd? 2 : 0;
+    const name=['whole pizza',`one 1/${MQ} strip`,`${MP}/${MQ} of the pizza`];
+    let f='';
+    for(let b=0;b<3;b++){ const q=val[b]==='?', isT=b===tgt;
+      f+=`<rect x="${bx[b]}" y="${by}" width="${bw}" height="${bh}" rx="10" fill="${isT?'rgba(224,122,46,.12)':'none'}" stroke="${isT?OR:'currentColor'}" stroke-width="${isT?3:2}"/>`;
+      f+=T(bx[b]+bw/2,by+24,name[b],'currentColor',16)+T(bx[b]+bw/2,by+52,val[b],q?OR:'currentColor',q?24:20); }
+    const arrow=(x1,x2,y,lab,ly,on,act)=>{ const c=act?OR:'currentColor', a=on?(act?1:0.85):0.18, dir=x2>x1?1:-1;
+      return `<g opacity="${a}"><line x1="${x1}" y1="${y}" x2="${x2-dir*8}" y2="${y}" stroke="${c}" stroke-width="${act?4:2.5}"/><path d="M${x2} ${y} l${-dir*12} -7 v14 z" fill="${c}"/>${T((x1+x2)/2,ly,lab,c,act?22:19)}</g>`; };
+    const g1=bx[0]+bw+6, g2=bx[1]-6, g3=bx[1]+bw+6, g4=bx[2]-6, yf=by+18, yb=by+48;
+    f+=arrow(g1,g2,yf,'&#247; '+MQ,yf-10,fwd||ms===6,ms===1)+arrow(g3,g4,yf,'&#215; '+MP,yf-10,fwd||ms===6,ms===2);
+    f+=arrow(g4,g3,yb,'&#247; '+MP,yb+24,back,ms===4)+arrow(g2,g1,yb,'&#215; '+MQ,yb+24,back,ms===5);
+    f+=`<g opacity="${ms>=2?1:0}">${T(W/2,by+bh+36,`forward (know the whole): &#247; ${MQ} then &#215; ${MP} = &#215; ${MP}/${MQ}`,'currentColor',17)}</g>`;
+    f+=`<g opacity="${ms>=5?1:0}">${T(W/2,by+bh+62,`backward (know the part): &#247; ${MP} then &#215; ${MQ} = &#215; ${MQ}/${MP}`,OR,17)}</g>`;
+    $('uflow').innerHTML=f; }
+  // plan box (above the picture)
+  { const q=`<b style="color:var(--g2)">?</b>`, got=(on,v)=>on?`<b>${v}</b>`:q;
+    const row=(i,on,txt)=>`<div style="padding:4px 10px;border-radius:6px;margin:2px 0;${on?'background:var(--accent-soft);outline:2px solid var(--accent);':''}">${txt}</div>`;
+    $('mnote').innerHTML=`<div style="border:1px solid var(--border);border-radius:10px;padding:10px 12px;background:var(--surface-alt);font-size:1rem">
+      ${row(0,ms===0,`<b>A. Forward.</b> The whole pizza weighs ${F(wn,wd)} lb. <b>Goal:</b> what does ${o(MP+'/'+MQ)} of it weigh? (${o(MP+'/'+MQ)} of = &times; ${F(o(MP),o(MQ))})`)}
+      ${row(0,ms===1,`&nbsp;&nbsp;1. ${o('&divide; '+MQ)}: one strip = ${got(ms>=1,nice(pn,pd)+' lb')}`)}
+      ${row(0,ms===2,`&nbsp;&nbsp;2. ${o('&times; '+MP)}: ${MP} strips = ${got(ms>=2,nice(TA,TB)+' lb')}`)}
+      ${ms<3?row(0,false,`<b>B. Backward</b> comes after A.`):''}${ms<3?'':row(0,ms===3,`<b>B. Backward.</b> Now we only know ${o(MP+'/'+MQ)} of the pizza weighs ${F(TA,TB)} lb. <b>Goal:</b> the whole. (${F(TA,TB)} = ${o(MP+'/'+MQ)} &times; ? &rarr; whole = ${F(TA,TB)} &divide; ${F(o(MP),o(MQ))})`)}
+      ${ms<3?'':row(0,ms===4,`&nbsp;&nbsp;3. Undo the &times; ${MP}: ${o('&divide; '+MP)}: one strip = ${got(ms>=4,nice(pn,pd)+' lb')}`)}
+      ${ms<3?'':row(0,ms===5,`&nbsp;&nbsp;4. Undo the &divide; ${MQ}: ${o('&times; '+MQ)}: whole = ${got(ms>=5,nice(wn,wd)+' lb')}`)}
+      ${ms<3?'':row(0,ms===6,`<b>Why:</b> &divide; ${F(MP,MQ)} undoes &times; ${F(MP,MQ)}, so it is &times; ${got(ms>=6,F(o(MQ),o(MP)))}`)}
+    </div>`; }
+  const caps=[
+    `<div class="mh">A. Forward first. The whole sheet pizza weighs <b>${F(wn,wd)} lb</b>. What does ${o(MP+'/'+MQ)} of it weigh?</div><div class="meqline">${F(MP,MQ)} of ${F(wn,wd)} = ${F(MP,MQ)} &times; ${F(wn,wd)} = ?</div>`,
+    `<div class="mh">1. ${o('&divide; '+MQ)} (the bottom number): cut the whole into ${MQ} equal strips.</div><div class="meqline">${F(wn,wd)} ${o('&divide; '+MQ)} = <b>${nice(pn,pd)} lb</b> in each strip</div>`,
+    `<div class="mh">2. ${o('&times; '+MP)} (the top number): ${MP}/${MQ} is ${MP} of the strips.</div><div class="meqline">${o(MP)} &times; ${nice(pn,pd)} = <b>${nice(TA,TB)} lb</b></div><p>So <b>&times; ${F(MP,MQ)}</b> means ${o('&divide; '+MQ)} then ${o('&times; '+MP)}.</p>`,
+    `<div class="mh">B. Now backward: same pizza, but we only know ${o(MP+'/'+MQ)} of it weighs <b>${F(TA,TB)} lb</b>. What does the <b>whole</b> weigh?</div><div class="meqline">${F(TA,TB)} = ${F(MP,MQ)} &times; ? &nbsp;&rarr;&nbsp; whole = ${F(TA,TB)} &divide; ${F(MP,MQ)}</div><p>Going backward, we <b>undo</b> the forward steps, the last one first.</p>`,
+    `<div class="mh">3. The last forward step was ${o('&times; '+MP)}. Undo it: ${o('&divide; '+MP)}.</div><div class="meqline">${F(TA,TB)} ${o('&divide; '+MP)} = <b>${nice(pn,pd)} lb</b> in each strip</div>`,
+    `<div class="mh">4. The first forward step was ${o('&divide; '+MQ)}. Undo it: ${o('&times; '+MQ)}.</div><div class="meqline">${o(MQ)} &times; ${nice(pn,pd)} = <b>${nice(wn,wd)} lb</b>: back to the whole pizza</div>`,
+    `<div class="mh">Why dividing by ${F(MP,MQ)} is multiplying by ${F(MQ,MP)}</div>
+     <div class="meqline">forward: &times; ${F(MP,MQ)} = ${o('&divide; '+MQ)} then ${o('&times; '+MP)}</div>
+     <div class="meqline">backward: &divide; ${F(MP,MQ)} = ${o('&divide; '+MP)} then ${o('&times; '+MQ)} = &times; ${F(o(MQ),o(MP))}</div>
+     <p>Undoing turns every &times; into &divide; and every &divide; into &times;. So the ${MP} and the ${MQ} <b>swap places</b>: that is the flip.</p>
+     <div class="meqline" style="font-size:1.25rem">${F(TA,TB)} &divide; ${F(MP,MQ)} = ${F(TA,TB)} &times; ${F(o(MQ),o(MP))} = <b>${nice(wn,wd)}</b></div>
+     <p><b>When you see it:</b> you know a <b>part</b> and want the <b>whole</b>. Example: 12 oz is ${F(3,8)} of a jug &rarr; 12 &divide; 3 &times; 8 = <b>32 oz</b>.</p>`];
+  $('mcap').innerHTML=caps[ms];
+  mlast=ms;
+  $('mback').disabled=ms===0;$('mnext').disabled=ms===MSTEPS-1;
+  $('mdots').innerHTML=Array.from({length:MSTEPS},(_,i)=>`<i class="${i<=ms?'on':''}"></i>`).join('');
+  $('mtable').innerHTML='';
+}
+function mstop(){if(mtimer){clearInterval(mtimer);mtimer=null;$('mplay').innerHTML='&#9654; Play';}}
+$('mnext').onclick=()=>{mstop();if(ms<MSTEPS-1){ms++;mbuild();}};
+$('mback').onclick=()=>{mstop();if(ms>0){ms--;mbuild();}};
+$('mplay').onclick=()=>{if(mtimer){mstop();return;}ms=0;mlast=-1;mbuild();$('mplay').innerHTML='&#10074;&#10074; Pause';mtimer=setInterval(()=>{if(ms<MSTEPS-1){ms++;mbuild();}else mstop();},reduce?1500:3400);};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',mbuild);
+mbuild();
+}
+const T=[{a:2,p:1,q:3,ans:[6,1]},{a:2,p:2,q:5,ans:[5,1]},{a:4,p:3,q:4,ans:[16,3]},{a:3,p:2,q:3,ans:[9,2]}];
+$('tries').innerHTML=T.map((t,i)=>`<div class="try">${t.a} &divide; ${F(t.p,t.q)} = <input id="t${i}" aria-label="answer" autocomplete="off" placeholder="?"><button type="button" data-t="${i}">Check</button><span id="tm${i}"></span></div>`).join('')+'<p class="small">Type a whole number, a fraction like 16/3, or a mixed number like 5 1/3.</p>';
+const canon=v=>{v=(v||'').trim().replace(/\s+/g,' ');let m;if(/^\d+$/.test(v))return[+v,1];m=v.match(/^(?:(\d+) )?(\d+)\s*\/\s*(\d+)$/);if(!m||!+m[3])return null;return[(+m[1]||0)*(+m[3])+(+m[2]),+m[3]];};
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const i=+b.dataset.t,t=T[i],c=canon($('t'+i).value),el=$('tm'+i);
+  if(c&&c[0]*t.ans[1]===t.ans[0]*c[1]){el.innerHTML=`<span class="ok">Right! ${t.a} &times; ${F(t.q,t.p)} = ${nice(t.ans[0],t.ans[1])}</span>`;}
+  else{el.innerHTML=`<span class="no">Not yet.</span> Set the bars to ${t.a} and ${F(t.p,t.q)} above and watch.`;}});
+}
+</script>
+</body></html>
